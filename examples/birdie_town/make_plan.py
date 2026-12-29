@@ -321,7 +321,7 @@ b = B("Every bird in town turned back, and my dad gave me a hug.", "golf_club", 
 b.at(fogg=(-8.2, 2.4, 0), dot=(-11.4, -0.9, 0), buddy=(-3.7, 2.4, 0), earl=(-0.6, -0.9, 0), pops=(8.4, 1, -45), chip=(11.2, 1, 45))
 for k, n in enumerate(("fogg", "dot", "buddy", "earl")):
     x, y, _ = b.d["place"][n]
-    t = b.w(4) + 0.13 * k
+    t = b.w(3) + 0.1 * k
     b.bird(n, BIRDS[n], at=[x, y, 0], hover=0.3, scale=0.95).do(n, "unturkey", t, id=n).do(n, "pose", t + 0.05, pose="both_arms_up", face="joy", keep=True).do(n, "hop", t + 0.05)
 b.do("chip", "face", 0, face="joy").do("pops", "hug", b.w(9), to="chip", until=b.end + 1)
 b.shot(0, (-6, 1.0, 0, 9.2, 5, 8), 0.44, 0).shot(b.w(6), ["pops", "chip"], "group", 0).shot(b.w(10), ["pops", "chip"], 0.62, 0)

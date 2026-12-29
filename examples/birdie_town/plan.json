@@ -7734,13 +7734,13 @@
     {
      "who": "fogg",
      "do": "unturkey",
-     "at": 0.94,
+     "at": 0.65,
      "id": "fogg"
     },
     {
      "who": "fogg",
      "do": "pose",
-     "at": 0.99,
+     "at": 0.7,
      "pose": "both_arms_up",
      "face": "joy",
      "keep": true
@@ -7748,18 +7748,18 @@
     {
      "who": "fogg",
      "do": "hop",
-     "at": 0.99
+     "at": 0.7
     },
     {
      "who": "dot",
      "do": "unturkey",
-     "at": 1.07,
+     "at": 0.75,
      "id": "dot"
     },
     {
      "who": "dot",
      "do": "pose",
-     "at": 1.12,
+     "at": 0.8,
      "pose": "both_arms_up",
      "face": "joy",
      "keep": true
@@ -7767,18 +7767,18 @@
     {
      "who": "dot",
      "do": "hop",
-     "at": 1.12
+     "at": 0.8
     },
     {
      "who": "buddy",
      "do": "unturkey",
-     "at": 1.2,
+     "at": 0.85,
      "id": "buddy"
     },
     {
      "who": "buddy",
      "do": "pose",
-     "at": 1.25,
+     "at": 0.9,
      "pose": "both_arms_up",
      "face": "joy",
      "keep": true
@@ -7786,18 +7786,18 @@
     {
      "who": "buddy",
      "do": "hop",
-     "at": 1.25
+     "at": 0.9
     },
     {
      "who": "earl",
      "do": "unturkey",
-     "at": 1.33,
+     "at": 0.95,
      "id": "earl"
     },
     {
      "who": "earl",
      "do": "pose",
-     "at": 1.38,
+     "at": 1.0,
      "pose": "both_arms_up",
      "face": "joy",
      "keep": true
@@ -7805,7 +7805,7 @@
     {
      "who": "earl",
      "do": "hop",
-     "at": 1.38
+     "at": 1.0
     },
     {
      "who": "chip",
