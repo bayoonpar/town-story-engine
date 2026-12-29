@@ -1131,7 +1131,7 @@ def update_movers(t, cam_pos, target):
         x, y, z = _mover_pos(m["keys"], t)
         hx, hy, hz = m["half"]
         lo, hi = (x - hx, y - hy, z), (x + hx, y + hy, z + 2 * hz)
-        if ((x - target[0]) ** 2 + (y - target[1]) ** 2) ** 0.5 < 3.0:
+        if ((x - target[0]) ** 2 + (y - target[1]) ** 2) ** 0.5 < max(3.0, hx):      # (giants: anywhere inside their footprint)
             m["blocked"] = False                  # it IS the shot's subject: always visible
             continue
         near = sum((cam_pos[i] - (x, y, z + hz)[i]) ** 2 for i in range(3)) ** 0.5 < 5.0
@@ -1151,9 +1151,9 @@ def occluder_blocks(g, cam_pos, target):
 
 def mover_blocks(m, t, cam_pos, target):
     x, y, z = _mover_pos(m["keys"], t)
-    if ((x - target[0]) ** 2 + (y - target[1]) ** 2) ** 0.5 < 3.0:
-        return False
     hx, hy, hz = m["half"]
+    if ((x - target[0]) ** 2 + (y - target[1]) ** 2) ** 0.5 < max(3.0, hx):
+        return False
     if sum((cam_pos[i] - (x, y, z + hz)[i]) ** 2 for i in range(3)) ** 0.5 < 5.0:
         return True
     d = [target[i] - cam_pos[i] for i in range(3)]

@@ -465,3 +465,8 @@ with a grumpy windmill; add the prop `windmill_sails` with yaw 90 and spin its p
 Props `fish`, `big_pencil`, `bus`, `splash`, `handbag`, `handbag_open`, `bucket_sand`, `big_nest`, `big_egg`, `big_egg_cracked`, `sandwich`,
 `mayor_hat`, `golf_club_wrong`. `bounce/tools/plan_writer.py` helps to write a plan.json from the voice's word times: see
 `examples/albatross/make_plan.py` and `examples/nineteen/make_plan.py`.
+
+**Golf Town, episode 4** (`examples/fore/make_plan.py`): set `golf_sky` (above the clouds, no floor). Creatures `duck[:#cap][:teal][:triple]`
+(`:triple` = the Triple Bogey as a duck), `chick[:open][:shell][:mad][:full][:nowing]` (scale it from 1 to giant), `condor`. Props `cloud`,
+`chick_wing` (a wing to stand on), `big_shadow`, `egg_shell`, `ball_pile`, `shoe`. Sounds `quack_0..2`. A box in a tall frame is limited by
+its WIDTH: `make_plan.py` shrinks a shot's `size` so the whole box fits.

@@ -133,7 +133,7 @@ b.shot(0, (0, -1.6, 0.6, 5.2, 3, 5.6), 0.6, 6, punch=b.w(3))
 b = B('It looked at me and said, "Mama?"', "chip_roof")
 b.at(chip=(3.0, 0.4, 45)).do("chip", "face", 0, face="sus").do("chip", "shock", b.w(6, 0.1))
 b.prop("big_nest", (-2.4, -2.2, 0), name="nest").bird("ck1", "chick:shell", at=[-1.8, 0, -40], scale=0.9, hide=round(b.w(6), 3), hover=0.06).bird("ck2", "chick:shell:open", at=[-1.8, 0, -40], scale=0.9, show=round(b.w(6), 3), z_keys=[[b.w(6), 0], [b.w(6, 0.12), 0.9], [b.w(6, 0.28), 0]])
-b.sign("MAMA?", (-1.8, 0.4, 6.0), b.w(6), size=0.6, color="#ff9db5").sfx("bird", b.w(6), 0.9).shot(0, (-1.7, 0.3, 1.6, 4.4, 3, 3.6), 0.52, 14).shot(b.w(4), (0.3, 0.2, 0, 8.2, 3, 6.6), 0.45, 0, punch=b.w(6))
+b.sign("MAMA?", (-1.0, 0.4, 6.0), b.w(6), size=0.6, color="#ff9db5").sfx("bird", b.w(6), 0.9).shot(0, (-1.7, 0.3, 1.6, 4.4, 3, 3.6), 0.52, 14).shot(b.w(4), (0.3, 0.2, 0, 8.2, 3, 6.6), 0.45, 0, punch=b.w(6))
 
 # 11
 b = B("So I gave it my sandwich. It grew.", "chip_roof")
@@ -164,9 +164,9 @@ b.shot(0, (-2.0, -5, 8.4, 13, 5, 13), 0.58, 6, "ground", punch=b.w(4))
 
 CK, CS = [0, -12.5, 0], 3.7
 BEAK = (0, -4.6, 12.0)
-for line, prop, frm, s0, idx in (("It ate the flag.", "golf_flag", (0, 1.0, 0.0), 1.0, 1), ("It ate the golf cart.", "golf_cart", (0, 1.0, 0.0), 1.15, 1)):   # 15, 16
+for line, prop, frm, s0, idx in (("It ate the flag.", "golf_flag", (0, 1.0, 0.0), 1.0, 1), ("It ate the golf cart.", "golf_cart", (0, -1.0, 0.0), 0.95, 1)):   # 15, 16
     b = nobody(B(line, "golf_tee"))
-    t = b.w(len(line.split()) - 1, -0.02)
+    t = b.w(len(line.split()) - 1, 0.14 if prop == "golf_flag" else 0.06)
     eat(b, prop, t, frm, BEAK, s0, spin=40, yaw=0 if prop == "golf_flag" else 70)
     chomp(b, CK, CS, t)
     b.sfx("whoosh", t - 0.18, 0.8).fx("dust", t - 0.12, 0, 1.4, 0).shot(0, (0, -6, 0, 14, 6, 18), 0.66, 6 if prop == "golf_flag" else -6, "ground", kick=t)
@@ -254,7 +254,7 @@ flock(b, [(1.6, -5.0, 20), (-10, -5.4, -20)], 0.8).sfx("rise", b.w(2), 0.9).sfx(
 # 31
 b = B('"I\'m not a worm!" I yelled.', "golf_green")
 b.at(chip=(-4, -1.4, 0)).do("chip", "pose", 0.05, pose="both_arms_up", face="scream", keep=True).do("chip", "face", 0.05, face="scream").bird("ck", "chick", at=[-4, -11.5, 0], scale=4.0, hover=0.12)
-b.sign("i'm not a worm", (-4, -0.4, 6.8), b.w(1), size=0.3, color="#ffffff").shot(0, (-4, -5, 0, 14, 6, 19), 0.6, 0, "ground")
+b.sign("i'm not a worm", (-4, -0.4, 6.8), b.w(1), size=0.42, color="#ffffff").shot(0, (-4, -5, 0, 14, 6, 19), 0.6, 0, "ground")
 
 # 32
 b = nobody(B("It didn't hear me.", "golf_green"))
@@ -273,7 +273,7 @@ lift(b, -4, 0.2, -1.4, 9.0, t - 0.03, 0.42).bird("ck", "chick", at=[-4, -11.5, 0
 # 35
 b = B("Higher than the trees.", "golf_green")
 b.d["flying"] = {"chip": 12.0}
-b.at(chip=(-4, 0.4, 0)).do("chip", "fly", 0.0, h=19, dur=b.end).do("chip", "pose", 0, pose={"arms.raise": [70, 70]}, face="terror", keep=True).do("chip", "face", 0, face="terror")
+b.at(chip=(-4, 0.4, 0)).do("chip", "fly", 0.0, h=19, dur=b.end).do("chip", "pose", 0, pose={"arms.raise": [70, 70]}, face="terror", keep=True).do("chip", "face", 0, face="terror").do("chip", "look", 0.05, turn=0, nod=-20)
 lift(b, -4, 0.2, 12.0, 19.0, 0.0, b.end).sfx("rise", 0.05, 0.8).shot(0, (-4, 0, 13.0, 10.5, 4, 12), 0.6, 0, "high")
 
 
@@ -311,7 +311,7 @@ b.do("chip", "face", 0, face="sus").do("chip", "face", b.w(4), face="grin").do("
 
 # 39
 b = by_ear(B("I don't have to be loud.", "golf_sky"))
-b.do("chip", "pose", 0.05, pose={"arms.swing": [128, 128], "arms.twist": [14, 14], "torso.pitch": -8}, face="scream", keep=True).do("chip", "face", 0.05, face="scream").do("chip", "pose", b.w(5, 0.1), pose="shrug", face="smug", keep=True).sign("LOUD", (2.8, 1.2, 7.4), b.w(5), size=0.8, color="#ef4444").shot(0, "chip", 0.5, -6).sfx("ui_error", b.w(5), 0.5)
+b.do("chip", "pose", 0.05, pose={"arms.swing": [128, 128], "arms.twist": [14, 14], "torso.pitch": -8}, face="scream", keep=True).do("chip", "face", 0.05, face="scream").do("chip", "pose", b.w(4), pose="shrug", face="smug", keep=True).sign("LOUD", (2.8, 1.2, 7.4), b.w(5), size=0.8, color="#ef4444").shot(0, "chip", 0.5, -6).sfx("ui_error", b.w(5), 0.5)
 
 # 40
 b = by_ear(B("I just have to be close.", "golf_sky"), x=2.8)
@@ -328,13 +328,13 @@ b.do("chip", "pose", 0, pose=WHISPER, face="talk", keep=True).do("chip", "face",
 
 # 43
 b = B("Poof! One tiny duck.", "golf_sky")
-t = 0.1
+t = 0.17
 b.at(chip=(3.4, 0.6, 60)).do("chip", "shock", t).do("chip", "face", t, face="shock").prop("chick_wing", (4.4, 0.2, 0), name="wing", scale=0.95, hide=t)
 b.bird("ck", "chick", at=EAR, scale=ES, z_keys=[[0, EZ], [b.end, EZ]], hide=t).bird("td", "duck:teal", at=[-1.8, 0.6, -30], scale=0.62, show=t, z_keys=[[t, 3.4], [b.end, 3.0]], scale_keys=[[t, 0.4], [t + 0.12, 1.5], [t + 0.26, 1.0]], hover=0.12)
-for (x, z) in ((-6, 0), (-3, 4), (-9, 5), (-5, 8), (-10, -2)):
-    b.fx("dust", t, x, 0, z)
+for (x, z) in ((-6, 0), (-3, 4), (-9, 5), (-5, 8), (-10, -2), (-7, 6), (-4, 2), (-8, 2)):
+    b.fx("dust", t, x, 0.5, z).fx("dust", t + 0.05, x + 1, 1.5, z + 1)
 b.fx("sparkle", t, -3, 1, 4).fx("confetti", t, -4, 0, 5).sfx("ui_pop", t, 1.0).sfx("quack", b.w(3), 1.0)
-b.shot(0, (-3.0, 0, -3, 15, 4, 14), 0.6, 0, kick=t).shot(b.w(1, 0.05), (-1.8, 0.8, 3.0, 2.6, 2, 2.6), 0.5, 8)
+b.shot(0, (-3.0, 0, -3, 15, 4, 14), 0.6, 0, kick=t).shot(b.w(1, 0.12), (-1.8, 0.8, 3.0, 2.6, 2, 2.6), 0.5, 8)
 
 # 44
 b = B("And one very long way down.", "golf_sky")
