@@ -695,7 +695,10 @@
    "need": [
     "bug:wings",
     "creature:firefly",
-    "creature:queen"
+    "creature:queen",
+    "creature:eagle",
+    "creature:albatross",
+    "creature:bird"
    ]
   },
   {
@@ -1021,7 +1024,8 @@
    ],
    "need": [
     "creature:bird",
-    "creature:eagle"
+    "creature:eagle",
+    "creature:albatross"
    ]
   },
   {
@@ -1048,7 +1052,8 @@
    ],
    "need": [
     "set:golf_green",
-    "set:golf_tee"
+    "set:golf_tee",
+    "set:golf_tee4"
    ]
   },
   {
@@ -1057,7 +1062,8 @@
    ],
    "need": [
     "held:golf_club",
-    "held:golf_putter"
+    "held:golf_putter",
+    "prop:golf_club"
    ]
   },
   {
@@ -1109,6 +1115,48 @@
    ],
    "need": [
     "held:golf_rake"
+   ]
+  },
+  {
+   "words": [
+    "albatross"
+   ],
+   "need": [
+    "creature:albatross"
+   ]
+  },
+  {
+   "words": [
+    "fish"
+   ],
+   "need": [
+    "prop:fish"
+   ]
+  },
+  {
+   "words": [
+    "pencil"
+   ],
+   "need": [
+    "prop:big_pencil"
+   ]
+  },
+  {
+   "words": [
+    "splash"
+   ],
+   "need": [
+    "prop:splash"
+   ]
+  },
+  {
+   "words": [
+    "feathers"
+   ],
+   "need": [
+    "creature:eagle",
+    "creature:bird",
+    "creature:albatross"
    ]
   }
  ]
