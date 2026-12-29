@@ -7,7 +7,7 @@ Sets (actors around the origin, camera on +y):
   golf_19      hole nineteen (abandoned minigolf): tee at the origin, windmill at (-9, -15), cup at (-5.5, 1.5) (add the prop golf_flag in cup shots only: it blocks the windmill), old sign at (8, -8).
   chip_roof    the top of Chip's roof, chimney at (8, -5).
   golf_sky     above the clouds; people stand on the prop chick_wing.
-Creature styles (plan "turkeys"): "duck[:#cap][:teal][:triple]", "chick[:open][:shell][:mad][:full][:nowing]" (giant at scale 4-6), "condor", "triplebogey[:pose][:mad][:first|:second|:third (talks)][:cry][:sit][:nobag]", "bird:<body colour>:<cap colour>[:stache]", "eagle", "bogeyman[:reach][:mad]".
+Creature styles (plan "turkeys"): "duck[:#cap][:teal][:triple]", "chick[:open][:shell][:mad][:full][:nowing]" (giant at scale 4-6), "condor[:open][:cry][:nice][:hug][:kid]", "triplebogey[:pose][:mad][:first|:second|:third (talks)][:cry][:sit][:nobag]", "bird:<body colour>:<cap colour>[:stache]", "eagle", "bogeyman[:reach][:mad]".
 """
 import math
 
@@ -226,6 +226,8 @@ def course(rng, lk, variant):
         return roof(rng)
     if variant == "sky":
         return sky(rng)
+    if variant == "peak":
+        return peak(rng)
     S.plane("rough", -900, -900, 900, 900, 0.0, _turf("rough", "#4fae2c", 0.62))
     lib = __import__("proplib")
 
@@ -246,15 +248,17 @@ def course(rng, lk, variant):
         _flowers(rng, [(-22, -9, 5)])
         keep = lambda x, y: (abs(x - 6) < 34 and y < -48) or math.hypot(x - 19, y + 20) < 15 or (abs(x) < 24 and y > -28)
         _trees(rng, keep)
-    elif variant in ("tee", "tee4"):
-        for i in range(-3, 14):                                        # stripes run away to screen-right (-x)
+    elif variant in ("tee", "tee4", "tee18"):
+        for i in range(16 if variant == "tee18" else 0):                # hole 18 runs straight away from the camera
+            S.plane("stripe", -19, -20 - i * 9, 11, -11 - i * 9, 0.012, _turf("fw%d" % (i % 2), "#74cf38" if i % 2 else "#5fbd2e"))
+        for i in range(-3, 14 if variant != "tee18" else -3):                                        # stripes run away to screen-right (-x)
             S.plane("stripe", -i * 9 - 9, -13, -i * 9, 7, 0.012, _turf("fw%d" % (i % 2), "#74cf38" if i % 2 else "#5fbd2e"))
         _blob("teebox", 0, 0, 9, 5.2, 0.03, _turf("green", "#93e64a", 0.84), wob=0.03)
         B = Batch("tee_markers")
         for y in (-3.4, 3.4):
             B.cone((-3.6, y * 1.3, 0), 0.36, 0.28, 0.45, mat("teemark", "#ef4444", 0.4), 12)
         T = Batch("hero_tree")
-        K._round_tree(T, *((-20.0, -7.0) if variant == "tee" else (-9.0, -15.0)), 1.9, mat("tree_leaf", "#3fa548", 0.8), mat("tree_trunk", "#7a4a2c", 0.9), rng)
+        K._round_tree(T, *((-20.0, -7.0) if variant == "tee" else (22.0, -16.0) if variant == "tee18" else (-9.0, -15.0)), 1.9, mat("tree_leaf", "#3fa548", 0.8), mat("tree_trunk", "#7a4a2c", 0.9), rng)
         T.build()
         sg = mat("sg_green", "#145c39", 0.5)                            # the hole sign, behind the tee
         for x in (4.6, 9.4):
@@ -262,16 +266,28 @@ def course(rng, lk, variant):
         B.box((7.0, -7.0, 4.3), (6.4, 0.45, 3.7), mat("sg_wood", "#8a5a34", 0.7))
         B.box((7.0, -6.85, 4.3), (5.8, 0.4, 3.1), sg)
         B.build()
-        K.text("HOLE 3" if variant == "tee" else "HOLE 4", (7.0, -6.55, 4.95), 1.35, "#ffffff")
-        K.text("PAR 3" if variant == "tee" else "PAR 4", (7.0, -6.55, 3.55), 1.35, "#ffe14d")
+        K.text({"tee": "HOLE 3", "tee4": "HOLE 4", "tee18": "HOLE 18"}[variant], (7.0, -6.55, 4.95), 1.35 if variant != "tee18" else 1.2, "#ffffff")
+        K.text({"tee": "PAR 3", "tee4": "PAR 4", "tee18": "PAR 5"}[variant], (7.0, -6.55, 3.55), 1.35, "#ffe14d")
         if variant == "tee":
             _bunker(-7, -19, 8, 4, 2.0)
-        else:                                                           # hole 4: a water trap in the ball's way
+        elif variant == "tee4":                                         # hole 4: a water trap in the ball's way
             _pond(-22, -6, 6.5)
-        _pond(20, -24, 7)
-        clubhouse(-6, -80, 1.0)
+        if variant == "tee18":                                          # far, far away: the mountain with the giant nest on top
+            R = Batch("far_mesa")
+            rock = [mat("mesa%d" % i, c, 0.95) for i, c in enumerate(("#a8714a", "#94603c", "#b98058"))]
+            for i in range(5):
+                R.cone((-4, -190, i * 9.0), 30 - 3.2 * i, 27.6 - 3.2 * i, 9.0, rock[i % 3], 16)
+            R.cone((-4, -190, 45), 15.5, 15.5, 1.2, mat("mesa_top", "#6cc936", 0.9), 16)
+            R.build()
+            n = lib.build("big_nest")
+            n.location, n.scale = (-7, -186, 46), (3.4,) * 3
+            f = lib.build("golf_flag")
+            f.location, f.scale = (5, -182, 46), (2.0,) * 3
+        else:
+            _pond(20, -24, 7)
+            clubhouse(-6, -80, 1.0)
         _flowers(rng, [(13.5, -7, 5)])
-        keep = lambda x, y: (abs(x + 6) < 34 and y < -60) or math.hypot(x - 20, y + 24) < 15 or (x < 10 and -28 < y < 12) or abs(y) < 14
+        keep = lambda x, y: (abs(x + 6) < 34 and y < -60) or math.hypot(x - 20, y + 24) < 15 or (x < 10 and -28 < y < 12) or abs(y) < 14 or (variant == "tee18" and abs(x + 4) < 24)
         _trees(rng, keep)
     else:
         path = S._noise_mat("club_path", "#e6d6b8", "#efe2c6", scale=30.0, rough=0.9, speck="#b9a888", bump=0.1)
@@ -285,7 +301,7 @@ def course(rng, lk, variant):
             K.place("lamp", (x, -7.6, 0.05), yaw=180, scale=0.9, occ=True)
         keep = lambda x, y: (abs(x) < 34 and -52 < y < 12) or abs(y) < 9
         _trees(rng, keep)
-    if variant != "club":
+    if variant not in ("club", "tee18"):
         put("golf_flag", CUP[0] if variant == "green" else -62, CUP[1] if variant == "green" else -4, 0, 1.0 if variant == "green" else 1.6)
 
 
@@ -850,26 +866,59 @@ def chick(k, open_=False, shell=False, mad=False, full=False, wings=True):
         _feather_wings(k, 1.35, 0.0, 2.3, 1.7, 1.5, c2, layers=2)
 
 
-def condor(k):
-    """The owner of the really, really big nest: black wings, a white ruff, a bald pink head. ~5.5 tall, wings 15 wide at scale 1."""
+def condor(k, open_=False, cry=False, kid=False, hug=False, nice=False):
+    """The owner of the really, really big nest: black wings, a white ruff, a bald pink head. ~5.5 tall, wings 15 wide at scale 1.
+    kid = Chip after his hole in one on a par five: his cap, his glasses, his blue shirt."""
     from creatures import _eyes
-    k.sphere(1.5, (0, 0, 1.9), "#20242e", scale=(1.0, 1.1, 1.05), rough=0.8)
+    body, wing, skin = ("#2f63e0", "#1f3f9a", "#f2b8a0") if kid else ("#20242e", "#20242e", "#ef9a9f")
+    k.sphere(1.5, (0, 0, 1.9), body, scale=(1.0, 1.1, 1.05), rough=0.8)
+    if kid:                                               # the khaki shorts
+        k.sphere(1.42, (0, 0.02, 1.35), "#d8b47a", scale=(1.02, 1.1, 0.75), rough=0.8)
     for i in range(12):
         a = i * math.pi / 6
         k.sphere(0.5, (0.95 * math.cos(a), 0.35 + 0.8 * math.sin(a), 3.2), "#f4f4f4", rough=0.95)
-    k.cyl(0.55, 1.1, (0, 0.55, 3.7), "#e58a8f", sides=14, bevel=0.1, rough=0.7)
-    k.sphere(0.95, (0, 0.8, 4.6), "#ef9a9f", scale=(0.95, 1.1, 0.92), rough=0.6)
-    k.box((0.3, 0.9, 0.7), (0, 1.0, 5.45), "#c7424f", bevel=0.12)
+    k.cyl(0.55, 1.1, (0, 0.55, 3.7), _shade(skin, 0.95), sides=14, bevel=0.1, rough=0.7)
+    k.sphere(0.95, (0, 0.8, 4.6), skin, scale=(0.95, 1.1, 0.92), rough=0.6)
+    if kid:
+        k.sphere(0.98, (0, 0.72, 4.98), "#ffffff", scale=(1.06, 1.12, 0.72), rough=0.5)
+        k.box((1.35, 0.95, 0.12), (0, 1.75, 5.2), "#e23b3b", rot=(-6, 0, 0), bevel=0.05)
+        for (x, y, q) in ((-0.95, 0.5, 0.36), (0.95, 0.5, 0.36), (-0.8, 0.0, 0.4), (0.8, 0.0, 0.4), (0, -0.2, 0.42)):   # curls
+            k.sphere(q, (x, y, 4.5), "#4a2f22", rough=0.8)
+    else:
+        k.box((0.3, 0.9, 0.7), (0, 1.0, 5.45), "#c7424f", bevel=0.12)
     _eyes(k, 0.45, 1.65, 4.75, r=0.34)
-    for sx in (-1, 1):
-        k.box((0.85, 0.24, 0.24), (sx * 0.46, 1.75, 5.12), "#7d1f2b", rot=(0, sx * -24, 0), bevel=0.06)
-    k.cyl(0.42, 1.2, (0, 2.2, 4.35), "#f2d6a0", r2=0.12, rot=(-96, 0, 0), sides=12, bevel=0)
-    k.box((0.3, 0.32, 0.6), (0, 2.72, 4.05), "#e0bd7c", bevel=0.08)
+    if kid:
+        for sx in (-1, 1):
+            k.torus(0.43, 0.055, (sx * 0.47, 1.9, 4.75), "#1b1b1f", rot=(90, 0, 0), rough=0.3)
+        k.box((0.16, 0.08, 0.08), (0, 1.95, 4.78), "#1b1b1f", bevel=0.02)
+    else:
+        t = -24 if not (cry or nice) else 22             # brows: angry, or soft
+        for sx in (-1, 1):
+            k.box((0.85, 0.24, 0.24), (sx * 0.46, 1.75, 5.12 + (0.08 if cry or nice else 0)), "#7d1f2b", rot=(0, sx * t, 0), bevel=0.06)
+    if open_:
+        k.cyl(0.42, 1.25, (0, 2.15, 4.5), "#f2d6a0", r2=0.12, rot=(-72, 0, 0), sides=12, bevel=0)
+        k.box((0.3, 0.32, 0.55), (0, 2.66, 4.5), "#e0bd7c", bevel=0.08)
+        k.cyl(0.36, 1.0, (0, 2.0, 3.82), "#e0bd7c", r2=0.1, rot=(-122, 0, 0), sides=12, bevel=0)
+        k.sphere(0.4, (0, 1.75, 4.15), "#8f1d2c", scale=(1, 0.8, 1), rough=0.6)
+        k.sphere(0.2, (0, 2.08, 3.98), "#ff6b81", scale=(1, 1.3, 0.5), rough=0.5)
+    else:
+        k.cyl(0.42, 1.2, (0, 2.2, 4.35), "#f2d6a0", r2=0.12, rot=(-96, 0, 0), sides=12, bevel=0)
+        k.box((0.3, 0.32, 0.6), (0, 2.72, 4.05), "#e0bd7c", bevel=0.08)
+    if cry:
+        for sx in (-1, 1):
+            k.box((0.24, 0.12, 1.1), (sx * 0.58, 1.82, 3.95), "#59c8ff", rot=(8, 0, 0), bevel=0.06, rough=0.1, emit=0.3)
+            k.sphere(0.2, (sx * 0.6, 1.95, 3.35), "#8fdcff", rough=0.1, emit=0.3)
     for sx in (-1, 1):
         k.box((0.3, 0.3, 0.8), (sx * 0.6, 0.1, 0.4), "#8d8d95", bevel=0.05)
         for d in (-22, 0, 22):
             k.box((0.2, 0.9, 0.16), (sx * 0.6 + d * 0.012, 0.5, 0.08), "#8d8d95", rot=(0, 0, -d), bevel=0.04)
-    _feather_wings(k, 1.1, 0.0, 2.7, 6.6, 2.8, "#20242e", layers=4)
+    if hug:                                               # both wings wrapped round whoever stands in front (y ~2.4)
+        for sx in (-1, 1):
+            for j in range(4):
+                k.box((0.34, 3.0 - 0.25 * j, 0.62), (sx * 1.85, 1.35, 2.75 - 0.56 * j), _shade(wing, 1.0 + 0.35 * (j % 2)), rot=(0, 0, sx * 12), bevel=0.12)
+                k.box((1.75 - 0.12 * j, 0.32, 0.6), (sx * 1.0, 2.95 - 0.1 * j, 2.65 - 0.56 * j), _shade(wing, 1.35 - 0.35 * (j % 2)), rot=(0, sx * 10, sx * 16), bevel=0.12)
+    else:
+        _feather_wings(k, 1.1, 0.0, 2.7, 6.6, 2.8, wing, layers=4)
 
 
 def shoe(k):                                              # an old red sneaker, ~1.9 long, toe toward -x
@@ -920,6 +969,124 @@ def ball_pile(k):                                         # a heap of used golf 
             k.sphere(0.38, (rr * math.cos(a), rr * math.sin(a) * 0.8, z + rng.uniform(-0.05, 0.05)), ("#ffffff", "#f1f3f6")[i % 2], rough=0.35)
 
 
+# ------------------------------------------------------------------ episode 5: what the condor takes, the mulligan
+
+def _label(k, body, loc, size, color):
+    o = K.text(body, loc, size, color)
+    o.parent = k.root
+    return o
+
+
+def _clod(k, w, d):                                       # torn-out ground under a stolen building: grass on top at z = 1.6
+    k.box((w, d, 0.5), (0, 0, 1.35), "#6cc936", bevel=0.15, rough=0.95)
+    for i, (f, z) in enumerate(((0.9, 0.85), (0.7, 0.4), (0.45, 0.05))):
+        k.box((w * f, d * f, 0.6), (0, 0, z), ("#7a4a2c", "#6a3e2a", "#5b3522")[i], bevel=0.18, rough=0.95)
+
+
+def school_mini(k):                                       # the whole school, pulled out of the ground: 12 wide, ~9 tall
+    _clod(k, 12.4, 7.2)
+    brick, trim = "#b5533f", "#f2ead9"
+    k.box((11.0, 5.6, 5.0), (0, -0.2, 4.1), brick, bevel=0.06, rough=0.9)
+    k.box((11.5, 6.0, 0.5), (0, -0.2, 6.75), trim, bevel=0.08)
+    k.box((4.0, 6.2, 1.6), (0, -0.1, 7.6), brick, bevel=0.06, rough=0.9)
+    k.box((4.4, 6.5, 0.4), (0, -0.1, 8.5), trim, bevel=0.08)
+    k.box((8.6, 0.25, 1.25), (0, 2.75, 5.75), "#2f4fd0", bevel=0.06)
+    _label(k, "SCHOOL", (0, 2.95, 5.75), 1.05, "#ffffff")
+    k.box((2.4, 0.3, 2.9), (0, 2.65, 3.05), "#6b3f22", bevel=0.05)
+    k.box((0.1, 0.36, 2.9), (0, 2.68, 3.05), "#2b1a12", bevel=0)
+    for x in (-4.1, -2.4, 2.4, 4.1):
+        k.box((1.25, 0.25, 1.6), (x, 2.62, 3.7), trim, bevel=0.04)
+        k.box((1.0, 0.3, 1.35), (x, 2.66, 3.7), "#9ad8ff", bevel=0.02, rough=0.15)
+    k.cyl(0.75, 0.2, (0, 3.2, 7.65), "#ffffff", rot=(90, 0, 0), bevel=0.03)                     # the clock
+    k.box((0.1, 0.1, 0.55), (0, 3.34, 7.85), "#111111", bevel=0)
+    k.box((0.42, 0.1, 0.1), (-0.2, 3.34, 7.65), "#111111", bevel=0)
+
+
+def pizza_shop(k):                                        # 9 wide, ~10 tall with the giant slice on the roof
+    _clod(k, 10.0, 7.0)
+    wall, red = "#fff1d6", "#c81e1e"
+    k.box((8.6, 5.4, 4.6), (0, -0.2, 3.9), wall, bevel=0.06, rough=0.85)
+    k.box((9.2, 6.0, 0.6), (0, -0.2, 6.45), red, bevel=0.1)
+    k.box((4.4, 0.3, 2.2), (1.5, 2.45, 3.9), "#3b2a1c", bevel=0.05)
+    k.box((4.0, 0.34, 1.8), (1.5, 2.46, 3.9), "#ffd98a", bevel=0.02, emit=0.5)
+    k.box((1.9, 0.3, 3.2), (-2.6, 2.5, 3.2), "#7c4a24", bevel=0.05)
+    k.box((1.2, 0.34, 1.0), (-2.6, 2.52, 3.9), "#9ad8ff", bevel=0.02, rough=0.15)
+    for i in range(9):                                    # striped awning
+        k.box((0.98, 1.9, 0.22), (-3.92 + i * 0.98, 3.3, 5.55), red if i % 2 == 0 else "#ffffff", rot=(-24, 0, 0), bevel=0.03)
+    k.box((6.6, 0.35, 1.7), (0, 2.6, 7.6), red, bevel=0.1)
+    _label(k, "PIZZA", (0, 2.86, 7.6), 1.45, "#ffffff")
+    c = k.cyl(1.75, 0.45, (0, 1.6, 9.7), "#ffcf4d", rot=(90, 0, 0), sides=3, bevel=0.06)           # the slice, tip down
+    c.rotation_euler = (math.radians(90), math.radians(180), 0)
+    k.box((3.2, 0.6, 0.5), (0, 1.6, 10.7), "#d08a3c", bevel=0.18)
+    for (x, z) in ((-0.6, 10.15), (0.55, 10.05), (0.0, 9.35)):
+        k.cyl(0.3, 0.6, (x, 1.6, z), "#c0392b", rot=(90, 0, 0), sides=16, bevel=0.04)
+
+
+def mulligan(k):                                          # the golden do-over card, held like a scorecard
+    k.box((1.9, 0.07, 1.3), (0, 0, 0.65), "#ffc928", bevel=0.05, rough=0.22, emit=0.25)
+    k.box((1.72, 0.09, 1.12), (0, 0, 0.65), "#fff3c4", bevel=0.03, rough=0.4, emit=0.15)
+    _label(k, "MULLIGAN", (0, 0.06, 0.86), 0.29, "#b45309")
+    _label(k, "1 DO-OVER", (0, 0.06, 0.43), 0.24, "#1f7a3d")
+
+
+def mohawk(k):                                            # the Mayor's haircut: sits on top of a head
+    k.box((0.5, 1.7, 0.4), (0, 0, 0.1), "#ff3fa4", bevel=0.1, rough=0.7)
+    for i in range(6):
+        k.cyl(0.3, 1.3 - 0.1 * abs(i - 2.5), (0, -0.85 + i * 0.34, 0.85), ("#ff3fa4", "#39e07a", "#ffd23f")[i % 3], r2=0.02, rot=(-(i - 2.5) * 11, 0, 0), sides=6, bevel=0)
+
+
+def feather_arms(k):                                      # Chip mid-change: a row of blue feathers along each arm held out sideways
+    for sx in (-1, 1):
+        for i in range(6):
+            k.box((0.42, 0.14, 1.25 - 0.08 * i), (sx * (1.35 + i * 0.38), 0.15, 2.6 + 0.02 * i), ("#2f63e0", "#4d7cf0", "#1f3f9a")[i % 3], rot=(0, sx * -8, 0), bevel=0.06, rough=0.7)
+            k.box((0.34, 0.14, 0.6), (sx * (1.35 + i * 0.38), 0.2, 4.0), ("#4d7cf0", "#2f63e0")[i % 2], rot=(0, sx * 12, 0), bevel=0.05, rough=0.7)
+
+
+def big_wings(k):                                         # the wings that pop out of his back (z 0 = the ground)
+    for sx in (-1, 1):
+        for j in range(5):
+            L = 5.6 - 0.7 * j
+            k.box((L, 0.24, 0.85), (sx * (0.9 + L / 2 * 0.92), -0.75 - 0.05 * j, 5.5 - 0.72 * j + 0.2 * L), _shade("#2f63e0", 1.0 - 0.12 * j), rot=(0, sx * -24, 0), bevel=0.1, rough=0.7)
+
+
+def nose_beak(k):                                         # the really big beak: sits on a face, the base at the origin, pointing +y
+    k.cyl(0.62, 2.3, (0, 1.1, 0.1), "#f2d6a0", r2=0.2, rot=(-94, 0, 0), sides=14, bevel=0)
+    k.box((0.42, 0.45, 0.95), (0, 2.15, -0.28), "#e0bd7c", bevel=0.12)
+
+
+def peak(rng):
+    """The top of the mountain at the end of hole eighteen: the green is z = 0, the town lies 60 studs below. Cup spot at CUP18."""
+    S.plane("valley", -1500, -1500, 1500, 1500, -60.0, _turf("rough", "#4fae2c", 0.62))
+    R = Batch("mesa")
+    rock = [mat("mesa%d" % i, c, 0.95) for i, c in enumerate(("#a8714a", "#94603c", "#b98058"))]
+    for i in range(6):
+        R.cone((0, -6, -10.0 * (i + 1) - 0.1), 30.0 + 4.5 * (i + 1), 27.0 + 4.5 * i, 10.0, rock[i % 3], 18)
+    R.build()
+    _blob("peak_rough", 0, -6, 27, 21, 0.0, _turf("collar", "#6cc936"), wob=0.05, seed=2.0)
+    _blob("peak_green", 1, -2, 19, 9.0, 0.03, _turf("green", "#93e64a", 0.84), wob=0.05, seed=1.0)
+    D = Batch("peak_rocks")
+    for (x, y, q) in ((-19, -13, 2.6), (-22, -8, 1.7), (20, -14, 2.8), (23, -7, 1.6), (12, -21, 2.2), (-9, -22, 2.4)):
+        D.cone((x, y, -0.2), q * 1.2, q * 0.45, q * 1.5, rock[int(q * 10) % 3], 7)
+    D.build()
+    M = Batch("valley_houses")
+    cols = ("#ffd9a8", "#bfe3ff", "#ffc9d6", "#d8f3c4", "#fff0b8")
+    rf = ("#3b6fb6", "#c4503f", "#5a8f3a", "#7a5aa0")
+    for n in range(26):
+        x, y = -150 + (n * 67) % 300, -90 - (n * 41) % 170
+        M.box((x, y, -56), (12, 10, 8), mat("th%d" % (n % 5), cols[n % 5], 0.8))
+        for i in range(4):
+            M.box((x, y, -51.6 + i * 1.1), (13.4 - i * 3.0, 11.4 - i * 2.4, 1.1), mat("thr%d" % (n % 4), rf[n % 4], 0.8))
+    for n in range(90):
+        x, y = rng.uniform(-220, 220), rng.uniform(-300, -62)
+        M.cone((x, y, -60), 4.6, 0.4, rng.uniform(9, 14), mat("pine", "#2f6b48", 0.85), 7)
+    M.build()
+    w = mat("cloud_set", "#ffffff", 1.0)
+    for (x, y, z) in ((-52, -70, -14), (48, -84, -8), (-14, -120, -20), (90, -130, -4), (-100, -140, -2)):
+        for _ in range(6):
+            q = rng.uniform(3.0, 6.0)
+            S._link(_ball("cl", x + rng.uniform(-9, 9), y + rng.uniform(-3, 3), z + rng.uniform(-2, 2.5), q, w))
+
+
 def sky(rng):
     """High above the clouds: the town is a green blur 90 studs below. People stand on the prop chick_wing (its top = z 0)."""
     S.plane("town_far", -1500, -1500, 1500, 1500, -90.0, _turf("rough", "#4fae2c", 0.62))
@@ -962,7 +1129,7 @@ def creature(k, style, arg):
     if style == "chick":
         return chick(k, "open" in o, "shell" in o, "mad" in o, "full" in o, "nowing" not in o)
     if style == "condor":
-        return condor(k)
+        return condor(k, "open" in o, "cry" in o, "kid" in o, "hug" in o, "nice" in o)
     if style == "eagle":
         bird(k, "#7a4a26", cap="#ffffff", eagle=True)
     elif style == "albatross":                             # Penny
@@ -984,4 +1151,5 @@ PROPS = dict(golf_ball=golf_ball, golf_tee_peg=golf_tee_peg, golf_club=golf_club
              golf_flag=golf_flag, golf_cart=golf_cart, frog=frog, scorecard=scorecard, sand_pile=sand_pile, fish=fish,
              big_pencil=big_pencil, bus=bus, splash=splash, handbag=handbag, handbag_open=handbag_open, bucket_sand=bucket_sand,
              big_nest=big_nest, big_egg=big_egg, big_egg_cracked=lambda k: big_egg(k, True), sandwich=sandwich, mayor_hat=mayor_hat,
-             windmill_sails=windmill_sails, shoe=shoe, chick_wing=chick_wing, big_shadow=big_shadow, cloud=cloud, egg_shell=egg_shell, ball_pile=ball_pile)
+             windmill_sails=windmill_sails, shoe=shoe, chick_wing=chick_wing, big_shadow=big_shadow, cloud=cloud, egg_shell=egg_shell, ball_pile=ball_pile,
+             school_mini=school_mini, pizza_shop=pizza_shop, mulligan=mulligan, mohawk=mohawk, feather_arms=feather_arms, big_wings=big_wings, nose_beak=nose_beak)

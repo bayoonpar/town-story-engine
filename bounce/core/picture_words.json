@@ -42,7 +42,8 @@
     "prop:pizza_box_open",
     "held:pizza_slice",
     "set:maze_exit",
-    "prop:pizza_slice"
+    "prop:pizza_slice",
+    "prop:pizza_shop"
    ]
   },
   {
@@ -212,7 +213,8 @@
     "nest"
    ],
    "need": [
-    "prop:nest"
+    "prop:nest",
+    "prop:big_nest"
    ]
   },
   {
@@ -484,7 +486,8 @@
    "need": [
     "verb:eat",
     "creature:albatross",
-    "creature:chick"
+    "creature:chick",
+    "creature:condor"
    ]
   },
   {
@@ -515,7 +518,8 @@
    ],
    "need": [
     "verb:hug",
-    "creature:triplebogey"
+    "creature:triplebogey",
+    "creature:condor"
    ]
   },
   {
@@ -711,7 +715,9 @@
     "creature:queen",
     "creature:eagle",
     "creature:albatross",
-    "creature:bird"
+    "creature:bird",
+    "creature:condor",
+    "prop:big_wings"
    ]
   },
   {
@@ -806,7 +812,8 @@
     "verb:fly",
     "verb:land",
     "creature:firefly",
-    "prop:golf_ball"
+    "prop:golf_ball",
+    "creature:condor"
    ]
   },
   {
@@ -1072,7 +1079,9 @@
     "set:golf_green",
     "set:golf_tee",
     "set:golf_tee4",
-    "set:golf_19"
+    "set:golf_19",
+    "set:golf_18",
+    "set:golf_peak"
    ]
   },
   {
@@ -1178,7 +1187,9 @@
    "need": [
     "creature:eagle",
     "creature:bird",
-    "creature:albatross"
+    "creature:albatross",
+    "creature:condor",
+    "prop:feather_arms"
    ]
   },
   {
@@ -1247,7 +1258,8 @@
    ],
    "need": [
     "creature:triplebogey",
-    "actor:mom"
+    "actor:mom",
+    "creature:condor"
    ]
   },
   {
@@ -1313,6 +1325,63 @@
    ],
    "need": [
     "creature:chick"
+   ]
+  },
+  {
+   "words": [
+    "condor",
+    "condor's"
+   ],
+   "need": [
+    "creature:condor"
+   ]
+  },
+  {
+   "words": [
+    "mulligan",
+    "mulligans",
+    "do-over"
+   ],
+   "need": [
+    "held:mulligan",
+    "prop:mulligan"
+   ]
+  },
+  {
+   "words": [
+    "school"
+   ],
+   "need": [
+    "prop:school_mini",
+    "set:school_front",
+    "set:school_hall",
+    "set:cafeteria"
+   ]
+  },
+  {
+   "words": [
+    "haircut"
+   ],
+   "need": [
+    "prop:mohawk"
+   ]
+  },
+  {
+   "words": [
+    "beak"
+   ],
+   "need": [
+    "prop:nose_beak",
+    "creature:condor"
+   ]
+  },
+  {
+   "words": [
+    "pocket"
+   ],
+   "need": [
+    "held:mulligan",
+    "prop:mulligan"
    ]
   }
  ]
