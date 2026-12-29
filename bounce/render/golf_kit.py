@@ -226,6 +226,8 @@ def course(rng, lk, variant):
         return roof(rng)
     if variant == "sky":
         return sky(rng)
+    if variant == "lot":
+        return lot(rng)
     if variant == "peak":
         return peak(rng)
     S.plane("rough", -900, -900, 900, 900, 0.0, _turf("rough", "#4fae2c", 0.62))
@@ -1039,7 +1041,6 @@ def feather_arms(k):                                      # Chip mid-change: a r
     for sx in (-1, 1):
         for i in range(6):
             k.box((0.42, 0.14, 1.25 - 0.08 * i), (sx * (1.35 + i * 0.38), 0.15, 2.6 + 0.02 * i), ("#2f63e0", "#4d7cf0", "#1f3f9a")[i % 3], rot=(0, sx * -8, 0), bevel=0.06, rough=0.7)
-            k.box((0.34, 0.14, 0.6), (sx * (1.35 + i * 0.38), 0.2, 4.0), ("#4d7cf0", "#2f63e0")[i % 2], rot=(0, sx * 12, 0), bevel=0.05, rough=0.7)
 
 
 def big_wings(k):                                         # the wings that pop out of his back (z 0 = the ground)
@@ -1050,7 +1051,7 @@ def big_wings(k):                                         # the wings that pop o
 
 
 def nose_beak(k):                                         # the really big beak: sits on a face, the base at the origin, pointing +y
-    k.cyl(0.62, 2.3, (0, 1.1, 0.1), "#f2d6a0", r2=0.2, rot=(-94, 0, 0), sides=14, bevel=0)
+    k.cyl(0.62, 2.3, (0, 1.1, 0.1), "#f2d6a0", r2=0.2, rot=(-94, 0, 0), sides=14, bevel=0, emit=0.22)
     k.box((0.42, 0.45, 0.95), (0, 2.15, -0.28), "#e0bd7c", bevel=0.12)
 
 
@@ -1085,6 +1086,28 @@ def peak(rng):
         for _ in range(6):
             q = rng.uniform(3.0, 6.0)
             S._link(_ball("cl", x + rng.uniform(-9, 9), y + rng.uniform(-3, 3), z + rng.uniform(-2, 2.5), q, w))
+
+
+def lot(rng):
+    """A street in town with an empty lawn behind it: buildings come and go at (0, -12). Path y -3..3, houses far behind."""
+    S.plane("rough", -900, -900, 900, 900, 0.0, _turf("rough", "#4fae2c", 0.62))
+    S.plane("lawn", -60, -26, 60, -4, 0.012, _turf("fw1", "#74cf38"))
+    path = S._noise_mat("club_path", "#e6d6b8", "#efe2c6", scale=30.0, rough=0.9, speck="#b9a888", bump=0.1)
+    S.plane("walk", -200, -4, 200, 5, 0.03, path)
+    M = Batch("lot_houses")
+    cols = ("#ffd9a8", "#bfe3ff", "#ffc9d6", "#d8f3c4", "#fff0b8")
+    rf = ("#3b6fb6", "#c4503f", "#5a8f3a", "#7a5aa0")
+    for n, x in enumerate(range(-90, 91, 20)):
+        y = -44 - 5 * (n % 2)
+        M.box((x, y, 4), (13, 10, 8), mat("th%d" % (n % 5), cols[n % 5], 0.8))
+        M.box((x, y + 5.1, 2.2), (2.4, 0.4, 4.4), mat("lot_door", "#7c4a24", 0.7))
+        for sx in (-4, 4):
+            M.box((x + sx, y + 5.1, 4.6), (2.4, 0.4, 2.2), mat("lot_win", "#9ad8ff", 0.2))
+        for i in range(5):
+            M.box((x, y, 8.4 + i * 0.95), (14.6 - i * 2.9, 11.8 - i * 2.3, 1.0), mat("thr%d" % (n % 4), rf[n % 4], 0.8))
+    M.build()
+    _flowers(rng, [(-17, -6.5, 9), (17, -6.5, 9), (-34, -6.5, 7), (34, -6.5, 7)])
+    _trees(rng, lambda x, y: -56 < y < 14)
 
 
 def sky(rng):

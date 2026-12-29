@@ -470,3 +470,9 @@ Props `fish`, `big_pencil`, `bus`, `splash`, `handbag`, `handbag_open`, `bucket_
 (`:triple` = the Triple Bogey as a duck), `chick[:open][:shell][:mad][:full][:nowing]` (scale it from 1 to giant), `condor`. Props `cloud`,
 `chick_wing` (a wing to stand on), `big_shadow`, `egg_shell`, `ball_pile`, `shoe`. Sounds `quack_0..2`. A box in a tall frame is limited by
 its WIDTH: `make_plan.py` shrinks a shot's `size` so the whole box fits.
+
+**Golf Town, episode 5** (`examples/finale/make_plan.py`): sets `golf_18` (hole 18, par 5, with the nest mountain far away), `golf_peak`
+(the mountain top; add `big_nest` as a prop) and `town_lot` (a street with an empty lawn at (0, -12) where a building can land or be taken).
+Creature `condor[:open][:cry][:nice][:hug][:kid]` (`:kid` = Chip as a condor). Props `school_mini`, `pizza_shop`, `mulligan` (a card, can be
+held), `mohawk`, `feather_arms`, `big_wings`, `nose_beak`. `add_turkeys` creatures take `flap` (wing beats a second). Something a creature
+carries follows the creature's `z_keys` ease: see `lifted()`.

@@ -9,6 +9,7 @@ from plan_writer import B, open_clip, save  # noqa: E402
 open_clip(sys.argv[1])
 CUP18 = (-5.0, 0.8)                                       # the cup on golf_peak
 WIDE = {"arms.swing": [128, 128], "arms.twist": [14, 14], "torso.pitch": -8}
+FINGER = {"rarm.swing": 168, "rarm.raise": -10, "head.tilt": 8}
 WINGS = {"arms.raise": [84, 84]}
 RED, GREEN, PINK, WHITE, GOLD = "#ef4444", "#22c55e", "#ff9db5", "#ffffff", "#facc15"
 
@@ -55,7 +56,7 @@ def nest(b, x=3.0, y=-9.0, s=2.3, loot=True):
 # 0 ------------------------------------------------------------------ hook
 b = B("In this town, if you take an egg, its mom takes everything. Forever.", "golf_green")
 g, m, e = 0.42, b.w(8), b.w(10)
-b.at(gus=(-5.0, 0.6, 0)).do("gus", "pose", 0, pose="both_arms_up", face="joy", keep=True).do("gus", "face", 0, face="joy").do("gus", "face", g - 0.1, face="scream").do("gus", "fly", g, h=17, dur=0.6)
+b.at(gus=(-5.0, 0.6, 0)).do("gus", "pose", 0, pose="both_arms_up", face="joy", keep=True).do("gus", "face", 0, face="joy").do("gus", "face", g - 0.1, face="scream").do("gus", "fly", g, h=28, dur=0.62)
 lifted(b, "big_egg", -5.0, 0.9, [[0, 5.3], [g, 5.3], [g + 0.45, 24]], 0.8)
 condor(b, ":open", (-5.0, -5.6, 0), 2.0, id="c1", hide=round(m - 0.02, 3), z_keys=[[0, 15], [g, 3.4], [g + 0.55, 26]])
 condor(b, ":open", (-5.0, -9.0, 0), 2.6, id="c2", show=round(m - 0.02, 3), hide=round(e - 0.04, 3), hover=0.4)
@@ -74,39 +75,39 @@ t = b.w(5)
 nest(b, 0, -7.5, 2.0, loot=False)
 b.at(penny=(0, -2.2, 0)).do("penny", "pose", 0.02, pose="both_arms_up", face="grin", keep=True).do("penny", "face", 0, face="grin").do("penny", "hop", t).do("penny", "face", b.w(7), face="happy")
 b.prop("big_egg", (0, -4, 2), name="egg", scale=0.75, path=[[0, 0, -7.0, 0, 2.6, 0, 0.75], [t - 0.35, 0, -6.6, 0, 2.8, 0, 0.75], [t - 0.12, 0, -4, 0, 6.6, 40, 0.75], [t + 0.08, 0, -1.8, 0, 5.25, 0, 0.75], [b.end + 0.1, 0, -1.8, 0, 5.25, 0, 0.75]])
-condor(b, "", (0, -17.5, 0), 2.6, z_keys=[[0, -16], [b.w(6), -16], [b.w(7, 0.3), 0]], hover=0.2)
-b.sfx("sparkle", t, 0.8).sfx("rise", b.w(6), 0.9).fx("sparkle", t, 0, -1.4, 7).shot(0, (0, -3.2, 0, 8.6, 4, 8.4), 0.56, 6, punch=t).shot(b.w(6, 0.05), (0, -9, 0, 14, 8, 16.5), 0.62, 0, "ground", kick=b.w(7, 0.28))
+condor(b, "", (0, -17.5, 0), 3.0, z_keys=[[0, -18], [b.w(6), -18], [b.w(7, 0.3), 3.4]], hover=0.2)
+b.sfx("sparkle", t, 0.8).sfx("rise", b.w(6), 0.9).fx("sparkle", t, 0, -1.4, 7).shot(0, (0, -3.2, 0, 8.6, 4, 8.4), 0.56, 6, punch=t).shot(b.w(6, 0.05), (0, -9, 0, 16, 8, 20.5), 0.62, 0, "ground", kick=b.w(7, 0.28))
 
 # 2
-b = B("On Monday, the condor took our school.", "park")
+b = B("On Monday, the condor took our school.", "town_lot")
 t = b.w(4)
-b.at(ben=(5.6, 1.4, 20), mia=(-5.6, 1.4, -20)).do("ben", "face", 0, face="shock").do("mia", "face", 0, face="shock").do("ben", "look", t, turn=0, nod=-22).do("mia", "look", t, turn=0, nod=-22)
+b.at(ben=(5.0, -2.6, 20), mia=(-5.0, -2.6, -20)).do("ben", "face", 0, face="shock").do("mia", "face", 0, face="shock").do("ben", "look", t, turn=0, nod=-22).do("mia", "look", t, turn=0, nod=-22)
 S0 = 1.05
 lifted(b, "school_mini", 0, -12, [[0, -1.6], [t + 0.02, -1.6], [b.end + 0.2, 10]], S0, name="school")
 condor(b, "", (0, -12.4, 0), 2.2, z_keys=[[0, 22], [t, 9.0 * S0 - 1.8], [t + 0.02, 9.0 * S0 - 1.8], [b.end + 0.2, 9.0 * S0 + 9.8]], flap=2.6)
-b.sign("MONDAY", (0, 0.4, 7.2), b.w(1), t, 0.9).fx("dust", t + 0.04, -5, -8, 0.5).fx("dust", t + 0.06, 5, -8, 0.5).fx("dust", t + 0.1, 0, -7.6, 0.5).sfx("thud", t, 1.0).sfx("whoosh", t + 0.1, 1.0).shot(0, (0, -7, 0, 17, 8, 22), 0.64, 0, "ground", kick=t + 0.03).shot(b.w(5, -0.04), "prop:school", 0.5, 8, "ground")
+b.sign("MONDAY", (0, -1.0, 4.6), b.w(1), t, 0.8).fx("dust", t + 0.04, -5, -8, 0.5).fx("dust", t + 0.06, 5, -8, 0.5).fx("dust", t + 0.1, 0, -7.6, 0.5).sfx("thud", t, 1.0).sfx("whoosh", t + 0.1, 1.0).shot(0, (0, -7, 0, 17, 8, 22), 0.64, 0, "ground", kick=t + 0.03).shot(b.w(5, -0.04), "prop:school", 0.5, 8, "ground")
 
 # 3
-b = B("Nobody minded.", "park")
+b = B("Nobody minded.", "town_lot")
 b.prop("mud", (0, -11, 0.05), scale=2.6, name="hole").at(ben=(4.8, 0.0, 0), mia=(0, 1.8, 0), kai=(-4.8, 0.0, 0))
 for i, n in enumerate(("ben", "mia", "kai")):
     b.do(n, "face", 0, face="joy").do(n, "pose", 0.03, pose="both_arms_up", face="joy", keep=True).do(n, "jump", 0.05 + 0.1 * i, height=1.8)
 b.at(teacher=(-9.4, -2.8, 10)).do("teacher", "face", 0, face="sob").do("teacher", "pose", 0, pose="hands_on_head", face="sob", keep=True)
-b.fx("confetti", 0.1, 0, 0, 7).sfx("ui_confirm", 0.05, 0.9).shot(0, (-2.0, 0, 0, 15, 3, 8.6), 0.5, 0, kick=0.1)
+b.fx("confetti", 0.1, 0, 0, 7).sfx("ui_confirm", 0.05, 0.9).shot(0, (-2.4, 0, 0, 18, 3, 9.6), 0.52, 0, kick=0.1)
 
 # 4
-b = B("On Tuesday, she took the pizza shop.", "park")
+b = B("On Tuesday, she took the pizza shop.", "town_lot")
 t = b.w(3)
-b.at(dot=(5.0, 1.4, 20), kit=(-5.0, 1.4, -20)).do("dot", "face", 0, face="shock").do("kit", "face", 0, face="shock").do("dot", "pose", t + 0.1, pose="hands_on_head", face="scream", keep=True).do("kit", "pose", t + 0.16, pose="hands_on_head", face="scream", keep=True)
+b.at(dot=(4.8, -2.6, 20), kit=(-4.8, -2.6, -20)).do("dot", "face", 0, face="shock").do("kit", "face", 0, face="shock").do("dot", "pose", t + 0.1, pose="hands_on_head", face="scream", keep=True).do("kit", "pose", t + 0.16, pose="hands_on_head", face="scream", keep=True)
 lifted(b, "pizza_shop", 0, -12, [[0, -1.6], [t + 0.02, -1.6], [b.end + 0.1, 8.5]], 1.1, name="pizza")
 condor(b, "", (0, -13.4, 0), 2.2, z_keys=[[0, 24], [t, 9.4], [t + 0.02, 9.4], [b.end + 0.1, 19.5]], flap=2.6)
-b.sign("TUESDAY", (0, 0.4, 7.2), b.w(1), t, 0.9).fx("dust", t + 0.04, -4, -8, 0.5).fx("dust", t + 0.06, 4, -8, 0.5).sfx("thud", t, 1.0).sfx("whoosh", t + 0.1, 1.0).shot(0, (0, -7, 0, 17, 8, 24), 0.64, 0, "ground", kick=t + 0.03)
+b.sign("TUESDAY", (0, -1.0, 4.6), b.w(1), t, 0.8).fx("dust", t + 0.04, -4, -8, 0.5).fx("dust", t + 0.06, 4, -8, 0.5).sfx("thud", t, 1.0).sfx("whoosh", t + 0.1, 1.0).shot(0, (0, -7, 0, 17, 8, 24), 0.64, 0, "ground", kick=t + 0.03)
 
 # 5
-b = B("Everybody cried.", "park", (0, 1))
+b = B("Everybody cried.", "town_lot", (0, 1))
 for i, (n, x, y, p) in enumerate((("dot", 4.2, 0.0, "hands_on_face"), ("mayor", 0, 1.2, "hands_on_head"), ("kit", -4.2, 0.0, "hands_on_head"))):
     b.at(**{n: (x, y, 0)}).do(n, "face", 0, face="sob").do(n, "pose", 0.04 * i, pose=p, face="sob", keep=True)
-b.prop("pizza_slice", (0, 3.0, 0.1), scale=1.0, name="pizza_slice").sfx("ui_error", 0.1, 0.7).shot(0, (0, 0.4, 0, 11.4, 3, 7.4), 0.54, 0, punch=b.w(1))
+b.prop("pizza_slice", (0, 3.0, 0.1), scale=1.0, name="pizza_slice").sfx("ui_error", 0.1, 0.7).shot(0, (0, 0.4, 0, 13, 3, 8), 0.54, 0, punch=b.w(1))
 
 # 6
 b = B("Then she took my dad.", "golf_tee")
@@ -143,7 +144,7 @@ condor(b, "", (0, -10.5, 0), 2.6, hover=0.15).sign("?", (0, -6, 16.4), b.w(1), s
 
 # 12
 b = B("But there's one secret rule.", "golf_club", (0, 1))
-b.at(chip=(0, 0.6, 0)).do("chip", "face", 0, face="sus").do("chip", "look", b.w(1), turn=-20, nod=0).do("chip", "pose", b.w(3), pose="think", face="smug", keep=True).do("chip", "face", b.w(3), face="smug")
+b.at(chip=(0, 0.6, 0)).do("chip", "face", 0, face="sus").do("chip", "look", b.w(1), turn=-20, nod=0).do("chip", "pose", b.w(3), pose=FINGER, face="smug", keep=True).do("chip", "face", b.w(3), face="smug")
 b.sign("SECRET RULE", (0, 0.2, 7.2), b.w(3), size=0.62).sfx("ding", b.w(3), 0.9).fx("sparkle", b.w(3), 0, 1.2, 6.6).shot(0, "chip", "close", 8).shot(b.w(3, -0.03), (0, 0.6, 0, 6.8, 3, 8.2), 0.56, -4)
 
 # 13
@@ -161,27 +162,27 @@ b.at(chip=(0, -1.4, 0)).do("chip", "face", 0, face="shock").do("chip", "face", b
 # 15
 b = B("The Mayor used his on a haircut.", "golf_club", (0, 1))
 t = b.w(6, 0.24)
-b.at(mayor=(0, 0.4, 0)).do("mayor", "face", 0, face="terror").do("mayor", "pose", 0.03, pose="hands_on_face", face="terror", hold=b.w(2) - 0.1).do("mayor", "hold", b.w(2), item="mulligan", until=t).do("mayor", "face", b.w(2), face="sob").do("mayor", "face", t, face="smug")
-b.prop("mohawk", (0, 0.4, 5.15), scale=1.15, name="mohawk", hide=round(t, 3)).fx("sparkle", t, 0, 1.0, 5.6).fx("dust", t, 0, 1.0, 5).sfx("ui_error", 0.03, 0.8).sfx("ui_pop", t, 1.0).sfx("sparkle", t, 0.7).shot(0, (0, 0.4, 2.0, 5.2, 3, 5.6), 0.56, 8, punch=0.05).shot(b.w(6, -0.04), (0, 0.4, 0, 6, 3, 8), 0.56, -6)
+b.at(mayor=(0, 0.4, 0)).do("mayor", "face", 0, face="terror").do("mayor", "hold", b.w(2), item="mulligan", until=t).do("mayor", "face", b.w(2), face="sob").do("mayor", "face", t, face="smug")
+b.prop("mohawk", (0, 0.4, 5.15), scale=1.15, name="mohawk", hide=round(t, 3)).fx("sparkle", t, 0, 1.0, 5.6).sfx("ui_error", 0.03, 0.8).sfx("ui_pop", t, 1.0).sfx("sparkle", t, 0.7).shot(0, (0, 0.4, 2.0, 5.2, 3, 5.6), 0.56, 8, punch=0.05).shot(b.w(6, -0.04), (0, 0.4, 0, 6, 3, 8), 0.56, -6)
 
 # 16
 b = B("Penny used hers on a sneeze.", "golf_club", (0, 1))
 t = b.w(5, 0.05)
 b.at(penny=(1.8, 0.4, -25), chip=(-2.6, 0.2, 25)).do("penny", "hold", 0, item="mulligan", until=t).do("penny", "face", 0, face="pain").do("penny", "look", 0.05, turn=0, nod=-24).do("penny", "pose", t, pose={"torso.pitch": 26, "head.nod": 22, "arms.swing": [-30, -30]}, face="pain", keep=True).do("chip", "face", 0, face="happy").do("chip", "shock", t).do("chip", "backwards", t + 0.02, dist=2.0, dur=0.3)
-b.sign("ACHOO!", (0, 1.4, 7.4), t, size=0.95, color=GREEN).fx("dust", t, 0.4, 1.6, 4).fx("dust", t + 0.04, -0.8, 1.8, 3.6).fx("impact", t, 0.4, 1.4, 4).sfx("whoosh", t, 1.0).sfx("punch", t, 0.7).shot(0, "penny", "close", 6).shot(b.w(3), (-1.2, 0.3, 0, 9.4, 3, 8.4), 0.54, 0, kick=t)
+b.sign("ACHOO!", (0, 1.4, 7.4), t, size=0.95, color=GREEN).fx("dust", t, -0.4, 1.0, 1.6).fx("impact", t, 0.4, 1.4, 4).sfx("whoosh", t, 1.0).sfx("punch", t, 0.7).shot(0, "penny", "close", 6).shot(b.w(3), (-1.2, 0.3, 0, 9.4, 3, 8.4), 0.54, 0, kick=t)
 
 # 17
 b = B("My dad never used his. He was saving it.", "golf_peak")
 nest(b, 0, -4.0, 1.75, loot=False)
 b.at(pops=(0, -4.0, 0)).do("pops", "face", 0, face="neutral").do("pops", "hold", b.w(2), item="mulligan").do("pops", "face", b.w(2), face="happy").do("pops", "nod", b.w(4)).do("pops", "look", b.w(6), turn=12, nod=14).do("pops", "face", b.w(7), face="love").fx("sparkle", b.w(2), 0, -2.4, 4.6)
-b.sfx("sparkle", b.w(2), 0.8).shot(0, (0, -3.4, 0, 8.4, 4, 7.4), 0.54, 0, punch=b.w(2)).shot(b.w(5), (0, -3.8, 2.4, 4.6, 3, 4.2), 0.55, 8)
+b.sfx("sparkle", b.w(2), 0.8).shot(0, (0, -3.4, 0, 8.4, 4, 7.4), 0.54, 0, punch=b.w(2)).shot(b.w(5), (0.9, -3.8, 2.0, 6.4, 3, 4.6), 0.55, 4)
 
 # 18
 b = B("Then the whole town tried to help.", "golf_club")
 for n, x, d in (("chip", 0, 0), ("penny", 4.4, 0.14), ("mayor", -4.4, 0.14), ("kit", 8.6, 0.28), ("gus", -8.6, 0.28)):
     b.at(**{n: (x, -5.5 - 8 * d, 0)}).do(n, "run", 0.02 + d, to=[x, 1.8 - abs(x) * 0.42]).do(n, "face", 0, face="angry").do(n, "pose", b.w(6, 0.05), pose=WIDE, face="angry", keep=True)
-b.bird("bm", "bogeyman:up:mad", at=[7.4, -14.5, 0], scale=1.0, walk=[[0.0, 7.0, -7.4]], speed=7).bird("tb", "triplebogey:up:mad:nobag", at=[0, -17.0, 0], scale=1.0, walk=[[0.0, 0, -9.6]], speed=7).bird("db", "doublebogey:up:mad", at=[-7.4, -14.5, 0], scale=0.9, walk=[[0.0, -7.0, -7.4]], speed=7)
-b.sfx("rise", 0.05, 0.8).sfx("thud", 0.4, 0.8).sfx("thud", 0.8, 0.8).shot(0, (0, -4, 0, 17, 6, 12.6), 0.62, 0, "ground").shot(b.w(5), (0, -2, 0, 14, 6, 14), 0.62, 0, "ground", kick=b.w(6))
+b.bird("bm", "bogeyman:up:mad", at=[7.4, -14.5, 0], scale=1.35, walk=[[0.0, 7.0, -7.4]], speed=7).bird("tb", "triplebogey:up:mad:nobag", at=[0, -17.0, 0], scale=1.35, walk=[[0.0, 0, -9.6]], speed=7).bird("db", "doublebogey:up:mad", at=[-7.4, -14.5, 0], scale=1.2, walk=[[0.0, -7.0, -7.4]], speed=7)
+b.sfx("rise", 0.05, 0.8).sfx("thud", 0.4, 0.8).sfx("thud", 0.8, 0.8).shot(0, (0, -4, 0, 17, 6, 15), 0.62, 0, "ground").shot(b.w(5), (0, -2, 0, 14, 6, 14), 0.62, 0, "ground", kick=b.w(6))
 
 FOE = (-13.0, -8.0, 0)
 # 19
@@ -230,10 +231,10 @@ b.at(chip=(0, 0.6, 0)).do("chip", "face", 0, face="sad").do("chip", "face", b.w(
 
 # 24
 b = B("Nobody here speaks condor.", "golf_club")
-b.at(chip=(0, 1.0, 0), penny=(3.7, 0.2, 0), mayor=(-3.7, 0.2, 0))
+b.at(chip=(0, 1.0, 0), penny=(3.5, -0.6, 0), mayor=(-3.5, -0.6, 0))
 for i, n in enumerate(("penny", "chip", "mayor")):
     b.do(n, "face", 0, face="sus").do(n, "pose", b.w(i), pose="shrug", face="worried", keep=True)
-condor(b, ":open", (0, -13.5, 0), 2.0, hover=0.3, pecks=[b.w(3)]).sign("SQUAWK!", (0, -8, 13.8), b.w(3), size=0.9, color=RED).sfx("bird", b.w(3), 0.9).shot(0, (0, -4, 0, 11.6, 6, 15), 0.62, 0, "ground")
+condor(b, ":open", (0, -13.5, 0), 2.0, hover=0.3, pecks=[b.w(3)]).sign("SQUAWK!", (0, -8, 13.8), b.w(3), size=0.9, color=RED).sfx("bird", b.w(3), 0.9).shot(0, (0, -4, 0, 14.6, 6, 16), 0.62, 0, "ground")
 
 # 25
 b = nobody(B("Only a condor does.", "golf_club"))
@@ -245,12 +246,12 @@ b.at(chip=(2.0, -4.4, 0)).do("chip", "face", 0, face="shock").do("chip", "point"
 
 # 27
 b = B("The longest hole in town.", "golf_18")
-b.at(chip=(3.0, -0.4, 30)).do("chip", "face", 0, face="worried").do("chip", "point", b.w(1), xy=[-3, -30]).do("chip", "face", b.w(1), face="terror").sfx("rise", 0.05, 0.8).shot(0, (-0.6, -0.4, 0, 9.4, 3, 11.0), 0.56, 0, "high", amount=0.2)
+b.at(chip=(2.4, -0.4, 14)).do("chip", "face", 0, face="worried").do("chip", "point", b.w(1), xy=[-3, -30]).do("chip", "face", b.w(1), face="terror").sfx("rise", 0.05, 0.8).shot(0, (-0.8, -0.4, 0, 9.4, 3, 12.0), 0.58, 0, amount=0.2)
 
 # 28
 b = B("And a hole in one on a par five is called a condor.", "golf_18")
 t = b.w(12)
-b.at(chip=(0, 0.6, 0)).do("chip", "face", 0, face="sus").do("chip", "pose", b.w(2), pose="think", face="sus", hold=0.9).do("chip", "shock", t).do("chip", "face", t, face="terror")
+b.at(chip=(0, 0.6, 0)).do("chip", "face", 0, face="sus").do("chip", "pose", b.w(2), pose=FINGER, face="sus", hold=0.9).do("chip", "shock", t).do("chip", "face", t, face="terror")
 b.sign("HOLE IN ONE", (0, 0.0, 8.6), b.w(2), b.w(9), 0.66).sign("+ PAR 5", (0, 0.0, 7.2), b.w(7), b.w(9), 0.66, WHITE).sign("CONDOR", (0, -3.0, 16.4), t, size=1.2, color=RED)
 condor(b, "", (0, -9.5, 0), 2.1, z_keys=[[0, 26], [b.w(9), 26], [t + 0.06, 2.6]], hover=0.2, show=round(b.w(9) - 0.05, 3)).sfx("ding", b.w(2), 0.7).sfx("ding", b.w(7), 0.8).sfx("whoosh", b.w(9), 1.0).sfx("thud", t, 1.0).shot(0, (0, 0.4, 0, 7.6, 3, 9.6), 0.56, 0).shot(b.w(9), (0, -4, 0, 12.5, 6, 17.5), 0.62, 0, "ground", kick=t + 0.04)
 
@@ -293,12 +294,12 @@ b.prop("splash", (*P, 0.05), name="splash", scale=2.0, path=[[0, *P, 0, 0.05, 0,
 # 36
 b = B("So I pulled out my mulligan.", "golf_18")
 t = b.w(2, 0.1)
-b.at(chip=(0, 0.4, 0)).do("chip", "face", 0, face="sad").do("chip", "look", 0.02, turn=0, nod=16).do("chip", "hold", t, item="mulligan").do("chip", "look", t, turn=0, nod=0).do("chip", "face", t, face="smug").do("chip", "hop", b.w(5)).fx("sparkle", t, -1, 2.4, 4.0).fx("sparkle", b.w(5), -1, 2.4, 4.4).sfx("sparkle", t, 1.0).sfx("ding", b.w(5), 0.9).shot(0, "chip", 0.5, 8, punch=t).shot(b.w(4), (-0.4, 1.4, 2.2, 4.8, 3, 4.4), 0.56, -6, punch=b.w(5))
+b.at(chip=(0, 0.4, 0)).do("chip", "face", 0, face="sad").do("chip", "look", 0.02, turn=0, nod=16).do("chip", "hold", t, item="mulligan").do("chip", "look", t, turn=0, nod=0).do("chip", "face", t, face="smug").do("chip", "face", b.w(5), face="grin").fx("sparkle", b.w(5), 2.4, 2.4, 4.6).sfx("sparkle", t, 1.0).sfx("ding", b.w(5), 0.9).shot(0, "chip", 0.5, 8, punch=t).shot(b.w(4), (0.9, 1.0, 1.8, 6.2, 3, 4.8), 0.56, -6, punch=b.w(5))
 
 # 37
 b = B("One do-over. One ball. One swing.", "golf_18")
 t = b.w(2, -0.03)
-b.at(chip=(0, -1.4, 0)).do("chip", "face", 0, face="angry").do("chip", "golf_swing", b.end + 0.1)
+b.at(chip=(0, -1.4, 0)).do("chip", "face", 0, face="angry").do("chip", "golf_swing", b.end + 0.55)
 b.prop("mulligan", (0, 2.0, 3.0), name="mulligan", scale=2.0, hide=round(t, 3), path=[[0, 0, 2.6, -160, 2.6, 0, 0.8], [b.w(1), 0, 2.6, 8, 2.8, 0, 2.2], [t, 0, 2.6, -6, 2.8, 0, 2.0]]).prop("golf_tee_peg", (0, 0.9, 0.03)).prop("golf_ball", (0, 0.9, 0.7), name="ball", scale=1.0)
 b.fx("sparkle", b.w(1), 0, 3.0, 5).sfx("ding", b.w(1), 0.9).sfx("wood_knock", b.w(3), 0.7).sfx("rise", b.w(4), 0.9).shot(0, (0, 2.4, 2.4, 5.2, 2, 4.2), 0.54, 0, punch=b.w(1)).shot(t, (0, 0.9, 0, 2.6, 2, 2.4), 0.4, 14, "high", punch=b.w(3)).shot(b.w(4, -0.03), (0, -0.8, 0, 6.6, 3, 6.6), 0.55, -6, "ground")
 
@@ -320,7 +321,7 @@ condor(b, ":nice", (0, -7.0, 0), 2.3, z_keys=[[0, -3.0], [0.1, -1.4], [0.24, -2.
 
 def captives(b, pops=True):
     if pops:
-        b.at(pops=(8.6, -2.6, -10)).do("pops", "face", 0, face="shock")
+        b.at(pops=(7.4, -2.4, -10)).do("pops", "face", 0, face="shock")
     return b.bird("bm", "bogeyman", at=[-9.8, -11.5, -15], scale=0.75, hover=0.03)
 
 
@@ -358,16 +359,15 @@ pop(b, "feather_arms", (0, 0.4, 0), t).fx("sparkle", t, 1.8, 1.2, 4).fx("sparkle
 b = B("I grew wings.", "golf_18")
 t = b.w(2)
 b.at(chip=(0, 0.4, 0)).do("chip", "face", 0, face="shock").do("chip", "pose", 0, pose=WINGS, face="shock", keep=True).do("chip", "face", t, face="terror").do("chip", "hop", t)
-b.prop("feather_arms", (0, 0.4, 0), name="feather_arms", scale=1.0)
-pop(b, "big_wings", (0, 0.4, 0), t).fx("dust", t, 3, 0, 4).fx("dust", t, -3, 0, 4).sfx("whoosh", t, 1.0).sfx("ui_pop", t, 1.0).shot(0, (0, 0.2, 0, 13.4, 3, 11), 0.58, 0, "ground", kick=t)
+pop(b, "big_wings", (0, 0.4, -0.6), t, s=1.15).fx("sparkle", t, 4, 0.4, 7).fx("sparkle", t, -4, 0.4, 7).sfx("whoosh", t, 1.0).sfx("ui_pop", t, 1.0).shot(0, (0, 0.2, 0, 13.0, 3, 10), 0.58, 0, kick=t)
 
 # 46
 b = B("I grew a really big beak.", "golf_18")
 t, u = b.w(4), b.w(5, 0.12)
-b.at(chip=(0, 0.4, -14)).do("chip", "face", 0, face="terror").do("chip", "pose", 0, pose=WINGS, face="terror", keep=True).do("chip", "turkey", u, id="kc")
-b.prop("nose_beak", (0.14, 0.95, 4.35), name="nose_beak", yaw=-14, scale=1.0, show=round(b.w(2), 3), hide=round(u, 3), path=[[0, 0.14, 0.95, -14, 4.35, 0, 0.1], [b.w(2), 0.14, 0.95, -14, 4.35, 0, 0.25], [b.w(3), 0.14, 0.95, -14, 4.35, 0, 0.5], [t, 0.14, 0.95, -14, 4.35, 0, 0.7], [t + 0.1, 0.14, 0.95, -14, 4.35, 0, 1.15], [b.end, 0.14, 0.95, -14, 4.35, 0, 1.0]])
-b.prop("feather_arms", (0, 0.4, 0), name="feather_arms", yaw=-14, hide=round(u, 3))
-b.bird("kc", "condor:kid", at=[0, 0.0, -14], scale=1.25, scale_keys=[[u, 0.5], [u + 0.12, 1.25], [u + 0.25, 1.0]], hover=0.15, flap=1.8).fx("dust", u, 0, 1.4, 3).fx("dust", u + 0.03, 2, 1, 2).sfx("boing", t, 0.8).sfx("whoosh", u, 0.9).shot(0, (0.1, 0.9, 3.1, 3.6, 3, 2.8), 0.5, 16, punch=t).shot(t + 0.2, (0, 0.2, 0, 10, 4, 9.6), 0.56, 0, "ground", kick=u)
+b.at(chip=(0, 0.4, 42)).do("chip", "face", 0, face="terror").do("chip", "pose", 0, pose=WINGS, face="terror", keep=True).do("chip", "turkey", u, id="kc")
+b.prop("nose_beak", (-0.42, 0.87, 4.3), name="nose_beak", yaw=42, scale=1.0, show=round(b.w(2), 3), hide=round(u, 3), path=[[0, -0.42, 0.87, 42, 4.3, 0, 0.1], [b.w(2), -0.42, 0.87, 42, 4.3, 0, 0.25], [b.w(3), -0.42, 0.87, 42, 4.3, 0, 0.5], [t, -0.42, 0.87, 42, 4.3, 0, 0.7], [t + 0.1, -0.42, 0.87, 42, 4.3, 0, 1.15], [b.end, -0.42, 0.87, 42, 4.3, 0, 1.0]])
+b.prop("feather_arms", (0, 0.4, 0), name="feather_arms", yaw=42, hide=round(u, 3))
+b.bird("kc", "condor:kid", at=[0, 0.0, -14], scale=1.25, scale_keys=[[u, 0.5], [u + 0.12, 1.25], [u + 0.25, 1.0]], hover=0.15, flap=1.8).fx("dust", u, 0, 1.4, 3).fx("dust", u + 0.03, 2, 1, 2).sfx("boing", t, 0.8).sfx("whoosh", u, 0.9).shot(0, (-0.7, 0.9, 2.9, 4.6, 3, 3.2), 0.52, 0, punch=t).shot(t + 0.2, (0, 0.2, 0, 10, 4, 9.6), 0.56, 0, "ground", kick=u)
 
 MOM, KID = (5.0, -9.0, 25), (-6.0, -4.6, -30)
 # 47
@@ -380,16 +380,16 @@ b.sfx("whoosh", 0.05, 0.9).sfx("thud", t, 0.8).fx("dust", t, -6, -3, 0.4).shot(0
 # 48
 b = nobody(nest(B('"That duck is your baby."', "golf_peak"), 5.0, -9.0, 2.0))
 condor(b, "", MOM, 1.8, hover=0.12, z=1.0).bird("kc", "condor:kid:open", at=[*KID[:2], KID[2]], scale=1.4, hover=0.15, pecks=[b.w(1)], flap=1.4).bird("td", "duck:teal", at=[-0.6, -1.4, 0], scale=0.85, hover=0.05, pecks=[b.w(3)])
-b.sign("SQUAWK SQUAWK", (-5.0, -1.6, 9.6), 0.03, size=0.62, color=WHITE).sfx("bird", 0.03, 1.0).sfx("bird", b.w(3), 0.8).shot(0, (-0.4, -5, 0, 17, 7, 14), 0.6, 0, "ground", punch=b.w(4))
+b.sign("SQUAWK SQUAWK", (-3.6, -1.6, 9.8), 0.03, size=0.56, color=WHITE).sfx("bird", 0.03, 1.0).sfx("bird", b.w(3), 0.8).shot(0, (-0.4, -5, 0, 17, 7, 14), 0.6, 0, "ground", punch=b.w(4))
 
 # 49
 b = nobody(nest(B("She looked at him.", "golf_peak"), 0, -10.0, 2.0))
 condor(b, "", (0, -8.0, 0), 2.3, id="c1", hide=round(b.w(2), 3), hover=0.08, pecks=[0.05], flap=0.6)
-condor(b, ":nice", (0, -8.0, 0), 2.3, id="c2", show=round(b.w(2), 3), hover=0.08, flap=0.6).sfx("ui_question", b.w(1), 0.7).shot(0, (0, -5.5, 6.6, 7.4, 4, 7.6), 0.56, 0, "ground", punch=b.w(2))
+condor(b, ":nice", (0, -8.0, 0), 2.3, id="c2", show=round(b.w(2), 3), hover=0.08, flap=0.6).sfx("ui_question", b.w(1), 0.7).shot(0, (0, -5.5, 5.4, 9.6, 4, 9.6), 0.57, 0, "ground", punch=b.w(2))
 
 # 50
 b = nobody(nest(B("He looked at her.", "golf_peak"), 0, -10.0, 2.0))
-condor(b, ":nice", (0, -7.0, 0), 2.3, hover=0.05, flap=0.6).bird("td", "duck:teal", at=[0, -0.4, 0], scale=0.8, z_keys=[[0, 0], [b.w(1), 0], [b.w(1, 0.12), 0.6], [b.w(1, 0.26), 0]], hover=0.03).shot(0, (0, -3.5, 0, 11.5, 6, 14.4), 0.62, 0, "ground", punch=b.w(1))
+condor(b, ":nice", (0, -7.0, 0), 2.3, hover=0.05, flap=0.6).bird("td", "duck:teal", at=[0, -0.4, 0], scale=0.8, z_keys=[[0, 0], [b.w(1), 0], [b.w(1, 0.12), 0.6], [b.w(1, 0.26), 0]], hover=0.03).shot(0, (0, -3.0, -0.6, 12.5, 6, 15), 0.62, 0, punch=b.w(1))
 
 # 51
 b = nobody(nest(B('"Mama?" he said.', "golf_peak"), 0, -10.0, 2.0))
@@ -402,17 +402,17 @@ condor(b, ":cry:nice", (0, -6.0, 0), 2.2, id="c1", hide=round(t, 3), hover=0.05,
 b.bird("td", "duck:teal", at=[0, -2.0, 0], scale=0.95, z_keys=[[0, 0.2], [t, 0.4], [t + 0.16, 4.0], [b.end, 4.0]], hover=0.08).fx("confetti", t, 0, -2, 9).fx("sparkle", t, 1.8, -1, 8).fx("sparkle", b.w(4), -2, -1, 8).sfx("cloth", t, 1.0).sfx("sparkle", t, 0.9).sfx("quack", b.w(4), 0.8).shot(0, (0, -4, 0, 12.4, 5, 14.4), 0.6, 0, "ground").shot(b.w(3), (0, -3.6, 3.2, 8.2, 4, 9.6), 0.58, 8, punch=b.w(4))
 
 # 53
-b = B("Then she put everything back.", "park")
+b = B("Then she put everything back.", "town_lot")
 t = b.w(4)
-b.at(teacher=(-3.0, 1.6, -10), ben=(5.0, 1.2, 15), mia=(8.4, 0.4, 15)).do("teacher", "face", 0, face="joy").do("teacher", "pose", 0.05, pose="both_arms_up", face="joy", keep=True).do("ben", "face", 0, face="sob").do("mia", "face", 0, face="cry").do("ben", "pose", t, pose="hands_on_head", face="sob", keep=True).do("mia", "pose", t + 0.05, pose="hands_on_face", face="sob", keep=True)
+b.at(teacher=(-4.8, -2.4, -10), ben=(3.6, -1.8, 15), mia=(7.4, -2.8, 15)).do("teacher", "face", 0, face="joy").do("teacher", "pose", 0.05, pose="both_arms_up", face="joy", keep=True).do("ben", "face", 0, face="sob").do("mia", "face", 0, face="cry").do("ben", "pose", t, pose="hands_on_head", face="sob", keep=True).do("mia", "pose", t + 0.05, pose="hands_on_face", face="sob", keep=True)
 lifted(b, "school_mini", 0, -12, [[0, 9], [t, -1.6], [b.end + 0.1, -1.6]], S0, name="school")
 condor(b, ":nice", (0, -12.4, 0), 2.2, z_keys=[[0, 9.0 * S0 + 8.8], [t, 9.0 * S0 - 1.8], [b.end, 9.0 * S0 + 1.5]], flap=2.4)
 b.fx("dust", t, -5, -8, 0.5).fx("dust", t, 5, -8, 0.5).sfx("whoosh", 0.05, 0.8).sfx("thud", t, 1.0).shot(0, (1.6, -7, 0, 18, 8, 22), 0.62, 0, "ground", kick=t)
 
 # 54
-b = B("The pizza shop first.", "park", (0, 1))
+b = B("The pizza shop first.", "town_lot")
 t = b.w(3)
-for i, (n, x, y) in enumerate((("dot", 5.0, 0.8), ("mayor", 0.0, 2.6), ("kit", -5.0, 0.8))):
+for i, (n, x, y) in enumerate((("dot", 5.2, -3.2), ("mayor", 0.0, -0.8), ("kit", -5.2, -3.2))):
     b.at(**{n: (x, y, 0)}).do(n, "face", 0, face="joy").do(n, "pose", 0.02, pose="both_arms_up", face="joy", keep=True).do(n, "jump", max(0.04, t - 0.1) + 0.06 * i, height=1.7)
 lifted(b, "pizza_shop", 0, -12, [[0, 9], [t, -1.6], [b.end + 0.1, -1.6]], 1.1, name="pizza")
 b.sign("#1", (0, -5.0, 13.6), t, size=1.1).fx("confetti", t, 0, 0, 8).fx("dust", t, -4, -8, 0.5).fx("dust", t, 4, -8, 0.5).sfx("thud", t, 1.0).sfx("ui_confirm", t, 0.8).shot(0, (0, -5, 0, 14, 8, 16.5), 0.62, 0, "ground", kick=t)
@@ -432,25 +432,25 @@ b.sfx("ui_error", b.w(4), 0.8).shot(0, (-0.4, -0.4, 0, 8.6, 4, 10), 0.56, 0, pun
 # 57
 b = B("Then my dad reached into his pocket.", "golf_club")
 t = b.w(3)
-b.bird("kc", "condor:kid", at=[-3.2, -1.6, -22], scale=1.3, hover=0.06, flap=0.6).at(pops=(3.0, 0.4, 14)).do("pops", "face", 0, face="happy").do("pops", "pose", t, pose={"rarm.swing": -14, "rarm.twist": 30, "rarm.raise": 16, "head.nod": 12}, face="sus", keep=True).do("pops", "hold", b.w(6), item="mulligan").do("pops", "face", b.w(6), face="love").fx("sparkle", b.w(6), 2.4, 2.6, 4.2)
-b.sfx("cloth", t, 0.9).sfx("sparkle", b.w(6), 1.0).sfx("ding", b.w(6, 0.1), 0.9).shot(0, (-0.2, -0.4, 0, 12, 4, 9), 0.55, 0).shot(t - 0.03, (2.8, 0.8, 0.6, 5.6, 3, 5.6), 0.55, 6, punch=b.w(6))
+b.bird("kc", "condor:kid", at=[-3.2, -1.6, -22], scale=1.3, hover=0.06, flap=0.6).at(pops=(3.0, 0.4, -8)).do("pops", "face", 0, face="happy").do("pops", "pose", t, pose={"rarm.swing": -14, "rarm.twist": 30, "rarm.raise": 16, "head.nod": 12}, face="sus", keep=True).do("pops", "hold", b.w(6), item="mulligan").do("pops", "face", b.w(6), face="love").fx("sparkle", b.w(6), 5.2, 2.2, 5.0)
+b.sfx("cloth", t, 0.9).sfx("sparkle", b.w(6), 1.0).sfx("ding", b.w(6, 0.1), 0.9).shot(0, (-0.2, -0.4, 0, 12, 4, 9), 0.55, 0).shot(t - 0.03, (3.6, 0.8, 0.6, 6.6, 3, 5.6), 0.55, 4, punch=b.w(6))
 
 # 58
 b = B('"I was saving this," he said. "For you."', "golf_club")
 t = b.w(6)
-b.at(pops=(3.0, 0.4, 30)).do("pops", "face", 0, face="happy").do("pops", "hold", 0, item="mulligan").do("pops", "face", b.w(3), face="love").do("pops", "nod", t).bird("kc", "condor:kid:cry", at=[-3.4, -1.0, -28], scale=1.3, hover=0.08, flap=0.8, pecks=[t]).fx("sparkle", b.w(3), 2.2, 2.6, 4.4).sfx("sparkle", b.w(3), 0.8).shot(0, "pops", 0.55, 10).shot(t - 0.03, (-0.2, -0.2, 0, 12, 4, 9), 0.55, 0)
+b.at(pops=(3.0, 0.4, -4)).do("pops", "face", 0, face="happy").do("pops", "hold", 0, item="mulligan").do("pops", "face", b.w(3), face="love").do("pops", "nod", t).bird("kc", "condor:kid:cry", at=[-3.4, -1.0, -28], scale=1.3, hover=0.08, flap=0.8, pecks=[t]).fx("sparkle", b.w(3), 5.4, 2.2, 5.0).sfx("sparkle", b.w(3), 0.8).shot(0, "pops", 0.55, 10).shot(t - 0.03, (-0.2, -0.2, 0, 12, 4, 9), 0.55, 0)
 
 # 59
 b = B("Poof!", "golf_club")
 t = 0.06
 b.at(chip=(-2.8, 0.2, -20), pops=(3.0, 0.4, 30)).do("chip", "unturkey", t, id="kc").do("chip", "face", t, face="shock").do("chip", "hop", t + 0.03).do("pops", "face", 0, face="joy").bird("kc", "condor:kid", at=[-2.8, -0.2, -28], scale=1.3)
-for i in range(5):
-    b.fx("dust", t, -4.4 + 0.8 * i, 1.2, 1 + 1.1 * (i % 3))
+for i in range(3):
+    b.fx("dust", t, -4.2 + 1.4 * i, 0.4, 0.8 + 1.0 * (i % 2))
 b.fx("confetti", t, -2.8, 1, 5).sfx("ui_pop", t, 1.0).sfx("sparkle", t, 1.0).shot(0, (0, 0, 0, 11, 4, 8.4), 0.54, 0, "ground", kick=t)
 
 # 60
 b = B("Two arms. No feathers.", "golf_club", (0, 1), not_shown={"feathers": "that is the point: they are gone"})
-b.at(chip=(0, 0.4, 0)).do("chip", "pose", b.w(1, -0.1), pose={"arms.swing": [84, 84], "arms.twist": [-6, -6]}, face="shock", keep=True).do("chip", "face", 0, face="shock").do("chip", "pose", b.w(2), pose="both_arms_up", face="joy", keep=True).do("chip", "face", b.w(2), face="joy").do("chip", "jump", b.w(3), height=1.4).sfx("ui_confirm", b.w(2), 0.9).fx("confetti", b.w(3), 0, 1, 6).shot(0, "chip", 0.52, 8).shot(b.w(2, -0.03), (0, 0.4, 0, 6.4, 3, 8.4), 0.56, -4, "ground")
+b.at(chip=(0, 0.4, 0)).do("chip", "pose", b.w(1, -0.1), pose={"arms.swing": [84, 84], "arms.twist": [-6, -6]}, face="shock", keep=True).do("chip", "face", 0, face="shock").do("chip", "pose", b.w(2), pose="both_arms_up", face="joy", keep=True).do("chip", "face", b.w(2), face="joy").do("chip", "hop", b.w(3)).sfx("ui_confirm", b.w(2), 0.9).fx("confetti", b.w(3), 0, 1, 6).shot(0, "chip", 0.52, 8).shot(b.w(2, -0.03), (0, 0.4, 0, 6.4, 3, 8.4), 0.56, -4, "ground")
 
 # 61
 b = B("One big hug.", "golf_club", (0, 1))
@@ -485,9 +485,9 @@ b.at(chip=(-5, 1.6, 0), penny=(-0.4, -0.2, 6), pops=(-9.6, -0.2, -6), mayor=(-12
 for i, (n, f) in enumerate((("chip", "joy"), ("penny", "joy"), ("pops", "happy"), ("teacher", "happy"))):
     b.do(n, "face", 0, face=f).do(n, "pose", 0.05 + 0.05 * i, pose="both_arms_up" if i < 2 else "wave", face=f, keep=True)
 b.do("chip", "jump", b.w(2), height=1.5).do("mayor", "face", 0, face="dizzy")
-condor(b, ":nice", (-5, -14, 0), 2.1, hover=0.2, flap=1.4).bird("td", "duck:teal", at=[-5, -11.6, 0], scale=0.85, z_keys=[[0, 12.0], [b.end, 12.0]], hover=0.2)
+condor(b, ":nice", (-5, -14, 0), 2.1, z_keys=[[0, 4.6], [b.end, 4.6]], hover=0.2, flap=1.4).bird("td", "duck:teal", at=[-5, -11.6, 0], scale=0.85, z_keys=[[0, 16.6], [b.end, 16.6]], hover=0.2)
 b.bird("bm", "bogeyman:up", at=[4.2, -10.5, 8], scale=0.8, hover=0.05).bird("db", "doublebogey:up", at=[-14.4, -10.5, -8], scale=0.72, hover=0.05)
-b.sign("FOLLOW!", (-5, -1.0, 8.6), 0.0, b.w(2), 0.95).sign("SEASON 2", (-5, -1.0, 8.6), b.w(2), size=0.95).fx("confetti", 0.1, -5, 0, 10).fx("confetti", b.w(2), -9, 0, 10).fx("confetti", b.w(2, 0.1), -1, 0, 10).sfx("ui_confirm", b.w(2), 0.9).sfx("quack", b.w(3), 0.8).shot(0, (-5, -5, 0, 15.5, 8, 17.5), 0.62, 0, amount=0.2)
+b.sign("FOLLOW!", (-5, -1.0, 8.6), 0.0, b.w(2), 0.95).sign("SEASON 2", (-5, -1.0, 8.6), b.w(2), size=0.95).fx("confetti", 0.1, -5, 0, 10).fx("confetti", b.w(2), -9, 0, 10).fx("confetti", b.w(2, 0.1), -1, 0, 10).sfx("ui_confirm", b.w(2), 0.9).sfx("quack", b.w(3), 0.8).shot(0, (-5, -5, 0, 15.5, 8, 21.5), 0.64, 0, amount=0.2)
 
 for bt in plan_writer.beats:                              # a box must fit the tall frame's width too
     fr = {"prop:" + f["name"]: f["size"] for f in bt.get("frames", [])}
