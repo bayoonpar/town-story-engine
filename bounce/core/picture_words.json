@@ -239,7 +239,8 @@
     "pigeons"
    ],
    "need": [
-    "creature:pigeon"
+    "creature:pigeon",
+    "creature:bird"
    ]
   },
   {
@@ -294,7 +295,8 @@
    ],
    "need": [
     "prop:swing",
-    "verb:swing"
+    "verb:swing",
+    "verb:golf_swing"
    ]
   },
   {
@@ -797,7 +799,9 @@
    ],
    "need": [
     "prop:sandbox",
-    "set:playground"
+    "set:playground",
+    "set:golf_green",
+    "prop:sand_pile"
    ]
   },
   {
@@ -868,7 +872,8 @@
     "ball"
    ],
    "need": [
-    "prop:soccer_ball"
+    "prop:soccer_ball",
+    "prop:golf_ball"
    ]
   },
   {
@@ -994,6 +999,116 @@
     "verb:rock_race",
     "verb:run",
     "prop:finish_ribbon"
+   ]
+  },
+  {
+   "words": [
+    "golfer",
+    "golf"
+   ],
+   "need": [
+    "held:golf_club",
+    "held:golf_putter",
+    "prop:golf_cart",
+    "verb:golf_swing"
+   ]
+  },
+  {
+   "words": [
+    "bird",
+    "birds",
+    "birdie"
+   ],
+   "need": [
+    "creature:bird",
+    "creature:eagle"
+   ]
+  },
+  {
+   "words": [
+    "eagle"
+   ],
+   "need": [
+    "creature:eagle"
+   ]
+  },
+  {
+   "words": [
+    "bogeyman",
+    "bogeyman's"
+   ],
+   "need": [
+    "creature:bogeyman",
+    "prop:sand_pile"
+   ]
+  },
+  {
+   "words": [
+    "hole"
+   ],
+   "need": [
+    "set:golf_green",
+    "set:golf_tee"
+   ]
+  },
+  {
+   "words": [
+    "club"
+   ],
+   "need": [
+    "held:golf_club",
+    "held:golf_putter"
+   ]
+  },
+  {
+   "words": [
+    "swung",
+    "swing"
+   ],
+   "need": [
+    "verb:golf_swing"
+   ]
+  },
+  {
+   "words": [
+    "cart"
+   ],
+   "need": [
+    "prop:golf_cart"
+   ]
+  },
+  {
+   "words": [
+    "frog"
+   ],
+   "need": [
+    "prop:frog"
+   ]
+  },
+  {
+   "words": [
+    "tree"
+   ],
+   "need": [
+    "set:golf_tee",
+    "set:golf_green",
+    "set:park"
+   ]
+  },
+  {
+   "words": [
+    "scorecard"
+   ],
+   "need": [
+    "held:scorecard"
+   ]
+  },
+  {
+   "words": [
+    "rake"
+   ],
+   "need": [
+    "held:golf_rake"
    ]
   }
  ]

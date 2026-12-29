@@ -30,7 +30,7 @@ Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face
 drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur), get_up,
 help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
-lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
+lie, sleep (on: bed), golf_swing (at = the hit, putt, miss), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
 <= 2.2 s, size/angle variety, follow on walkers, a low kick shot on every fall, a punch on reactions).
 """
@@ -438,6 +438,35 @@ def hold_item(a, item, t0, t1):
     a.held.append([item, round(t0, 3), round(t1, 3)])
 
 
+def golf_swing(S, a, t, putt=False, miss=False, t0=0.0, t1=99.0, face=None):
+    """Right-handed golf swing, club in hand from t0 to t1, the hit lands at t. The ball sits ~2.3 studs in front and
+    flies to the golfer's LEFT (yaw 0: toward -x, screen-right). putt = a small one; miss = air shot (no hit sound)."""
+    hold_item(a, "golf_putter" if putt else "golf_club", t0, t1)
+    both = lambda sw, rt, lt, **k: dict({"rarm.swing": sw, "larm.swing": sw, "rarm.twist": rt, "larm.twist": lt,  # noqa: E731
+                                         "rarm.raise": 0, "larm.raise": 0}, **k)
+    if face:
+        a.face(max(t0, t - 0.9), face)
+    addr = both(40, 24, 34, **{"torso.pitch": 13, "head.nod": 2, "torso.twist": 0, "torso.roll": 0})
+    k = 0.3 if putt else 1.0
+    A.pose(a, max(0.0, t - 1.3), addr, dip=False)
+    A.pose(a, max(0.03, t - 0.55), both(40 + 95 * k, 24 - 80 * k, 34 + 34 * k,
+                                       **{"torso.pitch": 10, "head.nod": 0, "torso.twist": -46 * k, "torso.roll": -4 * k}),
+           dur=(8 if not putt else 6) * F, dip=False)
+    A.pose(a, max(0.06, t - 2 * F), addr, dur=2 * F, dip=False)
+    A.pose(a, t + 0.4 * F, both(40 + 105 * k, 24 + 46 * k, 34 - 84 * k,
+                                **{"torso.pitch": 6, "head.nod": 2, "torso.twist": 50 * k, "head.turn": 18 * (1 - k), "torso.roll": 5 * k}),
+           dur=3 * F, dip=False)
+    if not putt:
+        S.effect(max(0.0, t - 0.12), "sfx", name="whoosh", gain=0.7)
+    if not miss:
+        S.effect(t, "sfx", name="wood_knock", gain=0.5 if putt else 1.0)
+        if not putt:
+            yaw = math.radians(a.value("root.yaw", t))
+            bx, by = a.value("root.x", t) - math.sin(yaw) * 2.3, a.value("root.y", t) + math.cos(yaw) * 2.3
+            S.effect(t, "impact", pos=(bx, by, 0.5))
+            S.effect(t, "dust", pos=(bx, by, 0.0), n=5, spread=1.4)
+
+
 def _depth_at(a, t):
     d = getattr(a, "sink_start", 0.0)
     for (t0, depth, dur) in sorted(getattr(a, "sink_keys", [])):
@@ -593,6 +622,10 @@ def build_beat(plan, i):
                 A.pose(a, t, {"rarm.swing": 88, "rarm.raise": -4}, face=d.get("face"))
                 if t_end < dur - 0.2:
                     A.pose(a, t_end, {"rarm.swing": 0, "rarm.raise": 0})
+        elif verb == "golf_swing":                   # {"at": the hit, "putt": true, "miss": true, "from", "until"}
+            golf_swing(S, a, t, putt=d.get("putt", False), miss=d.get("miss", False),
+                       t0=at(d.get("from", 0.0)), t1=at(d["until"]) if "until" in d else dur, face=d.get("face"))
+            reactions.append((t, a))
         elif verb == "selfie":                       # arm up, flash, click, sinks a notch
             A.pose(a, t - 0.25, {"rarm.swing": 150, "rarm.raise": -12, "head.nod": -12, "larm.swing": 0},
                    face=d.get("face", "smug"))
@@ -839,12 +872,20 @@ def build_beat(plan, i):
         ys = [a.value("root.y", 0) for a in actors.values()] or [0]
         ko = (min(xs) - 8, min(ys) - 4, max(xs) + 8, max(ys) + 4)
         avoid = tuple(set(cast.values()))           # extras never look like a story character
+        pool = plan.p.get("extras")                 # "extras": ["gus", ...] = who the background people are
         if life[0]:
-            crowd.walkers(S, 0.0, dur, n=life[0], seed=11 + i, keep_out=ko, avoid=avoid)
+            crowd.walkers(S, 0.0, dur, n=life[0], seed=11 + i, keep_out=ko, avoid=avoid, avatars=pool)
         if life[1]:
-            crowd.groups(S, 0.0, dur, n=life[1], seed=61 + i, avoid=avoid)
+            crowd.groups(S, 0.0, dur, n=life[1], seed=61 + i, avoid=avoid, avatars=pool)
     if b.get("bus") is not None:
         bus_pass(S, at(b["bus"]), direction=b.get("bus_dir", 1))
+    for kind, tt, x, y, z in b.get("fx", []):        # "fx": [["impact"|"dust"|"sparkle"|"confetti", "w3", x, y, z]]
+        if kind == "confetti":
+            S.effect(at(tt), "sparkle", pos=(x, y, z), n=9, area=3.2, every=2.0)
+        elif kind == "dust":
+            S.effect(at(tt), "dust", pos=(x, y, z), n=12, spread=3.0, size=0.8)
+        else:
+            S.effect(at(tt), kind, pos=(x, y, z), **({"n": 4, "area": 1.4} if kind == "sparkle" else {}))
     for name, tt, g in b.get("sfx", []):
         S.effect(at(tt), "sfx", name=name, gain=g)
     # shots

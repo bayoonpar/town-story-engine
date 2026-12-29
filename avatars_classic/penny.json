@@ -1,0 +1,18 @@
+{
+  "name": "penny",
+  "role": "Chip's best friend (kid golfer)",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/painted_cast.py",
+  "body_colors": {
+    "head": "#A0704B",
+    "torso": "#A0704B",
+    "left_arm": "#A0704B",
+    "right_arm": "#A0704B",
+    "left_leg": "#A0704B",
+    "right_leg": "#A0704B"
+  },
+  "accessories": [
+    10154313766
+  ]
+}

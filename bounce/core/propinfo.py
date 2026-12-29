@@ -71,6 +71,17 @@ PROPS = {
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
+    # golf (render/golf_kit.py). Clubs continue the arm: grip in the fist, head at the far end
+    "golf_ball":    dict(size=(0.72, 0.72, 0.72)),
+    "golf_tee_peg": dict(size=(0.24, 0.24, 0.3)),
+    "golf_club":    dict(size=(0.4, 1.0, 3.4), hand=True, grip=(-0.25, 0.0, -0.75), hold_rot=(180.0, 0.0, 0.0)),
+    "golf_putter":  dict(size=(0.3, 1.0, 3.4), hand=True, grip=(-0.25, 0.0, -0.75), hold_rot=(180.0, 0.0, 0.0)),
+    "golf_rake":    dict(size=(1.9, 0.3, 3.6), hand=True, grip=(-0.25, 0.0, -0.75), hold_rot=(180.0, 0.0, 0.0)),
+    "golf_flag":    dict(size=(1.0, 0.3, 9.0)),
+    "golf_cart":    dict(size=(3.8, 6.4, 6.1)),
+    "frog":         dict(size=(2.2, 2.4, 2.0)),
+    "scorecard":    dict(size=(1.7, 0.06, 1.25), hand=True),
+    "sand_pile":    dict(size=(5.6, 4.6, 1.5)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

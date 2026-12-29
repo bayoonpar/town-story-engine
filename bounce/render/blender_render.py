@@ -638,6 +638,63 @@ for ob in list(bpy.data.objects) + [cam.data]:
 os.makedirs(outdir, exist_ok=True)
 scene.render.filepath = os.path.join(outdir, "")
 scene.render.use_file_extension = True
+
+
+def cpu_mode():
+    """No graphics card (cloud computers): EEVEE is emulated on the processor and takes ~10-30 s a frame. Cycles is
+    built for processors: a few samples + the OpenImageDenoise filter give the same look many times faster.
+    run.py switches it on when there is no graphics card (or set TSE_ENGINE=cycles / eevee yourself);
+    TSE_SPP / TSE_BOUNCES / TSE_THREADS tune it."""
+    scene.render.engine = "CYCLES"
+    cy = scene.cycles
+    cy.device = "CPU"
+    cy.samples = int(os.environ.get("TSE_SPP", 3 if final else 2))
+    cy.use_adaptive_sampling = False
+    cy.use_denoising = True
+    cy.denoiser = "OPENIMAGEDENOISE"
+    cy.denoising_input_passes = "RGB_ALBEDO_NORMAL"
+    for attr, val in (("denoising_prefilter", "FAST"), ("denoising_quality", os.environ.get("TSE_DNQ", "FAST"))):
+        try:
+            setattr(cy, attr, val)
+        except Exception:
+            pass
+    b = int(os.environ.get("TSE_BOUNCES", 0))
+    cy.max_bounces, cy.diffuse_bounces, cy.glossy_bounces = max(b, 1), b, 1
+    cy.transmission_bounces, cy.volume_bounces, cy.transparent_max_bounces = 0, 0, 8
+    cy.caustics_reflective = cy.caustics_refractive = False
+    cy.sample_clamp_indirect = 3.0
+    scene.render.use_persistent_data = True
+    for m in bpy.data.materials:               # the haze is an emission mix: without this every triangle is a lamp
+        try:
+            m.cycles.emission_sampling = "NONE"
+        except Exception:
+            pass
+    cy.use_light_tree = False
+    # no bounced light in this mode: a soft shadowless fill from the camera side keeps faces under caps readable
+    fl = bpy.data.lights.new("cpu_fill", "SUN")
+    fl.energy = float(os.environ.get("TSE_FILL", 1.1))
+    fl.color = (1.0, 0.97, 0.94)
+    fl.use_shadow = False
+    try:
+        fl.cycles.cast_shadow = False
+    except Exception:
+        pass
+    fo = bpy.data.objects.new("cpu_fill", fl)
+    fo.rotation_euler = (math.radians(-72), 0, 0)      # shines toward -y (the camera looks that way)
+    scene.collection.objects.link(fo)
+    if os.environ.get("TSE_THREADS"):
+        scene.render.threads_mode = "FIXED"
+        scene.render.threads = int(os.environ["TSE_THREADS"])
+
+
+if os.environ.get("TSE_ENGINE") == "cycles":
+    cpu_mode()
 print("LOOK", LOOK["name"], "quality", QUALITY, "dof", "auto" if DOF == 0 else DOF)
-bpy.ops.render.render(animation=True)
+if os.environ.get("TSE_STILLS"):               # "3,17,40": only these frames (bounce/tools/stills.py)
+    for _f in os.environ["TSE_STILLS"].split(","):
+        scene.frame_set(int(_f))
+        scene.render.filepath = os.path.join(outdir, "%04d.png" % int(_f))
+        bpy.ops.render.render(write_still=True)
+else:
+    bpy.ops.render.render(animation=True)
 print("RENDERED", scene.frame_start, scene.frame_end, "->", outdir)

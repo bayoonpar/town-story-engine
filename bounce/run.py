@@ -88,7 +88,11 @@ def main():
         cmd += ["--quality", args.quality]
     if args.look:
         cmd += ["--look", args.look]
-    r = subprocess.run(cmd, capture_output=True, text=True)
+    env = dict(os.environ)
+    if "TSE_ENGINE" not in env and sys.platform.startswith("linux") and not glob.glob("/dev/dri/render*") \
+            and not os.path.exists("/dev/nvidia0"):
+        env["TSE_ENGINE"] = "cycles"            # no graphics card: see cpu_mode() in render/blender_render.py
+    r = subprocess.run(cmd, capture_output=True, text=True, env=env)
     if "RENDERED" not in r.stdout:
         print(r.stdout[-4000:])
         print(r.stderr[-4000:])

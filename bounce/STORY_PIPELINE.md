@@ -367,6 +367,26 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Cast**: `gary` (long grey beard) and `pizza_guy` (red cap, beard).
 - **Test**: `python bounce/run.py bounce/scenes/gktest.py ...` renders the Gatekeeper.
 
+### Golf kit (birdie_town)
+
+- Sets `golf_green` (cup at (4, -1), bunker centre (-7, -15)), `golf_tee` (HOLE 3 / PAR 3 sign at (7, -7), big tree at (-20, -7)),
+  `golf_club` (plaza in front of the clubhouse). Code: `render/golf_kit.py`.
+- Props `golf_ball` (origin = its centre, radius 0.36), `golf_tee_peg`, `golf_cart`, `golf_flag`, `frog`, `sand_pile`; hand items
+  `golf_club`, `golf_putter`, `golf_rake`, `scorecard`.
+- Creatures `bird:<body>:<cap>[:stache]`, `eagle`, `bogeyman[:reach|:up|:down][:mad]` (scale 1.2-1.6).
+- Verb `golf_swing`: `at` = the hit; `putt`, `miss`, `from`, `until`, `face`. The ball sits 2.3 studs in front and flies to the golfer's left.
+- Beat `"fx": [["impact"|"dust"|"sparkle"|"confetti", "w3", x, y, z]]`; plan `"extras": [avatar, ...]` picks the background people.
+- `tools/painted_cast.py`: golf clothes and hats painted onto the bundled bodies (no Roblox account needed).
+- Whole example with a script that writes the plan: `examples/birdie_town/`.
+
+### Stills: look at every shot in a minute
+
+`python bounce/tools/stills.py bounce/clips/<name> [--segs 3,7]` draws two stills per shot onto `stills/sheet_N.jpg`. Do this before a preview.
+
+### No graphics card
+
+`run.py` switches to a processor mode by itself on computers without one (`cpu_mode()` in `render/blender_render.py`).
+
 ## 4. Render
 
 ```
