@@ -1,5 +1,5 @@
 # Don't Yell FORE (Golf Town, Episode 4)
-length: about 77 s | words: 346 | status: DRAFT, waiting for the user's OK
+length: about 77 s | words: 346
 rule: if someone yells "Fore!", everyone who hears it turns into a duck
 loophole: it only works if you hear it -> Chip's voice is so quiet that only the giant chick, right next to him, hears it
 cast: I (Chip = chip, the quietest voice in town), Penny = penny, Dad = pops, the Mayor = mulligan, teacher = teacher, villain: the giant hungry chick from the egg; cameo: the Triple Bogey

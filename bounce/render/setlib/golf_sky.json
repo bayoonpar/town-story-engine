@@ -1,0 +1,14 @@
+{
+ "use": "golf: high above the clouds, on the giant chick's wing",
+ "look": "day",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -9,
+  -4,
+  9,
+  4
+ ],
+ "lanes": [],
+ "spots": []
+}

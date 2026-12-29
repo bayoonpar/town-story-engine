@@ -41,7 +41,8 @@
     "held:pizza_box_open",
     "prop:pizza_box_open",
     "held:pizza_slice",
-    "set:maze_exit"
+    "set:maze_exit",
+    "prop:pizza_slice"
    ]
   },
   {
@@ -352,7 +353,8 @@
    ],
    "need": [
     "set:classroom",
-    "set:school_hall"
+    "set:school_hall",
+    "set:cafeteria"
    ]
   },
   {
@@ -481,7 +483,8 @@
    ],
    "need": [
     "verb:eat",
-    "creature:albatross"
+    "creature:albatross",
+    "creature:chick"
    ]
   },
   {
@@ -535,7 +538,9 @@
    ],
    "need": [
     "verb:give",
-    "prop:bucket_sand"
+    "prop:bucket_sand",
+    "prop:sandwich",
+    "prop:pizza_slice"
    ]
   },
   {
@@ -551,7 +556,8 @@
     "verb:fall",
     "verb:drop",
     "verb:fall_back",
-    "verb:sink"
+    "verb:sink",
+    "prop:big_shadow"
    ]
   },
   {
@@ -1022,7 +1028,8 @@
     "held:golf_club",
     "held:golf_putter",
     "prop:golf_cart",
-    "verb:golf_swing"
+    "verb:golf_swing",
+    "set:golf_club"
    ]
   },
   {
@@ -1034,7 +1041,9 @@
    "need": [
     "creature:bird",
     "creature:eagle",
-    "creature:albatross"
+    "creature:albatross",
+    "creature:chick",
+    "creature:condor"
    ]
   },
   {
@@ -1074,7 +1083,8 @@
     "held:golf_club",
     "held:golf_putter",
     "prop:golf_club",
-    "verb:golf_swing"
+    "verb:golf_swing",
+    "set:golf_club"
    ]
   },
   {
@@ -1203,7 +1213,8 @@
    ],
    "need": [
     "prop:big_egg",
-    "prop:big_egg_cracked"
+    "prop:big_egg_cracked",
+    "prop:egg_shell"
    ]
   },
   {
@@ -1237,6 +1248,71 @@
    "need": [
     "creature:triplebogey",
     "actor:mom"
+   ]
+  },
+  {
+   "words": [
+    "duck",
+    "ducks",
+    "quack",
+    "quacks"
+   ],
+   "need": [
+    "creature:duck"
+   ]
+  },
+  {
+   "words": [
+    "chick",
+    "worm"
+   ],
+   "need": [
+    "creature:chick",
+    "prop:chick_wing",
+    "creature:duck"
+   ]
+  },
+  {
+   "words": [
+    "shoe"
+   ],
+   "need": [
+    "prop:shoe"
+   ]
+  },
+  {
+   "words": [
+    "cloud",
+    "clouds"
+   ],
+   "need": [
+    "set:golf_sky",
+    "prop:cloud"
+   ]
+  },
+  {
+   "words": [
+    "shadow"
+   ],
+   "need": [
+    "prop:big_shadow"
+   ]
+  },
+  {
+   "words": [
+    "flag"
+   ],
+   "need": [
+    "prop:golf_flag",
+    "set:golf_green"
+   ]
+  },
+  {
+   "words": [
+    "ear"
+   ],
+   "need": [
+    "creature:chick"
    ]
   }
  ]

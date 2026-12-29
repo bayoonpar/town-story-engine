@@ -17,7 +17,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey", "duck", "chick", "condor")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -213,7 +213,7 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
-    elif style in ("bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey"):
+    elif style in ("bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey", "duck", "chick", "condor"):
         import golf_kit
         golf_kit.creature(k, style, arg)
     else:

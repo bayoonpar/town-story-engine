@@ -6,7 +6,8 @@ Sets (actors around the origin, camera on +y):
   golf_club    the plaza in front of the clubhouse.
   golf_19      hole nineteen (abandoned minigolf): tee at the origin, windmill at (-9, -15), cup at (-5.5, 1.5) (add the prop golf_flag in cup shots only: it blocks the windmill), old sign at (8, -8).
   chip_roof    the top of Chip's roof, chimney at (8, -5).
-Creature styles (plan "turkeys"): "triplebogey[:pose][:mad][:first|:second|:third (talks)][:cry][:sit][:nobag]", "bird:<body colour>:<cap colour>[:stache]", "eagle", "bogeyman[:reach][:mad]".
+  golf_sky     above the clouds; people stand on the prop chick_wing.
+Creature styles (plan "turkeys"): "duck[:#cap][:teal][:triple]", "chick[:open][:shell][:mad][:full][:nowing]" (giant at scale 4-6), "condor", "triplebogey[:pose][:mad][:first|:second|:third (talks)][:cry][:sit][:nobag]", "bird:<body colour>:<cap colour>[:stache]", "eagle", "bogeyman[:reach][:mad]".
 """
 import math
 
@@ -223,6 +224,8 @@ def course(rng, lk, variant):
         return nineteen(rng)
     if variant == "roof":
         return roof(rng)
+    if variant == "sky":
+        return sky(rng)
     S.plane("rough", -900, -900, 900, 900, 0.0, _turf("rough", "#4fae2c", 0.62))
     lib = __import__("proplib")
 
@@ -761,8 +764,205 @@ def doublebogey(k, pose="down", mad=False, talk="", ko=False, bonk=False):
         piv.rotation_euler = (math.radians(80), 0, 0)
 
 
+# ------------------------------------------------------------------ episode 4: ducks, the chick, the condor
+
+def _duck_head(k, x, z, color, cap=None, glasses=False, lashes=False, y=0.75, bill="#ff8f1f"):
+    from creatures import _eyes
+    k.sphere(0.88, (x, y, z), color, rough=0.55)
+    k.box((0.95, 0.95, 0.17), (x, y + 1.12, z - 0.12), bill, rot=(-6, 0, 0), bevel=0.08)       # flat bill, two halves
+    k.box((0.8, 0.8, 0.14), (x, y + 1.0, z - 0.34), _shade(bill, 0.85), rot=(6, 0, 0), bevel=0.06)
+    for sx in (-1, 1):
+        k.sphere(0.29, (x + sx * 0.4, y + 0.66, z + 0.24), "#ffffff", scale=(1, 0.55, 1.15), rough=0.3)
+        k.sphere(0.15, (x + sx * 0.36, y + 0.82, z + 0.22), "#111111", scale=(1, 0.5, 1.1), rough=0.2)
+        if lashes:
+            k.box((0.5, 0.12, 0.1), (x + sx * 0.45, y + 0.72, z + 0.62), "#111111", rot=(0, -sx * 18, 0), bevel=0.03)
+        if glasses:
+            for i in range(10):
+                a = i * math.pi / 5
+                k.box((0.31, 0.09, 0.09), (x + sx * 0.4 + 0.4 * math.cos(a), y + 0.9, z + 0.24 + 0.4 * math.sin(a)), "#facc15", rot=(0, -math.degrees(a) + 90, 0), bevel=0.02)
+    if cap:
+        k.sphere(0.86, (x, y - 0.03, z + 0.36), cap, scale=(1.04, 1.04, 0.72), rough=0.5)
+        k.box((1.1, 0.75, 0.12), (x, y + 0.86, z + 0.62), _shade(cap, 0.85), rot=(-8, 0, 0), bevel=0.05)
+
+
+def duck(k, color="#ffd92e", cap=None, triple=False):
+    """A round rubber-duck kind of duck, ~3.6 tall at scale 1. triple = the Triple Bogey: three heads, pearls, polka dots."""
+    if triple:
+        color = "#8a63d2"
+    w = 1.5 if triple else 1.0
+    k.sphere(1.3, (0, -0.1, 1.45), "#ff7ab8" if triple else color, scale=(w, 1.22, 0.86), rough=0.55)
+    k.sphere(0.95, (0, 0.55, 1.4), "#ff9ccb" if triple else _shade(color, 1.2), scale=(w, 0.95, 0.85), rough=0.6)
+    k.box((0.8, 1.0, 0.3), (0, -1.55, 2.0), color, rot=(38, 0, 0), bevel=0.12)                    # tail up
+    k.box((0.5, 0.8, 0.26), (0, -1.5, 2.3), color, rot=(55, 0, 0), bevel=0.1)
+    for sx in (-1, 1):
+        k.sphere(0.82, (sx * 1.2 * w, -0.25, 1.5), _shade(color, 0.88), scale=(0.28, 1.15, 0.68), rough=0.6)
+        k.box((0.2, 0.2, 0.55), (sx * 0.45 * w, 0.0, 0.3), "#ff8f1f", bevel=0.04)
+        k.box((0.75, 0.95, 0.13), (sx * 0.47 * w, 0.3, 0.07), "#ff8f1f", bevel=0.05)               # webbed feet
+    if triple:
+        for (x, z) in ((-1.2, 1.2), (0.0, 0.95), (1.2, 1.2), (-0.6, 1.7), (0.65, 1.7)):
+            k.sphere(0.2, (x, 1.33 - 0.12 * abs(x), z), "#fff2f8", scale=(1, 0.4, 1), rough=0.8)
+        for x, z, g in ((1.55, 2.95, False), (0.0, 3.4, True), (-1.55, 2.95, False)):
+            k.cyl(0.42, 1.2, (x * 0.8, 0.5, z - 0.8), color, sides=14, bevel=0.05)
+            _duck_head(k, x, z, color, glasses=g, lashes=True)
+            for i in (-1, 0, 1):
+                k.cyl(0.17, 0.5, (x + i * 0.42, 0.7, z + 0.85 - 0.1 * abs(i)), "#ff5fa8", rot=(0, 90, 0), sides=10, bevel=0.03)
+            for i in range(7):
+                a = math.pi * i / 6
+                k.sphere(0.11, (x * 0.9 + 0.55 * math.cos(a), 0.85 + 0.35 * math.sin(a), z - 0.85), "#ffffff", rough=0.15)
+    else:
+        _duck_head(k, 0, 2.85, color, cap)
+
+
+def chick(k, open_=False, shell=False, mad=False, full=False, wings=True):
+    """What was in the egg: a round teal fluff ball with huge yellow eyes and pink ears. ~4.8 tall at scale 1; giant at 4-6."""
+    c, c2, belly = "#35b9a8", "#2a9385", "#bff2e6"
+    k.sphere(1.65 if not full else 1.95, (0, 0, 1.85), c, scale=(1.0, 0.98, 0.98), rough=0.85)
+    k.sphere(1.3 if not full else 1.6, (0, 0.55, 1.7), belly, scale=(0.95, 0.9, 0.95), rough=0.85)
+    k.sphere(1.28, (0, 0.35, 3.75), c, scale=(1.06, 1.0, 0.95), rough=0.85)
+    for (x, r, L) in ((-0.34, -26, 0.8), (0.0, 0, 1.1), (0.34, 26, 0.8)):                         # tuft
+        k.cyl(0.2, L, (x, 0.2, 5.1 + (0.1 if x == 0 else 0)), c2, r2=0.02, rot=(0, r, 0), sides=8, bevel=0, rough=0.85)
+    for sx in (-1, 1):
+        k.sphere(0.5, (sx * 0.56, 1.3, 4.0), "#ffd23f", scale=(1, 0.45, 1.1), emit=0.25, rough=0.25)   # the eyes from the egg
+        k.sphere(0.27, (sx * 0.52, 1.5, 3.98), "#111111", scale=(1, 0.4, 1.15), rough=0.2)
+        k.sphere(0.09, (sx * 0.44, 1.6, 4.14), "#ffffff", rough=0.2)
+        k.sphere(0.46, (sx * 1.3, 0.3, 3.85), c2, scale=(0.42, 1.0, 1.15), rough=0.85)               # ear: a fluffy rim and a pink cup
+        k.sphere(0.33, (sx * 1.44, 0.34, 3.85), "#ff9db5", scale=(0.35, 1.0, 1.15), rough=0.6)
+        k.sphere(0.15, (sx * 1.53, 0.36, 3.82), "#b8405f", scale=(0.3, 1.0, 1.15), rough=0.6)
+        if mad:
+            k.box((0.95, 0.16, 0.2), (sx * 0.58, 1.5, 4.55), c2, rot=(0, sx * 20, 0), bevel=0.05)
+        k.box((0.26, 0.26, 0.6), (sx * 0.65, 0.15, 0.35), "#ff9f1c", bevel=0.06)
+        for d in (-24, 0, 24):
+            k.box((0.22, 0.85, 0.18), (sx * 0.65 + d * 0.012, 0.6, 0.1), "#ff9f1c", rot=(0, 0, -d), bevel=0.05)
+    if open_:                                             # beak wide open
+        k.cyl(0.5, 1.1, (0, 1.75, 3.72), "#ff9f1c", r2=0.05, rot=(-62, 0, 0), sides=14, bevel=0)
+        k.cyl(0.46, 0.95, (0, 1.65, 2.92), "#f08a10", r2=0.05, rot=(-122, 0, 0), sides=14, bevel=0)
+        k.sphere(0.46, (0, 1.42, 3.28), "#8f1d2c", scale=(1, 0.7, 1.0), rough=0.6)
+        k.sphere(0.24, (0, 1.75, 3.1), "#ff6b81", scale=(1, 1.1, 0.5), rough=0.5)
+    else:
+        k.cyl(0.42, 1.0, (0, 1.95, 3.45), "#ff9f1c", r2=0.03, rot=(-96, 0, 0), sides=14, bevel=0)
+    if shell:                                             # the top of the egg still on its head
+        k.sphere(1.05, (0, 0.2, 4.85), "#fff6e0", scale=(1, 1, 0.62), rough=0.35)
+        for i in range(10):
+            a = i * math.pi / 5
+            k.box((0.42, 0.12, 0.42), (0.98 * math.cos(a), 0.2 + 0.98 * math.sin(a), 4.72), "#fff6e0", rot=(0, 45, math.degrees(a) + 90), bevel=0)
+        k.sphere(0.2, (0.4, 1.0, 5.15), "#37b6a5", scale=(1, 0.5, 1), rough=0.4)
+    if wings:
+        _feather_wings(k, 1.35, 0.0, 2.3, 1.7, 1.5, c2, layers=2)
+
+
+def condor(k):
+    """The owner of the really, really big nest: black wings, a white ruff, a bald pink head. ~5.5 tall, wings 15 wide at scale 1."""
+    from creatures import _eyes
+    k.sphere(1.5, (0, 0, 1.9), "#20242e", scale=(1.0, 1.1, 1.05), rough=0.8)
+    for i in range(12):
+        a = i * math.pi / 6
+        k.sphere(0.5, (0.95 * math.cos(a), 0.35 + 0.8 * math.sin(a), 3.2), "#f4f4f4", rough=0.95)
+    k.cyl(0.55, 1.1, (0, 0.55, 3.7), "#e58a8f", sides=14, bevel=0.1, rough=0.7)
+    k.sphere(0.95, (0, 0.8, 4.6), "#ef9a9f", scale=(0.95, 1.1, 0.92), rough=0.6)
+    k.box((0.3, 0.9, 0.7), (0, 1.0, 5.45), "#c7424f", bevel=0.12)
+    _eyes(k, 0.45, 1.65, 4.75, r=0.34)
+    for sx in (-1, 1):
+        k.box((0.85, 0.24, 0.24), (sx * 0.46, 1.75, 5.12), "#7d1f2b", rot=(0, sx * -24, 0), bevel=0.06)
+    k.cyl(0.42, 1.2, (0, 2.2, 4.35), "#f2d6a0", r2=0.12, rot=(-96, 0, 0), sides=12, bevel=0)
+    k.box((0.3, 0.32, 0.6), (0, 2.72, 4.05), "#e0bd7c", bevel=0.08)
+    for sx in (-1, 1):
+        k.box((0.3, 0.3, 0.8), (sx * 0.6, 0.1, 0.4), "#8d8d95", bevel=0.05)
+        for d in (-22, 0, 22):
+            k.box((0.2, 0.9, 0.16), (sx * 0.6 + d * 0.012, 0.5, 0.08), "#8d8d95", rot=(0, 0, -d), bevel=0.04)
+    _feather_wings(k, 1.1, 0.0, 2.7, 6.6, 2.8, "#20242e", layers=4)
+
+
+def shoe(k):                                              # an old red sneaker, ~1.9 long, toe toward -x
+    k.box((1.9, 0.8, 0.24), (0, 0, 0.12), "#ffffff", bevel=0.08)
+    k.box((1.7, 0.72, 0.42), (0, 0, 0.42), "#ef4444", bevel=0.15)
+    k.box((0.85, 0.7, 0.75), (0.42, 0, 0.85), "#ef4444", bevel=0.15)
+    k.box((0.6, 0.46, 0.1), (0.42, 0, 1.22), "#3a1014", bevel=0.03)
+    for i in range(3):
+        k.box((0.12, 0.76, 0.08), (-0.02 - i * 0.24, 0, 0.72 - i * 0.05), "#ffffff", bevel=0.02)
+
+
+def chick_wing(k):                                        # the giant chick's open wing seen as a hand: the top is z = 0
+    c, c2 = "#35b9a8", "#2a9385"
+    k.box((7.0, 5.4, 1.3), (0, 0, -0.66), c, bevel=0.5, rough=0.85)
+    for i, y in enumerate((-1.9, -0.65, 0.65, 1.9)):
+        k.box((3.2, 1.15, 0.9), (4.4 - 0.25 * abs(y), y, -0.45), c2 if i % 2 else c, rot=(0, -16, 0), bevel=0.35, rough=0.85)
+    k.box((5.0, 3.6, 1.6), (-5.2, 0, -1.3), c2, rot=(0, -14, 0), bevel=0.55, rough=0.85)
+
+
+def big_shadow(k):                                        # the chick's shadow on the grass: flat, bird shaped
+    for (x, y, a, b) in ((0, 0, 4.2, 3.0), (0, 2.5, 2.6, 1.9), (-3.6, 0.2, 2.0, 1.0), (3.6, 0.2, 2.0, 1.0)):
+        k.cyl(1.0, 0.03, (x, y, 0.03), "#2f6b1c", sides=36, bevel=0, rough=1.0).scale = (a, b, 1)
+    k.cyl(0.7, 0.03, (0, 4.8, 0.03), "#2f6b1c", sides=3, bevel=0, rough=1.0)
+
+
+def cloud(k):                                             # a chunky white cloud, ~8 wide, centre at the origin
+    for (x, y, z, r) in ((0, 0, 0, 1.9), (-2.1, 0.2, -0.35, 1.45), (2.2, 0.1, -0.3, 1.5), (-0.9, 0.5, 0.75, 1.4), (1.1, -0.3, 0.8, 1.35), (3.5, 0, -0.7, 0.9), (-3.4, 0, -0.7, 0.95)):
+        k.sphere(r, (x, y, z), "#ffffff", scale=(1.1, 0.9, 0.85), rough=1.0, emit=0.25)
+
+
+def egg_shell(k):                                         # the bottom half of the egg, broken open
+    k.cyl(1.05, 1.5, (0, 0, 0.8), "#fff6e0", r2=1.5, sides=22, bevel=0.0, rough=0.35)
+    k.cyl(1.36, 0.06, (0, 0, 1.55), "#d9c9a2", sides=22, bevel=0.0, rough=0.6)
+    for i in range(12):
+        a = i * math.pi / 6
+        k.box((0.56, 0.12, 0.56), (1.44 * math.cos(a), 1.44 * math.sin(a), 1.55), "#fff6e0", rot=(0, 45, math.degrees(a) + 90), bevel=0)
+    for (x, z) in ((-0.6, 1.1), (0.55, 0.8), (0.1, 1.25)):
+        k.sphere(0.2, (x, math.sqrt(max(0.2, (1.05 + 0.3 * z) ** 2 - x * x)), z), "#37b6a5", scale=(1, 0.4, 1), rough=0.4)
+
+
+def ball_pile(k):                                         # a heap of used golf balls
+    import random
+    rng = random.Random(4)
+    for z, n, R in ((0.36, 22, 2.3), (0.95, 13, 1.5), (1.5, 6, 0.8), (2.0, 1, 0.0)):
+        for i in range(n):
+            a = i * 2.399
+            rr = R * math.sqrt((i + 0.5) / n)
+            k.sphere(0.38, (rr * math.cos(a), rr * math.sin(a) * 0.8, z + rng.uniform(-0.05, 0.05)), ("#ffffff", "#f1f3f6")[i % 2], rough=0.35)
+
+
+def sky(rng):
+    """High above the clouds: the town is a green blur 90 studs below. People stand on the prop chick_wing (its top = z 0)."""
+    S.plane("town_far", -1500, -1500, 1500, 1500, -90.0, _turf("rough", "#4fae2c", 0.62))
+    T = Batch("tiny_town")
+    for i in range(70):
+        a, r = rng.uniform(0, 6.283), rng.uniform(20, 170)
+        T.cone((r * math.cos(a), r * math.sin(a), -90), 4, 0.5, 9, mat("pine", "#2f6b48", 0.85), 6)
+    T.build()
+    w = mat("cloud_set", "#ffffff", 1.0)
+    for i in range(46):                                   # a broken carpet of clouds below
+        a, r = i * 2.399, 16 + 2.6 * i
+        x, y = r * math.cos(a), r * math.sin(a) - 12
+        if y > 14:
+            continue
+        for _ in range(6):
+            q = rng.uniform(2.2, 5.0)
+            S._link(_ball("cl", x + rng.uniform(-6, 6), y + rng.uniform(-3, 3), -15 + rng.uniform(-3, 2), q, w))
+
+
+def _ball(name, x, y, z, r, m):
+    import bmesh
+    bm = bmesh.new()
+    bmesh.ops.create_icosphere(bm, subdivisions=2, radius=r)
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    for f in me.polygons:
+        f.use_smooth = True
+    me.materials.append(m)
+    o = bpy.data.objects.new(name, me)
+    o.location, o.scale = (x, y, z), (1.25, 1.0, 0.72)
+    return o
+
+
 def creature(k, style, arg):
     o = [a for a in arg.split(":") if a]
+    if style == "duck":
+        c = [a for a in o if a.startswith("#")]
+        return duck(k, "#35b9a8" if "teal" in o else "#ffd92e", c[0] if c else None, "triple" in o)
+    if style == "chick":
+        return chick(k, "open" in o, "shell" in o, "mad" in o, "full" in o, "nowing" not in o)
+    if style == "condor":
+        return condor(k)
     if style == "eagle":
         bird(k, "#7a4a26", cap="#ffffff", eagle=True)
     elif style == "albatross":                             # Penny
@@ -784,4 +984,4 @@ PROPS = dict(golf_ball=golf_ball, golf_tee_peg=golf_tee_peg, golf_club=golf_club
              golf_flag=golf_flag, golf_cart=golf_cart, frog=frog, scorecard=scorecard, sand_pile=sand_pile, fish=fish,
              big_pencil=big_pencil, bus=bus, splash=splash, handbag=handbag, handbag_open=handbag_open, bucket_sand=bucket_sand,
              big_nest=big_nest, big_egg=big_egg, big_egg_cracked=lambda k: big_egg(k, True), sandwich=sandwich, mayor_hat=mayor_hat,
-             windmill_sails=windmill_sails)
+             windmill_sails=windmill_sails, shoe=shoe, chick_wing=chick_wing, big_shadow=big_shadow, cloud=cloud, egg_shell=egg_shell, ball_pile=ball_pile)
