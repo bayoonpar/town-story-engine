@@ -56,9 +56,9 @@ def nest(b, x=3.0, y=-9.0, s=2.3, loot=True):
 # 0 ------------------------------------------------------------------ hook
 b = B("In this town, if you take an egg, its mom takes everything. Forever.", "golf_green")
 g, m, e = 0.42, b.w(8), b.w(10)
-b.at(gus=(-5.0, 0.6, 0)).do("gus", "pose", 0, pose="both_arms_up", face="joy", keep=True).do("gus", "face", 0, face="joy").do("gus", "face", g - 0.1, face="scream").do("gus", "fly", g, h=28, dur=0.62)
-lifted(b, "big_egg", -5.0, 0.9, [[0, 5.3], [g, 5.3], [g + 0.45, 24]], 0.8)
-condor(b, ":open", (-5.0, -5.6, 0), 2.0, id="c1", hide=round(m - 0.02, 3), z_keys=[[0, 15], [g, 3.4], [g + 0.55, 26]])
+b.at(gus=(-5.0, 0.6, 0)).do("gus", "pose", 0, pose="both_arms_up", face="joy", keep=True).do("gus", "face", 0, face="joy").do("gus", "face", g - 0.1, face="scream").do("gus", "fly", g, h=25, dur=0.95).do("gus", "hide", m)
+lifted(b, "big_egg", -5.0, 0.9, [[0, 5.3], [g, 5.3], [g + 0.9, 26], [m + 0.05, 26], [m + 0.1, 90]], 0.8)
+condor(b, ":open", (-5.0, -5.6, 0), 2.0, id="c1", hide=round(m - 0.02, 3), z_keys=[[0, 15], [g, 3.4], [g + 0.95, 24]])
 condor(b, ":open", (-5.0, -9.0, 0), 2.6, id="c2", show=round(m - 0.02, 3), hide=round(e - 0.04, 3), hover=0.4)
 condor(b, "", (-5.0, -15.0, 0), 2.3, id="c3", show=round(e - 0.04, 3), z_keys=[[e, 9], [b.end, 13]], hover=0.3, flap=2.5)
 for n, x, y, d in (("dot", 1.0, -1.4, 0.0), ("kit", -10.8, -0.6, 0.14), ("max", -5.4, 1.4, 0.3)):
@@ -125,7 +125,7 @@ b.prop("egg_shell", (0, -4.4, 1.0), scale=1.5, name="shell").sfx("bird", 0.05, 0
 b = nobody(B("But her baby got turned into a duck.", "golf_green"))
 t = b.w(4)
 b.bird("ck", "chick", at=[-5, -2.4, 0], scale=1.7, hide=round(t, 3), hover=0.08, pecks=[0.1]).bird("td", "duck:teal", at=[-5, -2.0, 0], scale=0.95, show=round(t, 3), scale_keys=[[t, 0.4], [t + 0.12, 1.4], [t + 0.26, 1.0]], z_keys=[[t, 0], [t + 0.14, 2.2], [t + 0.4, 0]], hover=0.05)
-b.sign("BABY", (-5, -1.6, 9.4), 0.05, t, 0.8, PINK).fx("dust", t, -5, -0.6, 1).fx("dust", t + 0.04, -6.4, -1, 2).fx("sparkle", t, -5, -0.6, 4).sfx("ui_pop", t, 1.0).sfx("quack", b.w(7), 1.0).shot(0, (-5, -2, 0, 9.2, 4, 10.6), 0.6, 0, "ground", kick=t).shot(b.w(6), (-5, -2, 0, 4.8, 3, 4.6), 0.52, 8)
+b.sign("BABY", (-5, -1.6, 11.0), 0.05, t, 0.8, PINK).fx("dust", t, -5, -0.6, 1).fx("dust", t + 0.04, -6.4, -1, 2).fx("sparkle", t, -5, -0.6, 4).sfx("ui_pop", t, 1.0).sfx("quack", b.w(7), 1.0).shot(0, (-5, -2, 0, 9.2, 4, 12.0), 0.62, 0, "ground", kick=t).shot(b.w(6), (-5, -2, 0, 4.8, 3, 4.6), 0.52, 8)
 
 # 9
 b = B("So I held him up.", "golf_club")
@@ -336,7 +336,7 @@ b = nobody(nest(B("And then she burped.", "golf_peak")))
 t = b.w(3)
 condor(b, "", (3.0, -9.6, 0), 2.1, id="c1", hide=round(t, 3), z_keys=[[0, 1.4], [t - 0.12, 0.8], [t, 1.8]], flap=1.0)
 condor(b, ":open", (3.0, -9.6, 0), 2.1, id="c2", show=round(t, 3), z_keys=[[t, 1.8], [t + 0.12, 2.6], [b.end, 1.6]], flap=1.0)
-b.ball((0, t, (2.6, -4.6, 10.2), (2.6, -4.6, 10.2), 0), (t, b.end, (2.6, -4.2, 10.2), (-2.4, -0.6, 7.0), 2.4), scale=2.0, show=round(t, 3)).sign("BUUURP!", (2.4, -3.4, 15.2), t, size=1.2, color=GREEN).fx("dust", t, 2.4, -3.6, 9.4).fx("dust", t + 0.05, 1.4, -3.2, 9.8).sfx("ui_scratch", t, 1.0).sfx("quack", t, 0.7).shot(0, (1.6, -6, 5.2, 11.6, 5, 11.6), 0.6, 0, "ground", kick=t)
+b.ball((0, t, (2.6, -4.6, 10.2), (2.6, -4.6, 10.2), 0), (t, b.end, (2.6, -4.2, 10.2), (-2.4, -0.6, 7.0), 2.4), scale=2.0, show=round(t, 3)).sign("BUUURP!", (2.4, -3.4, 15.2), t, size=1.2, color=GREEN).fx("dust", t, -1.2, -3.0, 8.0).sfx("ui_scratch", t, 1.0).sfx("quack", t, 0.7).shot(0, (1.6, -6, 5.2, 11.6, 5, 11.6), 0.6, 0, "ground", kick=t)
 
 # 42
 b = nobody(B("Plop.", "golf_peak"))
@@ -454,7 +454,7 @@ b.at(chip=(0, 0.4, 0)).do("chip", "pose", b.w(1, -0.1), pose={"arms.swing": [84,
 
 # 61
 b = B("One big hug.", "golf_club", (0, 1))
-b.at(pops=(1.5, 0.5, 90), chip=(-1.5, 0.5, -90)).do("pops", "face", 0, face="joy").do("chip", "face", 0, face="joy").do("pops", "hug", 0.1, to="chip").fx("sparkle", 0.15, 0, 1.4, 6).shot(0, (0, 0.5, 0, 7.4, 3, 6.8), 0.56, 0, punch=0.15)
+b.at(pops=(1.2, 0.5, 90), chip=(-1.2, 0.5, -90)).do("pops", "face", 0, face="joy").do("chip", "face", 0, face="joy").do("pops", "hug", 0.1, to="chip").fx("sparkle", 0.15, 0, 1.4, 6).shot(0, (0, 0.5, 0, 7.4, 3, 6.8), 0.56, 0, punch=0.15)
 
 # 62
 b = B("So on Sunday, my dad and I played one more round.", "golf_tee")
