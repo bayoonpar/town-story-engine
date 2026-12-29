@@ -1,5 +1,5 @@
 # Hole Nineteen (Golf Town, Episode 3)
-length: about 76 s | words: 325 | status: DRAFT, waiting for the user's OK
+length: about 76 s | words: 325
 rule: make an albatross and you turn into one, forever; a hole in one cures every bird but turns the golfer into one
 loophole: only par is safe -> hole nineteen is a par one, so a hole in one there is just par
 cast: I (Chip = chip), Penny = penny (an albatross until the end), Dad = pops, the Mayor = mulligan, teacher = teacher, villain: the Triple Bogey (the Bogeyman's and the Double Bogey's mom)

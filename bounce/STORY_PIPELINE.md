@@ -458,3 +458,10 @@ settings.json, e.g. edge `es-MX-JorgeNeural`; dubs also need `pip install faster
 
 Captions come from `captions.json` (the spoken language); `timings.json` keeps the source words so every `wN` still
 lands in its beat. Spanish runs ~15 % longer than English: expect the 1.25x speed cap.
+
+**Golf Town, episodes 2 and 3** (`bounce/render/golf_kit.py`): sets `golf_tee4` (hole 4, par 4, pond), `golf_19` (minigolf hole
+with a grumpy windmill; add the prop `windmill_sails` with yaw 90 and spin its path's pitch), `chip_roof`. Creatures `albatross[:#visor]`,
+`doublebogey[:down|:reach|:up][:mad][:boss|:goofy][:bonk][:ko]`, `triplebogey[:down|:reach|:up|:hug|:swing|:swung][:mad][:first|:second|:third][:cry][:sit][:nobag]`.
+Props `fish`, `big_pencil`, `bus`, `splash`, `handbag`, `handbag_open`, `bucket_sand`, `big_nest`, `big_egg`, `big_egg_cracked`, `sandwich`,
+`mayor_hat`, `golf_club_wrong`. `bounce/tools/plan_writer.py` helps to write a plan.json from the voice's word times: see
+`examples/albatross/make_plan.py` and `examples/nineteen/make_plan.py`.

@@ -456,7 +456,8 @@
     "seated"
    ],
    "need": [
-    "verb:sit"
+    "verb:sit",
+    "creature:triplebogey"
    ]
   },
   {
@@ -479,7 +480,8 @@
     "eating"
    ],
    "need": [
-    "verb:eat"
+    "verb:eat",
+    "creature:albatross"
    ]
   },
   {
@@ -509,7 +511,8 @@
     "hugging"
    ],
    "need": [
-    "verb:hug"
+    "verb:hug",
+    "creature:triplebogey"
    ]
   },
   {
@@ -531,7 +534,8 @@
     "hands"
    ],
    "need": [
-    "verb:give"
+    "verb:give",
+    "prop:bucket_sand"
    ]
   },
   {
@@ -578,7 +582,9 @@
    ],
    "need": [
     "bug:antennae",
-    "verb:pop"
+    "verb:pop",
+    "prop:handbag_open",
+    "creature:bogeyman"
    ]
   },
   {
@@ -632,7 +638,8 @@
    "need": [
     "face:cry",
     "face:sob",
-    "face:teary"
+    "face:teary",
+    "creature:triplebogey"
    ]
   },
   {
@@ -792,7 +799,8 @@
    "need": [
     "verb:fly",
     "verb:land",
-    "creature:firefly"
+    "creature:firefly",
+    "prop:golf_ball"
    ]
   },
   {
@@ -804,7 +812,8 @@
     "prop:sandbox",
     "set:playground",
     "set:golf_green",
-    "prop:sand_pile"
+    "prop:sand_pile",
+    "prop:bucket_sand"
    ]
   },
   {
@@ -1053,7 +1062,8 @@
    "need": [
     "set:golf_green",
     "set:golf_tee",
-    "set:golf_tee4"
+    "set:golf_tee4",
+    "set:golf_19"
    ]
   },
   {
@@ -1063,7 +1073,8 @@
    "need": [
     "held:golf_club",
     "held:golf_putter",
-    "prop:golf_club"
+    "prop:golf_club",
+    "verb:golf_swing"
    ]
   },
   {
@@ -1072,7 +1083,8 @@
     "swing"
    ],
    "need": [
-    "verb:golf_swing"
+    "verb:golf_swing",
+    "creature:triplebogey"
    ]
   },
   {
@@ -1157,6 +1169,74 @@
     "creature:eagle",
     "creature:bird",
     "creature:albatross"
+   ]
+  },
+  {
+   "words": [
+    "handbag"
+   ],
+   "need": [
+    "prop:handbag",
+    "prop:handbag_open",
+    "creature:triplebogey"
+   ]
+  },
+  {
+   "words": [
+    "windmill"
+   ],
+   "need": [
+    "set:golf_19"
+   ]
+  },
+  {
+   "words": [
+    "buckets"
+   ],
+   "need": [
+    "prop:bucket_sand"
+   ]
+  },
+  {
+   "words": [
+    "egg"
+   ],
+   "need": [
+    "prop:big_egg",
+    "prop:big_egg_cracked"
+   ]
+  },
+  {
+   "words": [
+    "roof"
+   ],
+   "need": [
+    "set:chip_roof"
+   ]
+  },
+  {
+   "words": [
+    "sandwich"
+   ],
+   "need": [
+    "prop:sandwich"
+   ]
+  },
+  {
+   "words": [
+    "hat"
+   ],
+   "need": [
+    "prop:mayor_hat"
+   ]
+  },
+  {
+   "words": [
+    "mom"
+   ],
+   "need": [
+    "creature:triplebogey",
+    "actor:mom"
    ]
   }
  ]

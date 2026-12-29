@@ -4,7 +4,9 @@ Sets (actors around the origin, camera on +y):
   golf_green   the putting green: cup at (4, -1) with its flag, a big sand bunker behind (centre (-7, -15)), a pond.
   golf_tee     the tee box: tee markers, HOLE 3 sign, fairway stripes running to screen-right (-x), a big tree at (-20, -7).
   golf_club    the plaza in front of the clubhouse.
-Creature styles (plan "turkeys"): "bird:<body colour>:<cap colour>[:stache]", "eagle", "bogeyman[:reach][:mad]".
+  golf_19      hole nineteen (abandoned minigolf): tee at the origin, windmill at (-9, -15), cup at (-5.5, 1.5) (add the prop golf_flag in cup shots only: it blocks the windmill), old sign at (8, -8).
+  chip_roof    the top of Chip's roof, chimney at (8, -5).
+Creature styles (plan "turkeys"): "triplebogey[:pose][:mad][:first|:second|:third (talks)][:cry][:sit][:nobag]", "bird:<body colour>:<cap colour>[:stache]", "eagle", "bogeyman[:reach][:mad]".
 """
 import math
 
@@ -128,7 +130,99 @@ def _flowers(rng, spots):
     B.build()
 
 
+MILL = (-9.0, -15.0)                                      # hole nineteen: the windmill; its hub at (-9, -10.4, 11.5)
+CUP19 = (-5.5, 1.5)
+
+
+def _windmill(x, y):
+    """A grumpy minigolf windmill: tapered tower, an arch at the bottom, a face, a red cap. The sails are the prop windmill_sails."""
+    B = Batch("windmill")
+    w, red, dark = mat("wm_wall", "#fff4dc", 0.8), mat("wm_red", "#e5383b", 0.6), mat("wm_dark", "#2b1a12", 0.95)
+    for i in range(6):
+        B.cone((x, y, i * 2.1), 4.3 - i * 0.3, 4.0 - i * 0.3, 2.12, w if i % 2 else mat("wm_wall2", "#f6dfb2", 0.8), 10)
+    B.cone((x, y, 12.6), 3.4, 0.35, 3.6, red, 10)
+    B.cone((x, y, 0), 4.7, 4.6, 0.5, mat("wm_stone", "#9aa3ad", 0.9), 10)
+    B.box((x, y + 3.9, 1.35), (2.5, 0.9, 2.7), dark)
+    for sx in (-1, 1):
+        B.box((x + sx * 1.5, y + 4.05, 1.5), (0.55, 0.9, 3.0), red)
+    B.box((x, y + 4.05, 3.15), (3.55, 0.9, 0.6), red)
+    ey, pu = mat("wm_eye", "#ffffff", 0.3), mat("wm_pupil", "#111111", 0.3)
+    for sx in (-1, 1):
+        B.box((x + sx * 1.15, y + 3.55, 6.6), (1.35, 0.5, 1.5), ey)
+        B.box((x + sx * 0.95, y + 3.75, 6.3), (0.55, 0.5, 0.7), pu)
+    B.build()
+    for sx in (-1, 1):
+        k = __import__("proplib").Kit("wm_brow")
+        k.box((1.9, 0.5, 0.5), (x + sx * 1.2, y + 3.85, 7.7), "#7a1f1f", rot=(0, sx * 20, 0), bevel=0.08)
+
+
+def nineteen(rng):
+    """Hole nineteen: an abandoned minigolf hole. Tee at the origin, the windmill at MILL, the cup at CUP19, the old sign at (8, -8)."""
+    S.plane("rough", -900, -900, 900, 900, 0.0, _turf("rough19", "#4a9a35", 0.62))
+    _blob("carpet_edge", -4, -5, 13.6, 10.6, 0.03, mat("rail19", "#c96f3a", 0.8), wob=0.02)
+    _blob("carpet", -4, -5, 12.9, 9.9, 0.05, _turf("carpet19", "#5fd35a", 0.85), wob=0.02)
+    _windmill(*MILL)
+    B = Batch("sign19")
+    post, wood, dk = mat("sg_post", "#8a5a34", 0.7), mat("sg19", "#a87845", 0.85), mat("sg19d", "#6b4423", 0.9)
+    for x in (5.6, 10.4):
+        B.box((x, -8.0, 2.2), (0.45, 0.45, 4.4), post)
+    for i in range(4):
+        B.box((8.0 + 0.12 * ((i * 3) % 4 - 1), -7.95, 3.1 + i * 1.0), (6.7 - 0.25 * (i % 2), 0.4, 0.92), wood if i % 2 else dk)
+    for (x, y, h) in ((3.6, -6.8, 0.9), (12.0, -6.6, 1.1), (7.4, -6.4, 0.6), (-15.5, -8, 1.0), (2.4, -13, 1.2)):              # weeds
+        for j in range(5):
+            B.cone((x + 0.22 * (j - 2), y + 0.1 * (j % 2), 0), 0.13, 0.0, h * (0.7 + 0.12 * ((j * 3) % 4)), mat("weed", "#7ea82c", 0.9), 5)
+    B.build()
+    K.text("HOLE 19", (8.0, -7.5, 5.35), 1.3, "#ffffff")
+    K.text("PAR 1", (8.0, -7.5, 3.75), 1.5, "#ffe14d")
+    D = Batch("deadtrees")
+    bark = mat("deadbark", "#5b4636", 0.95)
+    for (x, y, s) in ((15, -17, 1.2), (-22, -13, 1.35), (4, -24, 1.5), (24, -26, 1.6), (-27, -30, 1.7)):
+        D.cone((x, y, 0), 0.75 * s, 0.35 * s, 7 * s, bark, 7)
+        for (dx, dz, w, h) in ((1.1, 4.6, 2.4, 0.4), (-1.2, 5.6, 2.6, 0.4), (2.2, 5.5, 0.4, 1.9), (-2.4, 6.6, 0.4, 2.2), (0.6, 7.4, 0.4, 1.8)):
+            D.box((x + dx * s, y, dz * s), (w * s, 0.42 * s, h * s), bark)
+    D.build()
+    keep = lambda x, y: (abs(x) < 26 and -34 < y < 14) or abs(y) < 14
+    _trees(rng, keep)
+
+
+def roof(rng):
+    """The top of Chip's roof: the flat ridge is the floor (z = 0), the town lies 14 studs below."""
+    S.plane("town", -900, -900, 900, 900, -14.0, _turf("rough", "#4fae2c", 0.62))
+    R = Batch("roof")
+    tiles = [mat("rf%d" % i, c, 0.85) for i, c in enumerate(("#c4503f", "#b5453a", "#d05c46"))]
+    for i in range(-9, 9):                                                    # tiles on the walkway on top
+        for j in range(5):
+            R.box((i * 2.0 + 1 + (j % 2), -6.0 + j * 2.0, -0.12), (1.94, 1.94, 0.24), tiles[(i * 5 + j * 3) % 3])
+    for i in range(1, 8):                                                     # stepped slopes, front and back
+        for (y, sg) in ((3.0, 1), (-7.0, -1)):
+            R.box((0, y + sg * i * 1.3, -0.35 - i * 0.95), (38 + i * 0.4, 1.5, 1.0), tiles[i % 3])
+    R.box((0, -2, -9), (35, 16, 8), mat("ch_wall", "#fdf6e8", 0.7))
+    brick, cap = mat("rf_brick", "#8d5b4c", 0.9), mat("rf_cap", "#e8e2d8", 0.7)
+    R.box((8.2, -5.0, 2.2), (2.6, 2.4, 5.0), brick)
+    R.box((8.2, -5.0, 4.8), (3.1, 2.9, 0.5), cap)
+    R.build()
+    M = Batch("townhouses")
+    cols = ("#ffd9a8", "#bfe3ff", "#ffc9d6", "#d8f3c4", "#fff0b8")
+    rf = ("#3b6fb6", "#c4503f", "#5a8f3a", "#7a5aa0")
+    for n, (x, y) in enumerate(((-24, -40), (0, -46), (25, -41), (-46, -60), (47, -62), (-13, -76), (14, -80), (-70, -90), (70, -95), (-36, -108), (38, -112), (0, -120))):
+        M.box((x, y, -10.5), (14, 11, 8), mat("th%d" % (n % 5), cols[n % 5], 0.8))
+        for i in range(5):
+            M.box((x, y, -6.2 + i * 0.95), (15.4 - i * 3.0, 12.6 - i * 2.4, 1.0), mat("thr%d" % (n % 4), rf[n % 4], 0.8))
+    M.build()
+    T = Batch("rooftrees")
+    for (x, y) in ((-12, -30), (12, -32), (-34, -34), (36, -36), (-24, -62), (26, -66), (2, -64), (-55, -44), (56, -48)):
+        zt = -14.0
+        T.cone((x, y, zt), 0.9, 0.7, 5, mat("tree_trunk", "#7a4a2c", 0.9), 7)
+        for i in range(3):
+            T.cone((x, y, zt + 3.6 + i * 2.6), 4.4 - i * 1.1, 1.6 - i * 0.6, 3.2, mat("tree_leaf", "#3fa548", 0.8), 8)
+    T.build()
+
+
 def course(rng, lk, variant):
+    if variant == "nineteen":
+        return nineteen(rng)
+    if variant == "roof":
+        return roof(rng)
     S.plane("rough", -900, -900, 900, 900, 0.0, _turf("rough", "#4fae2c", 0.62))
     lib = __import__("proplib")
 
@@ -294,6 +388,69 @@ def sand_pile(k):
     k.sphere(0.13, (0.75, 2.15, 0.95), "#111111", rough=0.3)
 
 
+def bucket_sand(k):                                   # a beach bucket with one of the boys in it
+    k.cyl(1.0, 1.7, (0, 0, 0.88), "#38bdf8", r2=1.3, sides=22, rough=0.35)
+    k.torus(1.3, 0.1, (0, 0, 1.72), "#0284c7", rough=0.35)
+    k.cyl(1.2, 0.75, (0, 0, 2.05), "#ecd394", r2=0.15, sides=18, rough=0.95, bevel=0)
+    k.torus(1.25, 0.06, (0, 0.25, 1.75), "#f8fafc", rot=(62, 0, 0), rough=0.3)
+    k.sphere(0.3, (0.3, 0.75, 2.02), "#ffffff", rough=0.3)
+    k.sphere(0.13, (0.33, 1.02, 2.06), "#111111", rough=0.3)
+
+
+def big_nest(k):                                      # an albatross-sized nest of sticks
+    for i in range(46):
+        a = i * 2.399
+        R = 2.2 + 0.35 * ((i * 7) % 5) / 5
+        k.cyl(0.11, 2.3, (R * math.cos(a), R * math.sin(a) * 0.8, 0.22 + 0.16 * (i % 6)), ("#8a5a34", "#a8743f", "#6b4423")[i % 3],
+              rot=(84 + (i * 5) % 14, 0, math.degrees(math.atan2(math.cos(a), -math.sin(a) * 0.8)) + 90 + (i * 11) % 24 - 12), sides=6, bevel=0, rough=0.95)
+    k.cyl(2.1, 0.35, (0, 0, 0.2), "#7a5230", sides=20, rough=0.95).scale = (1, 0.8, 1)
+
+
+def big_egg(k, crack=False):
+    k.sphere(1.5, (0, 0, 1.9), "#fff6e0", scale=(1.0, 1.0, 1.28), rough=0.35)
+    for (x, z, q) in ((-0.7, 2.6, 0.2), (0.5, 3.3, 0.15), (0.85, 1.6, 0.22), (-0.95, 1.55, 0.17), (0.1, 1.0, 0.2), (-0.3, 3.2, 0.13)):
+        y = 1.5 * math.sqrt(max(0.05, 1 - (x / 1.5) ** 2 - ((z - 1.9) / 1.92) ** 2))
+        k.sphere(q, (x, y, z), "#37b6a5", scale=(1, 0.4, 1), rough=0.4)
+    if crack:                                         # a jagged dark gap, two eyes peeking out, cracks running off it
+        def at(x, z, q=1.0):
+            return 1.5 * q * math.sqrt(max(0.03, 1 - (x / 1.5) ** 2 - ((z - 1.9) / 1.92) ** 2))
+        for i in range(9):
+            x = -1.12 + i * 0.28
+            z = 2.45 + (0.1 if i % 2 else -0.1)
+            q = 0.36 if i in (0, 8) else 0.58
+            k.box((q, 0.12, q), (x, at(x, z), z), "#1c0f14", rot=(0, 45, -math.degrees(math.asin(x / 1.5))), bevel=0)
+        for (x, z, L, r) in ((-1.0, 2.0, 0.6, 60), (0.1, 3.05, 0.7, 75), (0.9, 1.95, 0.6, 115), (-0.2, 1.85, 0.7, 80)):
+            k.box((L, 0.1, 0.08), (x, at(x, z), z), "#4a3a34", rot=(0, r, -math.degrees(math.asin(x / 1.5))), bevel=0)
+        for sx in (-1, 1):
+            k.sphere(0.2, (sx * 0.36, at(0.36, 2.45) + 0.02, 2.45), "#ffd23f", scale=(1, 0.5, 1), emit=1.5, rough=0.2)
+            k.box((0.08, 0.08, 0.27), (sx * 0.36, at(0.36, 2.45) + 0.13, 2.45), "#111111", bevel=0.02)
+
+
+def sandwich(k):
+    for z, c, w in ((0.14, "#d9a25f", 1.7), (0.34, "#ffd23f", 1.85), (0.46, "#ef4444", 1.6), (0.58, "#5ccf3a", 1.95), (0.8, "#e0ab68", 1.7)):
+        k.box((w, w * 0.9, 0.26 if w == 1.7 else 0.12), (0, 0, z), c, bevel=0.08, rough=0.7)
+
+
+def mayor_hat(k):
+    k.cyl(1.15, 0.14, (0, 0, 0.08), "#14532d", sides=26, rough=0.5)
+    k.cyl(0.74, 1.25, (0, 0, 0.75), "#166534", r2=0.82, sides=26, rough=0.5)
+    k.cyl(0.79, 0.28, (0, 0, 0.32), "#ffd23f", sides=26, rough=0.3)
+
+
+def windmill_sails(k):                                # turns about its local x: place it with yaw 90 and spin the path's pitch
+    k.cyl(0.75, 0.9, (0.2, 0, 0), "#ffd23f", rot=(0, 90, 0), sides=18, rough=0.3)
+    for i in range(4):
+        piv = bpy.data.objects.new("sail", None)
+        bpy.context.scene.collection.objects.link(piv)
+        piv.parent = k.root
+        piv.rotation_euler = (math.radians(90 * i), 0, 0)
+        P = [k.box((0.3, 0.4, 7.4), (0.1, 0, 3.7), "#8a5a34", bevel=0.05, rough=0.8)]
+        for j in range(5):
+            P.append(k.box((0.14, 1.7, 0.98), (0.12, 1.0, 2.2 + j * 1.12), "#ff4d4d" if j % 2 else "#ffffff", bevel=0.05, rough=0.6))
+        for o in P:
+            o.parent = piv
+
+
 def fish(k):
     c, d = "#ff8c42", "#e2652a"
     k.sphere(0.8, (0, 0, 0.55), c, scale=(1.5, 0.45, 0.72), rough=0.35)
@@ -327,11 +484,6 @@ def splash(k):                                        # a crown of water; grow a
         k.cyl(0.32, 2.4, (math.cos(a) * r * 0.75, math.sin(a) * r * 0.75, 1.0), "#7fd0f7", r2=0.05,
               rot=(-math.sin(a) * 28, math.cos(a) * 28, 0), sides=8, rough=0.1, emit=0.15, bevel=0)
         k.sphere(0.2 + 0.07 * (i % 3), (math.cos(a) * r, math.sin(a) * r, h), "#e6f8ff", rough=0.1, emit=0.25)
-
-
-PROPS = dict(golf_ball=golf_ball, golf_tee_peg=golf_tee_peg, golf_club=golf_club, golf_putter=golf_putter, golf_club_wrong=golf_club_wrong, golf_rake=golf_rake,
-             golf_flag=golf_flag, golf_cart=golf_cart, frog=frog, scorecard=scorecard, sand_pile=sand_pile, fish=fish,
-             big_pencil=big_pencil, bus=bus, splash=splash)
 
 
 # ------------------------------------------------------------------ creatures
@@ -430,14 +582,14 @@ def bogeyman(k, pose="down", mad=False):
             (math.radians(10), math.radians(-sx * 10), 0) if pose == "down" else (math.radians(20), math.radians(-sx * 140), 0)
 
 
-def _dbl_head(k, x, tilt, goofy, mad, dizzy, talk):
-    """One head of the Double Bogey on its own neck pivot."""
+def _dbl_head(k, x, tilt, goofy, mad, dizzy, talk, g="#1f7566", brow="#0f4238", at=(0.25, 5.2), mum=None):
+    """One head of the Double Bogey on its own neck pivot. mum = dict(glasses, cry): the Triple Bogey (curlers, lipstick, lashes)."""
     piv = bpy.data.objects.new("dbl_neck", None)
     bpy.context.scene.collection.objects.link(piv)
     piv.parent = k.root
-    piv.location = (x, 0.25, 5.2)
+    piv.location = (x, at[0], at[1])
     piv.rotation_euler = (0, math.radians(tilt), 0)
-    g, g2 = "#1f7566", "#ff8c2b"
+    g2 = "#ff8c2b"
     P = [k.cyl(0.75, 1.2, (0, -0.1, 0.1), g, sides=14, rough=0.95),
          k.box((2.5, 2.3, 2.2), (0, 0.1, 1.55), g, bevel=0.5, rough=0.95)]
     mh = 1.25 if talk else 0.7
@@ -460,13 +612,114 @@ def _dbl_head(k, x, tilt, goofy, mad, dizzy, talk):
             P.append(k.sphere(0.21, (sx * (0.42 if goofy else 0.5), 1.1 + r * 0.82, 2.05 + (0.12 * sx if goofy else 0)),
                               "#ffb300" if mad else "#111111", emit=1.6 if mad else 0, rough=0.2))
         if not dizzy:
-            P.append(k.box((1.1, 0.32, 0.28), (sx * 0.62, 1.3, 2.68 + (0.12 if goofy else 0)), "#0f4238",
-                           rot=(0, sx * (24 if not goofy else -10), 0), bevel=0.1))
-    for i in range(9):
+            P.append(k.box((1.1, 0.32, 0.28), (sx * 0.62, 1.3, 2.68 + (0.12 if goofy else 0)), brow,
+                           rot=(0, sx * ((24 if not goofy else -10) if not (mum and mum.get("cry")) else -24), 0), bevel=0.1))
+    if mum is not None:
+        _mum_bits(k, P, mum, mh, g)
+    for i in range(9 if mum is None else 0):
         P.append(k.cyl(0.16, 0.9 + 0.4 * ((i * 7) % 3), (-1.05 + i * 0.26, 0.1 + 0.45 * ((i % 3) - 1), 2.9), g2 if i % 2 else "#ffb347",
                        r2=0.01, rot=(8 * ((i % 3) - 1), (-1.05 + i * 0.26) * 18, 0), sides=5, bevel=0, rough=0.9))
     for o in P:
         o.parent = piv
+
+
+def _mum_bits(k, P, mum, mh, g):
+    """Curlers, lipstick, lashes, earrings (and glasses, tears) on one of the Triple Bogey's heads."""
+    lip = "#ff2f6d"
+    P.append(k.box((2.2, 0.26, 0.24), (0, 1.3, 1.5), lip, bevel=0.1, rough=0.3))
+    P.append(k.box((2.0, 0.26, 0.24), (0, 1.3, 0.62 - (mh - 0.7) * 0.95), lip, bevel=0.1, rough=0.3))
+    P.append(k.sphere(1.25, (0, -0.2, 2.45), "#ff9ecb", scale=(1.08, 0.95, 0.62), rough=0.8))        # the hairdo
+    for (x, y, z) in ((-0.95, 0.35, 2.75), (0, 0.45, 3.0), (0.95, 0.35, 2.75), (-0.55, -0.25, 3.2), (0.55, -0.25, 3.2)):
+        P.append(k.cyl(0.33, 0.85, (x, y, z), "#ff5fa8", rot=(0, 90, 0), sides=14, rough=0.6))         # curlers
+        P.append(k.cyl(0.16, 0.92, (x, y, z), "#ffe1ef", rot=(0, 90, 0), sides=10, rough=0.6))
+    for sx in (-1, 1):
+        for j in range(3):                                                                          # lashes
+            P.append(k.box((0.09, 0.3, 0.34), (sx * (0.78 + j * 0.17), 1.42, 2.52 - j * 0.1), "#1a1020", rot=(0, sx * (18 + j * 20), 0), bevel=0.02))
+        P.append(k.sphere(0.2, (sx * 1.36, 0.3, 0.95), "#ffd23f", rough=0.2))                         # earrings
+        if mum.get("glasses"):
+            P.append(k.torus(0.62, 0.08, (sx * 0.62, 1.62, 2.08), "#ffd23f", rot=(90, 0, 0), rough=0.25))
+        if mum.get("cry"):
+            P.append(k.box((0.34, 0.16, 1.5), (sx * 0.72, 1.5, 1.05), "#59c8ff", bevel=0.08, rough=0.1, emit=0.3))
+            P.append(k.sphere(0.26, (sx * 0.74, 1.62, 0.3), "#8fdcff", rough=0.1, emit=0.3))
+    if mum.get("glasses"):
+        P.append(k.box((0.3, 0.1, 0.1), (0, 1.66, 2.1), "#ffd23f", bevel=0.03))
+
+
+def _bag(k, parent=None, at=(0, 0, 0), s=1.0, open_=False, rot=(0, 0, 0)):
+    """The Triple Bogey's giant handbag, hanging from the handle at `at` (its bottom 3.9*s lower)."""
+    piv = bpy.data.objects.new("bag", None)
+    bpy.context.scene.collection.objects.link(piv)
+    piv.parent = parent or k.root
+    piv.location, piv.scale, piv.rotation_euler = at, (s,) * 3, tuple(math.radians(a) for a in rot)
+    c, d, gold = "#e11d48", "#9f1239", "#ffd23f"
+    P = [k.box((3.6, 1.7, 2.5), (0, 0, -2.65), c, bevel=0.35, rough=0.35),
+         k.box((3.75, 1.8, 0.35), (0, 0, -3.7), d, bevel=0.12, rough=0.4),
+         k.torus(1.05, 0.13, (0, 0, -1.2), d, rot=(90, 0, 0), rough=0.4)]
+    if open_:
+        P += [k.box((3.3, 1.4, 0.1), (0, 0, -1.4), "#2a0a14", bevel=0.02, rough=0.9),
+              k.box((3.6, 0.3, 1.5), (0, -1.05, -0.8), c, rot=(24, 0, 0), bevel=0.12, rough=0.35)]
+    else:
+        P += [k.box((3.7, 1.85, 0.8), (0, 0.02, -1.65), d, bevel=0.2, rough=0.35),
+              k.sphere(0.34, (0, 1.0, -1.95), gold, rough=0.2)]
+    for sx in (-1, 1):
+        P.append(k.sphere(0.2, (sx * 1.35, 0.9, -2.9), gold, rough=0.2))
+    for o in P:
+        o.parent = piv
+
+
+def handbag(k):
+    _bag(k, at=(0, 0, 3.9))
+
+
+def handbag_open(k):
+    _bag(k, at=(0, 0, 3.9), open_=True)
+
+
+def triplebogey(k, pose="down", mad=False, talk="", cry=False, bag=True, sit=False):
+    """The Bogeyman's and the Double Bogey's mum: three heads (first = screen-left), six fists, one handbag. ~10 tall."""
+    g, belly, dress, sand = "#6b4aa8", "#8f6fce", "#ff7ab8", "#e6c985"
+    dz = -1.5 if sit else 0.0
+    for sx in (-1, 1):
+        if sit:
+            k.box((1.6, 2.6, 1.4), (sx * 1.5, 1.9, 0.75), g, bevel=0.3, rough=0.9)
+            k.box((1.9, 0.8, 1.9), (sx * 1.5, 3.4, 0.98), "#c2185b", bevel=0.25, rough=0.5)
+        else:
+            k.box((1.6, 1.5, 2.0), (sx * 1.4, 0, 1.1), g, bevel=0.3, rough=0.9)
+            k.box((1.9, 2.3, 0.75), (sx * 1.4, 0.3, 0.38), "#c2185b", bevel=0.25, rough=0.5)
+    k.cyl(3.5, 2.6, (0, 0, 2.75 + dz), dress, r2=2.3, sides=26, rough=0.8).scale = (1, 0.78, 1)
+    k.sphere(2.4, (0, 0, 4.5 + dz), dress, scale=(1.4, 0.82, 0.85), rough=0.85)
+    for (x, z) in ((-2.0, 2.6), (-0.7, 2.1), (0.8, 2.7), (2.1, 2.2), (-1.4, 3.7), (0.1, 3.5), (1.5, 3.8)):    # polka dots
+        y = 0.78 * math.sqrt(max(0.1, (3.5 - (z - 1.45) / 2.6 * 1.2) ** 2 - x * x))
+        k.sphere(0.34, (x, y, z + dz), "#fff2f8", scale=(1, 0.35, 1), rough=0.8)
+    for i in range(13):                                                                          # pearls
+        a = math.pi * (i / 12)
+        k.sphere(0.24, (2.5 * math.cos(a), 1.72 + 0.35 * math.sin(a), 5.75 - 0.75 * math.sin(a) + dz), "#ffffff", rough=0.15)
+    for j, x in enumerate((2.75, 0.0, -2.75)):
+        _dbl_head(k, x, (-14, 0, 14)[j], j == 2, mad and not cry, False, talk == ("first", "second", "third")[j], g=g, brow="#3a2168",
+                  at=(0.25 + (0.35 if j == 1 else 0), 5.9 + (0.75 if j == 1 else 0) + dz), mum=dict(glasses=j == 1, cry=cry))
+    for sx in (-1, 1):
+        for n, z in enumerate((5.6, 4.6, 3.6)):
+            piv = bpy.data.objects.new("mum_arm", None)
+            bpy.context.scene.collection.objects.link(piv)
+            piv.parent = k.root
+            piv.location = (sx * (2.9 + (0.25 if n == 1 else 0.1)), 0.2, z + dz)
+            for o in (k.box((0.85, 0.85, 1.9), (0, 0, -0.85), g, bevel=0.28, rough=0.95),
+                      k.box((0.95, 0.95, 1.5), (0, 0.05, -2.3), belly, bevel=0.28, rough=0.95),
+                      k.box((1.3, 1.2, 1.15), (0, 0.1, -3.35), sand, bevel=0.35, rough=0.95)):
+                o.parent = piv
+            swing = bag and sx > 0 and n == 1 and pose in ("swing", "swung")
+            if swing:
+                piv.rotation_euler = (math.radians(20 if pose == "swing" else 95), math.radians(-150 if pose == "swing" else 0), math.radians(0 if pose == "swing" else -20))
+            elif pose == "up":
+                piv.rotation_euler = (math.radians(12), math.radians(-sx * (150, 105, 62)[n]), 0)
+            elif pose in ("reach", "hug"):
+                piv.rotation_euler = (math.radians((104, 86, 66)[n]), 0, math.radians(sx * ((12, 24, 30)[n] if pose == "reach" else (46, 40, 36)[n])))
+            elif bag and sx > 0 and n == 1:                  # arm out, the bag hangs off the fist
+                piv.rotation_euler = (0, math.radians(-100), 0)
+            else:
+                piv.rotation_euler = (math.radians(10), math.radians(-sx * (66, 42, 16)[n]), 0)
+            if bag and sx > 0 and n == 1:
+                _bag(k, piv, (0, 0.1, -3.2), 0.95, rot=(0, 100 if pose == "down" else 0, 0))
 
 
 def doublebogey(k, pose="down", mad=False, talk="", ko=False, bonk=False):
@@ -513,12 +766,22 @@ def creature(k, style, arg):
     if style == "eagle":
         bird(k, "#7a4a26", cap="#ffffff", eagle=True)
     elif style == "albatross":                             # Penny
-        bird(k, "#f4f7fb", wing="#3b4656", visor="#ffe14d")
+        bird(k, "#f4f7fb", wing="#3b4656", visor=next((a for a in o if a.startswith("#")), "#ffe14d"))
     elif style == "doublebogey":
         doublebogey(k, next((a for a in o if a in ("down", "reach", "up")), "down"), "mad" in o,
                     next((a for a in o if a in ("boss", "goofy")), ""), "ko" in o, "bonk" in o)
+    elif style == "triplebogey":
+        triplebogey(k, next((a for a in o if a in ("down", "reach", "up", "hug", "swing", "swung")), "down"), "mad" in o,
+                    next((a for a in o if a in ("first", "second", "third")), ""), "cry" in o, "nobag" not in o, "sit" in o)
     elif style == "bird":
         c = [a for a in o if a.startswith("#")]
         bird(k, c[0] if c else "#facc15", c[1] if len(c) > 1 else None, "stache" in o)
     else:
         bogeyman(k, next((a for a in o if a in ("down", "reach", "up")), "down"), "mad" in o)
+
+
+PROPS = dict(golf_ball=golf_ball, golf_tee_peg=golf_tee_peg, golf_club=golf_club, golf_putter=golf_putter, golf_club_wrong=golf_club_wrong, golf_rake=golf_rake,
+             golf_flag=golf_flag, golf_cart=golf_cart, frog=frog, scorecard=scorecard, sand_pile=sand_pile, fish=fish,
+             big_pencil=big_pencil, bus=bus, splash=splash, handbag=handbag, handbag_open=handbag_open, bucket_sand=bucket_sand,
+             big_nest=big_nest, big_egg=big_egg, big_egg_cracked=lambda k: big_egg(k, True), sandwich=sandwich, mayor_hat=mayor_hat,
+             windmill_sails=windmill_sails)

@@ -1,0 +1,25 @@
+{
+  "use": "golf: hole nineteen, an abandoned minigolf hole with a grumpy windmill",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -14,
+    -6,
+    9,
+    7
+  ],
+  "lanes": [],
+  "spots": [
+    [
+      11,
+      -3.5,
+      30
+    ],
+    [
+      13,
+      -2.5,
+      60
+    ]
+  ]
+}
