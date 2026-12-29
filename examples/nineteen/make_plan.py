@@ -314,9 +314,9 @@ b.at(chip=(1.0, -1.0, 0)).do("chip", "pose", 0.05, pose={"arms.raise": [80, 80]}
 b.do("chip", "hop", b.w(5)).do("chip", "face", b.w(5, 0.04), face="joy").sfx("ding", b.w(5), 0.7).shot(0, "chip", 0.46, 0).shot(b.w(4), "chip", "close", 8)
 
 # 39
-b = B("The handbag popped open, and out fell Penny.", "golf_19")
+b = B("The handbag popped open, and out fell Penny.", "golf_19", not_shown={"fell": "she drops out of the bag as a bird and lands sitting, facing us"})
 t, u = b.w(2), b.w(6)
-b.at(penny=(-0.6, 0.8, 0)).do("penny", "unturkey", u, id="p").do("penny", "fall", u + 0.1, face="dizzy")
+b.at(penny=(-0.6, 0.8, 0)).do("penny", "unturkey", u, id="p").do("penny", "sit", u + 0.02, on="floor").do("penny", "face", u + 0.1, face="dizzy").do("penny", "wave", b.w(7, 0.12), face="joy")
 b.prop("handbag", (0.6, -2.6, 0), scale=1.45, name="b1", hide=round(t, 3), path=[[0, 0.6, -2.6, 0, 0, 0, 1.45], [t - 0.12, 0.6, -2.6, 0, 0, 0, 1.3], [t, 0.6, -2.6, 0, 0, 0, 1.6]]).prop("handbag_open", (0.6, -2.6, 0), scale=1.45, name="b2", show=round(t, 3))
 b.bird("p", "albatross", at=[-0.6, 0.8, 0], scale=0.95, show=round(t, 3), z_keys=[[t, 3.0], [t + 0.35, 5.6], [u, 0.8]], hover=0.05)
 b.fx("confetti", t, 0.6, -2, 5).fx("dust", u, -0.6, 1.4, 1).fx("sparkle", u, -0.6, 1.4, 3).sfx("ui_pop", t, 1.0).sfx("whoosh", t, 0.7).sfx("thud", u + 0.3, 0.8)

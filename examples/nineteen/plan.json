@@ -8809,9 +8809,21 @@
     },
     {
      "who": "penny",
-     "do": "fall",
+     "do": "sit",
+     "at": 1.35,
+     "on": "floor"
+    },
+    {
+     "who": "penny",
+     "do": "face",
      "at": 1.43,
      "face": "dizzy"
+    },
+    {
+     "who": "penny",
+     "do": "wave",
+     "at": 1.64,
+     "face": "joy"
     }
    ],
    "shots": [
@@ -8833,6 +8845,9 @@
      "world_az": true
     }
    ],
+   "not_shown": {
+    "fell": "she drops out of the bag as a bird and lands sitting, facing us"
+   },
    "props": [
     {
      "prop": "handbag",
