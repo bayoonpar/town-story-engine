@@ -487,6 +487,7 @@ bounce/scenes/minitest.py --fps 24 --sheet-only --out <folder>`, ~10 s each): se
 a prop with `"wear": "ollie", "from": "w5", "z": 0.85, "waddle": true` goes where he goes (the tooth costume); a creature takes `x_keys`
 (slides sideways); `hop` / `jump` take `"face"` (without it they grin); an `fx` takes a size as its last value; `flying: {who: h}` lifts somebody.
 `bounce/tools/join_opening.py <opening> <story> <out>` puts a separately staged opening in front of a finished story, to test two openings.
+With `--skip N` it leaves out the story's beat N, so a finished video gets a new first line without drawing it all again (`examples/football_openings/make_plan.py`).
 
 **Football** (`bounce/render/football_kit.py`; pictures: `PART=pitch|empty|garden|lost|white|props python bounce/run.py bounce/scenes/footballtest.py`):
 sets `foot_pitch` (goal, crowd, the clock that never stops; seats `bench1` to `bench3`), `foot_empty` (the same at dusk, empty), `foot_garden` (the Referee fits

@@ -7,6 +7,8 @@ audience. New stories can be about any sport. Ideas so far: `scripts/sports-idea
 Handles seen on 30 Dec 2026: TikTok @in.this.town.sport, Instagram @inthistown_sport, YouTube name "In this town sport"
 (its handle could not be read). They differ, so the ending screens say SEARCH "in this town sport" instead (the owner's idea).
 For every new episode:
+0. The first words are "In this town", in the voice and as text, from the very first picture, and then the rule. (The owner, 30 Dec 2026:
+   every viral "in this town" video starts like that.) Surprise lines such as "My PE teacher just turned into a referee" come second.
 1. The most surprising moment is on screen in the first second.
 2. ONE opening. The owner stopped the A/B tests on 30 Dec 2026: they take too long. Golf Town episode 2 is the last test. Its winner
    (A danger or B surprise) is the kind of opening for every video after it. If it is too close to call, choose the stronger picture.
