@@ -38,7 +38,7 @@ Instagram: Birdie Town 16.1 s average, 35% skipped in the first 3 s. "Lying abou
 | episode | opening A | opening B | still there at 3 s: A / B | winner |
 |---|---|---|---|---|
 | 2 The Albatross | "This monster just took my dad. And I'm a bird." | "My best friend just turned into a bird. And it's my fault." | | |
-| 3 Hole Nineteen | "That monster just put my best friend in her handbag." | "This windmill just hit my dad. And I'm next." | | not made yet |
+| 3 Hole Nineteen | "That monster just put my best friend in her handbag." | "This windmill just hit my dad. And I'm next." | | finished, not posted yet |
 | 4 Don't Yell FORE | "This giant baby bird thinks my dad is a worm." | "My whole class just turned into ducks." | | not made yet |
 | 5 The Last Mulligan | "This bird took my school. Now she has my dad." | "I just turned into a condor. To save my dad." | | not made yet |
 | Mini Golf 1 | "I'm smaller than a golf ball. And I'm inside a crocodile." | "My big sister just shrank. Now she's my little sister." | | not made yet |

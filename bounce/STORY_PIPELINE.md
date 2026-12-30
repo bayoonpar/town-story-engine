@@ -488,6 +488,17 @@ a prop with `"wear": "ollie", "from": "w5", "z": 0.85, "waddle": true` goes wher
 (slides sideways); `hop` / `jump` take `"face"` (without it they grin); an `fx` takes a size as its last value; `flying: {who: h}` lifts somebody.
 `bounce/tools/join_opening.py <opening> <story> <out>` puts a separately staged opening in front of a finished story, to test two openings.
 
+**Mini Golf Town, episodes 2 to 5** (`bounce/render/mini_kit2.py`; pictures: `PART=ant|sand|green|gold|props|window python
+bounce/run.py bounce/scenes/minitest2.py --fps 24 --sheet-only --out <folder>`): sets `bunker_desert` (quicksand desert) and
+`king_green` (King Putt's hole: cup at (0, -9), throne, castle; the castle wall is at y -31, climb it with yaw 180 + pitch 90).
+Creature `ant[:open][:mad][:happy][:watch][:leg]` (as big as a horse; its legs walk; `"legs_on": true`, `"leg_rate"`, `"pitch": 90` = climbing).
+Props `ball_mom`, `ball_note`, `cupcake_flat`, `lunchbox_flat`, `ruler`, `tee_board`, `sand_swirl`, `big_crown`, `pencil_legs`,
+`pencil_leg`, `wig`, `chef_hat`, `big_cookie`, `matchbox_bed`, `dad_watch`, `night_window`. Characters `dad_gold`, `mom_gold`, `ruby_gold`,
+`king_red`, `king_tiny` (size 0.5), `baker_bald` (`tools/gold_cast.py`). Verb `glide` (carried along: riding, surfing). Beat option
+`"no_pit": true`: a sunk body just disappears in the sand. A 4th `place` number is depth: 2 = in the sand to the waist, -3 = up in the air.
+**Staging helpers for this series: `bounce/tools/mini_stage.py`** (`rain` giant balls, `swap`, `snap`, `ant`, `stuck`, `dance`, `put`; `finish`
+turns two people towards each other). Turning: yaw > 0 = towards screen right (-x), so somebody at +x faces the middle with yaw > 0.
+
 ## How long it takes (cloud computer, 4 processors, no graphics card)
 
 Measured on 30 Dec 2026. A 50 s video is 1,200 pictures, and each is drawn from nothing: old parts save building time, not
@@ -501,3 +512,9 @@ drawing time. One full-size picture took 7.3 s: about 5 s working out light and 
 - So a 50 s video takes about 75 to 110 minutes to draw, plus the finishing. Each cloud session has its own computer: two sessions
   draw two videos at the same time.
 - Tried, no use: fewer light samples (2 instead of 3 saved nothing), no bounces.
+
+## Disk space
+
+One finished episode leaves about 7 GB of drawn pictures in `bounce/clips/<name>/` (`segs/` about 4-5 GB, `frames/` about 3 GB).
+Once its video is in `finished_videos/` and pushed, delete `frames/`; delete `segs/` too for episodes that won't change again.
+Have 10 GB free (`df -h .`) before a `final`. A full disk cuts pictures short: remove PNGs without an ending before retrying.
