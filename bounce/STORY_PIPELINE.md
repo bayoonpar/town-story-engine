@@ -512,3 +512,9 @@ drawing time. One full-size picture took 7.3 s: about 5 s working out light and 
 - So a 50 s video takes about 75 to 110 minutes to draw, plus the finishing. Each cloud session has its own computer: two sessions
   draw two videos at the same time.
 - Tried, no use: fewer light samples (2 instead of 3 saved nothing), no bounces.
+
+## Disk space
+
+One finished episode leaves about 7 GB of drawn pictures in `bounce/clips/<name>/` (`segs/` about 4-5 GB, `frames/` about 3 GB).
+Once its video is in `finished_videos/` and pushed, delete `frames/`; delete `segs/` too for episodes that won't change again.
+Have 10 GB free (`df -h .`) before a `final`. A full disk cuts pictures short: remove PNGs without an ending before retrying.
