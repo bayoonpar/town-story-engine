@@ -8,7 +8,7 @@ import anim, shots as C, act as A, propinfo  # noqa
 
 PART = os.environ.get("PART", "court")
 F = 1 / 24
-SETS = dict(court="tennis_court", white="tennis_white", night="tennis_night", first="tennis_first", hill="tennis_hill", cast="tennis_court", homes="tennis_home",
+SETS = dict(court="tennis_court", white="tennis_white", night="tennis_moon", first="tennis_first", hill="tennis_hill", cast="tennis_court", homes="tennis_home",
             small="tennis_court", big="tennis_home")
 
 

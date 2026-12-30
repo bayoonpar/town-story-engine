@@ -16,7 +16,7 @@ DIN = "dining_room"
 # ------------------------------------------------------------------ the opening and the rule
 b = B("There's another me at my dinner table. And Mum likes him more.", DIN)
 m, l = T(b, "mum"), T(b, "likes")
-faces(b, specs="scream", double="grin", mum="happy").at(specs=(9.0, 1.0, 90), double=(-4, -10, 0), mum=(-0.5, -9.4, -10)).do("double", "sit", 0, on="chair2").do("mum", "hop", l, face="love")
+faces(b, specs="scream", double="grin", mum="happy").at(specs=(9.0, 1.0, 90), double=(-4, -10, 0), mum=(0.3, -9.4, -10)).do("double", "sit", -0.9, on="chair2").do("mum", "hop", l, face="love")
 b.do("specs", "run", 0, to=[3.0, 0.6]).do("specs", "turn", 0.62, yaw=0)
 pose(b, "specs", 0.75, "hands_on_head", "scream").do("double", "wave", 0.35, face="grin")
 b.do("mum", "look", m, turn=36, nod=6).do("mum", "face", l, face="love").do("double", "look", l, turn=-30, nod=0).do("double", "face", l, face="smug")
@@ -114,7 +114,7 @@ holds(faces(b, specs="sus"), "specs").at(specs=(0, 0, 0)).do("specs", "look", 0.
 ball(b, (0.1, k, (-3, -10, 14), (0, 0.2, 5.6), 1), (k, k + 0.45, (0, 0.2, 5.6), (2.4, 2.6, 0.2), 2.2), (k + 0.45, k + 0.7, (2.4, 2.6, 0.2), (3.4, 3.4, 0.2), 0.8)).sfx("hit_soft", k, 1.0).sfx("boing", k, 0.7).shot(0, (0, 0, 0, 6.8, 3, 8.0), 0.62, 0, punch=k)
 b = B('"This will be quick," said Jax. Jax was the umpire.', COURT, not_shown={"umpire": "Jax sits in the high chair under an UMPIRE sign"}, **DUSK)
 u = T(b, "jax", 0, 2)
-faces(b, jax="smug").at(jax=(9.2, -13.5, 0)).do("jax", "sit", 0, on="chair").do("jax", "face", T(b, "quick"), face="evil")
+faces(b, jax="smug").at(jax=(9.2, -13.5, 0)).do("jax", "sit", -0.9, on="chair").do("jax", "face", T(b, "quick"), face="evil")
 b.sign("UMPIRE", (9.2, -14.6, 13.6), u, None, 1.1, GOLD).sfx("thud", u, 0.8).shot(0, (9.2, -13.5, 6.0, 5.0, 3, 5.4), 0.66, 0, amount=0.3).shot(u - 0.03, (9.2, -13.5, 0, 8.6, 3, 13.6), 0.66, 0, "ground", punch=T(b, "umpire"))
 b = B("So I made a plan. A very small plan.", COURT, **DUSK)
 p, v = T(b, "plan"), T(b, "very")

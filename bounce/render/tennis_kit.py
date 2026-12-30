@@ -3,7 +3,7 @@
 Sets (actors around the origin, camera on +y; the near baseline is at y 2.6, the net at y -13):
   tennis_court   match day: clay court, net, umpire's chair (sit on "chair"), bench (sit on "bench1|bench2"), stand full of people.
   tennis_white   the same court painted white from edge to edge.
-  tennis_empty   the court at sunset, everybody gone. tennis_night: the same under the moon.
+  tennis_empty   the court at sunset, everybody gone. tennis_moon: the same under the moon.
   tennis_first   the very first day: the court in a meadow, no stand yet.
   tennis_home    a street with a lawn at (0, -12), like town_lot, with a seat "bath" at (0, 0) for the prop bathtub.
   tennis_hill    the edge of town: a big round hill at the back (its height: hill_z(y)).

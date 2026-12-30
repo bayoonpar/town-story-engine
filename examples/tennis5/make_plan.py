@@ -27,7 +27,7 @@ b.sfx("bark", 0.05, 0.9).sfx("whoosh", 0, 0.8).sfx("thud", 0.3, 0.7).sfx("thud",
 b.shot(0, (-3.0, -8, 0, 13.6, 6, 9.6), 0.64, 0, "ground", kick=0.3, amount=0.12).shot(1.2, (2.0, -5, 0, 11.0, 6, 9.0), 0.62, 0, "ground", punch=s).shot(a - 0.04, (0.6, 0.8, 0, 7.6, 3, 7.8), 0.62, 0, punch=k)
 b = B("In this town, when the umpire says game, set and match, it's over. Whatever is out stays out. Forever.", COURT)
 u, g, st, m, o, w, f = T(b, "umpire"), T(b, "game"), T(b, "set"), T(b, "match"), T(b, "over"), T(b, "whatever"), T(b, "forever")
-faces(b, umpire="angry").at(umpire=CH).do("umpire", "sit", 0, on="chair")
+faces(b, umpire="angry").at(umpire=CH).do("umpire", "sit", -0.9, on="chair")
 b.sign("PART 5", (9.2, -14.6, 13.6), 0, u, 1.0, GOLD)
 for t, e, word in ((g, st, "GAME"), (st, m, "SET"), (m, w - 0.03, "MATCH")):
     b.sign(word, (9.2, -14.6, 13.4), t, e, 1.1, WHT).sfx("thud", t, 1.0)
@@ -57,7 +57,7 @@ hopper(b, "moustache", [(0, 1.6, 1.0), (b.end + 0.1, -0.8, 1.0)], 2.6, 0.7, 0.14
 b = B("But me? Nobody even knows I'm here. Mum forgot me. Jax forgot me.", COURT)
 n, h, m, f, j, f2 = T(b, "nobody"), T(b, "here"), T(b, "mum"), T(b, "forgot"), T(b, "jax"), T(b, "forgot", 0, 2)
 c, d = m - 0.05, j - 0.05
-faces(b, specs="sad", mia="happy", kai="happy", mum="blank", jax="blank").at(specs=(0, 0, 0), mia=(-8, 2.4, 0), kai=(8, -3.4, 0), mum=(-2.9, -0.4, 0), jax=(-2.9, -0.4, 0))
+faces(b, specs="sad", mia="happy", kai="happy", mum="blank", jax="blank").at(specs=(0, 0, 0), mia=(-8, 2.4, 0), kai=(8, -3.4, 0), mum=(-3.5, -0.4, 0), jax=(-3.5, -0.4, 0))
 b.do("specs", "wave", 0.03, face="happy").do("specs", "face", n, face="sad")
 b.do("mia", "walk", n - 0.1, to=[8, 2.4]).do("kai", "walk", n - 0.1, to=[-8, -3.4])
 b.do("mum", "hide", 0).do("mum", "show", c).do("mum", "hide", d).do("jax", "hide", 0).do("jax", "show", d).do("specs", "turn", c, yaw=0)
@@ -68,7 +68,7 @@ for q, t in (("mum", c), ("jax", d)):
 b.shot(0, "specs", 0.9, 5).shot(n - 0.05, (0, 0, 0, 9.0, 4, 8.0), 0.6, 0, amount=0.2).shot(c, (-1.4, 0, 0, 8.4, 3, 7.0), 0.62, 0, punch=f).shot(d, (-1.4, 0, 0, 8.0, 3, 6.6), 0.64, 0, punch=f2)
 b = B("And at sunset, the umpire was going to say it. Game. Set. Match.", COURT, **DUSK)
 s, u, g, e, m = T(b, "sunset"), T(b, "umpire"), T(b, "game"), T(b, "set"), T(b, "match")
-faces(b, umpire="angry").at(umpire=CH).do("umpire", "sit", 0, on="chair").do("umpire", "face", m, face="furious")
+faces(b, umpire="angry").at(umpire=CH).do("umpire", "sit", -0.9, on="chair").do("umpire", "face", m, face="furious")
 b.prop("sun_big", (0, -31, 13), name="sun", scale=1.3, hide=round(u - 0.05, 3), path=[[0, 0, -31, 0, 17, 0, 1.3], [u, 0, -31, 0, 11.5, 0, 1.3]])
 for i, (t, word) in enumerate(((g, "GAME"), (e, "SET"), (m, "MATCH"))):
     b.sign(word, (9.2, -14.6, 13.4), t, (e, m, None)[i], 1.1, RED).sfx("thud", t, 1.0)
@@ -109,7 +109,7 @@ b.sfx("crowd_cheer", 0.02, 0.8).sign("LAST POINT", (0, -34, 13), T(b, "last"), N
 b = B('"Who\'s playing?" said the umpire. "Me," I said.', COURT, **DUSK)
 u, m = T(b, "umpire"), T(b, "me")
 c = m - 0.12
-holds(faces(b, umpire="sus", specs="happy"), "specs").at(umpire=CH, specs=(0, 0, 0)).do("umpire", "sit", 0, on="chair").do("umpire", "look", 0.1, turn=30, nod=14).do("umpire", "look", u, turn=-30, nod=14)
+holds(faces(b, umpire="sus", specs="happy"), "specs").at(umpire=CH, specs=(0, 0, 0)).do("umpire", "sit", -0.9, on="chair").do("umpire", "look", 0.1, turn=30, nod=14).do("umpire", "look", u, turn=-30, nod=14)
 pose(b, "specs", m, {"larm.swing": 160, "larm.raise": 10}, "worried").sfx("ui_question", 0.1, 0.6).shot(0, (9.2, -13.5, 5.8, 5.4, 3, 6.4), 0.66, 0, amount=0.25).shot(c, (0, 0, 0, 7.2, 3, 8.4), 0.62, 0, "high", punch=m)
 b = B('"Who\'s he?" said everybody.', COURT, **DUSK)
 e = T(b, "everybody")
@@ -141,14 +141,14 @@ b.shot(0, (0, -13, 0, 11, 4, 11), 0.64, 0, "ground").shot(c - 0.04, (0, -34, 6, 
 b = B('"Out!" shouted the umpire. "I know," I said. "Fetch!"', COURT, **DUSK)
 u, i, f = T(b, "umpire"), T(b, "i"), T(b, "fetch")
 c = i - 0.05
-faces(b, umpire="scream", specs="grin").at(umpire=CH, specs=(0, 0, 0)).do("umpire", "sit", 0, on="chair")
+faces(b, umpire="scream", specs="grin").at(umpire=CH, specs=(0, 0, 0)).do("umpire", "sit", -0.9, on="chair")
 b.sign("OUT!", (9.2, -14.6, 13.4), 0.04, c, 1.1, RED).sfx("thud", 0.04, 1.0).do("umpire", "face", u, face="furious").do("specs", "face", i, face="smug")
 pose(b, "specs", f - 0.04, SHOUT, "scream").sign("FETCH!", (0, 0.2, 7.7), f, None, 0.8, GREEN).prop("shout_ring", (0, -0.7, 4.4), name="ring", show=round(f, 3), hide=round(f + 0.35, 3), path=[[round(f, 3), 0, -0.7, 0, 4.4, 0, 0.5], [round(f + 0.35, 3), 0, -0.7, 0, 4.5, 0, 2.8]]).sfx("punch", f, 0.9)
 b.shot(0, (9.2, -13.5, 5.6, 6.0, 3, 8.8), 0.68, 0, kick=0.05).shot(c, "specs", 0.95, 5).shot(f - 0.1, (0, 0, 0, 7.4, 3, 8.8), 0.62, 0, "ground", kick=f)
 b = B('Nothing happened. The umpire stood up. "Game," he said. "Set."', COURT, **DUSK)
 u, s, g, t = T(b, "the"), T(b, "stood"), T(b, "game"), T(b, "set")
 c = u - 0.05
-faces(b, specs="worried", umpire="angry").at(specs=(0, 0, 0), umpire=CH).do("umpire", "sit", 0, on="chair").do("umpire", "hop", s, face="angry").do("umpire", "face", t, face="furious")
+faces(b, specs="worried", umpire="angry").at(specs=(0, 0, 0), umpire=CH).do("umpire", "sit", -0.9, on="chair").do("umpire", "hop", s, face="angry").do("umpire", "face", t, face="furious")
 b.do("specs", "look", 0.1, turn=30, nod=0).do("specs", "look", 0.55, turn=-30, nod=0).sfx("ui_question", 0.2, 0.4)
 b.sign("GAME", (9.2, -14.6, 13.6), g, t, 1.1, RED).sign("SET", (9.2, -14.6, 13.6), t, None, 1.1, RED).sfx("thud", g, 1.0).sfx("thud", t, 1.0).sfx("rise", g, 0.7)
 b.shot(0, (0, 0, 0, 7.6, 3, 9.0), 0.62, 0, amount=0.2).shot(c, (9.2, -13.5, 0, 8.4, 3, 13.4), 0.68, 0, "ground").shot(g - 0.05, (9.2, -13.5, 5.6, 6.0, 3, 9.0), 0.68, 0, punch=t)

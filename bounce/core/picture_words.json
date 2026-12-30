@@ -462,7 +462,7 @@
     "set:tennis_court",
     "set:tennis_white",
     "set:tennis_empty",
-    "set:tennis_night",
+    "set:tennis_moon",
     "set:tennis_first"
    ]
   },
@@ -1701,7 +1701,7 @@
     "set:tennis_court",
     "set:tennis_white",
     "set:tennis_empty",
-    "set:tennis_night",
+    "set:tennis_moon",
     "set:tennis_first",
     "prop:rule_page"
    ]
@@ -1757,7 +1757,7 @@
     "set:tennis_court",
     "set:tennis_white",
     "set:tennis_empty",
-    "set:tennis_night",
+    "set:tennis_moon",
     "set:tennis_first"
    ]
   },
@@ -1769,7 +1769,7 @@
     "set:tennis_court",
     "set:tennis_white",
     "set:tennis_empty",
-    "set:tennis_night",
+    "set:tennis_moon",
     "set:tennis_first"
    ]
   },

@@ -87,7 +87,7 @@ pose(b, "specs", n - 0.05, {"arms.swing": [128, 128], "arms.twist": [38, 38], "h
 b.shot(0, "specs", 0.9, 6, punch=n)
 b = B("Because if you shout it before breakfast, you get yesterday instead.", DIN)
 k, y = T(b, "breakfast"), T(b, "yesterday")
-faces(b, specs="sus").at(specs=(-4, -10, 0)).do("specs", "sit", 0, on="chair2").prop("cereal_bowl", (-4.0, -7.4, 3.09), name="bowl", scale=1.1).do("specs", "look", 0.1, turn=0, nod=14)
+faces(b, specs="sus").at(specs=(-4, -10, 0)).do("specs", "sit", -0.9, on="chair2").prop("cereal_bowl", (-4.0, -7.4, 3.09), name="bowl", scale=1.1).do("specs", "look", 0.1, turn=0, nod=14)
 b.do("specs", "look", y, turn=0, nod=-6).do("specs", "face", y, face="shock").sign("MONDAY", (-4, -10.4, 7.6), k, y - 0.03, 0.8, GOLD).sign("SUNDAY", (-4, -10.4, 7.6), y, None, 0.85, RED).sfx("ui_glitch", y, 0.7).sfx("whoosh", y, 0.8)
 b.shot(0, (-4, -9.6, 2.2, 6.0, 3, 4.6), 0.62, 0, amount=0.25).shot(k - 0.04, (-4, -9.6, 2.0, 6.2, 3, 6.6), 0.66, 0, punch=y)
 b = B("And nobody tells you how to get home.", COURT, not_shown={"home": "HOME? signs all round"})
@@ -136,7 +136,7 @@ b.sign("DAY 1", (0, 0.0, 7.2), f, None, 0.85, GOLD).sfx("ding", f, 0.8).sfx("ris
 # ------------------------------------------------------------------ the plan
 b = B("So I made a plan. I skipped breakfast.", DIN)
 p, k = T(b, "plan"), T(b, "skipped")
-faces(b, specs="sus").at(specs=(-4, -10, 0)).do("specs", "sit", 0, on="chair2")
+faces(b, specs="sus").at(specs=(-4, -10, 0)).do("specs", "sit", -0.9, on="chair2")
 pose(b, "specs", p - 0.05, FINGER, "grin").sfx("ding", p, 0.9)
 b.prop("cereal_bowl", (-4.0, -7.4, 3.09), name="bowl", scale=1.1, path=[[0, -4, -7.4, 0, 3.09, 0, 1.1], [k, -4, -7.4, 0, 3.09, 0, 1.1], [k + 0.6, -10.5, -7.0, 200, 3.09, 0, 1.1], [k + 1.0, -15, -6.6, 400, -1.0, 120, 1.1]]).sfx("punch_light", k, 0.9).sfx("whoosh", k, 0.9).sfx("plate", k + 0.6, 0.9)
 pose(b, "specs", k - 0.03, {"rarm.swing": 80, "larm.swing": 96, "larm.raise": 40, "torso.twist": -20}, "furious")

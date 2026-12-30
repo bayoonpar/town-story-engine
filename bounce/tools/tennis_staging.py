@@ -5,7 +5,7 @@ import math
 from football_staging import *  # noqa: F401,F403
 from football_staging import cycle, faces, finish, fly, pose, puff as _puff, rings  # noqa: F401
 
-COURT, WHITE_COURT, EMPTY_COURT, NIGHT, FIRST, HOME, HILL = ("tennis_court", "tennis_white", "tennis_empty", "tennis_night", "tennis_first", "tennis_home", "tennis_hill")
+COURT, WHITE_COURT, EMPTY_COURT, NIGHT, FIRST, HOME, HILL = ("tennis_court", "tennis_white", "tennis_empty", "tennis_moon", "tennis_first", "tennis_home", "tennis_hill")
 YEL, RED, GREEN, WHT, BLUE, PINK = "#e4ff3a", "#ff2b3d", "#3ee06a", "#f8fafc", "#38bdf8", "#ff5fa8"
 SAFE = {"arms.swing": [8, 8], "arms.raise": [84, 84], "torso.pitch": -4}              # "in!": both arms flat out
 OUT_ARM = {"rarm.swing": 20, "rarm.raise": 95, "head.nod": -6}
