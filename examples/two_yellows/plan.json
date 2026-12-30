@@ -1,0 +1,5534 @@
+{
+ "cast": {
+  "benny": "benny_scarf",
+  "nan": "nan_ref",
+  "oldnan": "nan",
+  "nanred": "nan_red",
+  "nanpur": "nan_purple",
+  "ref": "referee",
+  "pe": "pe_teacher",
+  "peref": "pe_ref",
+  "postman": "fogg",
+  "postref": "postman_ref",
+  "helper1": "helper1",
+  "helper2": "helper2",
+  "milo": "milo",
+  "mia": "mia",
+  "kai": "kai",
+  "sid": "sid"
+ },
+ "extras": [
+  "ben",
+  "zoe",
+  "lily"
+ ],
+ "beats": [
+  {
+   "text": "My PE teacher just turned into a referee.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "pe": [
+     7.0,
+     -0.6,
+     -90
+    ],
+    "peref": [
+     1.9,
+     0,
+     0
+    ],
+    "benny": [
+     -2.2,
+     0.4,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "pe",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "pe",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1.9,
+      0
+     ]
+    },
+    {
+     "who": "benny",
+     "do": "backwards",
+     "at": 0.5,
+     "dist": 1.0,
+     "dur": 0.5
+    },
+    {
+     "who": "pe",
+     "do": "hide",
+     "at": 0.7
+    },
+    {
+     "who": "peref",
+     "do": "show",
+     "at": 0.7
+    },
+    {
+     "who": "peref",
+     "do": "face",
+     "at": 0.7,
+     "face": "evil"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.6,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "peref",
+     "do": "hold",
+     "at": 1.51,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "peref",
+     "do": "pose",
+     "at": 1.47,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.507,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.62,
+     "amount": 0.1
+    },
+    {
+     "at": 1.23,
+     "on": "peref",
+     "size": 0.82,
+     "az": -6,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.79
+    }
+   ],
+   "props": [
+    {
+     "prop": "black_puff",
+     "pos": [
+      1.9,
+      0,
+      0.0
+     ],
+     "name": "puff",
+     "show": 0.62,
+     "hide": 1.24,
+     "path": [
+      [
+       0.62,
+       1.9,
+       0,
+       0,
+       0.0,
+       0,
+       0.45
+      ],
+      [
+       0.7,
+       1.9,
+       0,
+       0,
+       0.0,
+       0,
+       1.08
+      ],
+      [
+       0.82,
+       1.9,
+       0,
+       0,
+       0.1,
+       0,
+       1.0
+      ],
+      [
+       1.04,
+       1.9,
+       0,
+       0,
+       0.7,
+       0,
+       0.85
+      ],
+      [
+       1.24,
+       1.9,
+       0,
+       0,
+       1.6,
+       0,
+       0.12
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.62,
+     1.9,
+     1.5,
+     3.0
+    ]
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     0.62,
+     0.8
+    ],
+    [
+     "ui_pop",
+     0.64,
+     0.9
+    ],
+    [
+     "whoosh",
+     1.46,
+     0.6
+    ],
+    [
+     "ref_whistle",
+     1.51,
+     0.5
+    ],
+    [
+     "rise",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.72,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      3,
+      7.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And my nan is next.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nan": [
+     1.6,
+     0,
+     0
+    ],
+    "benny": [
+     -1.8,
+     0.5,
+     10
+    ],
+    "peref": [
+     5.4,
+     -4.2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "peref",
+     "do": "hold",
+     "at": 0,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "peref",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "nan",
+     "do": "look",
+     "at": 0.27,
+     "turn": -30,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.49,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.27,
+     "on": "nan",
+     "size": 0.95,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.74
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.74,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.0,
+      0,
+      0
+     ],
+     "size": [
+      8.0,
+      3,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In the lost stadium, if you moan twice, you turn into a referee. Forever.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0,
+     0
+    ],
+    "helper1": [
+     0,
+     0,
+     0
+    ],
+    "mia": [
+     5.2,
+     -3.4,
+     0
+    ],
+    "kai": [
+     -5.2,
+     -3.4,
+     0
+    ],
+    "ref": [
+     3.4,
+     -6.4,
+     0
+    ],
+    "helper2": [
+     -3.4,
+     -6.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "helper1",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "helper2",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       34,
+       34
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "milo",
+     "do": "hop",
+     "at": 1.13,
+     "face": "furious"
+    },
+    {
+     "who": "milo",
+     "do": "hop",
+     "at": 1.52,
+     "face": "furious"
+    },
+    {
+     "who": "milo",
+     "do": "hide",
+     "at": 2.19
+    },
+    {
+     "who": "helper1",
+     "do": "show",
+     "at": 2.19
+    },
+    {
+     "who": "helper1",
+     "do": "face",
+     "at": 2.19,
+     "face": "evil"
+    },
+    {
+     "who": "helper1",
+     "do": "hold",
+     "at": 2.552,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "helper1",
+     "do": "pose",
+     "at": 2.512,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.532,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": 1.03,
+     "on": "prop:spot1",
+     "size": 0.589,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 2.11
+    },
+    {
+     "at": 2.502,
+     "on": "prop:spot2",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 3.45
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "pos": [
+      2.6,
+      -0.8,
+      6.6
+     ],
+     "show": 1.24,
+     "size": 0.95,
+     "color": "#facc15",
+     "hide": 2.11
+    },
+    {
+     "text": "2",
+     "pos": [
+      -2.6,
+      -0.8,
+      6.6
+     ],
+     "show": 1.52,
+     "size": 0.95,
+     "color": "#facc15",
+     "hide": 2.11
+    },
+    {
+     "text": "FOREVER",
+     "pos": [
+      0,
+      -1.0,
+      8.2
+     ],
+     "show": 3.45,
+     "size": 0.85,
+     "color": "#ff1f2e"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     1.24,
+     0.7
+    ],
+    [
+     "ding",
+     1.52,
+     0.9
+    ],
+    [
+     "punch_light",
+     2.11,
+     0.8
+    ],
+    [
+     "ui_pop",
+     2.13,
+     0.9
+    ],
+    [
+     "whoosh",
+     2.502,
+     0.6
+    ],
+    [
+     "ref_whistle",
+     2.552,
+     0.4
+    ],
+    [
+     "thud",
+     3.45,
+     1.0
+    ]
+   ],
+   "props": [
+    {
+     "prop": "black_puff",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "name": "puff",
+     "show": 2.11,
+     "hide": 2.73,
+     "path": [
+      [
+       2.11,
+       0,
+       0,
+       0,
+       0.0,
+       0,
+       0.45
+      ],
+      [
+       2.19,
+       0,
+       0,
+       0,
+       0.0,
+       0,
+       1.08
+      ],
+      [
+       2.31,
+       0,
+       0,
+       0,
+       0.1,
+       0,
+       1.0
+      ],
+      [
+       2.53,
+       0,
+       0,
+       0,
+       0.7,
+       0,
+       0.85
+      ],
+      [
+       2.73,
+       0,
+       0,
+       0,
+       1.6,
+       0,
+       0.12
+      ]
+     ]
+    },
+    {
+     "prop": "fans",
+     "pos": [
+      9,
+      -13,
+      0
+     ],
+     "name": "singers",
+     "path": [
+      [
+       0.0,
+       9,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       0.22,
+       9,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       0.44,
+       9,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       0.66,
+       9,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       0.88,
+       9,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       1.1,
+       9,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       1.32,
+       9,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       1.54,
+       9,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       1.76,
+       9,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       1.98,
+       9,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       2.2,
+       9,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       2.42,
+       9,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       2.64,
+       9,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       2.86,
+       9,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       3.08,
+       9,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       3.3,
+       9,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       3.52,
+       9,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       3.74,
+       9,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       3.96,
+       9,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       4.18,
+       9,
+       -13,
+       0,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     2.11,
+     0,
+     1.5,
+     3.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "size": [
+      20,
+      6,
+      19
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      8.0
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.4,
+      3,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "My teacher moaned about the fog. Yellow card.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "pe": [
+     2.0,
+     0,
+     16
+    ],
+    "ref": [
+     -2.2,
+     -0.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "pe",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "pe",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       34,
+       34
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "pe",
+     "do": "hop",
+     "at": 0.51,
+     "face": "furious"
+    },
+    {
+     "who": "pe",
+     "do": "face",
+     "at": 1.49,
+     "face": "shock"
+    },
+    {
+     "who": "ref",
+     "do": "hold",
+     "at": 1.49,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 1.45,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.443,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.41,
+     "on": "prop:spot1",
+     "size": 0.575,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.49,
+     "punch": 1.8
+    }
+   ],
+   "props": [
+    {
+     "prop": "cloud",
+     "pos": [
+      5.0,
+      2.4,
+      0
+     ],
+     "name": "fog",
+     "scale": 0.42,
+     "path": [
+      [
+       0,
+       6.6,
+       2.4,
+       0,
+       -0.35
+      ],
+      [
+       2.27,
+       3.6,
+       2.4,
+       0,
+       -0.35
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      -0.4,
+      2.9,
+      0
+     ],
+     "name": "fog",
+     "scale": 0.42,
+     "path": [
+      [
+       0,
+       1.2000000000000002,
+       2.9,
+       0,
+       -0.14999999999999997
+      ],
+      [
+       2.27,
+       -1.7999999999999998,
+       2.9,
+       0,
+       -0.14999999999999997
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      4.6,
+      -3.6,
+      0
+     ],
+     "name": "fog",
+     "scale": 0.42,
+     "path": [
+      [
+       0,
+       6.199999999999999,
+       -3.6,
+       0,
+       -0.35
+      ],
+      [
+       2.27,
+       3.1999999999999997,
+       -3.6,
+       0,
+       -0.35
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      -5.0,
+      -3.2,
+      0
+     ],
+     "name": "fog",
+     "scale": 0.42,
+     "path": [
+      [
+       0,
+       -3.4,
+       -3.2,
+       0,
+       -0.14999999999999997
+      ],
+      [
+       2.27,
+       -6.4,
+       -3.2,
+       0,
+       -0.14999999999999997
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     1.44,
+     0.6
+    ],
+    [
+     "ref_whistle",
+     1.49,
+     0.5
+    ],
+    [
+     "ui_error",
+     0.51,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "size": [
+      8.6,
+      3,
+      6.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      7.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then he moaned about the yellow card. Referee.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "pe": [
+     2.0,
+     0,
+     -30
+    ],
+    "peref": [
+     2.0,
+     0,
+     0
+    ],
+    "ref": [
+     -2.2,
+     -0.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "pe",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "ref",
+     "do": "hold",
+     "at": 0,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "pe",
+     "do": "point",
+     "at": 0.17,
+     "xy": [
+      -2,
+      1
+     ],
+     "face": "furious"
+    },
+    {
+     "who": "pe",
+     "do": "hop",
+     "at": 0.25,
+     "face": "scream"
+    },
+    {
+     "who": "pe",
+     "do": "hop",
+     "at": 0.8,
+     "face": "scream"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 1.1,
+     "face": "grin"
+    },
+    {
+     "who": "pe",
+     "do": "hide",
+     "at": 1.56
+    },
+    {
+     "who": "peref",
+     "do": "show",
+     "at": 1.56
+    },
+    {
+     "who": "peref",
+     "do": "face",
+     "at": 1.56,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": 1.34,
+     "on": "prop:spot1",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.48
+    }
+   ],
+   "props": [
+    {
+     "prop": "black_puff",
+     "pos": [
+      2.0,
+      0,
+      0.0
+     ],
+     "name": "puff",
+     "show": 1.48,
+     "hide": 2.1,
+     "path": [
+      [
+       1.48,
+       2.0,
+       0,
+       0,
+       0.0,
+       0,
+       0.45
+      ],
+      [
+       1.56,
+       2.0,
+       0,
+       0,
+       0.0,
+       0,
+       1.08
+      ],
+      [
+       1.68,
+       2.0,
+       0,
+       0,
+       0.1,
+       0,
+       1.0
+      ],
+      [
+       1.9,
+       2.0,
+       0,
+       0,
+       0.7,
+       0,
+       0.85
+      ],
+      [
+       2.1,
+       2.0,
+       0,
+       0,
+       1.6,
+       0,
+       0.12
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     1.48,
+     2.0,
+     1.5,
+     3.0
+    ]
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     1.48,
+     0.8
+    ],
+    [
+     "ui_pop",
+     1.5,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.8,
+      3,
+      7.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      1.6,
+      0,
+      0
+     ],
+     "size": [
+      6.0,
+      3,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The postman said his sandwich was cold. Yellow card.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "postman": [
+     2.0,
+     0,
+     6
+    ],
+    "ref": [
+     -2.2,
+     -0.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "postman",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "postman",
+     "do": "hold",
+     "at": 0,
+     "item": "sandwich"
+    },
+    {
+     "who": "postman",
+     "do": "look",
+     "at": 0.1,
+     "turn": 0,
+     "nod": 14
+    },
+    {
+     "who": "postman",
+     "do": "face",
+     "at": 1.59,
+     "face": "angry"
+    },
+    {
+     "who": "postman",
+     "do": "face",
+     "at": 2.31,
+     "face": "shock"
+    },
+    {
+     "who": "ref",
+     "do": "hold",
+     "at": 2.31,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 2.27,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "postman",
+     "size": 0.82,
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.59,
+     "on": "prop:spot0",
+     "size": 0.575,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 2.31
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     2.26,
+     0.6
+    ],
+    [
+     "ref_whistle",
+     2.31,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      7.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then he said it was too small. Referee.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "postman": [
+     2.0,
+     0,
+     6
+    ],
+    "postref": [
+     2.0,
+     0,
+     0
+    ],
+    "ref": [
+     -2.2,
+     -0.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "postman",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "postman",
+     "do": "hold",
+     "at": 0,
+     "item": "sandwich",
+     "until": 1.58
+    },
+    {
+     "who": "postman",
+     "do": "hop",
+     "at": 0.68,
+     "face": "furious"
+    },
+    {
+     "who": "postman",
+     "do": "face",
+     "at": 0.88,
+     "face": "scream"
+    },
+    {
+     "who": "ref",
+     "do": "hold",
+     "at": 0,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "postman",
+     "do": "hide",
+     "at": 1.66
+    },
+    {
+     "who": "postref",
+     "do": "show",
+     "at": 1.66
+    },
+    {
+     "who": "postref",
+     "do": "face",
+     "at": 1.66,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": 1.46,
+     "on": "prop:spot1",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.58
+    }
+   ],
+   "props": [
+    {
+     "prop": "black_puff",
+     "pos": [
+      2.0,
+      0,
+      0.0
+     ],
+     "name": "puff",
+     "show": 1.58,
+     "hide": 2.2,
+     "path": [
+      [
+       1.58,
+       2.0,
+       0,
+       0,
+       0.0,
+       0,
+       0.45
+      ],
+      [
+       1.66,
+       2.0,
+       0,
+       0,
+       0.0,
+       0,
+       1.08
+      ],
+      [
+       1.78,
+       2.0,
+       0,
+       0,
+       0.1,
+       0,
+       1.0
+      ],
+      [
+       2.0,
+       2.0,
+       0,
+       0,
+       0.7,
+       0,
+       0.85
+      ],
+      [
+       2.2,
+       2.0,
+       0,
+       0,
+       1.6,
+       0,
+       0.12
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     1.58,
+     2.0,
+     1.5,
+     3.0
+    ]
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     1.58,
+     0.8
+    ],
+    [
+     "ui_pop",
+     1.6,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.8,
+      3,
+      7.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      1.6,
+      0,
+      0
+     ],
+     "size": [
+      6.0,
+      3,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Even the cat hissed twice.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ref": [
+     2.6,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ref",
+     "do": "look",
+     "at": 0,
+     "turn": 24,
+     "nod": 14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.528,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.53,
+     "on": "prop:spot1",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.03
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat:mad",
+     "at": [
+      -1.0,
+      0.6,
+      0
+     ],
+     "scale": 1.05,
+     "z_keys": [
+      [
+       0.56,
+       0
+      ],
+      [
+       0.66,
+       0.6
+      ],
+      [
+       0.76,
+       0
+      ],
+      [
+       0.83,
+       0
+      ],
+      [
+       0.9299999999999999,
+       0.6
+      ],
+      [
+       1.03,
+       0
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "black_puff",
+     "pos": [
+      -1.0,
+      0.4,
+      0.0
+     ],
+     "name": "puff",
+     "show": 0.95,
+     "hide": 1.57,
+     "path": [
+      [
+       0.95,
+       -1.0,
+       0.4,
+       0,
+       0.0,
+       0,
+       0.315
+      ],
+      [
+       1.03,
+       -1.0,
+       0.4,
+       0,
+       0.0,
+       0,
+       0.756
+      ],
+      [
+       1.15,
+       -1.0,
+       0.4,
+       0,
+       0.1,
+       0,
+       0.7
+      ],
+      [
+       1.37,
+       -1.0,
+       0.4,
+       0,
+       0.7,
+       0,
+       0.595
+      ],
+      [
+       1.57,
+       -1.0,
+       0.4,
+       0,
+       1.6,
+       0,
+       0.08399999999999999
+      ]
+     ]
+    },
+    {
+     "prop": "ref_hat",
+     "pos": [
+      -1.0,
+      0.9,
+      3.75
+     ],
+     "name": "cathat",
+     "scale": 0.85,
+     "show": 1.03,
+     "path": [
+      [
+       1.03,
+       -1.0,
+       0.9,
+       0,
+       5.2,
+       10
+      ],
+      [
+       1.19,
+       -1.0,
+       0.8,
+       0,
+       3.55,
+       0
+      ],
+      [
+       1.6199999999999997,
+       -1.0,
+       0.8,
+       0,
+       3.55,
+       0
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.95,
+     -1.0,
+     1.9,
+     2.0999999999999996
+    ]
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     0.95,
+     0.8
+    ],
+    [
+     "ui_pop",
+     0.97,
+     0.9
+    ],
+    [
+     "ui_scratch",
+     0.56,
+     0.9
+    ],
+    [
+     "ui_scratch",
+     0.83,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.2,
+      0,
+      0
+     ],
+     "size": [
+      7.0,
+      3,
+      6.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -1.0,
+      0.6,
+      0
+     ],
+     "size": [
+      4.6,
+      3,
+      5.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And Nan already had one yellow card.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nan": [
+     1.7,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.85,
+     "face": "shock"
+    },
+    {
+     "who": "nan",
+     "do": "look",
+     "at": 0.9,
+     "turn": 30,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nan",
+     "size": 0.85,
+     "az": 6,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.65,
+     "on": "prop:spot0",
+     "size": 0.587,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.9099999999999999,
+     "punch": 1.39
+    }
+   ],
+   "props": [
+    {
+     "prop": "giant_yellow_card",
+     "pos": [
+      -1.7,
+      -2.2,
+      0
+     ],
+     "name": "card",
+     "path": [
+      [
+       0,
+       -1.7,
+       -2.2,
+       14,
+       14,
+       20
+      ],
+      [
+       0.73,
+       -1.7,
+       -2.2,
+       14,
+       14,
+       20
+      ],
+      [
+       0.9099999999999999,
+       -1.7,
+       -2.2,
+       0,
+       0,
+       0
+      ],
+      [
+       0.99,
+       -1.7,
+       -2.2,
+       0,
+       0.5,
+       -4
+      ],
+      [
+       1.07,
+       -1.7,
+       -2.2,
+       0,
+       0,
+       0
+      ],
+      [
+       1.9200000000000004,
+       -1.7,
+       -2.2,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.91,
+     -1.0,
+     -1.0,
+     0.3
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.75,
+     0.9
+    ],
+    [
+     "thud",
+     0.91,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.1,
+      0,
+      0
+     ],
+     "size": [
+      8.2,
+      3,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "My nan. The loudest nan in town.",
+   "set": "foot_pitch",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "oldnan": [
+     -17.0,
+     -19.0,
+     0
+    ],
+    "mia": [
+     -20.5,
+     -19.9,
+     0
+    ],
+    "kai": [
+     -13.5,
+     -19.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "oldnan",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "oldnan",
+     "do": "wave",
+     "at": 0.05,
+     "face": "joy"
+    },
+    {
+     "who": "oldnan",
+     "do": "pose",
+     "at": 0.61,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -24,
+       -24
+      ],
+      "torso.pitch": 10,
+      "head.nod": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0.7,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "backwards",
+     "at": 0.71,
+     "dist": 3.0,
+     "dur": 0.6
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.7,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "backwards",
+     "at": 0.71,
+     "dist": 3.0,
+     "dur": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "oldnan",
+     "size": 0.75,
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.6,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.66
+    }
+   ],
+   "props": [
+    {
+     "prop": "shout_ring",
+     "pos": [
+      -17.0,
+      -18.0,
+      4.3
+     ],
+     "name": "ring",
+     "show": 0.66,
+     "hide": 1.11,
+     "path": [
+      [
+       0.66,
+       -17.0,
+       -18.0,
+       0,
+       4.3,
+       0,
+       0.5
+      ],
+      [
+       1.11,
+       -17.0,
+       -17.4,
+       0,
+       4.5,
+       0,
+       4.4
+      ]
+     ]
+    },
+    {
+     "prop": "shout_ring",
+     "pos": [
+      -17.0,
+      -18.0,
+      4.3
+     ],
+     "name": "ring",
+     "show": 0.84,
+     "hide": 1.29,
+     "path": [
+      [
+       0.84,
+       -17.0,
+       -18.0,
+       0,
+       4.3,
+       0,
+       0.5
+      ],
+      [
+       1.29,
+       -17.0,
+       -17.4,
+       0,
+       4.5,
+       0,
+       4.4
+      ]
+     ]
+    },
+    {
+     "prop": "shout_ring",
+     "pos": [
+      -17.0,
+      -18.0,
+      4.3
+     ],
+     "name": "ring",
+     "show": 1.02,
+     "hide": 1.47,
+     "path": [
+      [
+       1.02,
+       -17.0,
+       -18.0,
+       0,
+       4.3,
+       0,
+       0.5
+      ],
+      [
+       1.47,
+       -17.0,
+       -17.4,
+       0,
+       4.5,
+       0,
+       4.4
+      ]
+     ]
+    },
+    {
+     "prop": "shout_ring",
+     "pos": [
+      -17.0,
+      -18.0,
+      4.3
+     ],
+     "name": "ring",
+     "show": 1.2,
+     "hide": 1.65,
+     "path": [
+      [
+       1.2,
+       -17.0,
+       -18.0,
+       0,
+       4.3,
+       0,
+       0.5
+      ],
+      [
+       1.65,
+       -17.0,
+       -17.4,
+       0,
+       4.5,
+       0,
+       4.4
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.66,
+     0.9
+    ],
+    [
+     "whoosh",
+     0.66,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -17.0,
+      -19.5,
+      0
+     ],
+     "size": [
+      8.4,
+      3,
+      8.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "There was only one way home.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -2.3,
+     0.4,
+     0
+    ],
+    "nan": [
+     2.1,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "benny",
+     "do": "look",
+     "at": 0.25,
+     "turn": 20,
+     "nod": -8
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0.72,
+     "face": "shock"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.72,
+     "face": "happy"
+    },
+    {
+     "who": "benny",
+     "do": "point",
+     "at": 0.72,
+     "xy": [
+      6,
+      6
+     ],
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.488,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.47,
+     "on": "benny",
+     "size": 0.85,
+     "az": -8,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.92
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.72,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.8,
+      3,
+      6.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A golden gate, on the far side of the pitch.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -2.1,
+     13,
+     180
+    ],
+    "nan": [
+     2.1,
+     13,
+     180
+    ]
+   },
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.618,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": 0.85,
+     "on": "prop:spot1",
+     "size": 0.595,
+     "az": 0,
+     "height": "high",
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -22,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -22,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -22,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.15,
+     -5,
+     -20,
+     11
+    ],
+    [
+     "sparkle",
+     0.5,
+     5,
+     -20,
+     6
+    ],
+    [
+     "sparkle",
+     0.9,
+     0,
+     -20,
+     13
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.9
+    ],
+    [
+     "rise",
+     0.77,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -22,
+      0
+     ],
+     "size": [
+      14.5,
+      3,
+      16
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      16,
+      26,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And nobody had ever reached it without moaning.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "helper1": [
+     6.2,
+     -6.4,
+     8
+    ],
+    "helper2": [
+     -6.2,
+     -6.4,
+     -8
+    ],
+    "peref": [
+     2.0,
+     -4.6,
+     0
+    ],
+    "postref": [
+     -2.0,
+     -4.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "peref",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "peref",
+     "do": "hold",
+     "at": 1.32,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "peref",
+     "do": "pose",
+     "at": 1.32,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "postref",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "postref",
+     "do": "hold",
+     "at": 1.4,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "postref",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "helper1",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "helper1",
+     "do": "hold",
+     "at": 1.48,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "helper1",
+     "do": "pose",
+     "at": 1.48,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "helper2",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "helper2",
+     "do": "hold",
+     "at": 1.56,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "helper2",
+     "do": "pose",
+     "at": 1.56,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.536,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.35,
+     "kick": 1.32
+    },
+    {
+     "at": 1.27,
+     "on": "prop:spot1",
+     "size": 0.589,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.63
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -15,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -15,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -15,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     1.32,
+     0.7
+    ],
+    [
+     "thud",
+     1.4,
+     0.7
+    ],
+    [
+     "thud",
+     1.48,
+     0.7
+    ],
+    [
+     "thud",
+     1.56,
+     0.7
+    ],
+    [
+     "ref_whistle",
+     1.32,
+     0.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "size": [
+      11.5,
+      4,
+      11
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -4.6,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      8.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So we walked. And the referee walked with us.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -1.9,
+     -7.5,
+     0
+    ],
+    "nan": [
+     1.4,
+     -7.5,
+     0
+    ],
+    "ref": [
+     6.3,
+     -10.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "benny",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.9,
+      1.5
+     ],
+     "stop": false
+    },
+    {
+     "who": "nan",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      1.4,
+      1.5
+     ],
+     "stop": false
+    },
+    {
+     "who": "ref",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      6.0,
+      0.8
+     ],
+     "stop": false
+    },
+    {
+     "who": "benny",
+     "do": "look",
+     "at": 0.91,
+     "turn": -34,
+     "nod": 0
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 1.01,
+     "face": "shock"
+    },
+    {
+     "who": "nan",
+     "do": "look",
+     "at": 1.01,
+     "turn": -30,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "benny",
+      "nan"
+     ],
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": 0.81,
+     "on": [
+      "benny",
+      "nan",
+      "ref"
+     ],
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.1,
+     0.35
+    ],
+    [
+     "thud",
+     0.38,
+     0.35
+    ],
+    [
+     "thud",
+     0.66,
+     0.35
+    ],
+    [
+     "thud",
+     0.94,
+     0.35
+    ],
+    [
+     "thud",
+     1.22,
+     0.35
+    ],
+    [
+     "thud",
+     1.5,
+     0.35
+    ]
+   ]
+  },
+  {
+   "text": "He gave Nan a cup of cold tea.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ref": [
+     -2.1,
+     0,
+     -30
+    ],
+    "nan": [
+     2.0,
+     0,
+     30
+    ],
+    "benny": [
+     5.0,
+     -2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ref",
+     "do": "hold",
+     "at": 0,
+     "item": "mug",
+     "until": 0.68
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0.68,
+     "face": "evil"
+    },
+    {
+     "who": "nan",
+     "do": "hold",
+     "at": 0.68,
+     "item": "mug"
+    },
+    {
+     "who": "nan",
+     "do": "look",
+     "at": 0.73,
+     "turn": 0,
+     "nod": 18
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.98,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.503,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.89,
+     "on": "nan",
+     "size": 0.8,
+     "az": 8,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.98
+    }
+   ],
+   "signs": [
+    {
+     "text": "COLD",
+     "pos": [
+      2.0,
+      -1.0,
+      7.0
+     ],
+     "show": 0.98,
+     "size": 0.75,
+     "color": "#38bdf8"
+    }
+   ],
+   "sfx": [
+    [
+     "cloth",
+     0.68,
+     0.8
+    ],
+    [
+     "ui_glitch",
+     0.98,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.8,
+      3,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Lovely,\" said Nan.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nan": [
+     0.6,
+     0,
+     0
+    ],
+    "ref": [
+     -3.6,
+     -1.6,
+     0
+    ],
+    "benny": [
+     4.6,
+     -1.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.12,
+     "face": "joy"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nan",
+     "do": "hold",
+     "at": 0,
+     "item": "mug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nan",
+     "size": 0.92,
+     "az": 5,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.06,
+     "amount": 0.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOVELY!",
+     "pos": [
+      0.6,
+      -1.2,
+      7.1
+     ],
+     "show": 0.0,
+     "size": 0.7,
+     "color": "#ff5fa8"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "He ate her sandwich.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ref": [
+     -2.0,
+     0,
+     -6
+    ],
+    "nan": [
+     2.0,
+     -0.2,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ref",
+     "do": "hold",
+     "at": 0,
+     "item": "sandwich"
+    },
+    {
+     "who": "ref",
+     "do": "eat",
+     "at": 0.02,
+     "item": "sandwich",
+     "until": 1.31
+    },
+    {
+     "who": "nan",
+     "do": "look",
+     "at": 0.05,
+     "turn": 30,
+     "nod": 0
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.41,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.516,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.41
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.1,
+     0.8
+    ],
+    [
+     "ui_scratch",
+     0.45,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Lovely,\" said Nan.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nan": [
+     0.6,
+     0,
+     0
+    ],
+    "ref": [
+     -3.6,
+     -1.6,
+     0
+    ],
+    "benny": [
+     4.6,
+     -1.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.12,
+     "face": "joy"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.46,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.58,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.94,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nan",
+     "size": 0.92,
+     "az": -6,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.06,
+     "amount": 0.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOVELY!",
+     "pos": [
+      0.6,
+      -1.2,
+      7.1
+     ],
+     "show": 0.0,
+     "size": 0.7,
+     "color": "#ff5fa8"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "He told her that football is better without fans.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ref": [
+     -2.0,
+     0,
+     10
+    ],
+    "nan": [
+     2.0,
+     -0.2,
+     0
+    ],
+    "mia": [
+     4.9,
+     -6,
+     0
+    ],
+    "kai": [
+     -5.4,
+     -6,
+     0
+    ],
+    "milo": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.58,
+     "face": "angry"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 1.41,
+     "face": "furious"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 1.17,
+     "face": "evil"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "torso.pitch": 8,
+      "torso.roll": -10,
+      "rarm.swing": 40
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 1.41,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": 1.41,
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 1.41,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": 1.41,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.41,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "hop",
+     "at": 1.41,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.482,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": 1.17,
+     "on": "prop:spot1",
+     "size": 0.403,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.41
+    }
+   ],
+   "not_shown": {
+    "fans": "the singing fans fill the back of the picture"
+   },
+   "props": [
+    {
+     "prop": "fans",
+     "pos": [
+      8,
+      -12,
+      0
+     ],
+     "name": "singers",
+     "path": [
+      [
+       0.0,
+       8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       0.22,
+       8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       0.44,
+       8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       0.66,
+       8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       0.88,
+       8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       1.1,
+       8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       1.32,
+       8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       1.54,
+       8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       1.76,
+       8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       1.98,
+       8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       2.2,
+       8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       2.42,
+       8,
+       -12,
+       0,
+       0.75
+      ]
+     ]
+    },
+    {
+     "prop": "fans2",
+     "pos": [
+      -8,
+      -12,
+      0
+     ],
+     "name": "singers",
+     "path": [
+      [
+       0.0,
+       -8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       0.22,
+       -8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       0.44,
+       -8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       0.66,
+       -8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       0.88,
+       -8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       1.1,
+       -8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       1.32,
+       -8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       1.54,
+       -8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       1.76,
+       -8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       1.98,
+       -8,
+       -12,
+       0,
+       0.0
+      ],
+      [
+       2.2,
+       -8,
+       -12,
+       0,
+       0.75
+      ],
+      [
+       2.42,
+       -8,
+       -12,
+       0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     1.41,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      8.6,
+      4,
+      7.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      12.5,
+      6,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nan went red. Nan went purple.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nan": [
+     0,
+     0,
+     0
+    ],
+    "nanred": [
+     0,
+     0,
+     0
+    ],
+    "nanpur": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "nan",
+     "do": "hide",
+     "at": 0.43
+    },
+    {
+     "who": "nanred",
+     "do": "show",
+     "at": 0.43
+    },
+    {
+     "who": "nanred",
+     "do": "face",
+     "at": 0.43,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "hide",
+     "at": 1.16
+    },
+    {
+     "who": "nanpur",
+     "do": "show",
+     "at": 1.16
+    },
+    {
+     "who": "nanpur",
+     "do": "face",
+     "at": 1.16,
+     "face": "furious"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "torso.roll": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.09,
+     "pose": {
+      "torso.roll": -3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.18,
+     "pose": {
+      "torso.roll": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.27,
+     "pose": {
+      "torso.roll": -3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.36,
+     "pose": {
+      "torso.roll": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.43,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.52,
+     "pose": {
+      "torso.roll": -4,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.61,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "torso.roll": -4,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.79,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "torso.roll": -4,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.97,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 1.06,
+     "pose": {
+      "torso.roll": -4,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 1.15,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanpur",
+     "do": "pose",
+     "at": 1.16,
+     "pose": {
+      "torso.roll": 6,
+      "arms.swing": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanpur",
+     "do": "pose",
+     "at": 1.25,
+     "pose": {
+      "torso.roll": -6,
+      "arms.swing": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanpur",
+     "do": "pose",
+     "at": 1.34,
+     "pose": {
+      "torso.roll": 6,
+      "arms.swing": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanpur",
+     "do": "pose",
+     "at": 1.43,
+     "pose": {
+      "torso.roll": -6,
+      "arms.swing": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nan",
+     "size": 0.8,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": 0.41,
+     "on": "nanred",
+     "size": 0.9,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.2,
+     "punch": 0.43
+    },
+    {
+     "at": 1.13,
+     "on": "nanpur",
+     "size": 1.0,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.18,
+     "amount": 0.35
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.43,
+     -1.3,
+     -0.3,
+     5.9
+    ],
+    [
+     "dust",
+     0.68,
+     1.3,
+     -0.3,
+     5.9
+    ],
+    [
+     "dust",
+     0.93,
+     -1.3,
+     -0.3,
+     5.9
+    ],
+    [
+     "dust",
+     1.18,
+     1.3,
+     -0.3,
+     5.9
+    ]
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.43,
+     0.8
+    ],
+    [
+     "ding",
+     1.16,
+     1.0
+    ],
+    [
+     "rise",
+     0.05,
+     0.8
+    ],
+    [
+     "fire_alarm",
+     1.16,
+     0.18
+    ]
+   ]
+  },
+  {
+   "text": "I stopped breathing.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.03,
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "benny",
+     "size": 0.98,
+     "az": 6,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"Lovely,\" said Nan.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nan": [
+     0.6,
+     0,
+     0
+    ],
+    "ref": [
+     -3.6,
+     -1.6,
+     0
+    ],
+    "benny": [
+     4.6,
+     -1.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.12,
+     "face": "love"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.46,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.58,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.94,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nan",
+     "size": 0.92,
+     "az": -6,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.06,
+     "amount": 0.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOVELY!",
+     "pos": [
+      0.6,
+      -1.2,
+      7.1
+     ],
+     "show": 0.0,
+     "size": 0.7,
+     "color": "#ff5fa8"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "The referee stopped smiling.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ref": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0.48,
+     "face": "angry"
+    },
+    {
+     "who": "ref",
+     "do": "look",
+     "at": 0.48,
+     "turn": 0,
+     "nod": 8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ref",
+     "size": 1.0,
+     "az": 5,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.35,
+     "punch": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.48,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Ten steps to go.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -1.9,
+     0,
+     180
+    ],
+    "nan": [
+     1.9,
+     0,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.9,
+      -3.5
+     ],
+     "stop": false
+    },
+    {
+     "who": "nan",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      1.9,
+      -3.5
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -20,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "signs": [
+    {
+     "text": "10",
+     "pos": [
+      0,
+      -2,
+      9.0
+     ],
+     "show": 0.0,
+     "size": 1.3,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -10.0,
+      0
+     ],
+     "size": [
+      9.6,
+      4,
+      13
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.9
+    ],
+    [
+     "thud",
+     0.1,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Five steps.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -1.7,
+     -3,
+     0
+    ],
+    "nan": [
+     1.7,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "benny",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.7,
+      0.5
+     ],
+     "stop": false
+    },
+    {
+     "who": "nan",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      1.7,
+      0.5
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -20,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "pos": [
+      0,
+      -4.5,
+      8.0
+     ],
+     "show": 0.0,
+     "size": 1.2,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1.25,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      8.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.9
+    ],
+    [
+     "thud",
+     0.1,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "One step.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -1.9,
+     -14,
+     180
+    ],
+    "nan": [
+     1.9,
+     -14,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.9,
+      -16.2
+     ],
+     "stop": false
+    },
+    {
+     "who": "nan",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      1.9,
+      -16.2
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -20,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "pos": [
+      0,
+      -16,
+      9.0
+     ],
+     "show": 0.0,
+     "size": 1.3,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -17.0,
+      0
+     ],
+     "size": [
+      9.0,
+      4,
+      13
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.9
+    ],
+    [
+     "thud",
+     0.1,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Then the referee smiled again.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ref": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0.61,
+     "face": "evil"
+    },
+    {
+     "who": "ref",
+     "do": "look",
+     "at": 0.61,
+     "turn": 0,
+     "nod": -6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ref",
+     "size": 1.02,
+     "az": -6,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.4,
+     "punch": 0.61
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.61,
+     0.8
+    ],
+    [
+     "rise",
+     0.1,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "And he stepped on her foot.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nan": [
+     1.8,
+     0,
+     0
+    ],
+    "ref": [
+     -1.9,
+     0.2,
+     10
+    ],
+    "benny": [
+     5.8,
+     -2.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rleg.swing": 74,
+      "rleg.raise": -16,
+      "torso.pitch": -6
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0.59,
+     "pose": {
+      "rleg.swing": 16,
+      "rleg.raise": -20,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.71,
+     "face": "pain"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.76,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.518,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.23,
+     "on": "prop:spot1",
+     "size": 0.415,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.71
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -14,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -14,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -14,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     0.71,
+     0.2,
+     1.4,
+     0.7
+    ],
+    [
+     "dust",
+     0.71,
+     0.2,
+     1.0,
+     0.2
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.59,
+     1.0
+    ],
+    [
+     "thud",
+     0.71,
+     1.0
+    ],
+    [
+     "punch",
+     0.71,
+     1.0
+    ],
+    [
+     "ui_scratch",
+     0.77,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "size": [
+      8.0,
+      3,
+      7.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "size": [
+      5.4,
+      3,
+      4.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Follow for Episode 3.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nanred": [
+     0,
+     0.6,
+     0
+    ],
+    "benny": [
+     3.5,
+     -1.6,
+     14
+    ],
+    "ref": [
+     -3.4,
+     -1.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nanred",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.09,
+     "pose": {
+      "torso.roll": -4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.18,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.27,
+     "pose": {
+      "torso.roll": -4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.36,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.45,
+     "pose": {
+      "torso.roll": -4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.63,
+     "pose": {
+      "torso.roll": -4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.72,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.81,
+     "pose": {
+      "torso.roll": -4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.9,
+     "pose": {
+      "torso.roll": 4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 0.99,
+     "pose": {
+      "torso.roll": -4,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "nanred",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -14,
+      "head.nod": -14
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "ref",
+     "do": "hold",
+     "at": 0,
+     "item": "yellow_card",
+     "arm": "down"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.535,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -15,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -15,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -15,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.5,
+     0.7
+    ],
+    [
+     "rise",
+     0.3,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     0.3,
+     -1.2,
+     0.2,
+     5.8
+    ],
+    [
+     "dust",
+     0.6,
+     1.2,
+     0.2,
+     5.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.0,
+      4,
+      8.6
+     ]
+    }
+   ]
+  }
+ ]
+}

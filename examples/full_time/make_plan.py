@@ -45,13 +45,13 @@ b.fx("impact", k, 0.4, 1.9, 1.0).sfx("ding", 0.05, 0.6).sfx("ui_question", h, 0.
 b = B("Over the wall. Past the post.", GATE)
 p = b.w(3)
 goal(b, -16)
-b.at(helper1=(6.6, 0, 0), helper2=(-6.6, 0, 0), peref=(2.2, 0, 0), postref=(-2.2, 0, 0))
+b.at(helper1=(7.8, 0, 0), helper2=(-7.8, 0, 0), peref=(2.6, 0, 0), postref=(-2.6, 0, 0))
 for i, n in enumerate(("helper1", "peref", "postref", "helper2")):
     b.do(n, "jump", 0.06 + 0.03 * i, height=1.6, face="scream")
     b.do(n, "face", 0, face="angry")
-fly(b, "ball_nan_joy", (0, p, (8.5, 2.5, 4.0), (-5.5, 0.8, 9.0), 1.2), hide=p, scale=1.5, spin=500, name="nanball")
+fly(b, "ball_nan_joy", (0, p, (9.5, 2.5, 4.0), (-6.5, 0.8, 9.0), 1.2), hide=p, scale=1.5, spin=500, name="nanball")
 fly(b, "ball_nan_joy", (p, b.end + 0.1, (11.0, -10, 3.0), (3.4, -16.6, 3.2), 0.8), show=p, scale=1.5, spin=500, name="nanball2")
-b.sfx("whoosh", 0.05, 1.0).sfx("whoosh", p, 1.0).sfx("metal", b.w(5), 0.6).shot(0, (0, 0, 0, 13.6, 3, 12.0), 0.66, 0, "ground").shot(p, (5.0, -15, 0, 9.4, 5, 9.0), 0.64, 0, "ground", punch=b.w(5))
+b.sfx("whoosh", 0.05, 1.0).sfx("whoosh", p, 1.0).sfx("metal", b.w(5), 0.6).shot(0, (0, 0, 0, 15.2, 3, 12.0), 0.7, 0, "ground").shot(p, (5.0, -15, 0, 9.4, 5, 9.0), 0.64, 0, "ground", punch=b.w(5))
 b = B("Nan bit the referee. Goal!", GATE)
 c, g = b.w(1), b.w(4)
 goal(b, -4)
@@ -160,7 +160,7 @@ b.sign("FULL TIME", (0, -37.6, 21.8), f, size=3.1, color="#22c55e").sfx("ding", 
 
 # ------------------------------------------------------------------ home
 b = B("And everybody came home.", PITCH)
-WHO = (("sid", 4.2, -1.0), ("keeper", -4.4, -1.0), ("lunch", 2.4, -4.4), ("danny", -2.4, -4.4), ("mia", 6.6, -5.0), ("kai", -6.8, -5.0))
+WHO = (("sid", 4.2, -1.0), ("keeper", -4.4, -1.0), ("lunch", 2.4, -4.4), ("danny", -2.4, -4.4), ("mia", 7.4, -5.4), ("kai", -7.4, -5.4))
 b.at(benny=(0, 1.0, 0)).do("benny", "face", 0, face="joy")
 pose(b, "benny", 0.1, "both_arms_up", "joy")
 for i, (n, x, y) in enumerate(WHO):
