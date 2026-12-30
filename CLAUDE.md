@@ -61,7 +61,8 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
   the most surprising moment in the first second, one strong opening of the winning kind (no more A/B tests after Golf Town episode 2, unless they ask), a cliffhanger
   ending, and the caption and hashtags.
   Every ending screen says SEARCH "in this town sport" (`bounce/tools/end_search.py`), not an @ handle.
-- **No stills and no draft for the user** (their wish): script approved -> finished video. Check the stills yourself.
+- **No stills and no draft for the user** (their wish): script approved -> finished video. Check the stills yourself, in as few
+  looks as possible (they see every picture you open). Mini Golf episodes 2-5: no script approval either, send finished videos.
 - **Two sessions at once:** each series has its own session and branch. Put new parts in new files (`bounce/render/<series>_kit.py`),
   keep changes to shared files small, commit often, and tell the user when a branch must be merged into `main`.
 - You cannot hear the audio. Say so, and ask the user to listen to the voice and music.

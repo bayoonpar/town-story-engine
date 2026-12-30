@@ -618,7 +618,8 @@ def build(name, parent=None):
     if name not in BUILDERS:                     # golf props live with the course (render/golf_kit.py)
         import golf_kit
         import mini_kit
-        BUILDERS.update({**golf_kit.PROPS, **mini_kit.PROPS})
+        import mini_kit2
+        BUILDERS.update({**golf_kit.PROPS, **mini_kit.PROPS, **mini_kit2.PROPS})
     k = Kit("prop_" + name)
     BUILDERS[name](k)
     if parent is not None:

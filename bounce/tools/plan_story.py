@@ -28,7 +28,7 @@ plan.json
 "at": "wN" = start of the beat's N-th word (0-based), "wN+0.3" / "wN-0.2" offsets, or seconds from the beat start.
 Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face, direction), fall_back,
 drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur), get_up,
-help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
+help_up (target), jump (dx, dy, height), hop, glide (to, dur: carried along), pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
 lie, sleep (on: bed), golf_swing (at = the hit, putt, miss), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
@@ -289,11 +289,13 @@ def add_turkeys(S, b, at, actors):
             keys = [(t, x_, y_, yw, (_lerp(zk, t, z) if zk else z) + hov * math.sin(t * 2 * math.pi * 1.4), pt,
                      base * _lerp(sk, t, 1.0))
                     for (t, x_, y_, yw, z, pt) in keys]
+        if tk.get("pitch"):                                    # climbing a wall: "pitch": 90 = nose up
+            keys = [tuple(k[:5]) + (k[5] + tk["pitch"],) + tuple(k[6:]) for k in keys]
         xk = [(at(w), v) for w, v in tk.get("x_keys", [])]     # "x_keys" [["w1", 0], ["w3", 9]]: slides sideways
         if xk:
             keys = [(k[0], _ease_keys(xk, k[0])) + tuple(k[2:]) for k in keys]
         S.props.append(dict(kind="turkey", pos=(x, y, 0.0), yaw=yaw, scale=tk.get("scale", 1.0), path=keys,
-                            vis=vis, style=tk.get("style", "turkey"), flap=tk.get("flap", 7.0)))
+                            vis=vis, style=tk.get("style", "turkey"), flap=tk.get("flap", 7.0), legs_on=tk.get("legs_on", False)))
         out[tk["id"]] = (x, y)
     return out
 
@@ -567,6 +569,8 @@ def build_beat(plan, i):
         elif verb == "slide":
             slide(a, t, d.get("dist", 6.0), d.get("dur", 0.55))
             S.effect(t + 0.1, "sfx", name="whoosh", gain=0.5)
+        elif verb == "glide":                             # {"to": [x, y], "dur": 2}: carried along, legs still (riding, surfing)
+            a.move(t, d.get("dur", 2.0), {"root.x": d["to"][0], "root.y": d["to"][1]}, ease=d.get("ease", "linear"))
         elif verb == "backwards":
             backwards(a, t, t + d.get("dur", 1.4), d.get("dist", 5.0))
         elif verb == "get_up":

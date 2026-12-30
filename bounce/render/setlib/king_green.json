@@ -1,0 +1,14 @@
+{
+ "use": "King Putt's own golf hole in Tiny Town: cup at (0, -9), throne, castle, two trophy stands at (+-7.5, -10)",
+ "look": "cavern",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -18,
+  -8,
+  18,
+  9
+ ],
+ "lanes": [],
+ "spots": []
+}

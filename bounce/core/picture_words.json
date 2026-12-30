@@ -434,7 +434,7 @@
     "set:driveway",
     "set:bedroom",
     "set:dining_room"
-   ]
+   , "prop:ball_house", "set:tiny_town"]
   },
   {
    "words": [
@@ -566,7 +566,7 @@
     "verb:fall_back",
     "verb:sink",
     "prop:big_shadow"
-   ]
+   , "prop:golf_ball", "prop:ball_mom", "prop:ball_note"]
   },
   {
    "words": [
@@ -819,7 +819,7 @@
     "creature:firefly",
     "prop:golf_ball",
     "creature:condor"
-   ]
+   , "prop:ball_note"]
   },
   {
    "words": [
@@ -904,7 +904,7 @@
    "need": [
     "prop:soccer_ball",
     "prop:golf_ball"
-   ]
+   , "prop:ball_mom", "prop:ball_note"]
   },
   {
    "words": [
@@ -1043,7 +1043,7 @@
     "verb:golf_swing",
     "set:golf_club",
     "prop:golf_ball"
-   ]
+   , "set:tiny_town", "set:mini_nine", "set:king_green", "set:bunker_desert"]
   },
   {
    "words": [
@@ -1268,7 +1268,7 @@
     "creature:triplebogey",
     "actor:mom",
     "creature:condor"
-   ]
+   , "prop:ball_mom", "actor:mom_gold"]
   },
   {
    "words": [
