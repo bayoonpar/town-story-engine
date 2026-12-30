@@ -26,6 +26,10 @@ Most people using this folder are beginners: often young, often new to coding an
 | wants ideas, a script, a hook or a title | `town-story-scripts` |
 | wants a new character, different clothes, their own avatar | `new-character` |
 
+Added from outside: `social` (captions, hooks, posting plans) and the `remotion-*` skills. Videos here are made with
+Blender, so "make a video" always means `make-town-video`. Use the `remotion-*` skills only if the user asks for
+Remotion. Remotion is free for one person or a team of up to 3; a bigger company needs a paid licence.
+
 If `settings.json` does not exist yet, the user has not been set up: start with the `setup` skill before anything else.
 
 ## The commands (you run these)
@@ -52,6 +56,9 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
   enforces it.
 - **No overlaps, no back-of-head shots, nothing blocked or tiny.** `check` reports all of it.
 - If the user gives their own script, use it word for word unless they ask for changes.
+- **For every new episode of the golf channel** (the owner's standing wish; numbers and tests: `my-notes/what-works.md`):
+  the most surprising moment in the first second, two openings to test (`bounce/tools/cold_open.py`), a cliffhanger
+  ending, and the caption and hashtags.
 - You cannot hear the audio. Say so, and ask the user to listen to the voice and music.
 
 ## Map

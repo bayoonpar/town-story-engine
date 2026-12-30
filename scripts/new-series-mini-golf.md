@@ -31,12 +31,20 @@ there is a tiny town full of everybody who ever got lost, ruled by King Putt.
 person has been winning all along. It is said as a joke in episode 2 and wins the last hole in episode 5.
 
 ## Episode 1 script: It's Called MINI Golf
-length: about 65 s | words: 298
+length: about 68 s with the opening | words: 278 + the opening
 rule: every bad putt makes you smaller, forever
 loophole: the crocodile only looks for golf balls -> somebody smaller than a ball can walk right past it
+cliffhanger: Ollie is found by King Putt. "Nobody leaves."
 status: DRAFT, waiting for a yes
 
-In this town, every bad putt makes you smaller. Forever. That's why it's called mini golf. My teacher missed one. Now she fits in a lunchbox. The baker missed five. He lives in a cupcake. He says it's cozy. And I'm Ollie, the shortest kid in town. One bad putt, and I'm a snack. So I never play. But there's one secret rule. If anyone beats hole nine, everybody grows back. Nobody ever has. Because hole nine is the crocodile. And the crocodile cheats. On Saturday, my big sister Ruby tried it. She's the best putter in town. Her putt was perfect. The crocodile shut its mouth. Clunk. She got smaller. She tried again. Clunk. Even smaller. Nine putts later, my big sister was my little sister. Then the crocodile sneezed. She blew away, and fell right down the hole. Ruby! I grabbed her putter. The crocodile laughed so hard it dropped a tooth. I putted. Clunk. I got smaller. I putted. Clunk. I got smaller. Soon I was smaller than the ball. And that's when I realized. The crocodile only looks for balls. It never looks for me. So I didn't hit the ball. I climbed inside the tooth, and I walked. Past the big teeth. Over the big tongue. Past a very old sandwich. The crocodile stopped laughing. "Who's tickling me?" it said. Too late. I jumped down the hole. I fell, and fell, and fell. But the bottom wasn't dark. It had lights. It had streets. It had everybody who ever got lost. And there was Ruby, waving with both arms. "Don't wave back," she whispered. "He'll see you." Then the ground shook. And a giant golden crown came round the corner. "Welcome to my town," said King Putt. "Nobody leaves." Follow for Episode 2.
+**Opening A (danger):** I'm smaller than a golf ball. And I'm inside a crocodile.
+First picture: tiny Ollie running over a huge tongue, giant teeth closing behind.
+**Opening B (surprise):** My big sister just shrank. Now she's my little sister.
+First picture: Ruby shrinks from tall to knee-high, clunk, clunk.
+
+**Then, the same for both:**
+
+In this town, every bad putt makes you smaller. Forever. My teacher missed one. Now she fits in a lunchbox. The baker missed five. He lives in a cupcake. And I'm Ollie, the shortest kid in town. So I never play. But there's one secret rule. If anyone beats hole nine, everybody grows back. Nobody ever has. Because hole nine is the crocodile. And the crocodile cheats. On Saturday, my big sister Ruby tried it. She's the best putter in town. Her putt was perfect. The crocodile shut its mouth. Clunk. She got smaller. She tried again. Clunk. Even smaller. Nine putts later, my big sister was my little sister. Then the crocodile sneezed. She blew away, and fell right down the hole. Ruby! I grabbed her putter. The crocodile laughed so hard it dropped a tooth. I putted. Clunk. I got smaller. I putted. Clunk. I got smaller. Soon I was smaller than the ball. And that's when I realized. The crocodile only looks for balls. It never looks for me. So I didn't hit the ball. I climbed inside the tooth, and I walked. Past the big teeth. Over the big tongue. Past a very old sandwich. "Who's tickling me?" said the crocodile. Too late. I jumped down the hole. I fell, and fell, and fell. But the bottom wasn't dark. It had lights. It had streets. It had everybody who ever got lost. And there was Ruby, waving with both arms. "Don't wave back," she whispered. "He'll see you." Then the ground shook. And a giant golden crown came round the corner. "Welcome to my town," said King Putt. "Nobody leaves." Follow for Episode 2.
 
 ## To build if it gets a yes
 Two new characters (Ollie, Ruby), the crocodile hole, Tiny Town at the bottom of the hole, King Putt, and people who
