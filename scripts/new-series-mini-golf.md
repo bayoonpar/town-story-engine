@@ -57,7 +57,10 @@ In this town, every bad putt makes you smaller. Forever. My teacher missed one. 
 - **Voice and staging:** done. `examples/mini1/make_plan.py` directs the story (`mini1`) and both openings (`mini1_A`, `mini1_B`).
   `python bounce/tools/join_opening.py bounce/clips/mini1_A bounce/clips/mini1 bounce/clips/mini1_full_A` puts an opening in front.
 
-- **Preview:** approved by the owner on 30 Dec 2026. Captions: `scripts/captions-mini-golf-1.md`.
+- **Episode 1:** finished (`finished_videos/mini_golf_1_opening_A.mp4` and `_B.mp4`). Captions: `scripts/captions-mini-golf-1.md`.
+- **Episodes 2 to 5:** the owner asked for finished videos without seeing scripts or pictures first (30 Dec 2026). Scripts:
+  `scripts/mini/mini2.txt` ... `mini5.txt`. Staging: `examples/mini2` ... `mini5`. Videos: `finished_videos/mini_golf_2.mp4` ... `_5.mp4`.
+  Captions: `scripts/captions-mini-golf-2.md` ... `-5.md`.
 
 Still to do: the full video. Post only ONE opening, the kind that won the Golf Town episode 2 test.
 
