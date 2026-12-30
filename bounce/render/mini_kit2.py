@@ -407,5 +407,5 @@ def king_green(rng):
     K.area_light((0, 4, 58), (40, 40), 26000.0, "#fff1c8", shadow=False)
 
 
-PROPS = {f.__name__: f for f in (ball_mom, ball_note, cupcake_flat, lunchbox_flat, ruler, tee_board, sand_swirl, big_crown, chef_hat, big_cookie,
+PROPS = {f.__name__: f for f in (ball_mom, ball_note, cupcake_flat, lunchbox_flat, ruler, tee_board, sand_swirl, big_crown, chef_hat, big_cookie, wig,
                                  matchbox_bed, pencil_leg, pencil_legs, dad_watch, night_window)}

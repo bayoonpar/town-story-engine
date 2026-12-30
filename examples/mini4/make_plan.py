@@ -154,7 +154,7 @@ put(b, "king_putt", 0, 0, 0, "smug").do("king_putt", "face", b.w(4), face="evil"
 # 25 the price: her golf
 b = B("Ruby picked up her putter.")
 t = b.w(2)
-put(b, "ruby", 0, 0.6, 0, "happy").do("ruby", "pose", 0.02, pose={"torso.pitch": 30, "arms.swing": [40, 40], "head.nod": 10}, face="happy", keep=True).do("ruby", "hold", t, item="golf_putter").do("ruby", "pose", t, pose={"rarm.swing": 110}, face="smug", keep=True).sfx("metal", t, 0.8).shot(0, (0, 0.6, 0, 5.4, 2, 6.6), 0.58, 0)
+put(b, "ruby", 0, 0.6, 0, "happy").do("ruby", "pose", 0.02, pose={"torso.pitch": 12, "arms.swing": [40, 40]}, face="happy", keep=True).do("ruby", "hold", t, item="golf_putter").do("ruby", "pose", t, pose={"rarm.swing": 110}, face="smug", keep=True).sfx("metal", t, 0.8).shot(0, (0, 0.6, 0, 5.4, 2, 6.6), 0.58, 0)
 b = B("She held it upside down.")
 put(b, "ruby", 0, 0.6, 0, "smug").do("ruby", "hold", 0, item="golf_club_wrong").do("ruby", "look", b.w(3), turn=-14, nod=10).do("ruby", "face", b.w(4), face="sus").sfx("ui_question", b.w(3), 0.9).shot(0, (0, 0.6, 0, 5.4, 2, 7.6), 0.6, 10, punch=b.w(3))
 b = B('"What is this?" she asked.')
@@ -162,7 +162,7 @@ put(b, "ruby", -2.0, 0.6, 10, "worried").do("ruby", "hold", 0, item="golf_club_w
 put(b, "ollie", 2.2, 0.6, -20, "shock").do("ollie", "pose", b.w(2), pose="hands_on_head", face="scream", keep=True).sfx("ui_question", 0.05, 0.8).shot(0, (0, 0.6, 0, 7.8, 2, 7.0), 0.56, 0, punch=b.w(2))
 b = B("The King had stolen her golf.")
 t = b.w(3)
-put(b, "king_putt", 0, -0.6, 0, "evil").do("king_putt", "pose", t, pose=DISPLAY, face="joy", keep=True)
+put(b, "king_putt", 0, -0.6, 0, "evil").do("king_putt", "pose", t, pose="both_arms_up", face="joy", keep=True)
 b.sign("RUBY'S GOLF", (0, 0.6, 12.4), t, size=0.95, color=GOLD).fx("sparkle", t, -1.6, 1, 11).fx("sparkle", t + 0.1, 1.8, 1, 12.6).sfx("ding", t, 1.0).sfx("ui_error", b.w(5), 0.8).shot(0, (0, 0, 0, 8.6, 3, 14), 0.62, 0, "ground", punch=t)
 
 # 29 the one who never plays
@@ -179,7 +179,7 @@ b.sign("1 PLAYER", (0, 0, 7.6), t, size=0.95, color=RED).sfx("thud", t, 0.9).sho
 b = B("The one who never plays.")
 put(b, "ollie", 0, 0.6, 0, "terror").do("ollie", "look", 0.05, turn=0, nod=12).do("ollie", "pose", b.w(3), pose={"rarm.swing": 100, "rarm.twist": 60, "head.nod": 6}, face="worried", keep=True).sfx("ui_question", b.w(3), 0.7).shot(0, "ollie", "close", 0, punch=b.w(3))
 b = B('"One hole," said the King.')
-put(b, "king_putt", 0, 0, 0, "evil").do("king_putt", "pose", 0.02, pose=FINGER, face="evil", keep=True).sign("1", (-3.0, 0.4, 9.4), 0.03, size=1.3, color=GOLD).sfx("ding", 0.03, 0.8).shot(0, (0, 0, 2.6, 7.6, 2, 9.4), 0.58, 0, "ground", punch=b.w(1))
+put(b, "king_putt", 0, 0, 0, "evil").do("king_putt", "pose", 0.02, pose=FINGER, face="evil", keep=True).sign("1", (-2.9, 0.4, 7.6), 0.03, size=1.2, color=GOLD).sfx("ding", 0.03, 0.8).shot(0, (-0.6, 0, 2.2, 9.0, 2, 9.8), 0.58, 0, "ground", punch=b.w(1))
 b = B('"If you lose, everybody turns to gold."')
 t = b.w(4)
 for i, (n, gname, x) in enumerate((("mom", "mom_gold", 4.4), ("ruby", "ruby_gold", 0.0), ("dad", "dad_gold", -4.4))):
@@ -202,7 +202,7 @@ b.ball((0, h, (0, -1.0, 0), (0, -1.0, 0), 0), (h, h + 0.4, (0, -1.0, 0), (-3.8, 
 b.sfx("wood_knock", h, 1.0).sfx("ui_error", h + 0.35, 0.9).shot(0, (0.6, -1.0, 0, 7.6, 4, 7.2), 0.56, 0, "ground").shot(b.w(4, -0.03), (-0.6, -3.0, 0, 11.4, 8, 10.4), 0.58, 0, kick=h)
 b = B("Follow for the finale.")
 put(b, "king_putt", 0, -4.6, 0, "evil").do("king_putt", "pose", 0.05, pose="both_arms_up", face="joy", keep=True)
-put(b, "ollie", 0, 2.0, 0, "terror").do("ollie", "hold", 0, item="golf_putter", arm="down").do("ollie", "hop", b.w(3), face="scream")
+put(b, "ollie", 2.7, 1.4, 8, "terror").do("ollie", "hold", 0, item="golf_putter", arm="down").do("ollie", "hop", b.w(3), face="scream")
 b.d["place"]["dad_gold"] = [5.0, -3.0, -8]
 b.do("dad_gold", "pose", 0, pose=OPEN_ARMS, face="scream", keep=True)
 b.d["place"]["mom_gold"] = [-5.0, -3.0, 8]

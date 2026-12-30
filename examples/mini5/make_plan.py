@@ -246,7 +246,7 @@ b = B("That night, something tapped on my window.", ROOM, look="hall_night", siz
 t = b.w(3)
 b.d["place"]["ollie"] = [-1.6, -2.0, 0]
 b.do("ollie", "face", 0, face="sleep").do("ollie", "pose", 0, pose={"head.tilt": 12, "head.nod": 8}, face="sleep", keep=True).do("ollie", "pose", t, pose="rest", face="shock", keep=True).do("ollie", "hop", t, face="shock").do("ollie", "look", b.w(5), turn=30, nod=0).do("ollie", "face", b.w(6), face="terror")
-b.prop("night_window", (1.4, -6.6, 1.4), name="window", scale=0.85)
+b.prop("night_window", (1.4, -6.6, 1.4), name="window", scale=0.85, show=round(t - 0.04, 3))
 for i in range(3):
     b.sfx("wood_knock", t + 0.16 * i, 1.0)
 b.shot(0, (-0.4, -2.0, 0, 6.0, 2, 5.0), 0.5, 0).shot(t - 0.04, (0.4, -4, 0, 9.4, 4, 8.4), 0.6, 0, punch=t + 0.02)
@@ -257,7 +257,7 @@ ant(b, "happy", at=(-6.5, -9, -14), s=2.5, z_keys=[[0, -14], [b.w(1), -12], [b.w
 b.fx("dust", b.w(1), -4, -1, 0.5, 2.0).sfx("cannon_boom", b.w(1), 1.0).sfx("thud", b.w(1) + 0.4, 1.0).shot(0, (-4, -8, 0, 24, 10, 21), 0.62, 0, "ground", kick=b.w(1) + 0.35)
 b = B("Follow for what happens next.", "driveway", look="night", sizes=dict(ollie=0.72))
 ant(b, "happy", at=(-3.4, -9, -8), s=2.2, z_keys=[[0, 0], [b.w(3), 0], [b.w(3) + 0.2, 0.9], [b.w(3) + 0.4, 0]])
-put(b, "ollie", 3.4, 4.0, 10, "shock").do("ollie", "face", b.w(3), face="grin").do("ollie", "wave", b.w(3), face="grin")
-b.sign("FOLLOW!", (0, -1.0, 17.0), 0.0, size=1.25).sfx("ui_confirm", b.w(1), 0.9).shot(0, (0, -3, 0, 14.6, 8, 20), 0.62, 0, "ground", punch=b.w(3))
+put(b, "ollie", 5.0, 0.4, 10, "shock").do("ollie", "face", b.w(3), face="grin").do("ollie", "wave", b.w(3), face="grin")
+b.sign("FOLLOW!", (0, 1.5, 19.5), 0.0, size=1.3).sfx("ui_confirm", b.w(1), 0.9).shot(0, (0.6, -3, 0, 16.6, 8, 22), 0.6, 0, "ground", punch=b.w(3))
 
 finish(extras=("buddy", "jo"))
