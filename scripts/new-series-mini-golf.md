@@ -57,7 +57,9 @@ In this town, every bad putt makes you smaller. Forever. My teacher missed one. 
 - **Voice and staging:** done. `examples/mini1/make_plan.py` directs the story (`mini1`) and both openings (`mini1_A`, `mini1_B`).
   `python bounce/tools/join_opening.py bounce/clips/mini1_A bounce/clips/mini1 bounce/clips/mini1_full_A` puts an opening in front.
 
-Still to do: the owner's OK on the preview, the full video, the captions (`scripts/captions-mini-golf-1.md`).
+- **Preview:** approved by the owner on 30 Dec 2026. Captions: `scripts/captions-mini-golf-1.md`.
+
+Still to do: the full video with both openings.
 
 ## Two spare ideas
 1. **The Caddie**: "In this town, your caddie has to carry everything you say." Say your bag weighs a ton, and it does.

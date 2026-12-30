@@ -1,6 +1,6 @@
 # Sports ideas for "In this town"
 
-Status: pitched to the owner on 30 Dec 2026, **the owner picked FOOTBALL (30 Dec 2026): series 3, after Mini Golf (series 2, 5 episodes)**. Not yet checked against other channels' videos.
+Status: pitched to the owner on 30 Dec 2026, **the owner picked FOOTBALL (30 Dec 2026): series 3, after Mini Golf (series 2, 5 episodes)**. The plan: `scripts/new-series-football.md`. Not yet checked against other channels' videos.
 Suggested plan: one sport = one short series, so people have a reason to follow. Order: the finished golf episodes, Mini Golf, then these.
 
 | sport | rule | loophole | cliffhanger |
