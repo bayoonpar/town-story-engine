@@ -687,6 +687,8 @@ def build_beat(plan, i):
             else:
                 st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
             st_["box"] = False
+            if isinstance(d.get("at"), (int, float)) and d["at"] < 0:      # "at": -0.9: already sitting when the scene opens
+                t = float(d["at"])
             done = SI.sit(a, t, seat=st_, scene=S, face=d.get("face"))
             if on.startswith("swing"):
                 done = U.hold_ropes(a, done)

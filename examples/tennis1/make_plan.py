@@ -262,7 +262,7 @@ for q in ("mia", "kai"):
 b.sfx("ui_drop", s, 0.8).shot(0, (0, -6, 0, 13.4, 6, 12.6), 0.62, 0, "ground", kick=c).shot(s - 0.03, (0, 0, 0, 9.0, 3, 6.6), 0.6, 0, punch=T(b, "everyone"))
 b = B("The moustache came back too. On the cat.", COURT)
 m, c = T(b, "moustache"), T(b, "on")
-faces(b, bare="happy").at(bare=(1.4, 0, -8)).do("bare", "look", 0.05, turn=0, nod=-10).do("bare", "face", c, face="shock").do("bare", "look", c, turn=-40, nod=22)
+faces(b, bare="happy").at(bare=(1.4, 0, -8)).do("bare", "look", 0.05, turn=0, nod=-10).do("bare", "face", c, face="shock").do("bare", "look", c, turn=40, nod=22)
 b.bird("cat", "cat:happy", at=[-2.0, 1.2, 0], scale=1.05)
 b.prop("moustache", (-2.0, 2.62, 2.5), name="mo", scale=1.0, show=round(m, 3), path=[[m, -0.2, 2.8, 90, 9, 90], [c - 0.05, -2.0, 2.66, 0, 4.2, 20], [c + 0.08, -2.0, 2.62, 0, 2.48, 0], [b.end + 0.1, -2.0, 2.62, 0, 2.48, 0]])
 b.fx("sparkle", m, 0, 2, 7).sfx("ui_pop", m, 0.9).sfx("boing", c + 0.08, 0.9).shot(0, (0, 0, 0, 7.6, 3, 7.4), 0.6, 0).shot(c - 0.05, (-2.0, 1.2, 0, 4.0, 3, 4.6), 0.66, 0, punch=T(b, "cat"))
