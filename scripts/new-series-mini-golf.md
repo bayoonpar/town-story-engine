@@ -31,11 +31,11 @@ there is a tiny town full of everybody who ever got lost, ruled by King Putt.
 person has been winning all along. It is said as a joke in episode 2 and wins the last hole in episode 5.
 
 ## Episode 1 script: It's Called MINI Golf
-length: about 68 s with the opening | words: 278 + the opening
+length: about 53 s with the opening | words: 219 + the opening
 rule: every bad putt makes you smaller, forever
 loophole: the crocodile only looks for golf balls -> somebody smaller than a ball can walk right past it
 cliffhanger: Ollie is found by King Putt. "Nobody leaves."
-status: DRAFT, waiting for a yes
+status: APPROVED on 30 Dec 2026 (cut from 278 words, because most viewers leave before 20 s). The Episode 2 test picks the opening: danger = A, surprise = B
 
 **Opening A (danger):** I'm smaller than a golf ball. And I'm inside a crocodile.
 First picture: tiny Ollie running over a huge tongue, giant teeth closing behind.
@@ -44,11 +44,16 @@ First picture: Ruby shrinks from tall to knee-high, clunk, clunk.
 
 **Then, the same for both:**
 
-In this town, every bad putt makes you smaller. Forever. My teacher missed one. Now she fits in a lunchbox. The baker missed five. He lives in a cupcake. And I'm Ollie, the shortest kid in town. So I never play. But there's one secret rule. If anyone beats hole nine, everybody grows back. Nobody ever has. Because hole nine is the crocodile. And the crocodile cheats. On Saturday, my big sister Ruby tried it. She's the best putter in town. Her putt was perfect. The crocodile shut its mouth. Clunk. She got smaller. She tried again. Clunk. Even smaller. Nine putts later, my big sister was my little sister. Then the crocodile sneezed. She blew away, and fell right down the hole. Ruby! I grabbed her putter. The crocodile laughed so hard it dropped a tooth. I putted. Clunk. I got smaller. I putted. Clunk. I got smaller. Soon I was smaller than the ball. And that's when I realized. The crocodile only looks for balls. It never looks for me. So I didn't hit the ball. I climbed inside the tooth, and I walked. Past the big teeth. Over the big tongue. Past a very old sandwich. "Who's tickling me?" said the crocodile. Too late. I jumped down the hole. I fell, and fell, and fell. But the bottom wasn't dark. It had lights. It had streets. It had everybody who ever got lost. And there was Ruby, waving with both arms. "Don't wave back," she whispered. "He'll see you." Then the ground shook. And a giant golden crown came round the corner. "Welcome to my town," said King Putt. "Nobody leaves." Follow for Episode 2.
+In this town, every bad putt makes you smaller. Forever. My teacher missed one. Now she fits in a lunchbox. The baker missed five. He lives in a cupcake. I'm Ollie, the shortest kid in town, so I never play. But there's one secret rule. Beat hole nine, and everybody grows back. Nobody ever has. Because hole nine is the crocodile. And the crocodile cheats. My big sister Ruby tried it. Her putt was perfect. The crocodile shut its mouth. Clunk. She got smaller. Nine putts later, my big sister was my little sister. Then the crocodile sneezed. She blew away, right down the hole. Ruby! I grabbed her putter. The crocodile laughed so hard, it dropped a tooth. I putted. Clunk. Again. Clunk. Soon I was smaller than the ball. And that's when I realized. The crocodile only looks for balls. It never looks for me. So I climbed inside the tooth, and I walked. Over the giant tongue. "Who's tickling me?" said the crocodile. Too late. I jumped down the hole. But the bottom wasn't dark. It had lights. It had streets. And there was Ruby, waving. "Don't wave back," she whispered. "He'll see you." Then a giant golden crown came round the corner. "Welcome to my town," said King Putt. "Nobody leaves." Follow for Episode 2.
 
-## To build if it gets a yes
-Two new characters (Ollie, Ruby), the crocodile hole, Tiny Town at the bottom of the hole, King Putt, and people who
-shrink in steps (the program can already make creatures grow and shrink; people need the same).
+## Built so far (all in the program, ready to stage)
+- **Characters:** `ollie` (size 0.72), `ruby`, `king_putt`. They are painted by `tools/painted_cast.py`.
+- **The crocodile:** creature `croc[:shut|:half|:open|:wide][:laugh|:sneeze|:mad|:tickle][:notooth][:notongue]`.
+- **Places:** `mini_nine` (hole nine), `croc_mouth` (inside him), `tiny_town`.
+- **Things:** `lunchbox`, `cupcake`, `croc_tooth` (worn over Ollie, eye holes and all), `mouth_teeth`.
+- **People can shrink:** `{"who": "ruby", "do": "shrink", "to": 0.65, "at": "w3"}`.
+
+Still to do: the voice, the staging, the preview, the full video.
 
 ## Two spare ideas
 1. **The Caddie**: "In this town, your caddie has to carry everything you say." Say your bag weighs a ton, and it does.

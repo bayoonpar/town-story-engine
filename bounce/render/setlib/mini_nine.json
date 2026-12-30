@@ -1,0 +1,14 @@
+{
+  "use": "minigolf: hole nine, the lane that leads to the crocodile (add the creature croc), a colourful minigolf park",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -10,
+    -6,
+    12,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

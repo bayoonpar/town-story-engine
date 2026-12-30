@@ -133,6 +133,8 @@ class Actor:
         self.face_keys = []     # (t, face name) for expression swaps
         self.events = []        # recorded key moments (see event())
         self.visible = [(0.0, True)]
+        self.size = 1.0          # how big the whole person is (1 = normal); size_to() shrinks / grows them later
+        self.size_keys = []      # (t, size, dur)
 
     # -------------------------------------------------- authoring
     def value(self, c, t):
@@ -325,6 +327,21 @@ class Actor:
                     out[cc] = out.get(cc, 0.0) + vv
         return out
 
+    def size_to(self, t, size, dur=0.22):
+        """Shrink or grow the whole person to `size` (1 = normal) from t on, with a small rubbery overshoot."""
+        self.size_keys.append((t, size, dur))
+        self.size_keys.sort()
+
+    def size_at(self, t):
+        v = self.size
+        for t0, s, dur in self.size_keys:
+            if t < t0:
+                break
+            u = min(1.0, (t - t0) / dur) if dur > 0 else 1.0
+            k = u * u * (3 - 2 * u) + 0.55 * math.sin(math.pi * u) * u * u       # goes a little too far, comes back
+            v = v + (s - v) * k
+        return max(0.02, v)
+
     def world(self, t):
         """Final posed state at t (springs + layers + pivot + ground contact): loc, yaw (rad), joint eulers."""
         p = self.sample(t)
@@ -343,8 +360,8 @@ class Actor:
         z = p["root.z"]
         g = max(0.0, min(1.0, p["root.ground"]))
         if g > 0:
-            z = z - g * lowest_point(eul)
-        return dict(loc=(x, y, z), yaw=math.radians(p["root.yaw"]), eul=eul, pose=p)
+            z = z - g * lowest_point(eul) * self.size_at(t)
+        return dict(loc=(x, y, z), size=self.size_at(t), yaw=math.radians(p["root.yaw"]), eul=eul, pose=p)
 
     def bounds(self, t, hair=0.6):
         """World-space box of the posed body at t: dict(min=(x,y,z), max=(x,y,z), head=(x,y,z) head centre,
@@ -354,12 +371,14 @@ class Actor:
         yw = w["yaw"]
         c, s_ = math.cos(yw), math.sin(yw)
         lx, ly, lz = w["loc"]
+        k = w["size"]
+        pts = [(px * k, py * k, pz * k) for px, py, pz in pts]
         wp = [(lx + px * c - py * s_, ly + px * s_ + py * c, lz + pz) for px, py, pz in pts]
-        hx, hy, hz = head
+        hx, hy, hz = (v * k for v in head)
         hw = (lx + hx * c - hy * s_, ly + hx * s_ + hy * c, lz + hz)
         mn = tuple(min(q[i] for q in wp) for i in range(3))
         mx = tuple(max(q[i] for q in wp) for i in range(3))
-        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + 0.6 + hair))
+        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + (0.6 + hair) * k), size=k)
 
     def event(self, t, name, **data):
         """Record a key moment of a move (e.g. "land", "impact", "contact", "sit", "stop") so cameras and
@@ -654,6 +673,8 @@ class Scene:
                     loc=(x, y, z), yaw=w["yaw"],
                     joints={k: [round(x, 5) for x in v] for k, v in eul.items()},
                     face=a.face_at(t), vis=a.visible_at(t))
+                if a.size != 1.0 or a.size_keys:
+                    fr["actors"][a.name]["size"] = round(w["size"], 4)
                 if getattr(a, "girth_keys", None):                    # belly size 0..1 (plan_story sink/girth)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.girth_keys):

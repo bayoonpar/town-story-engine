@@ -462,7 +462,8 @@ def golf_swing(S, a, t, putt=False, miss=False, t0=0.0, t1=99.0, face=None):
         S.effect(t, "sfx", name="wood_knock", gain=0.5 if putt else 1.0)
         if not putt:
             yaw = math.radians(a.value("root.yaw", t))
-            bx, by = a.value("root.x", t) - math.sin(yaw) * 2.3, a.value("root.y", t) + math.cos(yaw) * 2.3
+            k2 = 2.3 * a.size_at(t)
+            bx, by = a.value("root.x", t) - math.sin(yaw) * k2, a.value("root.y", t) + math.cos(yaw) * k2
             S.effect(t, "impact", pos=(bx, by, 0.5))
             S.effect(t, "dust", pos=(bx, by, 0.0), n=5, spread=1.4)
 
@@ -499,6 +500,9 @@ def build_beat(plan, i):
             _sink_layer(actors[name])
             if BELLY:
                 girth_to(actors[name], 0.0, pl[3] / GIRTH_AT, 0.0)
+    for name, sz in {**plan.p.get("sizes", {}), **b.get("sizes", {})}.items():   # "sizes": {"ollie": 0.72} (1 = normal)
+        if name in actors:
+            actors[name].size = float(sz)
     for name, st in (b.get("bugs") or {}).items():      # "bugs": {"lily": 2} = starts the beat at that bug stage
         if name in actors:
             actors[name].bug_start = float(st)
@@ -560,6 +564,11 @@ def build_beat(plan, i):
             FL.get_up(tg, t + 0.6, scene=S)
             straighten(a, t + 0.8)
             S.effect(t + 0.7, "sfx", name="boing", gain=0.4)
+        elif verb in ("shrink", "grow"):                  # {"who", "do": "shrink", "to": 0.5, "at": "w3"}
+            a.size_to(t, float(d["to"]), d.get("dur", 0.22))
+            S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5 * a.size_at(max(0.0, t - 0.01))))
+            S.effect(t, "sfx", name=d.get("sound", "boing"), gain=d.get("gain", 0.8))
+            reactions.append((t, a))
         elif verb == "jump":
             J.jump(a, t, dx=d.get("dx", 0.0), dy=d.get("dy", 0.0), height=d.get("height"), scene=S)
         elif verb == "hop":

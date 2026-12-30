@@ -476,3 +476,11 @@ its WIDTH: `make_plan.py` shrinks a shot's `size` so the whole box fits.
 Creature `condor[:open][:cry][:nice][:hug][:kid]` (`:kid` = Chip as a condor). Props `school_mini`, `pizza_shop`, `mulligan` (a card, can be
 held), `mohawk`, `feather_arms`, `big_wings`, `nose_beak`. `add_turkeys` creatures take `flap` (wing beats a second). Something a creature
 carries follows the creature's `z_keys` ease: see `lifted()`.
+
+**Mini Golf Town** (`bounce/render/mini_kit.py`; pictures: `PART=people|croc|nine|mouth|town|props|shrink python bounce/run.py
+bounce/scenes/minitest.py --fps 24 --sheet-only --out <folder>`, ~10 s each): sets `mini_nine` (hole nine: put the creature `croc` at
+[0, -16, 0], scale 1.3; a putt with yaw 90 rolls toward it), `croc_mouth` (inside him: way out at y -26, hole at (0, 20); prop
+`mouth_teeth` at (0, -27.5), z 11 = half open, slide it down to z 5 to shut) and `tiny_town` (look `cavern`). Creature
+`croc[:shut|:half|:open|:wide][:laugh|:sneeze|:mad|:tickle][:notooth][:notongue]`. Props `lunchbox` (somebody of size ~0.35 stands inside),
+`cupcake`, `croc_tooth`, `mouth_teeth`. **People sizes:** `"sizes": {"ollie": 0.72}` in the plan (every beat) or in one beat; verbs `shrink` /
+`grow` with `"to": size` change it with a pop, sparkle and boing. Inside `croc_mouth` and `tiny_town` everybody is size 1: the world is big.

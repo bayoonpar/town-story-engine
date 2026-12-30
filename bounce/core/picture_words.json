@@ -159,7 +159,9 @@
     "teeth"
    ],
    "need": [
-    "held:toothbrush"
+    "held:toothbrush",
+    "creature:croc",
+    "prop:mouth_teeth"
    ]
   },
   {
@@ -191,7 +193,8 @@
     "set:cafeteria",
     "prop:lunch",
     "held:lunch",
-    "held:tray"
+    "held:tray",
+    "prop:lunchbox"
    ]
   },
   {
@@ -417,7 +420,8 @@
    ],
    "need": [
     "set:school_front",
-    "set:driveway"
+    "set:driveway",
+    "set:tiny_town"
    ]
   },
   {
@@ -661,7 +665,8 @@
    "need": [
     "face:joy",
     "face:grin",
-    "face:happy"
+    "face:happy",
+    "creature:croc"
    ]
   },
   {
@@ -1081,7 +1086,9 @@
     "set:golf_tee4",
     "set:golf_19",
     "set:golf_18",
-    "set:golf_peak"
+    "set:golf_peak",
+    "set:mini_nine",
+    "set:croc_mouth"
    ]
   },
   {
@@ -1382,6 +1389,82 @@
    "need": [
     "held:mulligan",
     "prop:mulligan"
+   ]
+  },
+  {
+   "words": [
+    "crocodile"
+   ],
+   "need": [
+    "creature:croc",
+    "set:croc_mouth"
+   ]
+  },
+  {
+   "words": [
+    "lunchbox"
+   ],
+   "need": [
+    "prop:lunchbox"
+   ]
+  },
+  {
+   "words": [
+    "cupcake"
+   ],
+   "need": [
+    "prop:cupcake"
+   ]
+  },
+  {
+   "words": [
+    "tooth"
+   ],
+   "need": [
+    "prop:croc_tooth"
+   ]
+  },
+  {
+   "words": [
+    "tongue"
+   ],
+   "need": [
+    "creature:croc",
+    "set:croc_mouth"
+   ]
+  },
+  {
+   "words": [
+    "crown"
+   ],
+   "need": [
+    "actor:king_putt"
+   ]
+  },
+  {
+   "words": [
+    "smaller"
+   ],
+   "need": [
+    "verb:shrink"
+   ]
+  },
+  {
+   "words": [
+    "putter"
+   ],
+   "need": [
+    "held:golf_putter",
+    "verb:golf_swing"
+   ]
+  },
+  {
+   "words": [
+    "streets"
+   ],
+   "need": [
+    "set:tiny_town",
+    "set:school_front"
    ]
   }
  ]

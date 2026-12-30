@@ -109,6 +109,11 @@ PROPS = {
     "bus":          dict(size=(38.0, 8.6, 10.5)),
     "splash":       dict(size=(4.4, 4.4, 4.6)),
     "sand_pile":    dict(size=(5.6, 4.6, 1.5)),
+    # mini golf (render/mini_kit.py)
+    "lunchbox":     dict(size=(4.4, 3.0, 3.6)),
+    "cupcake":      dict(size=(3.9, 3.9, 5.6)),
+    "croc_tooth":   dict(size=(3.4, 3.4, 5.6)),
+    "mouth_teeth":  dict(size=(29.0, 3.8, 5.0)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

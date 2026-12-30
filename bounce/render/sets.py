@@ -89,6 +89,10 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     ambient=dict(color="#b48ad8", strength=0.55),
     sky=[(0.0, "#ffcf8a"), (0.05, "#ff9a62"), (0.2, "#e2607a"), (0.55, "#6a4aa8"), (1.0, "#2d2a6e")],
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
+LOOKS["cavern"] = dict(LOOKS["day"], exposure=0.0, bloom=0.6, bloom_threshold=0.85,   # Tiny Town, deep down a golf hole: warm lamps
+                       haze=dict(color="#6b4128", start=45.0, scale=120.0, max=0.45),
+                       sun=dict(energy=1.7, elev=62.0, az=-30.0, color="#ffe0ae", angle=5.0),
+                       ambient=dict(color="#c79a86", strength=0.5))
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",

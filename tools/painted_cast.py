@@ -53,6 +53,21 @@ _townie("jo", "#6B4430", "mia", "#38bdf8", "#ffffff", "#ffe14d", "#ffe14d", "#ff
 _townie("max", "#F5CDB0", "jax", "#475569", "#ffd23f", "#ffd23f", "#475569", "#e3c48d")
 
 
+# --- Mini Golf Town (the second series)
+CAST["ollie"] = dict(role="the shortest kid in town (narrator of Mini Golf Town): propeller hat, hand-me-down shirt", height=0.72,
+                     skin="#F5CDB0", hair="jax", fringe=0.34, hair_tint="#ff6a30", hat=dict(kind="propeller"),
+                     top=dict(kind="polo", color="#ffd21f", trim="#2563eb", cut=-0.32),
+                     bottom=dict(kind="shorts", color="#2563eb", shoes="#ef4444", socks="#ffffff", cut=-0.34))
+CAST["ruby"] = dict(role="Ollie's big sister, the best putter in town", height=1.0, skin="#F5CDB0", hair="skye:Sam", fringe=0.36,
+                    hair_tint="#ff6a30", hat=dict(kind="visor", color="#ffffff", brim="#1e2a5a", size=1.17),
+                    top=dict(kind="stripes", color="#ff3355", trim="#ffffff"),
+                    bottom=dict(kind="skirt", color="#1e2a5a", shoes="#ffffff", socks="#ff3355"))
+CAST["king_putt"] = dict(role="King Putt, the ruler of Tiny Town (giant crown, white beard, red robe)", height=1.0, skin="#EAB892",
+                         hair="santa:Whitebeard", hat=dict(kind="crown", color="#ffc81e", brim="#ffffff"), cape="#c4122f",
+                         top=dict(kind="robe", color="#d81b3c", trim="#ffffff", belt="#ffc81e"),
+                         bottom=dict(kind="robe", color="#d81b3c", trim="#ffffff", shoes="#ffc81e", socks="#ffc81e"))
+
+
 def rgb(h):
     h = h.lstrip("#")
     return np.array([int(h[i:i + 2], 16) / 255.0 for i in (0, 2, 4)])
@@ -65,14 +80,14 @@ def paint_top(part, x, y, z, n, S):
     front, top = n[2] < -0.5, n[1] > 0.5
     k, white = t["kind"], np.array([0.96, 0.96, 0.96])
     if part == "arm":
-        longs = k in ("argyle", "blazer")
+        longs = k in ("argyle", "blazer", "robe")
         if k == "argyle":
             out[:] = rgb(t["shirt"])
         if k == "stripes":
             out[(np.floor((y + 1) / 0.25) % 2) == 0] = trim
-        cut = -0.62 if longs else 0.22
-        cuff = (y < cut + 0.13) & (y >= cut)
-        out[cuff] = rgb(t["shirt"]) * 0.93 if longs else (trim if k != "stripes" else base)
+        cut = -0.62 if longs else t.get("cut", 0.22)
+        cuff = (y < cut + (0.3 if k == "robe" else 0.13)) & (y >= cut)
+        out[cuff] = trim if k == "robe" else rgb(t["shirt"]) * 0.93 if longs else (trim if k != "stripes" else base)
         out[y < cut] = skin
         if n[1] < -0.5:
             out[:] = skin
@@ -87,7 +102,16 @@ def paint_top(part, x, y, z, n, S):
             line = (np.abs(((u + v + 1) % 2) - 1) < 0.05) | (np.abs(((u - v + 1) % 2) - 1) < 0.05)
             out[line] = white
         out[(y < -0.86) & (abs(n[1]) < 0.5)] = base * 0.75
-    if front:
+    if k == "robe":                                        # a king: white fur down the front, golden belt
+        if front:
+            out[np.abs(x) < 0.27] = trim
+            out[(np.abs(np.abs(x) - 0.13) < 0.045) & (np.floor((y + 1 + 0.17 * (x > 0)) / 0.17) % 2 == 0)] = np.array([0.12, 0.12, 0.15])
+        if abs(n[1]) < 0.5:
+            out[np.abs(y + 0.62) < 0.13] = rgb(t["belt"])
+            if front:
+                out[(np.abs(x) < 0.24) & (np.abs(y + 0.62) < 0.2)] = rgb(t["belt"]) * 0.8
+                out[(np.abs(x) < 0.13) & (np.abs(y + 0.62) < 0.1)] = rgb("#38bdf8")
+    elif front:
         ax = np.abs(x)
         if k in ("blazer", "argyle"):                       # V neck: shirt (and tie) inside the V
             v = ax < (y - 0.02) * 0.48
@@ -120,7 +144,10 @@ def paint_leg(x, y, z, n, S):
     b, skin = S["bottom"], rgb(S["skin"])
     base, shoe, sock = rgb(b["color"]), rgb(b["shoes"]), rgb(b["socks"])
     out = np.tile(base, (len(x), 1))
-    cut = {"shorts": -0.02, "skirt": 0.25}.get(b["kind"])
+    cut = b.get("cut", {"shorts": -0.02, "skirt": 0.25}.get(b["kind"]))
+    if b["kind"] == "robe":
+        out[y < -0.34] = rgb(b["trim"])                    # fur hem
+        out[(np.abs(y + 0.52) < 0.05) & (np.floor((x + z + 4) / 0.17) % 2 == 0)] = np.array([0.12, 0.12, 0.15])
     if cut is not None:
         out[y < cut] = skin
         out[(y < cut + 0.07) & (y >= cut)] = base * 0.82
@@ -240,14 +267,87 @@ def hat(h):
                 _acc("cap button", _shell([_ring(0.09 * math.cos(q), 0.09 * math.cos(q), 0.91 + 0.06 * math.sin(q), 0.03, 12)
                                            for q in np.linspace(0, 1.55, 4)]), h["brim"])]
     if k == "visor":
-        rows = [_ring(0.70, 0.70, 0.20, 0.0), _ring(0.74, 0.74, 0.20, 0.0), _ring(0.73, 0.73, 0.44, 0.0), _ring(0.69, 0.69, 0.44, 0.0),
-                _ring(0.70, 0.70, 0.20, 0.0)]
-        return [_acc("visor", _shell(rows), h["color"]), _acc("visor brim", _brim(0.28, 0.70, 1.0, 0.40, 0.05), h["brim"])]
+        g, up = h.get("size", 1.0), 0.16 if "size" in h else 0.0       # size > 1: worn over big hair
+        rows = [_ring(r * g, r * g, y + up, 0.0) for r, y in ((0.70, 0.20), (0.74, 0.20), (0.73, 0.44), (0.69, 0.44), (0.70, 0.20))]
+        return [_acc("visor", _shell(rows), h["color"]), _acc("visor brim", _brim(0.28 + up, 0.70 * g, 1.0, 0.40, 0.05), h["brim"])]
     if k == "flat":
         rows = [_ring(0.66, 0.66, 0.30, 0.0), _ring(0.80, 0.86, 0.40, -0.04), _ring(0.80, 0.88, 0.55, -0.08, tilt=0.16),
                 _ring(0.62, 0.68, 0.70, -0.04, tilt=0.16), _ring(0.3, 0.34, 0.76, 0.0, tilt=0.16), _ring(0.01, 0.01, 0.77, 0.0)]
         return [_acc("flat cap", _shell(rows), h["color"]), _acc("flat cap brim", _brim(0.36, 0.68, 1.0, 0.28, 0.05), h["brim"])]
+    if k == "propeller":                                   # a beanie in six colours with a propeller on top
+        out = []
+        for i, c in enumerate(("#ef4444", "#ffd21f", "#2563eb") * 2):
+            a0 = math.pi / 3 * i
+            rows = [[(0.76 * math.cos(q) * math.cos(a0 + math.pi / 3 * j / 6), 0.40 + 0.50 * math.sin(q),
+                      0.03 + 0.76 * math.cos(q) * math.sin(a0 + math.pi / 3 * j / 6)) for j in range(7)]
+                    for q in np.linspace(0, 1.55, 9)]
+            out.append(_acc("beanie", _shell(rows), c))
+        rows = [_ring(0.70, 0.70, 0.32, 0.03), _ring(0.80, 0.80, 0.32, 0.03), _ring(0.80, 0.80, 0.46, 0.03), _ring(0.70, 0.70, 0.46, 0.03)]
+        return out + [_acc("beanie band", _shell(rows), "#ffffff"),
+                      _acc("propeller pin", _shell([_ring(0.05, 0.05, y, 0.03, 10) for y in (0.86, 1.22)] + [_ring(0.12, 0.12, 1.22, 0.03, 10),
+                                                    _ring(0.12, 0.12, 1.32, 0.03, 10), _ring(0.01, 0.01, 1.36, 0.03, 10)]), "#ffffff"),
+                      _acc("propeller", _blocks([((0.78, 0.06, 0.24), (0.42, 1.24, 0.03), 14)]), "#ef4444"),
+                      _acc("propeller", _blocks([((0.78, 0.06, 0.24), (-0.42, 1.24, 0.03), -14)]), "#22c55e")]
+    if k == "crown":                                       # far too big for him, on purpose
+        n, spikes = 60, 6
+        def ring(r, y, zig=0.0):
+            return [(r * math.cos(a) * (1 + 0.10 * z), y + 0.1 + zig * z, r * math.sin(a) * (1 + 0.10 * z))
+                    for a, z in ((2 * math.pi * j / n + math.pi / 2, abs(1 - 2 * ((j * spikes / n) % 1.0))) for j in range(n))]
+        gold = _shell([ring(1.02, 0.50), ring(1.10, 0.50), ring(1.24, 1.05), ring(1.38, 1.35, 1.05), ring(1.28, 1.35, 1.05), ring(1.14, 1.05), ring(1.02, 0.50)])
+        fur = _shell([_ring(1.0 + 0.17 * math.cos(q), 1.0 + 0.17 * math.cos(q), 0.6 + 0.17 * math.sin(q), 0.0, 40)
+                      for q in np.linspace(-math.pi, math.pi, 11)])
+        out = [_acc("crown", gold, h["color"]), _acc("crown fur", fur, h["brim"]),
+               _acc("crown velvet", _shell([_ring(1.06 * math.cos(q), 1.06 * math.cos(q), 0.6 + 0.75 * math.sin(q), 0.0, 30)
+                                            for q in np.linspace(0, 1.55, 7)]), "#a3122c")]
+        for i in range(spikes):
+            a = 2 * math.pi * i / spikes + math.pi / 2
+            out.append(_acc("crown ball", _ball((1.46 * math.cos(a), 2.58, 1.46 * math.sin(a)), 0.17), "#fff3b0"))
+            b = a + math.pi / spikes
+            out.append(_acc("gem", _ball((1.22 * math.cos(b), 1.05, 1.22 * math.sin(b)), 0.19), ("#38bdf8", "#22c55e", "#e11d48")[i % 3]))
+            out.append(_acc("gem", _ball((1.27 * math.cos(a), 1.25, 1.27 * math.sin(a)), 0.23), ("#e11d48", "#a855f7", "#38bdf8")[i % 3]))
+        return out
     return []
+
+
+def _ball(c, r, n=14):
+    return _shell([[(c[0] + r * math.cos(q) * math.cos(a), c[1] + r * math.sin(q), c[2] + r * math.cos(q) * math.sin(a))
+                    for a in (2 * math.pi * j / n for j in range(n))] for q in np.linspace(-1.56, 1.56, 8)])
+
+
+def _blocks(boxes):
+    """[(size, centre, tilt about z in degrees), ...] -> one mesh with hard edges."""
+    V, N, F = [], [], []
+    for size, c, tilt in boxes:
+        s, co = math.sin(math.radians(tilt)), math.cos(math.radians(tilt))
+        for ax in range(3):
+            for sg in (-1, 1):
+                u, w = (ax + 1) % 3, (ax + 2) % 3
+                b = len(V)
+                nr = np.zeros(3)
+                nr[ax] = sg
+                for (p, q) in ((-1, -1), (1, -1), (1, 1), (-1, 1)):
+                    v = np.zeros(3)
+                    v[ax], v[u], v[w] = sg * size[ax] / 2, p * size[u] / 2, q * size[w] / 2
+                    V.append([v[0] * co - v[1] * s + c[0], v[0] * s + v[1] * co + c[1], v[2] + c[2]])
+                    N.append([nr[0] * co - nr[1] * s, nr[0] * s + nr[1] * co, nr[2]])
+                F += [[b, b + 1, b + 2], [b, b + 2, b + 3]] if sg > 0 else [[b, b + 2, b + 1], [b, b + 3, b + 2]]
+    return np.array(V), np.array(N), F
+
+
+def cape(color):
+    """A long cape on the torso (+z = the back), with a white fur collar."""
+    rows, n = [], 14
+    for k in np.linspace(0, 1, 8):
+        w, y, z = 1.12 + 0.42 * k, 0.98 - 3.45 * k, 0.60 + 0.55 * k ** 1.4
+        xs = [(-1 + 2 * j / (n - 1)) for j in range(n)]
+        fold = lambda x: 0.07 * k * math.sin(x * 9)  # noqa: E731,B023
+        rows.append([(x * w, y, z + fold(x) - 0.12 * x * x) for x in xs] + [(x * w, y, z + 0.07 + fold(x) - 0.12 * x * x) for x in xs[::-1]])
+    collar = _shell([[((0.82 + 0.2 * math.cos(q)) * math.cos(a), 1.0 + 0.2 * math.sin(q), (0.58 + 0.2 * math.cos(q)) * math.sin(a))
+                      for a in (2 * math.pi * j / 32 for j in range(32))] for q in np.linspace(-math.pi, math.pi, 11)])
+    out = [_acc("cape", _shell(rows), color), _acc("fur collar", collar, "#ffffff")]
+    for a in out:
+        a["part"] = "Torso"
+    return out
 
 
 def build(name):
@@ -258,12 +358,14 @@ def build(name):
     d = json.load(open(os.path.join(BUILT, src, "avatar.json")))
     acc = [a for a in d["accessories"] if (only in a["name"] if only else True) and a["part"] == "Head"]
     for a in acc:
+        if S.get("hair_tint"):
+            a["tint"] = [float(v) for v in rgb(S["hair_tint"])]
         if a["texture"]:
             shutil.copy(os.path.join(BUILT, src, a["texture"]), os.path.join(out, a["texture"]))
     shutil.copy(os.path.join(BUILT, src, "face.png"), os.path.join(out, "face.png"))
     d["parts"]["Head"]["color"] = [float(v) for v in rgb(S["skin"])]
-    hats = hat(S["hat"]) if S.get("hat") else []
-    if S.get("hat") and S["hat"]["kind"] in ("cap", "flat"):      # keep the hair inside the hat
+    hats = (hat(S["hat"]) if S.get("hat") else []) + (cape(S["cape"]) if S.get("cape") else [])
+    if S.get("hat") and S["hat"]["kind"] in ("cap", "flat", "propeller"):      # keep the hair inside the hat
         for a in acc:
             if "mustache" in a["name"]:
                 continue
@@ -275,6 +377,11 @@ def build(name):
             V[:, 0] *= k
             V[:, 2] *= k
             a["verts"] = np.round(V, 4).tolist()
+    for a in acc if S.get("fringe") else []:                      # lift the fringe so the eyes show
+        V = np.array(a["verts"])
+        f = (V[:, 2] < -0.35) & (np.abs(V[:, 0]) < 0.52) & (V[:, 1] < S["fringe"])
+        V[f, 1] = S["fringe"] + 0.15 * (V[f, 1] - S["fringe"])
+        a["verts"] = np.round(V, 4).tolist()
     d.update(name=name, height=S["height"], accessories=acc + hats)
     paint(d["parts"], S).save(os.path.join(out, "body.png"))
     json.dump(d, open(os.path.join(out, "avatar.json"), "w"))

@@ -17,7 +17,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey", "duck", "chick", "condor")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey", "duck", "chick", "condor", "croc")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -216,6 +216,9 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style in ("bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey", "duck", "chick", "condor"):
         import golf_kit
         golf_kit.creature(k, style, arg)
+    elif style == "croc":                            # the crocodile of hole nine (render/mini_kit.py)
+        import mini_kit
+        mini_kit.creature(k, style, arg)
     else:
         raise ValueError("unknown creature style %r" % style_spec)
     k.root.location = loc

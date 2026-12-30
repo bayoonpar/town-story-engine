@@ -31,7 +31,10 @@ segs = [int(x) for x in a.segs.split(",")] if a.segs else range(len(beats))
 def one(i):
     _, t0, t1, _, _ = story.SEGMENTS[i]
     f0, f1 = story.frames_of(t0, t1)
-    cuts = [s["at"] for s in beats[i]["shots"]] + [(f1 - f0) / story.FPS]
+    cuts = [s["at"] for s in beats[i].get("shots", [])]
+    if not cuts or any(isinstance(c, str) for c in cuts):      # "w3" or automatic shots: ask the built scene where it cuts
+        cuts = sorted({round(t, 4) for t, _c in story.build(i).cuts} | {0.0})
+    cuts += [(f1 - f0) / story.FPS]
     fr = []
     for c, d in zip(cuts, cuts[1:]):
         for k in range(a.per):
