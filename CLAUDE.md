@@ -59,7 +59,7 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 - **For every new episode of the owner's sports channel** ("In this town | Sport", golf only until 30 Dec 2026; the owner's standing wish; numbers and tests: `my-notes/what-works.md`):
   the most surprising moment in the first second, one strong opening of the winning kind (no more A/B tests after Golf Town episode 2, unless they ask), a cliffhanger
   ending, and the caption and hashtags.
-  The page's handle goes on every ending screen (`bounce/tools/end_handle.py`; handles: `my-notes/what-works.md`).
+  Every ending screen says SEARCH "in this town sport" (`bounce/tools/end_search.py`), not an @ handle.
 - You cannot hear the audio. Say so, and ask the user to listen to the voice and music.
 
 ## Map
