@@ -28,6 +28,7 @@ FPS, RATE = 24, 48000
 ap = argparse.ArgumentParser()
 ap.add_argument("dirs", nargs=3)
 ap.add_argument("--skip", type=int, default=None)
+ap.add_argument("--pitch", type=float, default=0, help="semitones higher, for voices recorded before settings.json had a pitch")
 args = ap.parse_args()
 opening, story, out = (os.path.abspath(p) for p in args.dirs)
 A, fdir = os.path.join(out, "audio"), os.path.join(out, "frames")
@@ -90,6 +91,11 @@ w = wave.open(os.path.join(A, "vo.wav"), "w")
 w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)
 w.writeframes(np.clip(np.concatenate(vo), -32767, 32767).astype(np.int16).tobytes())
 w.close()
+if args.pitch:
+    sys.path.insert(0, os.path.join(ROOT, "audio_tools"))
+    import pitch
+    os.replace(os.path.join(A, "vo.wav"), os.path.join(A, "vo_before_pitch.wav"))
+    pitch.shift(os.path.join(A, "vo_before_pitch.wav"), os.path.join(A, "vo.wav"), args.pitch)
 subprocess.run([sys.executable, os.path.join(ROOT, "audio_tools", "mix.py"), "%.3f" % (count / FPS)], cwd=out, check=True,
                env=dict(os.environ, MUSIC_DB="21"))
 silent = os.path.join(out, "silent.mp4")
