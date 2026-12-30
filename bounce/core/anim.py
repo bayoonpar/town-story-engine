@@ -673,6 +673,8 @@ class Scene:
                     loc=(x, y, z), yaw=w["yaw"],
                     joints={k: [round(x, 5) for x in v] for k, v in eul.items()},
                     face=a.face_at(t), vis=a.visible_at(t))
+                if getattr(a, "no_pit", False):                       # a jump's crouch dips below 0: that is not a hole
+                    fr["actors"][a.name]["no_pit"] = True
                 if a.size != 1.0 or a.size_keys:
                     fr["actors"][a.name]["size"] = round(w["size"], 4)
                 if getattr(a, "girth_keys", None):                    # belly size 0..1 (plan_story sink/girth)

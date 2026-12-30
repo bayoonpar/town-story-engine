@@ -28,6 +28,8 @@ def _evidence(b):
                 ev.add("model:" + nm.lower())
         if p.get("prop") in ("homework", "homework_desk"):
             ev.add("prop:homework")
+    for n in b.get("place", {}):                         # who is standing there ("actor:king_putt")
+        ev.add("actor:" + n)
     for d in b.get("do", []):
         v = d.get("do")
         ev.add("verb:" + str(v))

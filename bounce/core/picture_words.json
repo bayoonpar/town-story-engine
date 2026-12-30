@@ -1041,7 +1041,8 @@
     "held:golf_putter",
     "prop:golf_cart",
     "verb:golf_swing",
-    "set:golf_club"
+    "set:golf_club",
+    "prop:golf_ball"
    ]
   },
   {

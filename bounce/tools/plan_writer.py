@@ -20,9 +20,9 @@ def open_clip(clip):
     SCRIPT = tm["words"]
 
 
-def save(cast, extras):
+def save(cast, extras, **top):
     assert cursor == len(SCRIPT), "words left over: %r" % SCRIPT[cursor:]
-    json.dump(dict(cast=cast, extras=extras, beats=beats), open(os.path.join(CLIP, "plan.json"), "w"), indent=1)
+    json.dump(dict(cast=cast, extras=extras, beats=beats, **top), open(os.path.join(CLIP, "plan.json"), "w"), indent=1)
     print(len(beats), "beats", sum(len(x["shots"]) for x in beats), "shots")
 
 
@@ -95,8 +95,8 @@ class B:
         self.d.setdefault("signs", []).append(d)
         return self
 
-    def fx(self, kind, t, x, y, z):
-        self.d.setdefault("fx", []).append([kind, round(t, 3), x, y, z])
+    def fx(self, kind, t, x, y, z, *size):
+        self.d.setdefault("fx", []).append([kind, round(t, 3), x, y, z, *size])
         return self
 
     def sfx(self, name, t, g=0.6):

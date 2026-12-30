@@ -483,4 +483,7 @@ bounce/scenes/minitest.py --fps 24 --sheet-only --out <folder>`, ~10 s each): se
 `mouth_teeth` at (0, -27.5), z 11 = half open, slide it down to z 5 to shut) and `tiny_town` (look `cavern`). Creature
 `croc[:shut|:half|:open|:wide][:laugh|:sneeze|:mad|:tickle][:notooth][:notongue]`. Props `lunchbox` (somebody of size ~0.35 stands inside),
 `cupcake`, `croc_tooth`, `mouth_teeth`. **People sizes:** `"sizes": {"ollie": 0.72}` in the plan (every beat) or in one beat; verbs `shrink` /
-`grow` with `"to": size` change it with a pop, sparkle and boing. Inside `croc_mouth` and `tiny_town` everybody is size 1: the world is big.
+`grow` with `"to": size` change it with a pop, sparkle and boing. Inside `croc_mouth` and `tiny_town` everybody is size 1: the world is big. Plan extras from episode 1 (`examples/mini1/make_plan.py`):
+a prop with `"wear": "ollie", "from": "w5", "z": 0.85, "waddle": true` goes where he goes (the tooth costume); a creature takes `x_keys`
+(slides sideways); `hop` / `jump` take `"face"` (without it they grin); an `fx` takes a size as its last value; `flying: {who: h}` lifts somebody.
+`bounce/tools/join_opening.py <opening> <story> <out>` puts a separately staged opening in front of a finished story, to test two openings.

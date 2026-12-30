@@ -50,10 +50,14 @@ In this town, every bad putt makes you smaller. Forever. My teacher missed one. 
 - **Characters:** `ollie` (size 0.72), `ruby`, `king_putt`. They are painted by `tools/painted_cast.py`.
 - **The crocodile:** creature `croc[:shut|:half|:open|:wide][:laugh|:sneeze|:mad|:tickle][:notooth][:notongue]`.
 - **Places:** `mini_nine` (hole nine), `croc_mouth` (inside him), `tiny_town`.
-- **Things:** `lunchbox`, `cupcake`, `croc_tooth` (worn over Ollie, eye holes and all), `mouth_teeth`.
+- **Things:** `lunchbox`, `cupcake`, `croc_tooth` (a cartoon tooth costume; Ollie's face looks out of the cavity. Never make it
+  white and pointed with two eye holes: that looks like a hood), `mouth_teeth`.
 - **People can shrink:** `{"who": "ruby", "do": "shrink", "to": 0.65, "at": "w3"}`.
 
-Still to do: the voice, the staging, the preview, the full video.
+- **Voice and staging:** done. `examples/mini1/make_plan.py` directs the story (`mini1`) and both openings (`mini1_A`, `mini1_B`).
+  `python bounce/tools/join_opening.py bounce/clips/mini1_A bounce/clips/mini1 bounce/clips/mini1_full_A` puts an opening in front.
+
+Still to do: the owner's OK on the preview, the full video, the captions (`scripts/captions-mini-golf-1.md`).
 
 ## Two spare ideas
 1. **The Caddie**: "In this town, your caddie has to carry everything you say." Say your bag weighs a ton, and it does.

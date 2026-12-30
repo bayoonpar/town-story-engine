@@ -233,6 +233,16 @@ def _turkey_keys(start, legs, pecks, dur, speed=5.5, z0=0.0):
     return keys
 
 
+def _ease_keys(ks, t):
+    if t <= ks[0][0]:
+        return ks[0][1]
+    for (ta, va), (tb, vb) in zip(ks, ks[1:]):
+        if ta <= t <= tb:
+            u = (t - ta) / max(1e-6, tb - ta)
+            return va + (vb - va) * u * u * (3 - 2 * u)
+    return ks[-1][1]
+
+
 def add_turkeys(S, b, at, actors):
     """beat["turkeys"]: [{"id": "t1", "at": [x, y, yaw] or actor name, "show": "w3" (default 0), "hide": "w9",
     "walk": [["w4", x, y], ...], "pecks": ["w12"], "scale": 1.0}] -> animated turkey props.
@@ -279,6 +289,9 @@ def add_turkeys(S, b, at, actors):
             keys = [(t, x_, y_, yw, (_lerp(zk, t, z) if zk else z) + hov * math.sin(t * 2 * math.pi * 1.4), pt,
                      base * _lerp(sk, t, 1.0))
                     for (t, x_, y_, yw, z, pt) in keys]
+        xk = [(at(w), v) for w, v in tk.get("x_keys", [])]     # "x_keys" [["w1", 0], ["w3", 9]]: slides sideways
+        if xk:
+            keys = [(k[0], _ease_keys(xk, k[0])) + tuple(k[2:]) for k in keys]
         S.props.append(dict(kind="turkey", pos=(x, y, 0.0), yaw=yaw, scale=tk.get("scale", 1.0), path=keys,
                             vis=vis, style=tk.get("style", "turkey"), flap=tk.get("flap", 7.0)))
         out[tk["id"]] = (x, y)
@@ -569,10 +582,20 @@ def build_beat(plan, i):
             S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5 * a.size_at(max(0.0, t - 0.01))))
             S.effect(t, "sfx", name=d.get("sound", "boing"), gain=d.get("gain", 0.8))
             reactions.append((t, a))
-        elif verb == "jump":
-            J.jump(a, t, dx=d.get("dx", 0.0), dy=d.get("dy", 0.0), height=d.get("height"), scene=S)
-        elif verb == "hop":
-            J.hop(a, t, scene=S)
+        elif verb in ("jump", "hop"):                     # "face": the face to keep (without it: a joyful one)
+            n0, old = len(S.effects), list(a.face_keys)
+            others = {e["do"] for e in b["do"] if e.get("who") == d["who"]}
+            a.no_pit = not (others & {"sink", "fall", "drop", "fall_back", "pop", "selfie"} or getattr(a, "sink_start", 0))
+            if verb == "jump":
+                J.jump(a, t, dx=d.get("dx", 0.0), dy=d.get("dy", 0.0), height=d.get("height"), scene=S)
+            else:
+                J.hop(a, t, scene=S)
+            if d.get("face"):
+                a.face_keys = sorted(old + [(max(0.0, t - F), d["face"])])
+            for e in S.effects[n0:]:                      # small people make small puffs of dust
+                k = min(1.0, a.size_at(e["t"]))
+                if e["kind"] == "dust" and k < 1.0:
+                    e["size"], e["spread"] = e.get("size", 0.55) * k, e.get("spread", 2.0) * k
         elif verb == "pose":
             A.pose(a, t, d["pose"], face=d.get("face"))
             reactions.append((t, a))
@@ -858,6 +881,18 @@ def build_beat(plan, i):
             if pr.get("path"):          # moving prop: [[t, x, y, yaw(, z, pitch, scale)], ...], t = seconds or "wN"
                 lp["path"] = [tuple([at(k[0]) if isinstance(k[0], str) else at(k[0])] + [float(v) for v in k[1:]])
                               for k in pr["path"]]
+            if pr.get("wear"):          # {"wear": "ollie", "from": "w5", "z": 0.7}: from then on the prop goes where he goes
+                a, t0 = actors[pr["wear"]], at(pr.get("from", 0.0))
+                keep = [k for k in lp.get("path", []) if k[0] < t0]
+                n = max(1, int((dur - t0) * FPS))
+                for j in range(n + 1):
+                    q = t0 + (dur + 0.05 - t0) * j / n
+                    s_ = a.size_at(q)
+                    hop = abs(math.sin((q - t0) * 11)) if pr.get("waddle") else 0.0
+                    keep.append((q, a.value("root.x", q), a.value("root.y", q), a.value("root.yaw", q),
+                                 (pr.get("z", 0.0) + 0.3 * hop) * s_, 0.0, pr.get("scale", 1.0) * s_))
+                lp["path"] = keep
+            if lp.get("path"):
                 for k_ in range(len(lp["path"])):    # pad z with the prop's own height so 4-value keys keep it
                     if len(lp["path"][k_]) == 4:
                         lp["path"][k_] = lp["path"][k_] + (pz,)
@@ -888,11 +923,12 @@ def build_beat(plan, i):
             crowd.groups(S, 0.0, dur, n=life[1], seed=61 + i, avoid=avoid, avatars=pool)
     if b.get("bus") is not None:
         bus_pass(S, at(b["bus"]), direction=b.get("bus_dir", 1))
-    for kind, tt, x, y, z in b.get("fx", []):        # "fx": [["impact"|"dust"|"sparkle"|"confetti", "w3", x, y, z]]
+    for kind, tt, x, y, z, *k in b.get("fx", []):    # "fx": [["impact"|"dust"|"sparkle"|"confetti", "w3", x, y, z(, size)]]
+        k = k[0] if k else 1.0
         if kind == "confetti":
             S.effect(at(tt), "sparkle", pos=(x, y, z), n=9, area=3.2, every=2.0)
         elif kind == "dust":
-            S.effect(at(tt), "dust", pos=(x, y, z), n=12, spread=3.0, size=0.8)
+            S.effect(at(tt), "dust", pos=(x, y, z), n=12, spread=3.0 * k, size=0.8 * k)
         else:
             S.effect(at(tt), kind, pos=(x, y, z), **({"n": 4, "area": 1.4} if kind == "sparkle" else {}))
     for name, tt, g in b.get("sfx", []):

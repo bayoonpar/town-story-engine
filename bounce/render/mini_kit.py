@@ -7,8 +7,8 @@ Sets (actors around the origin, camera on +y):
                the prop mouth_teeth at (0, -26): z 15 = open, z 5 = shut), the hole down the throat is at (0, 20).
   tiny_town    the town at the bottom of the hole: houses made of golf balls, lunchboxes and cupcakes, King Putt's castle far away.
 Creature "croc[:shut|:half|:open|:wide][:laugh|:sneeze|:mad|:tickle][:notooth][:notongue]"; front lip at y +6.8 x scale.
-Props: lunchbox (open, a shrunk person fits inside), cupcake (with a door), croc_tooth (hollow: worn over a person like a
-costume), mouth_teeth.
+Props: lunchbox (open, a shrunk person fits inside), cupcake (with a door), croc_tooth (hollow, with a round hole for the face:
+worn like a mascot costume), mouth_teeth.
 """
 import math
 import random
@@ -166,21 +166,39 @@ def cupcake(k):
 
 
 def croc_tooth(k):
-    """A big hollow tooth, tip up. Worn over a person it hides everything but the shins (base at z 0, two eye holes)."""
-    w = "#fffdf0"
-    prof = ((1.55, 0.0), (1.7, 0.7), (1.68, 1.8), (1.45, 3.0), (1.05, 4.1), (0.6, 5.0), (0.2, 5.5), (0.01, 5.6))
-    n = 32
-    V = [(r * math.cos(2 * math.pi * i / n), r * math.sin(2 * math.pi * i / n), z) for r, z in prof for i in range(n)]
-    F = [(j * n + i, j * n + (i + 1) % n, (j + 1) * n + (i + 1) % n, (j + 1) * n + i) for j in range(len(prof) - 1) for i in range(n)]
+    """A big hollow cartoon tooth: a round body, two stubby roots on top and a big round cavity in front. Worn like a
+    mascot costume, the person's face looks out of the cavity. Base at z 0. (Keep the face visible and the top wide: an
+    earlier pointed white one with two eye holes looked like a hood.)"""
+    w = "#ffeeb4"
+    prof = ((1.45, 0.0), (1.72, 0.35), (1.86, 1.1), (1.84, 2.4), (1.72, 3.6), (1.66, 4.4), (1.5, 4.95), (1.0, 5.2), (0.01, 5.25))
+    n, hz, hr = 72, 2.85, 1.02
+    rows = []                                                                                  # finer rows, so the hole is round
+    for (r0, z0), (r1, z1) in zip(prof, prof[1:]):
+        m = max(1, int((z1 - z0) / 0.1))
+        rows += [(r0 + (r1 - r0) * i / m, z0 + (z1 - z0) * i / m) for i in range(m)]
+    rows.append(prof[-1])
+    V = [(r * math.cos(2 * math.pi * i / n), 0.86 * r * math.sin(2 * math.pi * i / n), z) for r, z in rows for i in range(n)]
+    F = []
+    for j in range(len(rows) - 1):
+        for i in range(n):
+            f = (j * n + i, j * n + (i + 1) % n, (j + 1) * n + (i + 1) % n, (j + 1) * n + i)
+            x, y, z = (sum(V[q][c] for q in f) / 4 for c in range(3))
+            if not (y > 0 and x * x + (z - hz) ** 2 < hr * hr):
+                F.append(f)
     me = bpy.data.meshes.new("croc_tooth")
     me.from_pydata(V, [], F)
     for p in me.polygons:
         p.use_smooth = True
     me.materials.append(mat("croc_enamel", w, 0.25))
     S._link(bpy.data.objects.new("croc_tooth", me)).parent = k.root
-    k.torus(1.52, 0.16, (0, 0, 0.05), "#ff9db5", rough=0.5)                                    # a bit of gum
-    for sx in (-1, 1):
-        k.sphere(0.27, (sx * 0.48, 1.32, 3.0), "#1a1216", scale=(1, 0.5, 1.25), rough=0.9)
+    for i in range(28):                                                                        # a soft rim around the hole
+        a = 2 * math.pi * i / 28
+        x, z = 1.06 * math.cos(a), hz + 1.06 * math.sin(a)
+        k.sphere(0.19, (x, 0.86 * math.sqrt(max(0.1, 1.76 ** 2 - x * x)) + 0.02, z), "#fff7d6", rough=0.3)
+    k.sphere(1.3, (0, -0.95, hz), "#5a3418", scale=(1, 0.25, 1.0), rough=0.9)                   # dark inside
+    for sx in (-1, 1):                                                                         # the roots
+        k.cyl(0.78, 1.3, (sx * 0.86, 0, 5.35), w, r2=0.5, rot=(0, sx * 10, 0), sides=24, bevel=0, rough=0.25)
+        k.sphere(0.52, (sx * 0.98, 0, 6.0), w, rough=0.25)
 
 
 def mouth_teeth(k):

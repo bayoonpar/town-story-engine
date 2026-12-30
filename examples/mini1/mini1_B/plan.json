@@ -1,0 +1,398 @@
+{
+ "cast": {
+  "ollie": "ollie",
+  "ruby": "ruby",
+  "king_putt": "king_putt",
+  "teacher": "teacher",
+  "max": "max",
+  "kit": "kit",
+  "dot": "dot",
+  "ben": "ben",
+  "mia": "mia",
+  "kai": "kai",
+  "baker": "lunchlady"
+ },
+ "extras": [
+  "buddy",
+  "jo"
+ ],
+ "beats": [
+  {
+   "text": "My big sister just shrank.",
+   "set": "mini_nine",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ruby": [
+     -1.5,
+     1.2,
+     0
+    ],
+    "ollie": [
+     1.9,
+     1.6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "ruby",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ollie",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ruby",
+     "do": "shrink",
+     "at": 0.24,
+     "to": 0.66
+    },
+    {
+     "who": "ruby",
+     "do": "shrink",
+     "at": 0.77,
+     "to": 0.36
+    },
+    {
+     "who": "ruby",
+     "do": "face",
+     "at": 0.24,
+     "face": "scream"
+    },
+    {
+     "who": "ruby",
+     "do": "pose",
+     "at": 0.24,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "ollie",
+     "do": "look",
+     "at": 0.77,
+     "turn": 20,
+     "nod": 18
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.24,
+     "punch": 0.77
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cr",
+     "style": "croc:half:laugh",
+     "at": [
+      0,
+      -16,
+      0
+     ],
+     "scale": 1.3,
+     "z_keys": [
+      [
+       0.1,
+       0.0
+      ],
+      [
+       0.194,
+       0.4
+      ],
+      [
+       0.287,
+       0.0
+      ],
+      [
+       0.381,
+       0.4
+      ],
+      [
+       0.475,
+       0.0
+      ],
+      [
+       0.568,
+       0.4
+      ],
+      [
+       0.662,
+       0.0
+      ],
+      [
+       0.755,
+       0.4
+      ],
+      [
+       0.849,
+       0.0
+      ],
+      [
+       0.943,
+       0.4
+      ],
+      [
+       1.036,
+       0.0
+      ],
+      [
+       1.13,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0.24,
+     1.0
+    ],
+    [
+     "metal",
+     0.77,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     0.24,
+     -1.5,
+     1.0,
+     0.2,
+     0.5
+    ],
+    [
+     "dust",
+     0.77,
+     -1.5,
+     1.0,
+     0.2,
+     0.35
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.1,
+      1.2,
+      0
+     ],
+     "size": [
+      6.8,
+      3,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Now she's my little sister.",
+   "set": "mini_nine",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ruby": [
+     -1.2,
+     1.6,
+     0
+    ],
+    "ollie": [
+     1.2,
+     1.4,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "ruby",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "ollie",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "ruby",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hips",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "ruby",
+     "do": "hop",
+     "at": 0.55,
+     "face": "angry"
+    },
+    {
+     "who": "ollie",
+     "do": "look",
+     "at": 0.05,
+     "turn": 30,
+     "nod": 22
+    },
+    {
+     "who": "ollie",
+     "do": "pose",
+     "at": 0.55,
+     "pose": {
+      "rarm.swing": 60,
+      "torso.pitch": 14
+     },
+     "face": "grin",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.55
+    },
+    {
+     "at": 0.53,
+     "on": "ruby",
+     "size": 0.5,
+     "az": 6,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sizes": {
+    "ruby": 0.36
+   },
+   "turkeys": [
+    {
+     "id": "cr",
+     "style": "croc:half:laugh",
+     "at": [
+      0,
+      -16,
+      0
+     ],
+     "scale": 1.3,
+     "z_keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.092,
+       0.4
+      ],
+      [
+       0.183,
+       0.0
+      ],
+      [
+       0.275,
+       0.4
+      ],
+      [
+       0.367,
+       0.0
+      ],
+      [
+       0.459,
+       0.4
+      ],
+      [
+       0.55,
+       0.0
+      ],
+      [
+       0.642,
+       0.4
+      ],
+      [
+       0.734,
+       0.0
+      ],
+      [
+       0.826,
+       0.4
+      ],
+      [
+       0.917,
+       0.0
+      ],
+      [
+       1.009,
+       0.4
+      ],
+      [
+       1.101,
+       0.0
+      ],
+      [
+       1.193,
+       0.4
+      ],
+      [
+       1.284,
+       0.0
+      ],
+      [
+       1.376,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.55,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "size": [
+      4.7,
+      2,
+      5.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sizes": {
+  "ollie": 0.72
+ }
+}
