@@ -1,1 +1,47 @@
 Write what worked on your published videos here (views, retention). Claude reads it before writing new scripts.
+
+## The goal (set by the channel owner, 30 Dec 2026)
+Channel: "In this town | Golf" on TikTok, Instagram and YouTube Shorts. Main problem: people leave early.
+Changed by the owner on 30 Dec 2026: the channel becomes "In this town" SPORT, not only golf, for more ideas and a wider
+audience. New stories can be about any sport. Ideas so far: `scripts/sports-ideas.md`.
+Handles seen on 30 Dec 2026: TikTok @in.this.town.sport, Instagram @inthistown_sport, YouTube name "In this town sport"
+(its handle could not be read). They differ, so the ending screens say SEARCH "in this town sport" instead (the owner's idea).
+For every new episode:
+1. The most surprising moment is on screen in the first second.
+2. ONE opening. The owner stopped the A/B tests on 30 Dec 2026: they take too long. Golf Town episode 2 is the last test. Its winner
+   (A danger or B surprise) is the kind of opening for every video after it. If it is too close to call, choose the stronger picture.
+   From then on, learn by comparing "still there at 3 s" from one episode to the next. Nothing is posted twice.
+3. It ends on a cliffhanger.
+4. The caption and hashtags come with it (`scripts/captions-episode-N.md`).
+
+## Numbers read on 30 Dec 2026 (videos less than a day old, so they will move)
+TikTok:
+
+| video | length | views | average watch | still there at 1 s / 3 s / 10 s | watched it all |
+|---|---|---|---|---|---|
+| Birdie Town (made here) | 68 s | 637 | 17.4 s | 73% / 48% / 29% | 10.4% |
+| "I shaved one stroke..." (made elsewhere) | 90 s | 546 | 4.3 s | 71% / 32% / 9% | 0.2% |
+| "I made three birdies..." (made elsewhere) | 74 s | 500 | 3.1 s | 57% / 23% / 5% | 0.2% |
+
+Instagram: Birdie Town 16.1 s average, 35% skipped in the first 3 s. "Lying about your score" 4.7 s, 67% skipped.
+"Grandpa's been lying" 3.6 s, 60% skipped. (Only 52 to 146 views each.)
+
+## What that says
+- Birdie Town loses half its viewers in the first 3 seconds, then only a few a second. The first 3 seconds are the
+  thing to fix. The story holds the people who stay.
+- Birdie Town spends 0.5 to 1 s on a close-up of an empty hole. Never open on an empty place: a face, a monster or
+  somebody changing, from the first picture.
+- The other two videos lost people faster. They were not made here and have not been watched, so the reason is a guess.
+- About 500 to 650 views each: a gap of 20 points is a real signal, a gap of 3 points is luck.
+
+## Tests
+| episode | opening A | opening B | still there at 3 s: A / B | winner |
+|---|---|---|---|---|
+| 2 The Albatross | "This monster just took my dad. And I'm a bird." | "My best friend just turned into a bird. And it's my fault." | | |
+| 3 Hole Nineteen | "That monster just put my best friend in her handbag." | "This windmill just hit my dad. And I'm next." | | not made yet |
+| 4 Don't Yell FORE | "This giant baby bird thinks my dad is a worm." | "My whole class just turned into ducks." | | not made yet |
+| 5 The Last Mulligan | "This bird took my school. Now she has my dad." | "I just turned into a condor. To save my dad." | | not made yet |
+| Mini Golf 1 | "I'm smaller than a golf ball. And I'm inside a crocodile." | "My big sister just shrank. Now she's my little sister." | | not made yet |
+
+How to run a test (only if the owner asks for one): change only the opening. Same caption, same hashtags, same time of day, one day apart, on TikTok.
+After 24 hours compare "still there at 3 s". The winner goes to Instagram and YouTube, and the next episode copies it.

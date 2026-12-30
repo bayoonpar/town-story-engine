@@ -1,0 +1,25 @@
+{
+  "use": "a street in town with an empty lawn at (0, -12) where a building can stand, land or be taken away",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -14,
+    -4,
+    14,
+    6
+  ],
+  "lanes": [],
+  "spots": [
+    [
+      -9,
+      -2.5,
+      20
+    ],
+    [
+      9,
+      -2.5,
+      -20
+    ]
+  ]
+}

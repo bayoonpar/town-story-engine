@@ -12,6 +12,10 @@ the video, this part takes a while"). Never show them JSON or code unless they a
 
 If `settings.json` is missing or a command says something isn't installed, use the `setup` skill first.
 
+**Reuse first.** `python make_video.py parts` lists every character, place, thing, creature, sound and episode that exists.
+Only build what is missing, and save it in the project (a new kit file in `bounce/render/`, not inside the clip) so the next
+video has it too.
+
 ## 1. The story
 
 - **They pasted a script:** use it word for word. Only change it if they ask. If a line names something the engine
@@ -72,30 +76,31 @@ Fix **every** problem it lists in plan.json, then run it again. What the tags me
 STORY_PIPELINE section 5 (PICTURE, BACK, BLOCK, INSIDE, EDGE, TINY, CLIP, HOOK). Typical fixes: turn people to face
 the camera, move them apart, give a shot a different `az` or size, fewer extras (`life`).
 
-## 6. Preview and look
+## 6. A quick look, for your eyes only
 
-Tell the user: "Making a quick preview so I can check how it looks (a minute or two)."
+The owner does not want stills or a low-quality draft first (30 Dec 2026). So: no `preview`, nothing to approve between the
+script and the finished video. Look yourself, in about 2 minutes:
 
 ```
-python make_video.py preview <name>
+python make_video.py look <name>                two small pictures of every shot -> bounce/clips/<name>/stills/sheet_0.jpg, ...
+python make_video.py look <name> --beats 2,10   only the beats you just fixed
 ```
 
-Then **look at the contact sheets yourself**: `bounce/clips/<name>/sheet_01.jpg`, `sheet_02.jpg`, ... (one row = a
-few seconds). Check: the right place for each line, faces visible, nobody tiny or cut off, no camera inside a wall,
-the hook moves. Fix what's wrong in plan.json, then check + preview again. One or two rounds is normal.
-
-You can offer the preview to the user too: `bounce/clips/<name>/out.mp4` (small, quick quality).
+Check: the right place for each line, faces visible, nobody tiny or cut off, no camera inside a wall, signs clear of the
+caption (the caption sits at 61% of the height). Fix plan.json, `check`, look again at the fixed beats only.
 
 ## 7. Final
 
-Tell the user: "Now drawing the full-quality video. This is the slow part: roughly 5-30 minutes depending on the
-length and your computer. I'll tell you when it's done."
+Tell the user it has started and give a time from the numbers in STORY_PIPELINE "How long it takes".
 
 ```
 python make_video.py final <name>
 ```
 
-Run it in the background if you can. If the computer struggles, set `"render_jobs": 1` in settings.json.
+Run it in the background. Scenes that are already drawn and have not changed are kept, so after a small fix run `final`
+again: only the changed scenes are drawn. One command may run for 2 hours at most: for a long video, split it with
+`python bounce/tools/story_render.py bounce/clips/<name> --res 1080x1920 --samples 24 --quality final --only-draw --segs 0,1,2`.
+Then look at `bounce/clips/<name>/sheet_01.jpg`, ... before you send it.
 
 ## 8. Done!
 

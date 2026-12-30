@@ -367,6 +367,26 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Cast**: `gary` (long grey beard) and `pizza_guy` (red cap, beard).
 - **Test**: `python bounce/run.py bounce/scenes/gktest.py ...` renders the Gatekeeper.
 
+### Golf kit (birdie_town)
+
+- Sets `golf_green` (cup at (4, -1), bunker centre (-7, -15)), `golf_tee` (HOLE 3 / PAR 3 sign at (7, -7), big tree at (-20, -7)),
+  `golf_club` (plaza in front of the clubhouse). Code: `render/golf_kit.py`.
+- Props `golf_ball` (origin = its centre, radius 0.36), `golf_tee_peg`, `golf_cart`, `golf_flag`, `frog`, `sand_pile`; hand items
+  `golf_club`, `golf_putter`, `golf_rake`, `scorecard`.
+- Creatures `bird:<body>:<cap>[:stache]`, `eagle`, `bogeyman[:reach|:up|:down][:mad]` (scale 1.2-1.6).
+- Verb `golf_swing`: `at` = the hit; `putt`, `miss`, `from`, `until`, `face`. The ball sits 2.3 studs in front and flies to the golfer's left.
+- Beat `"fx": [["impact"|"dust"|"sparkle"|"confetti", "w3", x, y, z]]`; plan `"extras": [avatar, ...]` picks the background people.
+- `tools/painted_cast.py`: golf clothes and hats painted onto the bundled bodies (no Roblox account needed).
+- Whole example with a script that writes the plan: `examples/birdie_town/`.
+
+### Stills: look at every shot in a minute
+
+`python bounce/tools/stills.py bounce/clips/<name> [--segs 3,7]` draws two stills per shot onto `stills/sheet_N.jpg`. Do this before a preview.
+
+### No graphics card
+
+`run.py` switches to a processor mode by itself on computers without one (`cpu_mode()` in `render/blender_render.py`).
+
 ## 4. Render
 
 ```
@@ -438,3 +458,46 @@ settings.json, e.g. edge `es-MX-JorgeNeural`; dubs also need `pip install faster
 
 Captions come from `captions.json` (the spoken language); `timings.json` keeps the source words so every `wN` still
 lands in its beat. Spanish runs ~15 % longer than English: expect the 1.25x speed cap.
+
+**Golf Town, episodes 2 and 3** (`bounce/render/golf_kit.py`): sets `golf_tee4` (hole 4, par 4, pond), `golf_19` (minigolf hole
+with a grumpy windmill; add the prop `windmill_sails` with yaw 90 and spin its path's pitch), `chip_roof`. Creatures `albatross[:#visor]`,
+`doublebogey[:down|:reach|:up][:mad][:boss|:goofy][:bonk][:ko]`, `triplebogey[:down|:reach|:up|:hug|:swing|:swung][:mad][:first|:second|:third][:cry][:sit][:nobag]`.
+Props `fish`, `big_pencil`, `bus`, `splash`, `handbag`, `handbag_open`, `bucket_sand`, `big_nest`, `big_egg`, `big_egg_cracked`, `sandwich`,
+`mayor_hat`, `golf_club_wrong`. `bounce/tools/plan_writer.py` helps to write a plan.json from the voice's word times: see
+`examples/albatross/make_plan.py` and `examples/nineteen/make_plan.py`.
+
+**Golf Town, episode 4** (`examples/fore/make_plan.py`): set `golf_sky` (above the clouds, no floor). Creatures `duck[:#cap][:teal][:triple]`
+(`:triple` = the Triple Bogey as a duck), `chick[:open][:shell][:mad][:full][:nowing]` (scale it from 1 to giant), `condor`. Props `cloud`,
+`chick_wing` (a wing to stand on), `big_shadow`, `egg_shell`, `ball_pile`, `shoe`. Sounds `quack_0..2`. A box in a tall frame is limited by
+its WIDTH: `make_plan.py` shrinks a shot's `size` so the whole box fits.
+
+**Golf Town, episode 5** (`examples/finale/make_plan.py`): sets `golf_18` (hole 18, par 5, with the nest mountain far away), `golf_peak`
+(the mountain top; add `big_nest` as a prop) and `town_lot` (a street with an empty lawn at (0, -12) where a building can land or be taken).
+Creature `condor[:open][:cry][:nice][:hug][:kid]` (`:kid` = Chip as a condor). Props `school_mini`, `pizza_shop`, `mulligan` (a card, can be
+held), `mohawk`, `feather_arms`, `big_wings`, `nose_beak`. `add_turkeys` creatures take `flap` (wing beats a second). Something a creature
+carries follows the creature's `z_keys` ease: see `lifted()`.
+
+**Mini Golf Town** (`bounce/render/mini_kit.py`; pictures: `PART=people|croc|nine|mouth|town|props|shrink python bounce/run.py
+bounce/scenes/minitest.py --fps 24 --sheet-only --out <folder>`, ~10 s each): sets `mini_nine` (hole nine: put the creature `croc` at
+[0, -16, 0], scale 1.3; a putt with yaw 90 rolls toward it), `croc_mouth` (inside him: way out at y -26, hole at (0, 20); prop
+`mouth_teeth` at (0, -27.5), z 11 = half open, slide it down to z 5 to shut) and `tiny_town` (look `cavern`). Creature
+`croc[:shut|:half|:open|:wide][:laugh|:sneeze|:mad|:tickle][:notooth][:notongue]`. Props `lunchbox` (somebody of size ~0.35 stands inside),
+`cupcake`, `croc_tooth`, `mouth_teeth`. **People sizes:** `"sizes": {"ollie": 0.72}` in the plan (every beat) or in one beat; verbs `shrink` /
+`grow` with `"to": size` change it with a pop, sparkle and boing. Inside `croc_mouth` and `tiny_town` everybody is size 1: the world is big. Plan extras from episode 1 (`examples/mini1/make_plan.py`):
+a prop with `"wear": "ollie", "from": "w5", "z": 0.85, "waddle": true` goes where he goes (the tooth costume); a creature takes `x_keys`
+(slides sideways); `hop` / `jump` take `"face"` (without it they grin); an `fx` takes a size as its last value; `flying: {who: h}` lifts somebody.
+`bounce/tools/join_opening.py <opening> <story> <out>` puts a separately staged opening in front of a finished story, to test two openings.
+
+## How long it takes (cloud computer, 4 processors, no graphics card)
+
+Measured on 30 Dec 2026. A 50 s video is 1,200 pictures, and each is drawn from nothing: old parts save building time, not
+drawing time. One full-size picture took 7.3 s: about 5 s working out light and shadow, 1 s cleaning up speckles, 1 s packing the file.
+- `final` now draws at 810x1440 and enlarges to 1080x1920 before the captions go on (`run.py --draw 0.75`): about twice as fast (same
+  scene, back to back: outdoors 7.1 -> 3.6 s a picture, Tiny Town 9.6 -> 5.3 s), and no difference to see side by side. `TSE_DRAW=1` turns it off. With a graphics card it is off.
+- Pictures are packed loosely (Blender `compression = 5`). Captions run on all processors.
+- Scenes whose pictures would be the same are kept (`segs/<n>/key.txt`). `TSE_REDO=1` draws them anyway.
+- One opening per video, inside the plan. Two openings cost an extra 20 minutes and a second finishing run.
+- More jobs do not help: 3 is as fast as 4.
+- So a 50 s video takes about 75 to 110 minutes to draw, plus the finishing. Each cloud session has its own computer: two sessions
+  draw two videos at the same time.
+- Tried, no use: fewer light samples (2 instead of 3 saved nothing), no bounces.

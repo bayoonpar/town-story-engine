@@ -41,7 +41,9 @@
     "held:pizza_box_open",
     "prop:pizza_box_open",
     "held:pizza_slice",
-    "set:maze_exit"
+    "set:maze_exit",
+    "prop:pizza_slice",
+    "prop:pizza_shop"
    ]
   },
   {
@@ -157,7 +159,9 @@
     "teeth"
    ],
    "need": [
-    "held:toothbrush"
+    "held:toothbrush",
+    "creature:croc",
+    "prop:mouth_teeth"
    ]
   },
   {
@@ -189,7 +193,8 @@
     "set:cafeteria",
     "prop:lunch",
     "held:lunch",
-    "held:tray"
+    "held:tray",
+    "prop:lunchbox"
    ]
   },
   {
@@ -211,7 +216,8 @@
     "nest"
    ],
    "need": [
-    "prop:nest"
+    "prop:nest",
+    "prop:big_nest"
    ]
   },
   {
@@ -239,7 +245,8 @@
     "pigeons"
    ],
    "need": [
-    "creature:pigeon"
+    "creature:pigeon",
+    "creature:bird"
    ]
   },
   {
@@ -294,7 +301,8 @@
    ],
    "need": [
     "prop:swing",
-    "verb:swing"
+    "verb:swing",
+    "verb:golf_swing"
    ]
   },
   {
@@ -350,7 +358,8 @@
    ],
    "need": [
     "set:classroom",
-    "set:school_hall"
+    "set:school_hall",
+    "set:cafeteria"
    ]
   },
   {
@@ -411,7 +420,8 @@
    ],
    "need": [
     "set:school_front",
-    "set:driveway"
+    "set:driveway",
+    "set:tiny_town"
    ]
   },
   {
@@ -454,7 +464,8 @@
     "seated"
    ],
    "need": [
-    "verb:sit"
+    "verb:sit",
+    "creature:triplebogey"
    ]
   },
   {
@@ -477,7 +488,10 @@
     "eating"
    ],
    "need": [
-    "verb:eat"
+    "verb:eat",
+    "creature:albatross",
+    "creature:chick",
+    "creature:condor"
    ]
   },
   {
@@ -507,7 +521,9 @@
     "hugging"
    ],
    "need": [
-    "verb:hug"
+    "verb:hug",
+    "creature:triplebogey",
+    "creature:condor"
    ]
   },
   {
@@ -529,7 +545,10 @@
     "hands"
    ],
    "need": [
-    "verb:give"
+    "verb:give",
+    "prop:bucket_sand",
+    "prop:sandwich",
+    "prop:pizza_slice"
    ]
   },
   {
@@ -545,7 +564,8 @@
     "verb:fall",
     "verb:drop",
     "verb:fall_back",
-    "verb:sink"
+    "verb:sink",
+    "prop:big_shadow"
    ]
   },
   {
@@ -576,7 +596,9 @@
    ],
    "need": [
     "bug:antennae",
-    "verb:pop"
+    "verb:pop",
+    "prop:handbag_open",
+    "creature:bogeyman"
    ]
   },
   {
@@ -630,7 +652,8 @@
    "need": [
     "face:cry",
     "face:sob",
-    "face:teary"
+    "face:teary",
+    "creature:triplebogey"
    ]
   },
   {
@@ -642,7 +665,8 @@
    "need": [
     "face:joy",
     "face:grin",
-    "face:happy"
+    "face:happy",
+    "creature:croc"
    ]
   },
   {
@@ -693,7 +717,12 @@
    "need": [
     "bug:wings",
     "creature:firefly",
-    "creature:queen"
+    "creature:queen",
+    "creature:eagle",
+    "creature:albatross",
+    "creature:bird",
+    "creature:condor",
+    "prop:big_wings"
    ]
   },
   {
@@ -787,7 +816,9 @@
    "need": [
     "verb:fly",
     "verb:land",
-    "creature:firefly"
+    "creature:firefly",
+    "prop:golf_ball",
+    "creature:condor"
    ]
   },
   {
@@ -797,7 +828,10 @@
    ],
    "need": [
     "prop:sandbox",
-    "set:playground"
+    "set:playground",
+    "set:golf_green",
+    "prop:sand_pile",
+    "prop:bucket_sand"
    ]
   },
   {
@@ -868,7 +902,8 @@
     "ball"
    ],
    "need": [
-    "prop:soccer_ball"
+    "prop:soccer_ball",
+    "prop:golf_ball"
    ]
   },
   {
@@ -994,6 +1029,443 @@
     "verb:rock_race",
     "verb:run",
     "prop:finish_ribbon"
+   ]
+  },
+  {
+   "words": [
+    "golfer",
+    "golf"
+   ],
+   "need": [
+    "held:golf_club",
+    "held:golf_putter",
+    "prop:golf_cart",
+    "verb:golf_swing",
+    "set:golf_club",
+    "prop:golf_ball"
+   ]
+  },
+  {
+   "words": [
+    "bird",
+    "birds",
+    "birdie"
+   ],
+   "need": [
+    "creature:bird",
+    "creature:eagle",
+    "creature:albatross",
+    "creature:chick",
+    "creature:condor"
+   ]
+  },
+  {
+   "words": [
+    "eagle"
+   ],
+   "need": [
+    "creature:eagle"
+   ]
+  },
+  {
+   "words": [
+    "bogeyman",
+    "bogeyman's"
+   ],
+   "need": [
+    "creature:bogeyman",
+    "prop:sand_pile"
+   ]
+  },
+  {
+   "words": [
+    "hole"
+   ],
+   "need": [
+    "set:golf_green",
+    "set:golf_tee",
+    "set:golf_tee4",
+    "set:golf_19",
+    "set:golf_18",
+    "set:golf_peak",
+    "set:mini_nine",
+    "set:croc_mouth"
+   ]
+  },
+  {
+   "words": [
+    "club"
+   ],
+   "need": [
+    "held:golf_club",
+    "held:golf_putter",
+    "prop:golf_club",
+    "verb:golf_swing",
+    "set:golf_club"
+   ]
+  },
+  {
+   "words": [
+    "swung",
+    "swing"
+   ],
+   "need": [
+    "verb:golf_swing",
+    "creature:triplebogey"
+   ]
+  },
+  {
+   "words": [
+    "cart"
+   ],
+   "need": [
+    "prop:golf_cart"
+   ]
+  },
+  {
+   "words": [
+    "frog"
+   ],
+   "need": [
+    "prop:frog"
+   ]
+  },
+  {
+   "words": [
+    "tree"
+   ],
+   "need": [
+    "set:golf_tee",
+    "set:golf_green",
+    "set:park"
+   ]
+  },
+  {
+   "words": [
+    "scorecard"
+   ],
+   "need": [
+    "held:scorecard"
+   ]
+  },
+  {
+   "words": [
+    "rake"
+   ],
+   "need": [
+    "held:golf_rake"
+   ]
+  },
+  {
+   "words": [
+    "albatross"
+   ],
+   "need": [
+    "creature:albatross"
+   ]
+  },
+  {
+   "words": [
+    "fish"
+   ],
+   "need": [
+    "prop:fish"
+   ]
+  },
+  {
+   "words": [
+    "pencil"
+   ],
+   "need": [
+    "prop:big_pencil"
+   ]
+  },
+  {
+   "words": [
+    "splash"
+   ],
+   "need": [
+    "prop:splash"
+   ]
+  },
+  {
+   "words": [
+    "feathers"
+   ],
+   "need": [
+    "creature:eagle",
+    "creature:bird",
+    "creature:albatross",
+    "creature:condor",
+    "prop:feather_arms"
+   ]
+  },
+  {
+   "words": [
+    "handbag"
+   ],
+   "need": [
+    "prop:handbag",
+    "prop:handbag_open",
+    "creature:triplebogey"
+   ]
+  },
+  {
+   "words": [
+    "windmill"
+   ],
+   "need": [
+    "set:golf_19"
+   ]
+  },
+  {
+   "words": [
+    "buckets"
+   ],
+   "need": [
+    "prop:bucket_sand"
+   ]
+  },
+  {
+   "words": [
+    "egg"
+   ],
+   "need": [
+    "prop:big_egg",
+    "prop:big_egg_cracked",
+    "prop:egg_shell"
+   ]
+  },
+  {
+   "words": [
+    "roof"
+   ],
+   "need": [
+    "set:chip_roof"
+   ]
+  },
+  {
+   "words": [
+    "sandwich"
+   ],
+   "need": [
+    "prop:sandwich"
+   ]
+  },
+  {
+   "words": [
+    "hat"
+   ],
+   "need": [
+    "prop:mayor_hat"
+   ]
+  },
+  {
+   "words": [
+    "mom"
+   ],
+   "need": [
+    "creature:triplebogey",
+    "actor:mom",
+    "creature:condor"
+   ]
+  },
+  {
+   "words": [
+    "duck",
+    "ducks",
+    "quack",
+    "quacks"
+   ],
+   "need": [
+    "creature:duck"
+   ]
+  },
+  {
+   "words": [
+    "chick",
+    "worm"
+   ],
+   "need": [
+    "creature:chick",
+    "prop:chick_wing",
+    "creature:duck"
+   ]
+  },
+  {
+   "words": [
+    "shoe"
+   ],
+   "need": [
+    "prop:shoe"
+   ]
+  },
+  {
+   "words": [
+    "cloud",
+    "clouds"
+   ],
+   "need": [
+    "set:golf_sky",
+    "prop:cloud"
+   ]
+  },
+  {
+   "words": [
+    "shadow"
+   ],
+   "need": [
+    "prop:big_shadow"
+   ]
+  },
+  {
+   "words": [
+    "flag"
+   ],
+   "need": [
+    "prop:golf_flag",
+    "set:golf_green"
+   ]
+  },
+  {
+   "words": [
+    "ear"
+   ],
+   "need": [
+    "creature:chick"
+   ]
+  },
+  {
+   "words": [
+    "condor",
+    "condor's"
+   ],
+   "need": [
+    "creature:condor"
+   ]
+  },
+  {
+   "words": [
+    "mulligan",
+    "mulligans",
+    "do-over"
+   ],
+   "need": [
+    "held:mulligan",
+    "prop:mulligan"
+   ]
+  },
+  {
+   "words": [
+    "school"
+   ],
+   "need": [
+    "prop:school_mini",
+    "set:school_front",
+    "set:school_hall",
+    "set:cafeteria"
+   ]
+  },
+  {
+   "words": [
+    "haircut"
+   ],
+   "need": [
+    "prop:mohawk"
+   ]
+  },
+  {
+   "words": [
+    "beak"
+   ],
+   "need": [
+    "prop:nose_beak",
+    "creature:condor"
+   ]
+  },
+  {
+   "words": [
+    "pocket"
+   ],
+   "need": [
+    "held:mulligan",
+    "prop:mulligan"
+   ]
+  },
+  {
+   "words": [
+    "crocodile"
+   ],
+   "need": [
+    "creature:croc",
+    "set:croc_mouth"
+   ]
+  },
+  {
+   "words": [
+    "lunchbox"
+   ],
+   "need": [
+    "prop:lunchbox"
+   ]
+  },
+  {
+   "words": [
+    "cupcake"
+   ],
+   "need": [
+    "prop:cupcake"
+   ]
+  },
+  {
+   "words": [
+    "tooth"
+   ],
+   "need": [
+    "prop:croc_tooth"
+   ]
+  },
+  {
+   "words": [
+    "tongue"
+   ],
+   "need": [
+    "creature:croc",
+    "set:croc_mouth"
+   ]
+  },
+  {
+   "words": [
+    "crown"
+   ],
+   "need": [
+    "actor:king_putt"
+   ]
+  },
+  {
+   "words": [
+    "smaller"
+   ],
+   "need": [
+    "verb:shrink"
+   ]
+  },
+  {
+   "words": [
+    "putter"
+   ],
+   "need": [
+    "held:golf_putter",
+    "verb:golf_swing"
+   ]
+  },
+  {
+   "words": [
+    "streets"
+   ],
+   "need": [
+    "set:tiny_town",
+    "set:school_front"
    ]
   }
  ]

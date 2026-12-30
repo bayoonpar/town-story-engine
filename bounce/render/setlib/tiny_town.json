@@ -1,0 +1,14 @@
+{
+  "use": "Tiny Town at the bottom of hole nine: houses made of golf balls, a cupcake, a milk carton, King Putt's castle",
+  "look": "cavern",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -30,
+    -5,
+    30,
+    6
+  ],
+  "lanes": [],
+  "spots": []
+}

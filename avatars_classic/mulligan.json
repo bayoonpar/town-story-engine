@@ -1,0 +1,19 @@
+{
+  "name": "mulligan",
+  "role": "the Mayor (green blazer, yellow tie)",
+  "height": 1.25,
+  "painted": true,
+  "made_by": "tools/painted_cast.py",
+  "body_colors": {
+    "head": "#EAB892",
+    "torso": "#EAB892",
+    "left_arm": "#EAB892",
+    "right_arm": "#EAB892",
+    "left_leg": "#EAB892",
+    "right_leg": "#EAB892"
+  },
+  "accessories": [
+    15280099803,
+    86095903432829
+  ]
+}

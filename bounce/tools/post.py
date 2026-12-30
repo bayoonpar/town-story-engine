@@ -179,25 +179,55 @@ def _flash_alpha(effects, t):
     return (a if a >= 0.02 else 0.0), col
 
 
+def _pool(fn, jobs):
+    """Do many pictures at once, one per processor (in place of one after the other)."""
+    if len(jobs) < 8:
+        return [fn(j) for j in jobs]
+    from concurrent.futures import ProcessPoolExecutor
+    with ProcessPoolExecutor(os.cpu_count() or 2) as ex:
+        return list(ex.map(fn, jobs, chunksize=4))
+
+
+def _enlarge_one(job):
+    f, w, h = job
+    im = cv2.imread(f)
+    if im.shape[:2] == (h, w):
+        return
+    im = cv2.resize(im, (w, h), interpolation=cv2.INTER_CUBIC)
+    im = cv2.addWeighted(im, 1.25, cv2.GaussianBlur(im, (0, 0), 1.2), -0.25, 0)      # crisp edges back
+    cv2.imwrite(f, im, [cv2.IMWRITE_PNG_COMPRESSION, 1])
+
+
+def enlarge(fdir, w, h):
+    """Frames drawn smaller to save time -> the full size (run.py --draw). Captions are added after this, so text stays sharp."""
+    _pool(_enlarge_one, [(f, w, h) for f in sorted(glob.glob(os.path.join(fdir, "*.png")))])
+
+
+def _caption_one(job):
+    f, live, t, fps, fa, fcol = job
+    img = Image.open(f).convert("RGBA")
+    if fa > 0:
+        img = Image.blend(img, Image.new("RGBA", img.size, fcol + (255,)), min(1.0, fa))
+    if live:
+        _draw_caps(img, live, t, fps)
+    img.convert("RGB").save(f, compress_level=1)
+
+
 def captions(fdir, data):
     """Burn flash effects and captions into the rendered frames (in place)."""
     caps = data.get("captions") or []
     flashes = [e for e in (data.get("effects") or []) if e.get("kind") == "flash"]
     if not caps and not flashes:
         return
-    fps = data["fps"]
+    fps, jobs = data["fps"], []
     for f in sorted(glob.glob(os.path.join(fdir, "*.png"))):
         t = (int(os.path.basename(f)[:-4]) - 1) / fps
         live = [c for c in caps if c[0] <= t + 1e-6 < c[1]]
         fa, fcol = _flash_alpha(flashes, t)
         if not live and fa <= 0:
             continue
-        img = Image.open(f).convert("RGBA")
-        if fa > 0:
-            img = Image.blend(img, Image.new("RGBA", img.size, fcol + (255,)), min(1.0, fa))
-        if live:
-            _draw_caps(img, live, t, fps)
-        img.convert("RGB").save(f)
+        jobs.append((f, live, t, fps, fa, fcol))
+    _pool(_caption_one, jobs)
 
 
 def sheet(fdir, out, fps, per=None, cols=6, w=180):

@@ -122,14 +122,16 @@ def _prop_xyz(path, t):
 def _hook_action(S, secs=1.0, fps=24):
     """Does something big happen in the hook's first second? Any of: a person moves 2.5+ studs (run, fall, launch,
     crowd surge; measured as the farthest point from where they started, so a fall-and-bounce counts), a moving
-    prop travels 2.5+ studs (crash, thrown object, vehicle), or a body visibly changes size (girth 0.3+)."""
+    prop travels 2.5+ studs (crash, thrown object, vehicle), or a body visibly changes size (girth 0.3+, or a whole person
+    shrinks / grows by 0.3+)."""
     fr = S.bake(fps)["frames"][:int(secs * fps)]
     people = size = 0.0
     for n in fr[0]["actors"]:
         p0, g0 = fr[0]["actors"][n]["loc"], fr[0]["actors"][n].get("girth", 0.0)
+        s0 = fr[0]["actors"][n].get("size", 1.0)
         for f in fr:
             people = max(people, math.dist(p0, f["actors"][n]["loc"]))
-            size = max(size, abs(f["actors"][n].get("girth", 0.0) - g0))
+            size = max(size, abs(f["actors"][n].get("girth", 0.0) - g0), abs(f["actors"][n].get("size", 1.0) - s0))
     props = 0.0
     for p in S.props:
         if p.get("path") and len(p["path"]) > 1:
@@ -229,19 +231,42 @@ def cmd_cast():
         print("  %-12s %s" % (n, roles.get(n, "")))
 
 
+def cmd_parts():
+    """Everything already made that a new video can use: look here before building anything new."""
+    sys.path[:0] = [os.path.join(B, "core"), os.path.join(B, "tools"), os.path.join(B, "moves")]
+    import re
+    import propinfo
+    import setinfo
+    import textwrap
+    creatures = re.search(r"^STYLES = \((.*?)\)", open(os.path.join(B, "render", "creatures.py"), encoding="utf8").read(), re.S | re.M)
+    sfx = sorted({re.sub(r"_\d+$", "", f[:-4]) for f in os.listdir(os.path.join(ROOT, "assets", "sfx")) if f.endswith(".wav")})
+    groups = [("PLACES", list(setinfo.SETS)), ("THINGS", list(propinfo.PROPS)),
+              ("CREATURES", re.findall(r'"(\w+)"', creatures.group(1))), ("SOUNDS", sfx),
+              ("WHOLE EPISODES to copy scenes from (examples/<name>/make_plan.py)",
+               [d for d in sorted(os.listdir(os.path.join(ROOT, "examples"))) if os.path.exists(os.path.join(ROOT, "examples", d, "make_plan.py"))])]
+    for title, names in groups:
+        print("%s: %d" % (title, len(names)))
+        print(textwrap.fill(", ".join(names), 116, initial_indent="  ", subsequent_indent="  ", break_long_words=False))
+    print("ACTIONS: see the top of bounce/tools/plan_story.py")
+    cmd_cast()
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["new", "voice", "check", "preview", "final", "post", "dub", "cast", "demo"])
+    ap.add_argument("cmd", choices=["new", "voice", "check", "preview", "final", "post", "dub", "cast", "demo", "parts", "look"])
     ap.add_argument("name", nargs="?")
     ap.add_argument("--script")
     ap.add_argument("--text")
     ap.add_argument("--target", type=float, default=89.0)
     ap.add_argument("--jobs", default=None)
+    ap.add_argument("--beats", help="look: only these beats, e.g. 0,4,7")
     ap.add_argument("--redo", action="store_true", help="voice: make a new voice even if one exists")
     ap.add_argument("--final", action="store_true", help="demo: full quality 1080x1920")
     a = ap.parse_args()
     if a.cmd == "cast":
         return cmd_cast()
+    if a.cmd == "parts":
+        return cmd_parts()
     if a.jobs is None:
         sys.path.insert(0, ROOT)
         import settings
@@ -256,11 +281,15 @@ def main():
         cmd_voice(a)
     elif a.cmd == "check":
         cmd_check(a)
+    elif a.cmd == "look":
+        cmd = [sys.executable, os.path.join(B, "tools", "stills.py"), clip_dir(a.name), "--per", "2", "--jobs", "4"]
+        subprocess.run(cmd + (["--segs", a.beats] if a.beats else []), check=True)
     elif a.cmd == "preview":
         _render(a, ["--res", "540x960", "--samples", "8", "--jobs", "4"])
         subprocess.run([sys.executable, os.path.join(B, "tools", "frame_qc.py"), clip_dir(a.name)])
     elif a.cmd == "final":
         _render(a, ["--res", "1080x1920", "--samples", "24", "--quality", "final", "--jobs", a.jobs])
+        subprocess.run([sys.executable, os.path.join(B, "tools", "frame_qc.py"), clip_dir(a.name)])
     elif a.cmd == "dub":
         cmd_dub(a)
     elif a.cmd == "post":

@@ -1,0 +1,9173 @@
+{
+ "cast": {
+  "chip": "chip",
+  "penny": "penny",
+  "pops": "pops",
+  "mayor": "mulligan",
+  "teacher": "teacher",
+  "earl": "earl",
+  "dot": "dot",
+  "gus": "gus",
+  "kit": "kit",
+  "max": "max",
+  "ben": "ben",
+  "mia": "mia",
+  "kai": "kai",
+  "pizza_guy": "pizza_guy"
+ },
+ "extras": [
+  "buddy",
+  "jo"
+ ],
+ "beats": [
+  {
+   "text": "In this town, if someone yells \"Fore!\", you turn into a duck.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "gus": [
+     -5.6,
+     1.0,
+     0
+    ],
+    "dot": [
+     -9.4,
+     -1.2,
+     0
+    ],
+    "earl": [
+     -1.8,
+     -1.2,
+     0
+    ],
+    "max": [
+     8.6,
+     1.0,
+     0
+    ],
+    "kit": [
+     15.2,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "turkey",
+     "at": 0.22,
+     "id": "d_gus"
+    },
+    {
+     "who": "dot",
+     "do": "turkey",
+     "at": 0.36,
+     "id": "d_dot"
+    },
+    {
+     "who": "earl",
+     "do": "turkey",
+     "at": 0.5,
+     "id": "d_earl"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "arms.swing": [
+       128,
+       128
+      ],
+      "arms.twist": [
+       14,
+       14
+      ],
+      "torso.pitch": -8
+     },
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "turkey",
+     "at": 1.88,
+     "id": "d_kit"
+    },
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.406,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.22
+    },
+    {
+     "at": 0.85,
+     "on": "max",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.14
+    },
+    {
+     "at": 1.71,
+     "on": "prop:spot1",
+     "size": 0.542,
+     "az": -6,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.88
+    },
+    {
+     "at": 2.19,
+     "on": "prop:spot2",
+     "size": 0.6,
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d_gus",
+     "style": "duck:#3b82f6",
+     "at": [
+      -5.6,
+      1.0,
+      0
+     ],
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.22,
+       0.45
+      ],
+      [
+       0.33999999999999997,
+       1.2
+      ],
+      [
+       0.45999999999999996,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.22,
+       0
+      ],
+      [
+       0.36,
+       3.4
+      ],
+      [
+       0.62,
+       0
+      ]
+     ],
+     "hover": 0.05
+    },
+    {
+     "id": "d_dot",
+     "style": "duck:#ff5fa8",
+     "at": [
+      -9.4,
+      -1.2,
+      0
+     ],
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.36,
+       0.45
+      ],
+      [
+       0.48,
+       1.2
+      ],
+      [
+       0.6,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.36,
+       0
+      ],
+      [
+       0.5,
+       3.4
+      ],
+      [
+       0.76,
+       0
+      ]
+     ],
+     "hover": 0.05
+    },
+    {
+     "id": "d_earl",
+     "style": "duck:#ef4444",
+     "at": [
+      -1.8,
+      -1.2,
+      0
+     ],
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.5,
+       0.45
+      ],
+      [
+       0.62,
+       1.2
+      ],
+      [
+       0.74,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.5,
+       0
+      ],
+      [
+       0.64,
+       3.4
+      ],
+      [
+       0.9,
+       0
+      ]
+     ],
+     "hover": 0.05
+    },
+    {
+     "id": "d_kit",
+     "style": "duck:#22c55e",
+     "at": [
+      15.2,
+      0.8,
+      0
+     ],
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       1.88,
+       0.45
+      ],
+      [
+       2.0,
+       1.2
+      ],
+      [
+       2.12,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       1.88,
+       0
+      ],
+      [
+       2.02,
+       1.5
+      ],
+      [
+       2.28,
+       0
+      ]
+     ],
+     "hover": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     0.42,
+     0.45
+    ],
+    [
+     "quack",
+     0.56,
+     0.45
+    ],
+    [
+     "quack",
+     0.7,
+     0.45
+    ],
+    [
+     "quack",
+     2.08,
+     0.45
+    ],
+    [
+     "ui_error",
+     1.14,
+     0.4
+    ],
+    [
+     "quack",
+     2.32,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "FORE!",
+     "pos": [
+      -5.6,
+      0.6,
+      8.0
+     ],
+     "show": 0.0,
+     "size": 1.1,
+     "color": "#ef4444",
+     "hide": 0.8
+    },
+    {
+     "text": "FORE!",
+     "pos": [
+      8.6,
+      1.2,
+      6.7
+     ],
+     "show": 1.14,
+     "size": 0.6,
+     "color": "#ef4444",
+     "hide": 1.71
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -5.6,
+      -0.4,
+      0
+     ],
+     "size": [
+      12.4,
+      4,
+      9.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      15.2,
+      0.8,
+      0
+     ],
+     "size": [
+      6.4,
+      3,
+      6.2
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      -5.6,
+      1.3,
+      0.3
+     ],
+     "size": [
+      4.4,
+      3,
+      4.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "My bus driver heard it on Monday. Quack.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "earl": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "earl",
+     "do": "turkey",
+     "at": 0.86,
+     "id": "d_earl"
+    },
+    {
+     "who": "earl",
+     "do": "wave",
+     "at": 0.05,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.469,
+     "az": 6,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.86
+    },
+    {
+     "at": 1.03,
+     "on": "prop:spot1",
+     "size": 0.6,
+     "az": -6,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.34
+    }
+   ],
+   "props": [
+    {
+     "prop": "bus",
+     "pos": [
+      -7,
+      -9.5,
+      0
+     ],
+     "name": "bus"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d_earl",
+     "style": "duck:#ef4444",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.2,
+     "scale_keys": [
+      [
+       0.86,
+       0.45
+      ],
+      [
+       0.98,
+       1.2
+      ],
+      [
+       1.1,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.86,
+       0
+      ],
+      [
+       1.0,
+       1.5
+      ],
+      [
+       1.26,
+       0
+      ]
+     ],
+     "hover": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "MONDAY",
+     "pos": [
+      0,
+      0.2,
+      7.4
+     ],
+     "show": 1.03,
+     "size": 0.75,
+     "color": "#facc15"
+    },
+    {
+     "text": "QUACK",
+     "pos": [
+      0,
+      1.4,
+      5.3
+     ],
+     "show": 1.34,
+     "size": 0.55,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     1.34,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      8.6,
+      3,
+      7.2
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "size": [
+      6.6,
+      3,
+      7.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "My whole class heard it on Tuesday. Quack, quack, quack.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     3.9,
+     0.4,
+     0
+    ],
+    "mia": [
+     0,
+     -0.4,
+     0
+    ],
+    "kai": [
+     -3.9,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "turkey",
+     "at": 0.6,
+     "id": "d_ben"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "turkey",
+     "at": 0.72,
+     "id": "d_mia"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": 0.84,
+     "id": "d_kai"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.276,
+     "az": 6,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.6
+    },
+    {
+     "at": 1.26,
+     "on": "prop:spot1",
+     "size": 0.269,
+     "az": -8,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.59
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d_ben",
+     "style": "duck:#ef4444",
+     "at": [
+      3.9,
+      0.4,
+      0
+     ],
+     "scale": 1.15,
+     "scale_keys": [
+      [
+       0.6,
+       0.45
+      ],
+      [
+       0.72,
+       1.2
+      ],
+      [
+       0.84,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.6,
+       0
+      ],
+      [
+       0.74,
+       1.5
+      ],
+      [
+       1.0,
+       0
+      ]
+     ],
+     "hover": 0.05
+    },
+    {
+     "id": "d_mia",
+     "style": "duck:#a855f7",
+     "at": [
+      0,
+      -0.4,
+      0
+     ],
+     "scale": 1.15,
+     "scale_keys": [
+      [
+       0.72,
+       0.45
+      ],
+      [
+       0.84,
+       1.2
+      ],
+      [
+       0.96,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.72,
+       0
+      ],
+      [
+       0.86,
+       1.5
+      ],
+      [
+       1.12,
+       0
+      ]
+     ],
+     "hover": 0.05
+    },
+    {
+     "id": "d_kai",
+     "style": "duck:#22c55e",
+     "at": [
+      -3.9,
+      0.4,
+      0
+     ],
+     "scale": 1.15,
+     "scale_keys": [
+      [
+       0.84,
+       0.45
+      ],
+      [
+       0.96,
+       1.2
+      ],
+      [
+       1.08,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.84,
+       0
+      ],
+      [
+       0.98,
+       1.5
+      ],
+      [
+       1.24,
+       0
+      ]
+     ],
+     "hover": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "QUACK",
+     "pos": [
+      3.9,
+      1.4,
+      5.0
+     ],
+     "show": 1.31,
+     "size": 0.5,
+     "color": "#ffffff"
+    },
+    {
+     "text": "QUACK",
+     "pos": [
+      0,
+      1.4,
+      5.5
+     ],
+     "show": 1.59,
+     "size": 0.5,
+     "color": "#ffffff"
+    },
+    {
+     "text": "QUACK",
+     "pos": [
+      -3.9,
+      1.4,
+      5.0
+     ],
+     "show": 1.87,
+     "size": 0.5,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     1.31,
+     0.9
+    ],
+    [
+     "quack",
+     1.59,
+     0.9
+    ],
+    [
+     "quack",
+     1.87,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      13,
+      3,
+      6.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "size": [
+      12.5,
+      3,
+      6.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But it only works if you hear it.",
+   "set": "golf_club",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "dot": [
+     -3.0,
+     0.2,
+     10
+    ],
+    "kit": [
+     2.8,
+     0.2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "dot",
+     "do": "turkey",
+     "at": 0.41,
+     "id": "d_dot"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "face": "pain",
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0.76,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.392,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.41
+    },
+    {
+     "at": 0.76,
+     "on": "kit",
+     "size": "close",
+     "az": 12,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d_dot",
+     "style": "duck:#ff5fa8",
+     "at": [
+      -3.0,
+      0.2,
+      10
+     ],
+     "scale": 1.2,
+     "scale_keys": [
+      [
+       0.41,
+       0.45
+      ],
+      [
+       0.53,
+       1.2
+      ],
+      [
+       0.6499999999999999,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.41,
+       0
+      ],
+      [
+       0.55,
+       1.5
+      ],
+      [
+       0.81,
+       0
+      ]
+     ],
+     "hover": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     0.61,
+     0.45
+    ],
+    [
+     "ding",
+     1.08,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      10,
+      3,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And I have the quietest voice in town.",
+   "set": "golf_club",
+   "life": [
+    1,
+    1
+   ],
+   "place": {
+    "chip": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "chip",
+     "do": "wave",
+     "at": 0.35,
+     "face": "talk"
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.86,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "chip",
+     "size": 0.5,
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.35,
+     "on": "prop:spot0",
+     "size": 0.55,
+     "az": -6,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.35
+    }
+   ],
+   "signs": [
+    {
+     "text": "hello?",
+     "pos": [
+      0,
+      1.4,
+      6.6
+     ],
+     "show": 0.35,
+     "size": 0.3,
+     "color": "#ffffff"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      1.0,
+      2.8
+     ],
+     "size": [
+      4.6,
+      3,
+      4.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I ordered a pizza.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     2.4,
+     0,
+     -35
+    ],
+    "pizza_guy": [
+     -2.8,
+     0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "pizza_guy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "pizza_guy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.304,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.381,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "pos": [
+      -1.4,
+      1.5,
+      2.9
+     ],
+     "name": "pizza",
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.2,
+      0.2,
+      0
+     ],
+     "size": [
+      9.4,
+      3,
+      6.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I got a shoe.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.497,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.536,
+     "az": 6,
+     "height": "high",
+     "world_az": true,
+     "punch": 0.347
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box_open",
+     "pos": [
+      0,
+      2.3,
+      2.45
+     ],
+     "name": "box",
+     "scale": 1.15
+    },
+    {
+     "prop": "shoe",
+     "pos": [
+      0,
+      2.4,
+      2.75
+     ],
+     "name": "shoe",
+     "scale": 1.05,
+     "show": 0.269,
+     "path": [
+      [
+       0,
+       0,
+       2.4,
+       25,
+       2.7,
+       0,
+       0.3
+      ],
+      [
+       0.269,
+       0,
+       2.4,
+       25,
+       2.7,
+       0,
+       0.6
+      ],
+      [
+       0.409,
+       0,
+       2.4,
+       25,
+       3.3,
+       0,
+       1.3
+      ],
+      [
+       0.549,
+       0,
+       2.4,
+       25,
+       2.75,
+       0,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      1.2,
+      2.0
+     ],
+     "size": [
+      4.6,
+      3,
+      4.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.347,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "My teacher marks me absent every single day.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "teacher": [
+     2.6,
+     0.6,
+     -10
+    ],
+    "chip": [
+     -2.6,
+     -0.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "scorecard"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "teacher",
+     "do": "nod",
+     "at": 0.42
+    },
+    {
+     "who": "chip",
+     "do": "wave",
+     "at": 0.05,
+     "face": "talk"
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.77,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.47,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.29,
+     "on": "chip",
+     "size": "close",
+     "az": 10,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "CHIP: ABSENT",
+     "pos": [
+      0,
+      0,
+      7.8
+     ],
+     "show": 0.77,
+     "size": 0.5,
+     "color": "#ef4444",
+     "hide": 1.29
+    },
+    {
+     "text": "I'm here!",
+     "pos": [
+      -2.6,
+      0.4,
+      6.4
+     ],
+     "show": 0.14,
+     "size": 0.26,
+     "color": "#ffffff",
+     "hide": 0.77
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.77,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      10,
+      3,
+      8.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then the egg on my roof hatched.",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     4.0,
+     0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "chip",
+     "do": "shock",
+     "at": 0.89
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.477,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.89
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_nest",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "name": "nest"
+    },
+    {
+     "prop": "big_egg_cracked",
+     "pos": [
+      0,
+      -2.2,
+      0.35
+     ],
+     "scale": 1.4,
+     "name": "egg",
+     "hide": 0.89,
+     "path": [
+      [
+       0,
+       0,
+       -2.2,
+       0,
+       0.35,
+       0,
+       1.4
+      ],
+      [
+       0.148,
+       0,
+       -2.2,
+       -7,
+       0.35,
+       -4,
+       1.42
+      ],
+      [
+       0.297,
+       0,
+       -2.2,
+       7,
+       0.35,
+       4,
+       1.44
+      ],
+      [
+       0.445,
+       0,
+       -2.2,
+       -7,
+       0.35,
+       -4,
+       1.46
+      ],
+      [
+       0.593,
+       0,
+       -2.2,
+       7,
+       0.35,
+       4,
+       1.48
+      ],
+      [
+       0.742,
+       0,
+       -2.2,
+       -7,
+       0.35,
+       -4,
+       1.5
+      ],
+      [
+       0.89,
+       0,
+       -2.2,
+       7,
+       0.35,
+       4,
+       1.52
+      ]
+     ]
+    },
+    {
+     "prop": "egg_shell",
+     "pos": [
+      0,
+      -2.2,
+      0.35
+     ],
+     "scale": 1.35,
+     "name": "shell",
+     "show": 0.89
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:shell:open",
+     "at": [
+      0,
+      -2.2,
+      0
+     ],
+     "scale": 0.85,
+     "show": 0.89,
+     "z_keys": [
+      [
+       0.89,
+       0.4
+      ],
+      [
+       1.03,
+       3.2
+      ],
+      [
+       1.23,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.89,
+     0,
+     -1.6,
+     4
+    ],
+    [
+     "impact",
+     0.89,
+     0,
+     0,
+     4
+    ]
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.294,
+     0.6
+    ],
+    [
+     "wood_knock",
+     0.587,
+     0.7
+    ],
+    [
+     "plate",
+     0.89,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.4,
+      -1.0,
+      0
+     ],
+     "size": [
+      9.4,
+      4,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Out came a baby bird.",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 6,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.36
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_nest",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "name": "nest"
+    },
+    {
+     "prop": "egg_shell",
+     "pos": [
+      0,
+      -2.2,
+      0.35
+     ],
+     "scale": 1.35,
+     "name": "shell"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:shell",
+     "at": [
+      0,
+      -2.2,
+      0
+     ],
+     "scale": 0.85,
+     "z_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       0.36,
+       1.0
+      ],
+      [
+       0.5,
+       2.0
+      ],
+      [
+       0.66,
+       1.0
+      ]
+     ],
+     "pecks": [
+      0.66
+     ],
+     "hover": 0.06
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     0.36,
+     0.7
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.36,
+     0,
+     -0.6,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1.6,
+      0.6
+     ],
+     "size": [
+      5.2,
+      3,
+      5.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It looked at me and said, \"Mama?\"",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     3.0,
+     0.4,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "chip",
+     "do": "shock",
+     "at": 0.88
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.458,
+     "az": 14,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.46,
+     "on": "prop:spot1",
+     "size": 0.45,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.78
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_nest",
+     "pos": [
+      -2.4,
+      -2.2,
+      0
+     ],
+     "name": "nest"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck1",
+     "style": "chick:shell",
+     "at": [
+      -1.8,
+      0,
+      -40
+     ],
+     "scale": 0.9,
+     "hide": 0.78,
+     "hover": 0.06
+    },
+    {
+     "id": "ck2",
+     "style": "chick:shell:open",
+     "at": [
+      -1.8,
+      0,
+      -40
+     ],
+     "scale": 0.9,
+     "show": 0.78,
+     "z_keys": [
+      [
+       0.78,
+       0
+      ],
+      [
+       0.9,
+       0.9
+      ],
+      [
+       1.06,
+       0
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "MAMA?",
+     "pos": [
+      -1.0,
+      0.4,
+      6.0
+     ],
+     "show": 0.78,
+     "size": 0.6,
+     "color": "#ff9db5"
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     0.78,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -1.7,
+      0.3,
+      1.6
+     ],
+     "size": [
+      4.4,
+      3,
+      3.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.3,
+      0.2,
+      0
+     ],
+     "size": [
+      8.2,
+      3,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So I gave it my sandwich. It grew.",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     4.0,
+     0.6,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "happy",
+     "hold": 0.59
+    },
+    {
+     "who": "chip",
+     "do": "shock",
+     "at": 1.27
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.373,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.14,
+     "on": "prop:spot1",
+     "size": 0.463,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.22
+    }
+   ],
+   "props": [
+    {
+     "prop": "sandwich",
+     "pos": [
+      2.0,
+      1.8,
+      2.6
+     ],
+     "name": "sandwich",
+     "scale": 1.2,
+     "path": [
+      [
+       0,
+       2.0,
+       1.8,
+       0,
+       2.6,
+       0,
+       1.2
+      ],
+      [
+       0.41,
+       2.0,
+       1.8,
+       0,
+       2.6,
+       0,
+       1.2
+      ],
+      [
+       0.61,
+       -1.0,
+       0.7,
+       0,
+       3.0,
+       70,
+       0.54
+      ],
+      [
+       0.69,
+       -1.0,
+       -0.30000000000000004,
+       0,
+       2.5,
+       70,
+       0.03
+      ],
+      [
+       1.810000000000001,
+       -1.0,
+       -0.30000000000000004,
+       0,
+       -9,
+       70,
+       0.03
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck1",
+     "style": "chick:open",
+     "at": [
+      -2.4,
+      -0.4,
+      -45
+     ],
+     "scale": 0.95,
+     "hide": 0.65,
+     "pecks": [
+      0.44999999999999996
+     ],
+     "scale_keys": [
+      [
+       1.22,
+       1.0
+      ],
+      [
+       1.3399999999999999,
+       2.0
+      ],
+      [
+       1.46,
+       1.6
+      ]
+     ]
+    },
+    {
+     "id": "ck2",
+     "style": "chick",
+     "at": [
+      -2.4,
+      -0.4,
+      -45
+     ],
+     "scale": 0.95,
+     "show": 0.65,
+     "hover": 0.12,
+     "scale_keys": [
+      [
+       1.22,
+       1.0
+      ],
+      [
+       1.3399999999999999,
+       2.0
+      ],
+      [
+       1.46,
+       1.6
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.64,
+     1.0
+    ],
+    [
+     "rise",
+     1.22,
+     0.7
+    ],
+    [
+     "boing",
+     1.22,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.7,
+      0.3,
+      0
+     ],
+     "size": [
+      9.0,
+      3,
+      6.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.6,
+      -0.2,
+      0
+     ],
+     "size": [
+      10.4,
+      4,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I gave it a pizza. It grew again.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     5.0,
+     1.4,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "worried",
+     "hold": 0.37
+    },
+    {
+     "who": "chip",
+     "do": "shock",
+     "at": 0.96
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.434,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.85,
+     "on": "prop:spot1",
+     "size": 0.461,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.91
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_slice",
+     "pos": [
+      3.0,
+      2.8,
+      2.7
+     ],
+     "name": "pizza",
+     "scale": 3.2,
+     "path": [
+      [
+       0,
+       3.0,
+       2.8,
+       0,
+       2.7,
+       0,
+       3.2
+      ],
+      [
+       0.19,
+       3.0,
+       2.8,
+       0,
+       2.7,
+       0,
+       3.2
+      ],
+      [
+       0.39,
+       -1.2,
+       0.6,
+       0,
+       4.6,
+       20,
+       1.4400000000000002
+      ],
+      [
+       0.47,
+       -1.2,
+       -0.4,
+       0,
+       4.1,
+       20,
+       0.03
+      ],
+      [
+       1.5400000000000014,
+       -1.2,
+       -0.4,
+       0,
+       -9,
+       20,
+       0.03
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck1",
+     "style": "chick:open",
+     "at": [
+      -3.0,
+      -2.0,
+      -40
+     ],
+     "scale": 1.55,
+     "hide": 0.43,
+     "pecks": [
+      0.22999999999999998
+     ],
+     "scale_keys": [
+      [
+       0.91,
+       1.0
+      ],
+      [
+       1.03,
+       2.1
+      ],
+      [
+       1.17,
+       1.75
+      ]
+     ]
+    },
+    {
+     "id": "ck2",
+     "style": "chick",
+     "at": [
+      -3.0,
+      -2.0,
+      -40
+     ],
+     "scale": 1.55,
+     "show": 0.43,
+     "hover": 0.12,
+     "scale_keys": [
+      [
+       0.91,
+       1.0
+      ],
+      [
+       1.03,
+       2.1
+      ],
+      [
+       1.17,
+       1.75
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.42,
+     1.0
+    ],
+    [
+     "rise",
+     0.91,
+     0.8
+    ],
+    [
+     "boing",
+     0.91,
+     0.7
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     1.01,
+     -3,
+     2,
+     0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "size": [
+      11.6,
+      4,
+      9
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.2,
+      -1.0,
+      0
+     ],
+     "size": [
+      17,
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "text": "By Friday, it was taller than the golf club.",
+   "set": "golf_club",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     6.0,
+     -0.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "chip",
+     "do": "look",
+     "at": 0.1,
+     "turn": 15,
+     "nod": -24
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.584,
+     "az": 4,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.14
+    },
+    {
+     "at": 1.23,
+     "on": "prop:spot1",
+     "size": 0.513,
+     "az": -8,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick",
+     "at": [
+      -2.0,
+      -9.6,
+      0
+     ],
+     "scale": 4.4,
+     "z_keys": [
+      [
+       0,
+       0.8
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "hover": 0.12,
+     "pecks": [
+      0.78
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.14,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     0.14,
+     -7,
+     -4,
+     0
+    ],
+    [
+     "dust",
+     0.16,
+     3,
+     -4,
+     0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "FRIDAY",
+     "pos": [
+      6.0,
+      -0.4,
+      8.6
+     ],
+     "show": 0.16,
+     "size": 0.9,
+     "color": "#facc15",
+     "hide": 1.23
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "size": [
+      23,
+      6,
+      24
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -2.0,
+      -5,
+      11
+     ],
+     "size": [
+      12,
+      5,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And it was still hungry.",
+   "set": "golf_club",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 6,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.5
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:open",
+     "at": [
+      -2.0,
+      -9.6,
+      0
+     ],
+     "scale": 4.4,
+     "hover": 0.35
+    }
+   ],
+   "signs": [
+    {
+     "text": "GRRRR",
+     "pos": [
+      -2.0,
+      -1.8,
+      9.0
+     ],
+     "show": 0.5,
+     "size": 1.3,
+     "color": "#f97316"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.28,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -2.0,
+      -5,
+      8.4
+     ],
+     "size": [
+      13,
+      5,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It ate the flag.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 6,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.43
+    }
+   ],
+   "props": [
+    {
+     "prop": "golf_flag",
+     "pos": [
+      0,
+      1.0,
+      0.0
+     ],
+     "name": "golf_flag",
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       0,
+       1.0,
+       0,
+       0.0,
+       0,
+       1.0
+      ],
+      [
+       0.25,
+       0,
+       1.0,
+       0,
+       0.0,
+       0,
+       1.0
+      ],
+      [
+       0.45,
+       0,
+       -4.6,
+       0,
+       12.0,
+       40,
+       0.45
+      ],
+      [
+       0.53,
+       0,
+       -5.6,
+       0,
+       11.5,
+       40,
+       0.03
+      ],
+      [
+       0.7600000000000001,
+       0,
+       -5.6,
+       0,
+       -9,
+       40,
+       0.03
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck1",
+     "style": "chick:open",
+     "at": [
+      0,
+      -12.5,
+      0
+     ],
+     "scale": 3.7,
+     "hide": 0.49,
+     "pecks": [
+      0.29
+     ]
+    },
+    {
+     "id": "ck2",
+     "style": "chick",
+     "at": [
+      0,
+      -12.5,
+      0
+     ],
+     "scale": 3.7,
+     "show": 0.49,
+     "hover": 0.12
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.48,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.25,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     0.31,
+     0,
+     1.4,
+     0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "size": [
+      14,
+      6,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It ate the golf cart.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": -6,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.58
+    }
+   ],
+   "props": [
+    {
+     "prop": "golf_cart",
+     "pos": [
+      0,
+      -1.0,
+      0.0
+     ],
+     "name": "golf_cart",
+     "scale": 0.95,
+     "path": [
+      [
+       0,
+       0,
+       -1.0,
+       70,
+       0.0,
+       0,
+       0.95
+      ],
+      [
+       0.39999999999999997,
+       0,
+       -1.0,
+       70,
+       0.0,
+       0,
+       0.95
+      ],
+      [
+       0.6,
+       0,
+       -4.6,
+       70,
+       12.0,
+       40,
+       0.4275
+      ],
+      [
+       0.6799999999999999,
+       0,
+       -5.6,
+       70,
+       11.5,
+       40,
+       0.03
+      ],
+      [
+       0.9300000000000018,
+       0,
+       -5.6,
+       70,
+       -9,
+       40,
+       0.03
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck1",
+     "style": "chick:open",
+     "at": [
+      0,
+      -12.5,
+      0
+     ],
+     "scale": 3.7,
+     "hide": 0.64,
+     "pecks": [
+      0.43999999999999995
+     ]
+    },
+    {
+     "id": "ck2",
+     "style": "chick",
+     "at": [
+      0,
+      -12.5,
+      0
+     ],
+     "scale": 3.7,
+     "show": 0.64,
+     "hover": 0.12
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.63,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.4,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     0.46,
+     0,
+     1.4,
+     0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "size": [
+      14,
+      6,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then it saw my dad.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "pops": [
+     2.6,
+     -2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pops",
+     "do": "golf_swing",
+     "at": 0.21,
+     "putt": true,
+     "face": "smug"
+    },
+    {
+     "who": "pops",
+     "do": "shock",
+     "at": 0.54
+    },
+    {
+     "who": "pops",
+     "do": "face",
+     "at": 0.54,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pops",
+     "size": 0.46,
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.21,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.54
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick",
+     "at": [
+      -2.2,
+      -12.0,
+      0
+     ],
+     "scale": 3.7,
+     "hover": 0.15,
+     "pecks": [
+      0.21
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.6,
+      -5,
+      0
+     ],
+     "size": [
+      14,
+      6,
+      18
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.21,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "\"Worm!\" it said.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.05
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:open",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "scale": 3.7,
+     "hover": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "WORM!",
+     "pos": [
+      0,
+      -3,
+      19.6
+     ],
+     "show": 0.02,
+     "size": 1.6,
+     "color": "#ff9db5"
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     0.02,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -9,
+      9.0
+     ],
+     "size": [
+      11,
+      5,
+      12.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It dropped him in its giant nest.",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "pops": [
+     0,
+     -2.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pops",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "pops",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "pops",
+     "do": "land",
+     "at": 0.21,
+     "dur": 0.34
+    },
+    {
+     "who": "pops",
+     "do": "face",
+     "at": 0.66,
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.55
+    },
+    {
+     "at": 0.69,
+     "on": "prop:spot1",
+     "size": 0.37,
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "pops": 9.0
+   },
+   "props": [
+    {
+     "prop": "big_nest",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "scale": 1.75,
+     "name": "nest"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:open",
+     "at": [
+      0,
+      -18,
+      0
+     ],
+     "scale": 4.2,
+     "z": -8.6,
+     "hover": 0.2
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.56,
+     0,
+     0,
+     1.5
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.21,
+     0.8
+    ],
+    [
+     "thud",
+     0.55,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "size": [
+      12.5,
+      6,
+      14
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "size": [
+      10,
+      4,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then it grabbed Penny.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "penny": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "penny",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "penny",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "penny",
+     "do": "fly",
+     "at": 0.2,
+     "h": 7.4,
+     "dur": 0.3
+    },
+    {
+     "who": "penny",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "penny",
+     "do": "face",
+     "at": 0.25,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.2
+    },
+    {
+     "at": 0.51,
+     "on": "prop:spot1",
+     "size": 0.55,
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:open",
+     "at": [
+      0,
+      -10.5,
+      0
+     ],
+     "scale": 3.7,
+     "pecks": [
+      0.05000000000000002
+     ],
+     "hover": 0.1
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.2,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      12,
+      6,
+      17
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.6,
+      6.4
+     ],
+     "size": [
+      5.6,
+      3,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Worm!\"",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": -10,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.05
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:open",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "scale": 3.7,
+     "hover": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "WORM!",
+     "pos": [
+      0,
+      -3,
+      19.6
+     ],
+     "show": 0.02,
+     "size": 1.6,
+     "color": "#ff9db5"
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     0.02,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -9,
+      9.0
+     ],
+     "size": [
+      11,
+      5,
+      12.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So the Mayor ran out and yelled, \"Fore!\"",
+   "set": "golf_club",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mayor": [
+     9.5,
+     0.4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "run",
+     "at": 0.0,
+     "to": [
+      0.6,
+      0.8
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "turn",
+     "at": 0.87,
+     "yaw": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0.98,
+     "pose": {
+      "arms.swing": [
+       128,
+       128
+      ],
+      "arms.twist": [
+       14,
+       14
+      ],
+      "torso.pitch": -8
+     },
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0.98,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.327,
+     "az": 10,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.98,
+     "on": "mayor",
+     "size": 0.5,
+     "az": -4,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.23
+    }
+   ],
+   "signs": [
+    {
+     "text": "FORE!",
+     "pos": [
+      0.6,
+      1.4,
+      7.6
+     ],
+     "show": 1.23,
+     "size": 1.0,
+     "color": "#ef4444"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      4.6,
+      0.4,
+      0
+     ],
+     "size": [
+      12,
+      3,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But the chick was too tall to hear it.",
+   "set": "golf_club",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mayor": [
+     6.0,
+     -0.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.twist": [
+       14,
+       14
+      ],
+      "torso.pitch": -14
+     },
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0.7,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.584,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.7,
+     "on": "prop:spot1",
+     "size": 0.6,
+     "az": 10,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick",
+     "at": [
+      -2.0,
+      -9.6,
+      0
+     ],
+     "scale": 4.4,
+     "hover": 0.15
+    }
+   ],
+   "signs": [
+    {
+     "text": "FORE!",
+     "pos": [
+      6.0,
+      -0.2,
+      7.8
+     ],
+     "show": 0.0,
+     "size": 0.6,
+     "color": "#ef4444"
+    },
+    {
+     "text": "?",
+     "pos": [
+      -2.0,
+      -3,
+      24.0
+     ],
+     "show": 0.93,
+     "size": 1.6,
+     "color": "#ffffff"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "size": [
+      23,
+      6,
+      24
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -2.0,
+      -6,
+      11
+     ],
+     "size": [
+      12,
+      5,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Everybody else wasn't.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kit": [
+     -1.0,
+     -1.4,
+     0
+    ],
+    "gus": [
+     -5.2,
+     0.2,
+     0
+    ],
+    "dot": [
+     -9.4,
+     -1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "shock",
+     "at": 0.6
+    },
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0.6,
+     "face": "shock"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "shock",
+     "at": 0.6
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0.6,
+     "face": "shock"
+    },
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "shock",
+     "at": 0.6
+    },
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0.6,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.321,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -5.2,
+      -0.8,
+      0
+     ],
+     "size": [
+      12.2,
+      3,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I covered my ears just in time.",
+   "set": "golf_green",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "chip": [
+     -4,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "face": "pain",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.05,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "chip",
+     "size": 0.5,
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.599,
+     "on": "chip",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.2,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Poof. Poof. Poof.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kit": [
+     -1.0,
+     -1.4,
+     0
+    ],
+    "gus": [
+     -5.2,
+     0.2,
+     0
+    ],
+    "dot": [
+     -9.4,
+     -1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kit",
+     "do": "turkey",
+     "at": 0.02,
+     "id": "d_kit"
+    },
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "gus",
+     "do": "turkey",
+     "at": 0.27,
+     "id": "d_gus"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "dot",
+     "do": "turkey",
+     "at": 0.56,
+     "id": "d_dot"
+    },
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.321,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.02
+    },
+    {
+     "at": 0.5,
+     "on": "prop:spot1",
+     "size": 0.398,
+     "az": -8,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.56
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d_kit",
+     "style": "duck:#22c55e",
+     "at": [
+      -1.0,
+      -1.4,
+      0
+     ],
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.02,
+       0.45
+      ],
+      [
+       0.13999999999999999,
+       1.2
+      ],
+      [
+       0.26,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.02,
+       0
+      ],
+      [
+       0.16,
+       1.5
+      ],
+      [
+       0.42000000000000004,
+       0
+      ]
+     ],
+     "hover": 0.05
+    },
+    {
+     "id": "d_gus",
+     "style": "duck:#3b82f6",
+     "at": [
+      -5.2,
+      0.2,
+      0
+     ],
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.27,
+       0.45
+      ],
+      [
+       0.39,
+       1.2
+      ],
+      [
+       0.51,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.27,
+       0
+      ],
+      [
+       0.41000000000000003,
+       1.5
+      ],
+      [
+       0.67,
+       0
+      ]
+     ],
+     "hover": 0.05
+    },
+    {
+     "id": "d_dot",
+     "style": "duck:#ff5fa8",
+     "at": [
+      -9.4,
+      -1.4,
+      0
+     ],
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.56,
+       0.45
+      ],
+      [
+       0.68,
+       1.2
+      ],
+      [
+       0.8,
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0.56,
+       0
+      ],
+      [
+       0.7000000000000001,
+       1.5
+      ],
+      [
+       0.9600000000000001,
+       0
+      ]
+     ],
+     "hover": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     0.22,
+     0.45
+    ],
+    [
+     "ui_pop",
+     0.02,
+     0.9
+    ],
+    [
+     "quack",
+     0.47,
+     0.45
+    ],
+    [
+     "ui_pop",
+     0.27,
+     0.9
+    ],
+    [
+     "quack",
+     0.76,
+     0.45
+    ],
+    [
+     "ui_pop",
+     0.56,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -5.2,
+      -0.8,
+      0
+     ],
+     "size": [
+      12.2,
+      3,
+      7
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -6.6,
+      -0.6,
+      0
+     ],
+     "size": [
+      9,
+      3,
+      6.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Forty ducks.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.376,
+     "az": 0,
+     "height": "high",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "f0",
+     "style": "duck:#ef4444",
+     "at": [
+      -11.0,
+      2.0,
+      -10
+     ],
+     "scale": 0.7200000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "f1",
+     "style": "duck:#3b82f6",
+     "at": [
+      -8.1,
+      2.0,
+      11
+     ],
+     "scale": 0.776,
+     "hover": 0.05,
+     "pecks": [
+      0.33
+     ]
+    },
+    {
+     "id": "f2",
+     "style": "duck:#22c55e",
+     "at": [
+      -5.2,
+      2.0,
+      4
+     ],
+     "scale": 0.8320000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.56
+     ]
+    },
+    {
+     "id": "f3",
+     "style": "duck:#a855f7",
+     "at": [
+      -2.3000000000000007,
+      2.0,
+      -3
+     ],
+     "scale": 0.8880000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.79
+     ]
+    },
+    {
+     "id": "f4",
+     "style": "duck:#f97316",
+     "at": [
+      0.5999999999999996,
+      2.0,
+      -10
+     ],
+     "scale": 0.7200000000000001,
+     "hover": 0.05,
+     "pecks": [
+      1.02
+     ]
+    },
+    {
+     "id": "f5",
+     "style": "duck:#ff5fa8",
+     "at": [
+      -9.6,
+      -1.0,
+      -3
+     ],
+     "scale": 0.776,
+     "hover": 0.05,
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "f6",
+     "style": "duck:#ffffff",
+     "at": [
+      -6.699999999999999,
+      -1.0,
+      -10
+     ],
+     "scale": 0.8320000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.33
+     ]
+    },
+    {
+     "id": "f7",
+     "style": "duck:#111827",
+     "at": [
+      -3.8000000000000003,
+      -1.0,
+      11
+     ],
+     "scale": 0.8880000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.56
+     ]
+    },
+    {
+     "id": "f8",
+     "style": "duck:#ef4444",
+     "at": [
+      -0.9000000000000008,
+      -1.0,
+      4
+     ],
+     "scale": 0.7200000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.79
+     ]
+    },
+    {
+     "id": "f9",
+     "style": "duck:#3b82f6",
+     "at": [
+      1.9999999999999996,
+      -1.0,
+      -3
+     ],
+     "scale": 0.776,
+     "hover": 0.05,
+     "pecks": [
+      1.02
+     ]
+    },
+    {
+     "id": "f10",
+     "style": "duck:#22c55e",
+     "at": [
+      -11.0,
+      -4.0,
+      4
+     ],
+     "scale": 0.8320000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "f11",
+     "style": "duck:#a855f7",
+     "at": [
+      -8.1,
+      -4.0,
+      -3
+     ],
+     "scale": 0.8880000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.33
+     ]
+    },
+    {
+     "id": "f12",
+     "style": "duck:#f97316",
+     "at": [
+      -5.2,
+      -4.0,
+      -10
+     ],
+     "scale": 0.7200000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.56
+     ]
+    },
+    {
+     "id": "f13",
+     "style": "duck:#ff5fa8",
+     "at": [
+      -2.3000000000000007,
+      -4.0,
+      11
+     ],
+     "scale": 0.776,
+     "hover": 0.05,
+     "pecks": [
+      0.79
+     ]
+    },
+    {
+     "id": "f14",
+     "style": "duck:#ffffff",
+     "at": [
+      0.5999999999999996,
+      -4.0,
+      4
+     ],
+     "scale": 0.8320000000000001,
+     "hover": 0.05,
+     "pecks": [
+      1.02
+     ]
+    },
+    {
+     "id": "f15",
+     "style": "duck:#111827",
+     "at": [
+      -9.6,
+      -7.0,
+      11
+     ],
+     "scale": 0.8880000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "f16",
+     "style": "duck:#ef4444",
+     "at": [
+      -6.699999999999999,
+      -7.0,
+      4
+     ],
+     "scale": 0.7200000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.33
+     ]
+    },
+    {
+     "id": "f17",
+     "style": "duck:#3b82f6",
+     "at": [
+      -3.8000000000000003,
+      -7.0,
+      -3
+     ],
+     "scale": 0.776,
+     "hover": 0.05,
+     "pecks": [
+      0.56
+     ]
+    },
+    {
+     "id": "f18",
+     "style": "duck:#22c55e",
+     "at": [
+      -0.9000000000000008,
+      -7.0,
+      -10
+     ],
+     "scale": 0.8320000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.79
+     ]
+    },
+    {
+     "id": "f19",
+     "style": "duck:#a855f7",
+     "at": [
+      1.9999999999999996,
+      -7.0,
+      11
+     ],
+     "scale": 0.8880000000000001,
+     "hover": 0.05,
+     "pecks": [
+      1.02
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "40 DUCKS",
+     "pos": [
+      -5,
+      -4,
+      9.0
+     ],
+     "show": 0.0,
+     "size": 0.95,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     0.05,
+     0.6
+    ],
+    [
+     "quack",
+     0.2,
+     0.7
+    ],
+    [
+     "quack",
+     0.36,
+     0.6
+    ],
+    [
+     "quack",
+     0.5,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -5,
+      -3,
+      0
+     ],
+     "size": [
+      13.4,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Even the Triple Bogey.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.69
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tb",
+     "style": "triplebogey:down:nobag",
+     "at": [
+      -6,
+      -8.5,
+      0
+     ],
+     "scale": 1.15,
+     "hide": 0.69,
+     "hover": 0.1
+    },
+    {
+     "id": "td",
+     "style": "duck:triple",
+     "at": [
+      -6,
+      -8.5,
+      0
+     ],
+     "scale": 2.2,
+     "show": 0.69,
+     "scale_keys": [
+      [
+       0.69,
+       0.45
+      ],
+      [
+       0.8099999999999999,
+       1.2
+      ],
+      [
+       0.95,
+       1.0
+      ]
+     ],
+     "hover": 0.08
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.69,
+     -6,
+     -5.5,
+     2
+    ],
+    [
+     "dust",
+     0.73,
+     -9,
+     -6,
+     3
+    ],
+    [
+     "sparkle",
+     0.69,
+     -6,
+     -5,
+     6
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.69,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -6,
+      -7.6,
+      0
+     ],
+     "size": [
+      12.5,
+      5,
+      13.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Three heads. Three quacks.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.352,
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.52,
+     "on": "prop:spot1",
+     "size": 0.54,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "td",
+     "style": "duck:triple",
+     "at": [
+      -6,
+      -4,
+      0
+     ],
+     "scale": 2.0,
+     "hover": 0.08,
+     "pecks": [
+      0.52,
+      0.86
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "QUACK",
+     "pos": [
+      -2.6,
+      -1.4,
+      9.6
+     ],
+     "show": 0.54,
+     "size": 0.6,
+     "color": "#ffffff"
+    },
+    {
+     "text": "QUACK",
+     "pos": [
+      -6,
+      -1.4,
+      10.5
+     ],
+     "show": 0.67,
+     "size": 0.6,
+     "color": "#ffffff"
+    },
+    {
+     "text": "QUACK",
+     "pos": [
+      -9.4,
+      -1.4,
+      9.6
+     ],
+     "show": 0.8,
+     "size": 0.6,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     0.54,
+     0.9
+    ],
+    [
+     "quack",
+     0.67,
+     0.9
+    ],
+    [
+     "quack",
+     0.8,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -6,
+      -3,
+      3.6
+     ],
+     "size": [
+      8.6,
+      3,
+      5.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -6,
+      -3,
+      0
+     ],
+     "size": [
+      11.4,
+      4,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then a giant shadow fell on me.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -4,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "chip",
+     "do": "look",
+     "at": 0.84,
+     "turn": 0,
+     "nod": -26
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.84,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.408,
+     "az": 0,
+     "height": "high",
+     "world_az": true,
+     "kick": 0.84
+    },
+    {
+     "at": 1.07,
+     "on": "chip",
+     "size": "close",
+     "az": 8,
+     "height": "high",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_shadow",
+     "pos": [
+      -4,
+      -16,
+      0
+     ],
+     "name": "shadow",
+     "scale": 1.3,
+     "path": [
+      [
+       0,
+       -4,
+       -17,
+       0,
+       0.04,
+       0,
+       1.0
+      ],
+      [
+       0.17,
+       -4,
+       -15,
+       0,
+       0.04,
+       0,
+       1.0
+      ],
+      [
+       0.84,
+       -4,
+       -1.4,
+       0,
+       0.04,
+       0,
+       1.45
+      ],
+      [
+       1.7000000000000015,
+       -4,
+       -1.0,
+       0,
+       0.04,
+       0,
+       1.5
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "f0",
+     "style": "duck:#ef4444",
+     "at": [
+      1.6,
+      -5.0,
+      20
+     ],
+     "scale": 0.7200000000000001,
+     "hover": 0.05,
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "f1",
+     "style": "duck:#3b82f6",
+     "at": [
+      -10,
+      -5.4,
+      -20
+     ],
+     "scale": 0.776,
+     "hover": 0.05,
+     "pecks": [
+      0.33
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.17,
+     0.9
+    ],
+    [
+     "thud",
+     0.84,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -4,
+      -1,
+      0
+     ],
+     "size": [
+      9.6,
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"I'm not a worm!\" I yelled.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -4,
+     -1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.05,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick",
+     "at": [
+      -4,
+      -11.5,
+      0
+     ],
+     "scale": 4.0,
+     "hover": 0.12
+    }
+   ],
+   "signs": [
+    {
+     "text": "i'm not a worm",
+     "pos": [
+      -4,
+      -0.4,
+      6.8
+     ],
+     "show": 0.08,
+     "size": 0.42,
+     "color": "#ffffff"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -4,
+      -5,
+      0
+     ],
+     "size": [
+      14,
+      6,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It didn't hear me.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": -8,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick",
+     "at": [
+      -4,
+      -11.5,
+      0
+     ],
+     "scale": 4.0,
+     "hover": 0.12
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      -4,
+      -5,
+      21.0
+     ],
+     "show": 0.09,
+     "size": 1.5,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.09,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -4,
+      -8,
+      9.4
+     ],
+     "size": [
+      11,
+      5,
+      14.5
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobody ever does.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -4,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "shrug",
+     "face": "sad",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "chip",
+     "size": "close",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "It picked me up.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -4,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "chip",
+     "do": "fly",
+     "at": 0.07,
+     "h": 9,
+     "dur": 0.42
+    },
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.07,
+     "pose": {
+      "arms.raise": [
+       70,
+       70
+      ]
+     },
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.07
+    }
+   ],
+   "props": [
+    {
+     "prop": "chick_wing",
+     "pos": [
+      -4,
+      0.2,
+      -1.4
+     ],
+     "name": "wing",
+     "scale": 0.95,
+     "path": [
+      [
+       0,
+       -4,
+       0.2,
+       0,
+       -1.42,
+       0,
+       0.95
+      ],
+      [
+       0.041,
+       -4,
+       0.2,
+       0,
+       -1.4,
+       0,
+       0.95
+      ],
+      [
+       0.093,
+       -4,
+       0.2,
+       0,
+       2.033,
+       0,
+       0.95
+      ],
+      [
+       0.146,
+       -4,
+       0.2,
+       0,
+       4.613,
+       0,
+       0.95
+      ],
+      [
+       0.199,
+       -4,
+       0.2,
+       0,
+       6.461,
+       0,
+       0.95
+      ],
+      [
+       0.251,
+       -4,
+       0.2,
+       0,
+       7.7,
+       0,
+       0.95
+      ],
+      [
+       0.303,
+       -4,
+       0.2,
+       0,
+       8.452,
+       0,
+       0.95
+      ],
+      [
+       0.356,
+       -4,
+       0.2,
+       0,
+       8.838,
+       0,
+       0.95
+      ],
+      [
+       0.408,
+       -4,
+       0.2,
+       0,
+       8.98,
+       0,
+       0.95
+      ],
+      [
+       0.461,
+       -4,
+       0.2,
+       0,
+       9.0,
+       0,
+       0.95
+      ],
+      [
+       0.7600000000000022,
+       -4,
+       0.2,
+       0,
+       9.0,
+       0,
+       0.95
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick",
+     "at": [
+      -4,
+      -11.5,
+      0
+     ],
+     "scale": 4.0,
+     "pecks": [
+      0.02
+     ],
+     "hover": 0.1
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.07,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -4,
+      -4,
+      0
+     ],
+     "size": [
+      14,
+      6,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Higher than the trees.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -4,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "fly",
+     "at": 0.0,
+     "h": 19,
+     "dur": 0.8299999999999983
+    },
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       70,
+       70
+      ]
+     },
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "chip",
+     "do": "look",
+     "at": 0.05,
+     "turn": 0,
+     "nod": -20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "high",
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "chip": 12.0
+   },
+   "props": [
+    {
+     "prop": "chick_wing",
+     "pos": [
+      -4,
+      0.2,
+      12.0
+     ],
+     "name": "wing",
+     "scale": 0.95,
+     "path": [
+      [
+       0,
+       -4,
+       0.2,
+       0,
+       11.98,
+       0,
+       0.95
+      ],
+      [
+       0.001,
+       -4,
+       0.2,
+       0,
+       12.0,
+       0,
+       0.95
+      ],
+      [
+       0.105,
+       -4,
+       0.2,
+       0,
+       14.311,
+       0,
+       0.95
+      ],
+      [
+       0.208,
+       -4,
+       0.2,
+       0,
+       16.047,
+       0,
+       0.95
+      ],
+      [
+       0.312,
+       -4,
+       0.2,
+       0,
+       17.291,
+       0,
+       0.95
+      ],
+      [
+       0.416,
+       -4,
+       0.2,
+       0,
+       18.125,
+       0,
+       0.95
+      ],
+      [
+       0.52,
+       -4,
+       0.2,
+       0,
+       18.631,
+       0,
+       0.95
+      ],
+      [
+       0.623,
+       -4,
+       0.2,
+       0,
+       18.891,
+       0,
+       0.95
+      ],
+      [
+       0.727,
+       -4,
+       0.2,
+       0,
+       18.986,
+       0,
+       0.95
+      ],
+      [
+       0.831,
+       -4,
+       0.2,
+       0,
+       19.0,
+       0,
+       0.95
+      ],
+      [
+       1.0299999999999983,
+       -4,
+       0.2,
+       0,
+       19.0,
+       0,
+       0.95
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.05,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -4,
+      0,
+      13.0
+     ],
+     "size": [
+      10.5,
+      4,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Higher than the clouds.",
+   "set": "golf_sky",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       75,
+       75
+      ]
+     },
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.509,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "chick_wing",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "name": "wing",
+     "scale": 0.95
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      -9,
+      -10,
+      9
+     ],
+     "name": "cloud0",
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -9,
+       -10,
+       0,
+       9,
+       0,
+       1.0
+      ],
+      [
+       1.060000000000001,
+       -9,
+       -10,
+       0,
+       -11,
+       0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      9,
+      -9,
+      4
+     ],
+     "name": "cloud1",
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       9,
+       -9,
+       0,
+       4,
+       0,
+       0.9
+      ],
+      [
+       1.060000000000001,
+       9,
+       -9,
+       0,
+       -16,
+       0,
+       0.9
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      -7,
+      -16,
+      -1
+     ],
+     "name": "cloud2",
+     "scale": 1.3,
+     "path": [
+      [
+       0,
+       -7,
+       -16,
+       0,
+       -1,
+       0,
+       1.3
+      ],
+      [
+       1.060000000000001,
+       -7,
+       -16,
+       0,
+       -21,
+       0,
+       1.3
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      6,
+      -18,
+      16
+     ],
+     "name": "cloud3",
+     "scale": 1.2,
+     "path": [
+      [
+       0,
+       6,
+       -18,
+       0,
+       16,
+       0,
+       1.2
+      ],
+      [
+       1.060000000000001,
+       6,
+       -18,
+       0,
+       -4,
+       0,
+       1.2
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      0,
+      -14,
+      23
+     ],
+     "name": "cloud4",
+     "scale": 1.1,
+     "path": [
+      [
+       0,
+       0,
+       -14,
+       0,
+       23,
+       0,
+       1.1
+      ],
+      [
+       1.060000000000001,
+       0,
+       -14,
+       0,
+       3,
+       0,
+       1.1
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      -8,
+      -9,
+      26
+     ],
+     "name": "cloud5",
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       -8,
+       -9,
+       0,
+       26,
+       0,
+       0.9
+      ],
+      [
+       1.060000000000001,
+       -8,
+       -9,
+       0,
+       6,
+       0,
+       0.9
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      9,
+      -10,
+      30
+     ],
+     "name": "cloud6",
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       9,
+       -10,
+       0,
+       30,
+       0,
+       1.0
+      ],
+      [
+       1.060000000000001,
+       9,
+       -10,
+       0,
+       10,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "size": [
+      11,
+      4,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Right next to its giant ear.",
+   "set": "golf_sky",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     2.8,
+     0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "chip",
+     "do": "turn",
+     "at": 0.13,
+     "yaw": 40
+    },
+    {
+     "who": "chip",
+     "do": "point",
+     "at": 0.51,
+     "xy": [
+      -1.5,
+      0.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.525,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.51,
+     "on": "prop:spot1",
+     "size": 0.516,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.83
+    }
+   ],
+   "props": [
+    {
+     "prop": "chick_wing",
+     "pos": [
+      4.4,
+      0.2,
+      0
+     ],
+     "name": "wing",
+     "scale": 0.95
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:nowing",
+     "at": [
+      -8.6,
+      -1.4,
+      0
+     ],
+     "scale": 4.4,
+     "z_keys": [
+      [
+       0,
+       -12.6
+      ],
+      [
+       1.119999999999996,
+       -12.6
+      ]
+     ],
+     "hover": 0.06
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -3.4,
+      0,
+      -4.4
+     ],
+     "size": [
+      16,
+      4,
+      15
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.6,
+      0.4,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      7
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.83,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "And that's when I realized.",
+   "set": "golf_sky",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     2.8,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.42,
+     "face": "grin"
+    },
+    {
+     "who": "chip",
+     "do": "hop",
+     "at": 0.42
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.46,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "chip",
+     "size": "close",
+     "az": 6,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.42
+    }
+   ],
+   "props": [
+    {
+     "prop": "chick_wing",
+     "pos": [
+      4.4,
+      0.2,
+      0
+     ],
+     "name": "wing",
+     "scale": 0.95
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:nowing",
+     "at": [
+      -8.6,
+      -1.4,
+      0
+     ],
+     "scale": 4.4,
+     "z_keys": [
+      [
+       0,
+       -12.6
+      ],
+      [
+       0.9780000000000001,
+       -12.6
+      ]
+     ],
+     "hover": 0.06
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.42,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.42,
+     2.8,
+     1.0,
+     6.4
+    ]
+   ]
+  },
+  {
+   "text": "I don't have to be loud.",
+   "set": "golf_sky",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     2.8,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       128,
+       128
+      ],
+      "arms.twist": [
+       14,
+       14
+      ],
+      "torso.pitch": -8
+     },
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.05,
+     "face": "scream"
+    },
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.482,
+     "pose": "shrug",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "chip",
+     "size": 0.5,
+     "az": -6,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "chick_wing",
+     "pos": [
+      4.4,
+      0.2,
+      0
+     ],
+     "name": "wing",
+     "scale": 0.95
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:nowing",
+     "at": [
+      -8.6,
+      -1.4,
+      0
+     ],
+     "scale": 4.4,
+     "z_keys": [
+      [
+       0,
+       -12.6
+      ],
+      [
+       0.992000000000003,
+       -12.6
+      ]
+     ],
+     "hover": 0.06
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOUD",
+     "pos": [
+      2.8,
+      1.2,
+      7.4
+     ],
+     "show": 0.592,
+     "size": 0.8,
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.592,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "I just have to be close.",
+   "set": "golf_sky",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     2.8,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "chip",
+     "do": "walk",
+     "at": 0.25,
+     "to": [
+      1.4,
+      0.6
+     ]
+    },
+    {
+     "who": "chip",
+     "do": "turn",
+     "at": 0.51,
+     "yaw": 42
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.574,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "chick_wing",
+     "pos": [
+      4.4,
+      0.2,
+      0
+     ],
+     "name": "wing",
+     "scale": 0.95
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:nowing",
+     "at": [
+      -8.6,
+      -1.4,
+      0
+     ],
+     "scale": 4.4,
+     "z_keys": [
+      [
+       0,
+       -12.6
+      ],
+      [
+       0.9100000000000023,
+       -12.6
+      ]
+     ],
+     "hover": 0.06
+    }
+   ],
+   "signs": [
+    {
+     "text": "CLOSE",
+     "pos": [
+      0.8,
+      1.2,
+      7.4
+     ],
+     "show": 0.51,
+     "size": 0.8,
+     "color": "#22c55e"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.51,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.8,
+      0.4,
+      0
+     ],
+     "size": [
+      7.8,
+      3,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So I leaned in, and I whispered.",
+   "set": "golf_sky",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     1.4,
+     0.6,
+     42
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.23,
+     "pose": {
+      "larm.swing": 96,
+      "larm.twist": 24,
+      "torso.roll": 7,
+      "torso.pitch": 6,
+      "head.turn": 14
+     },
+     "face": "sus",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.528,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.6,
+     "on": "prop:spot1",
+     "size": 0.438,
+     "az": 10,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "chick_wing",
+     "pos": [
+      4.4,
+      0.2,
+      0
+     ],
+     "name": "wing",
+     "scale": 0.95
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:nowing",
+     "at": [
+      -8.6,
+      -1.4,
+      0
+     ],
+     "scale": 4.4,
+     "z_keys": [
+      [
+       0,
+       -12.6
+      ],
+      [
+       1.4899999999999936,
+       -12.6
+      ]
+     ],
+     "hover": 0.06
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      0.4,
+      0
+     ],
+     "size": [
+      7,
+      3,
+      6.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -0.2,
+      0.4,
+      2.4
+     ],
+     "size": [
+      4.6,
+      3,
+      3.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Fore.\"",
+   "set": "golf_sky",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     1.4,
+     0.6,
+     42
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.swing": 96,
+      "larm.twist": 24,
+      "torso.roll": 7,
+      "torso.pitch": 6,
+      "head.turn": 14
+     },
+     "face": "talk",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.487,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "chick_wing",
+     "pos": [
+      4.4,
+      0.2,
+      0
+     ],
+     "name": "wing",
+     "scale": 0.95
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick:nowing",
+     "at": [
+      -8.6,
+      -1.4,
+      0
+     ],
+     "scale": 4.4,
+     "z_keys": [
+      [
+       0,
+       -12.6
+      ],
+      [
+       0.590000000000002,
+       -12.6
+      ]
+     ],
+     "hover": 0.06
+    }
+   ],
+   "signs": [
+    {
+     "text": "fore",
+     "pos": [
+      0.2,
+      1.6,
+      5.9
+     ],
+     "show": 0.03,
+     "size": 0.28,
+     "color": "#ffffff"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.2,
+      0.4,
+      2.3
+     ],
+     "size": [
+      4.6,
+      3,
+      4.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Poof! One tiny duck.",
+   "set": "golf_sky",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     3.4,
+     0.6,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "shock",
+     "at": 0.17
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.17,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.523,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.17
+    },
+    {
+     "at": 0.45,
+     "on": "prop:spot1",
+     "size": 0.5,
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "chick_wing",
+     "pos": [
+      4.4,
+      0.2,
+      0
+     ],
+     "name": "wing",
+     "scale": 0.95,
+     "hide": 0.17
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "chick",
+     "at": [
+      -8.6,
+      -1.4,
+      0
+     ],
+     "scale": 4.4,
+     "z_keys": [
+      [
+       0,
+       -12.6
+      ],
+      [
+       1.0200000000000031,
+       -12.6
+      ]
+     ],
+     "hide": 0.17
+    },
+    {
+     "id": "td",
+     "style": "duck:teal",
+     "at": [
+      -1.8,
+      0.6,
+      -30
+     ],
+     "scale": 0.62,
+     "show": 0.17,
+     "z_keys": [
+      [
+       0.17,
+       3.4
+      ],
+      [
+       1.0200000000000031,
+       3.0
+      ]
+     ],
+     "scale_keys": [
+      [
+       0.17,
+       0.4
+      ],
+      [
+       0.29000000000000004,
+       1.5
+      ],
+      [
+       0.43000000000000005,
+       1.0
+      ]
+     ],
+     "hover": 0.12
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.17,
+     -6,
+     0.5,
+     0
+    ],
+    [
+     "dust",
+     0.22,
+     -5,
+     1.5,
+     1
+    ],
+    [
+     "dust",
+     0.17,
+     -3,
+     0.5,
+     4
+    ],
+    [
+     "dust",
+     0.22,
+     -2,
+     1.5,
+     5
+    ],
+    [
+     "dust",
+     0.17,
+     -9,
+     0.5,
+     5
+    ],
+    [
+     "dust",
+     0.22,
+     -8,
+     1.5,
+     6
+    ],
+    [
+     "dust",
+     0.17,
+     -5,
+     0.5,
+     8
+    ],
+    [
+     "dust",
+     0.22,
+     -4,
+     1.5,
+     9
+    ],
+    [
+     "dust",
+     0.17,
+     -10,
+     0.5,
+     -2
+    ],
+    [
+     "dust",
+     0.22,
+     -9,
+     1.5,
+     -1
+    ],
+    [
+     "dust",
+     0.17,
+     -7,
+     0.5,
+     6
+    ],
+    [
+     "dust",
+     0.22,
+     -6,
+     1.5,
+     7
+    ],
+    [
+     "dust",
+     0.17,
+     -4,
+     0.5,
+     2
+    ],
+    [
+     "dust",
+     0.22,
+     -3,
+     1.5,
+     3
+    ],
+    [
+     "dust",
+     0.17,
+     -8,
+     0.5,
+     2
+    ],
+    [
+     "dust",
+     0.22,
+     -7,
+     1.5,
+     3
+    ],
+    [
+     "sparkle",
+     0.17,
+     -3,
+     1,
+     4
+    ],
+    [
+     "confetti",
+     0.17,
+     -4,
+     0,
+     5
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.17,
+     1.0
+    ],
+    [
+     "quack",
+     0.76,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -3.0,
+      0,
+      -3
+     ],
+     "size": [
+      15,
+      4,
+      14
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -1.8,
+      0.8,
+      3.0
+     ],
+     "size": [
+      2.6,
+      2,
+      2.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And one very long way down.",
+   "set": "golf_sky",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     1.6,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "chip",
+     "do": "look",
+     "at": 0.11,
+     "turn": 0,
+     "nod": 22
+    },
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.47,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.47,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.486,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.47,
+     "on": "prop:spot1",
+     "size": 0.56,
+     "az": 0,
+     "height": "high",
+     "world_az": true,
+     "kick": 0.47
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "td",
+     "style": "duck:teal",
+     "at": [
+      -2.4,
+      0.6,
+      0
+     ],
+     "scale": 0.7,
+     "z_keys": [
+      [
+       0,
+       3.0
+      ],
+      [
+       1.2299999999999969,
+       3.4
+      ]
+     ],
+     "hover": 0.12
+    }
+   ],
+   "props": [
+    {
+     "prop": "cloud",
+     "pos": [
+      -7,
+      -9,
+      2
+     ],
+     "name": "cloud0",
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -7,
+       -9,
+       0,
+       2,
+       0,
+       1.0
+      ],
+      [
+       0.47,
+       -7,
+       -9,
+       0,
+       2,
+       0,
+       1.0
+      ],
+      [
+       1.329999999999997,
+       -7,
+       -9,
+       0,
+       54,
+       0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      7,
+      -9,
+      -5
+     ],
+     "name": "cloud1",
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       7,
+       -9,
+       0,
+       -5,
+       0,
+       0.9
+      ],
+      [
+       0.47,
+       7,
+       -9,
+       0,
+       -5,
+       0,
+       0.9
+      ],
+      [
+       1.329999999999997,
+       7,
+       -9,
+       0,
+       47,
+       0,
+       0.9
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      -6,
+      -12,
+      -16
+     ],
+     "name": "cloud2",
+     "scale": 1.2,
+     "path": [
+      [
+       0,
+       -6,
+       -12,
+       0,
+       -16,
+       0,
+       1.2
+      ],
+      [
+       0.47,
+       -6,
+       -12,
+       0,
+       -16,
+       0,
+       1.2
+      ],
+      [
+       1.329999999999997,
+       -6,
+       -12,
+       0,
+       36,
+       0,
+       1.2
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      6,
+      -8,
+      -24
+     ],
+     "name": "cloud3",
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       6,
+       -8,
+       0,
+       -24,
+       0,
+       0.9
+      ],
+      [
+       0.47,
+       6,
+       -8,
+       0,
+       -24,
+       0,
+       0.9
+      ],
+      [
+       1.329999999999997,
+       6,
+       -8,
+       0,
+       28,
+       0,
+       0.9
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      -8,
+      -9,
+      -34
+     ],
+     "name": "cloud4",
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -8,
+       -9,
+       0,
+       -34,
+       0,
+       1.0
+      ],
+      [
+       0.47,
+       -8,
+       -9,
+       0,
+       -34,
+       0,
+       1.0
+      ],
+      [
+       1.329999999999997,
+       -8,
+       -9,
+       0,
+       18,
+       0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "prop": "cloud",
+     "pos": [
+      4,
+      -13,
+      -42
+     ],
+     "name": "cloud5",
+     "scale": 1.2,
+     "path": [
+      [
+       0,
+       4,
+       -13,
+       0,
+       -42,
+       0,
+       1.2
+      ],
+      [
+       0.47,
+       4,
+       -13,
+       0,
+       -42,
+       0,
+       1.2
+      ],
+      [
+       1.329999999999997,
+       4,
+       -13,
+       0,
+       10,
+       0,
+       1.2
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.47,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.77,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      6.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.4,
+      -0.6
+     ],
+     "size": [
+      9,
+      3,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Splash!",
+   "set": "golf_tee4",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -22.0,
+     -5.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "chip",
+     "do": "land",
+     "at": 0.0,
+     "dur": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.535,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.1
+    }
+   ],
+   "flying": {
+    "chip": 9.0
+   },
+   "props": [
+    {
+     "prop": "splash",
+     "pos": [
+      -22.0,
+      -7.6,
+      0.05
+     ],
+     "name": "splash",
+     "scale": 2.2,
+     "path": [
+      [
+       0,
+       -22.0,
+       -7.6,
+       0,
+       0.05,
+       0,
+       0.05
+      ],
+      [
+       0.1,
+       -22.0,
+       -7.6,
+       0,
+       0.05,
+       0,
+       0.6
+      ],
+      [
+       0.22,
+       -22.0,
+       -7.6,
+       0,
+       0.05,
+       0,
+       2.5
+      ],
+      [
+       0.6200000000000031,
+       -22.0,
+       -7.6,
+       0,
+       0.05,
+       0,
+       2.0
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "td",
+     "style": "duck:teal",
+     "at": [
+      -22.0,
+      -5.0,
+      0
+     ],
+     "scale": 0.6,
+     "z_keys": [
+      [
+       0,
+       15.5
+      ],
+      [
+       0.1,
+       5.9
+      ],
+      [
+       0.26,
+       6.4
+      ],
+      [
+       0.4,
+       5.5
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.1,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.1,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -22.0,
+      -5.0,
+      0
+     ],
+     "size": [
+      9,
+      4,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Penny and my dad climbed out of the nest.",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "penny": [
+     -1.7,
+     -4.0,
+     0
+    ],
+    "pops": [
+     1.7,
+     -4.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "penny",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "pops",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "penny",
+     "do": "jump",
+     "at": 0.78,
+     "dx": -1.2,
+     "dy": 4.6,
+     "height": 2.4
+    },
+    {
+     "who": "pops",
+     "do": "jump",
+     "at": 1.14,
+     "dx": 1.2,
+     "dy": 4.6,
+     "height": 2.4
+    },
+    {
+     "who": "pops",
+     "do": "face",
+     "at": 1.18,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.408,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.73,
+     "on": "prop:spot1",
+     "size": 0.431,
+     "az": 6,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_nest",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "scale": 1.75,
+     "name": "nest"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.78,
+     0.6
+    ],
+    [
+     "boing",
+     1.09,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -3,
+      0
+     ],
+     "size": [
+      9.6,
+      4,
+      7
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "size": [
+      10.4,
+      5,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Chip, you did it!\" they yelled.",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "penny": [
+     -2.6,
+     0.4,
+     -10
+    ],
+    "pops": [
+     2.6,
+     0.4,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "penny",
+     "do": "jump",
+     "at": 0.04,
+     "height": 1.8
+    },
+    {
+     "who": "penny",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "penny",
+     "do": "face",
+     "at": 0.02,
+     "face": "joy"
+    },
+    {
+     "who": "pops",
+     "do": "jump",
+     "at": 0.14,
+     "height": 1.8
+    },
+    {
+     "who": "pops",
+     "do": "pose",
+     "at": 0.12,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "pops",
+     "do": "face",
+     "at": 0.12,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.5,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_nest",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "scale": 1.75,
+     "name": "nest"
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.1,
+     0,
+     0,
+     7
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.05,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "size": [
+      9.4,
+      3,
+      8.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So I took forty ducks to hole nineteen.",
+   "set": "golf_19",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     2.0,
+     0.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "walk",
+     "at": 0.0,
+     "to": [
+      -4.4,
+      0.6
+     ]
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.319,
+     "az": 6,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.98,
+     "on": "prop:spot1",
+     "size": 0.32,
+     "az": -8,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "f0",
+     "style": "duck:#ef4444",
+     "at": [
+      6.0,
+      0.8,
+      90
+     ],
+     "scale": 0.765,
+     "hover": 0.05,
+     "pecks": [
+      0.1
+     ],
+     "walk": [
+      [
+       0.0,
+       -1.0,
+       0.8
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "f1",
+     "style": "duck:#3b82f6",
+     "at": [
+      8.7,
+      -1.8,
+      90
+     ],
+     "scale": 0.8245,
+     "hover": 0.05,
+     "pecks": [
+      0.33
+     ],
+     "walk": [
+      [
+       0.0,
+       1.6999999999999993,
+       -1.8
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "f2",
+     "style": "duck:#22c55e",
+     "at": [
+      11.4,
+      0.8,
+      90
+     ],
+     "scale": 0.884,
+     "hover": 0.05,
+     "pecks": [
+      0.56
+     ],
+     "walk": [
+      [
+       0.0,
+       4.4,
+       0.8
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "f3",
+     "style": "duck:#a855f7",
+     "at": [
+      14.100000000000001,
+      -1.8,
+      90
+     ],
+     "scale": 0.9435,
+     "hover": 0.05,
+     "pecks": [
+      0.79
+     ],
+     "walk": [
+      [
+       0.0,
+       7.100000000000001,
+       -1.8
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "f4",
+     "style": "duck:#f97316",
+     "at": [
+      16.8,
+      0.8,
+      90
+     ],
+     "scale": 0.765,
+     "hover": 0.05,
+     "pecks": [
+      1.02
+     ],
+     "walk": [
+      [
+       0.0,
+       9.8,
+       0.8
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "f5",
+     "style": "duck:#ff5fa8",
+     "at": [
+      19.5,
+      -1.8,
+      90
+     ],
+     "scale": 0.8245,
+     "hover": 0.05,
+     "pecks": [
+      0.1
+     ],
+     "walk": [
+      [
+       0.0,
+       12.5,
+       -1.8
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "f6",
+     "style": "duck:#ffffff",
+     "at": [
+      22.200000000000003,
+      0.8,
+      90
+     ],
+     "scale": 0.884,
+     "hover": 0.05,
+     "pecks": [
+      0.33
+     ],
+     "walk": [
+      [
+       0.0,
+       15.200000000000003,
+       0.8
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "f7",
+     "style": "duck:#111827",
+     "at": [
+      24.900000000000002,
+      -1.8,
+      90
+     ],
+     "scale": 0.9435,
+     "hover": 0.05,
+     "pecks": [
+      0.56
+     ],
+     "walk": [
+      [
+       0.0,
+       17.900000000000002,
+       -1.8
+      ]
+     ],
+     "speed": 3.6
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     0.1,
+     0.6
+    ],
+    [
+     "quack",
+     0.4,
+     0.7
+    ],
+    [
+     "quack",
+     0.75,
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "prop": "windmill_sails",
+     "pos": [
+      -9,
+      -10.5,
+      10.0
+     ],
+     "name": "sails",
+     "path": [
+      [
+       0,
+       -9,
+       -10.5,
+       90,
+       10,
+       0
+      ],
+      [
+       1.8700000000000032,
+       -9,
+       -10.5,
+       90,
+       10,
+       130
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      4.0,
+      0,
+      0
+     ],
+     "size": [
+      13,
+      5,
+      7.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.0,
+      -0.4,
+      0
+     ],
+     "size": [
+      14,
+      5,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One hole in one, and everybody turned back.",
+   "set": "golf_19",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kit": [
+     9.0,
+     -0.6,
+     0
+    ],
+    "gus": [
+     4.2,
+     0.4,
+     0
+    ],
+    "dot": [
+     -0.6,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kit",
+     "do": "unturkey",
+     "at": 1.04,
+     "id": "d_kit"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.09,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "unturkey",
+     "at": 1.16,
+     "id": "d_gus"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.21,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "dot",
+     "do": "unturkey",
+     "at": 1.28,
+     "id": "d_dot"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.33,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.366,
+     "az": 14,
+     "height": "high",
+     "world_az": true,
+     "punch": 0.59
+    },
+    {
+     "at": 0.57,
+     "on": "prop:spot1",
+     "size": 0.319,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 1.04
+    }
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "name": "ball",
+     "pos": [
+      -3.2,
+      -6,
+      6
+     ],
+     "path": [
+      [
+       0.0,
+       -3.2,
+       -6.0,
+       0,
+       6.45,
+       0.0
+      ],
+      [
+       0.01,
+       -3.2,
+       -6.0,
+       0,
+       6.45,
+       354.0
+      ],
+      [
+       0.02,
+       -3.2,
+       -6.0,
+       0,
+       6.45,
+       348.0
+      ],
+      [
+       0.066,
+       -3.413,
+       -5.175,
+       0,
+       6.361,
+       320.2
+      ],
+      [
+       0.113,
+       -3.625,
+       -4.35,
+       0,
+       6.085,
+       292.5
+      ],
+      [
+       0.159,
+       -3.838,
+       -3.525,
+       0,
+       5.621,
+       264.8
+      ],
+      [
+       0.205,
+       -4.05,
+       -2.7,
+       0,
+       4.97,
+       237.0
+      ],
+      [
+       0.251,
+       -4.263,
+       -1.875,
+       0,
+       4.131,
+       209.2
+      ],
+      [
+       0.297,
+       -4.475,
+       -1.05,
+       0,
+       3.105,
+       181.5
+      ],
+      [
+       0.344,
+       -4.688,
+       -0.225,
+       0,
+       1.891,
+       153.8
+      ],
+      [
+       0.39,
+       -4.9,
+       0.6,
+       0,
+       0.49,
+       126.0
+      ],
+      [
+       0.435,
+       -5.05,
+       0.825,
+       0,
+       0.792,
+       99.0
+      ],
+      [
+       0.48,
+       -5.2,
+       1.05,
+       0,
+       0.895,
+       72.0
+      ],
+      [
+       0.525,
+       -5.35,
+       1.275,
+       0,
+       0.797,
+       45.0
+      ],
+      [
+       0.57,
+       -5.5,
+       1.5,
+       0,
+       0.5,
+       18.0
+      ],
+      [
+       0.623,
+       -5.5,
+       1.5,
+       0,
+       -0.05,
+       346.0
+      ],
+      [
+       0.677,
+       -5.5,
+       1.5,
+       0,
+       -0.6,
+       314.0
+      ],
+      [
+       0.73,
+       -5.5,
+       1.5,
+       0,
+       -1.15,
+       282.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.25
+    },
+    {
+     "prop": "golf_flag",
+     "pos": [
+      -5.5,
+      1.5,
+      0.03
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.59,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.69,
+     -5.5,
+     1.5,
+     1.5
+    ]
+   ],
+   "turkeys": [
+    {
+     "id": "d_kit",
+     "style": "duck:#22c55e",
+     "at": [
+      9.0,
+      -0.6,
+      0
+     ],
+     "scale": 1.15,
+     "hover": 0.05
+    },
+    {
+     "id": "d_gus",
+     "style": "duck:#3b82f6",
+     "at": [
+      4.2,
+      0.4,
+      0
+     ],
+     "scale": 1.15,
+     "hover": 0.05
+    },
+    {
+     "id": "d_dot",
+     "style": "duck:#ff5fa8",
+     "at": [
+      -0.6,
+      -0.6,
+      0
+     ],
+     "scale": 1.15,
+     "hover": 0.05
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -5.5,
+      1.5,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      1.7
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      4.2,
+      0,
+      0
+     ],
+     "size": [
+      13,
+      3,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It only took me 212 tries.",
+   "set": "golf_19",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     2.0,
+     0.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.49,
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.513,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.49
+    }
+   ],
+   "props": [
+    {
+     "prop": "ball_pile",
+     "pos": [
+      -2.6,
+      -0.4,
+      0
+     ],
+     "scale": 1.15,
+     "name": "balls"
+    },
+    {
+     "prop": "ball_pile",
+     "pos": [
+      6.4,
+      -2.0,
+      0
+     ],
+     "scale": 1.0,
+     "name": "balls2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TRY 1",
+     "pos": [
+      0,
+      0.4,
+      8.2
+     ],
+     "show": 0.0,
+     "size": 0.75,
+     "color": "#facc15",
+     "hide": 0.23
+    },
+    {
+     "text": "TRY 97",
+     "pos": [
+      0,
+      0.4,
+      8.2
+     ],
+     "show": 0.23,
+     "size": 0.75,
+     "color": "#facc15",
+     "hide": 0.49
+    },
+    {
+     "text": "TRY 212",
+     "pos": [
+      0,
+      0.4,
+      8.2
+     ],
+     "show": 0.49,
+     "size": 0.95,
+     "color": "#22c55e"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.49,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.2,
+      0,
+      0
+     ],
+     "size": [
+      9.6,
+      3,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But the chick stayed a duck.",
+   "set": "golf_19",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     -30,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "hide",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 6,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "td",
+     "style": "duck:teal",
+     "at": [
+      0,
+      0.4,
+      0
+     ],
+     "scale": 1.0,
+     "z_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       0.71,
+       0
+      ],
+      [
+       0.83,
+       0.9
+      ],
+      [
+       0.99,
+       0
+      ]
+     ],
+     "pecks": [
+      0.19
+     ],
+     "hover": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "QUACK",
+     "pos": [
+      0,
+      0.8,
+      5.2
+     ],
+     "show": 0.71,
+     "size": 0.5,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     0.71,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "size": [
+      4.8,
+      3,
+      5.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Now it follows me to school.",
+   "set": "school_front",
+   "life": [
+    1,
+    0
+   ],
+   "place": {
+    "chip": [
+     3.4,
+     0.4,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "walk",
+     "at": 0.0,
+     "to": [
+      -2.6,
+      0.4
+     ]
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.296,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "td",
+     "style": "duck:teal",
+     "at": [
+      7.0,
+      0.4,
+      90
+     ],
+     "scale": 0.8,
+     "walk": [
+      [
+       0.0,
+       1.0,
+       0.4
+      ]
+     ],
+     "speed": 4.0
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     0.26,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.2,
+      0.4,
+      0
+     ],
+     "size": [
+      12.5,
+      3,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And when my teacher calls my name, it quacks.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "teacher": [
+     3.6,
+     0.2,
+     -15
+    ],
+    "chip": [
+     -3.0,
+     0.2,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "scorecard"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 1.2,
+     "face": "shock"
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 1.29,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": 0.5,
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.96,
+     "on": "prop:spot0",
+     "size": 0.403,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.29
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "td",
+     "style": "duck:teal",
+     "at": [
+      0.2,
+      1.8,
+      0
+     ],
+     "scale": 0.75,
+     "hover": 0.04,
+     "pecks": [
+      1.29
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "CHIP?",
+     "pos": [
+      3.6,
+      0.6,
+      7.2
+     ],
+     "show": 0.62,
+     "size": 0.6,
+     "color": "#ffffff",
+     "hide": 1.29
+    },
+    {
+     "text": "QUACK!",
+     "pos": [
+      0.2,
+      2.2,
+      5.0
+     ],
+     "show": 1.29,
+     "size": 0.62,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "quack",
+     1.29,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      0.6,
+      0
+     ],
+     "size": [
+      10,
+      3,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So I'm never absent.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     1.6,
+     0.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0.05,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.574,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "td",
+     "style": "duck:teal",
+     "at": [
+      -2.4,
+      0.6,
+      -10
+     ],
+     "scale": 0.9,
+     "hover": 0.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "CHIP: HERE!",
+     "pos": [
+      -0.2,
+      0.4,
+      8.0
+     ],
+     "show": 0.03,
+     "size": 0.66,
+     "color": "#22c55e"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.05,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.2,
+      0.3,
+      0
+     ],
+     "size": [
+      8.2,
+      3,
+      8.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then I asked Penny, \"Where did you get that egg?\"",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     3.6,
+     0.2,
+     -45
+    ],
+    "penny": [
+     -3.6,
+     0.2,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "chip",
+     "do": "point",
+     "at": 1.18,
+     "xy": [
+      0,
+      -3
+     ]
+    },
+    {
+     "who": "penny",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "penny",
+     "do": "face",
+     "at": 1.34,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.355,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.96,
+     "on": "chip",
+     "size": 0.62,
+     "az": 14,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_nest",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "name": "nest"
+    },
+    {
+     "prop": "egg_shell",
+     "pos": [
+      0,
+      -3.0,
+      0.35
+     ],
+     "scale": 1.35,
+     "name": "shell"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "size": [
+      10.4,
+      4,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"I found it,\" she said.",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "penny": [
+     -1.4,
+     0.2,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "penny",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "shrug",
+     "face": "happy",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "penny",
+     "size": 0.6,
+     "az": -6,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "egg_shell",
+     "pos": [
+      2.2,
+      -1.8,
+      0.0
+     ],
+     "scale": 1.2,
+     "name": "shell"
+    }
+   ]
+  },
+  {
+   "text": "\"In a really, really big nest.\"",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "penny": [
+     5.2,
+     1.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "penny",
+     "do": "pose",
+     "at": 0.15,
+     "pose": {
+      "arms.raise": [
+       82,
+       82
+      ],
+      "torso.pitch": -6
+     },
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "penny",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "penny",
+     "do": "look",
+     "at": 0.05,
+     "turn": 20,
+     "nod": -14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.373,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.52
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_nest",
+     "pos": [
+      -2.2,
+      -9.0,
+      0
+     ],
+     "scale": 4.6,
+     "name": "nest",
+     "path": [
+      [
+       0,
+       -2.2,
+       -9.0,
+       0,
+       0,
+       0,
+       4.2
+      ],
+      [
+       0.52,
+       -2.2,
+       -9.0,
+       0,
+       0,
+       0,
+       4.2
+      ],
+      [
+       0.66,
+       -2.2,
+       -9.0,
+       0,
+       0,
+       0,
+       4.9
+      ],
+      [
+       0.8,
+       -2.2,
+       -9.0,
+       0,
+       0,
+       0,
+       4.7
+      ]
+     ]
+    },
+    {
+     "prop": "big_egg",
+     "pos": [
+      -2.2,
+      -9.0,
+      4.0
+     ],
+     "scale": 1.7,
+     "name": "egg"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      -5,
+      0
+     ],
+     "size": [
+      18,
+      8,
+      12
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.52,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "And the sky",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     2.8,
+     0.6,
+     -5
+    ],
+    "penny": [
+     -2.8,
+     0.6,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "chip",
+     "do": "look",
+     "at": 0.05,
+     "turn": 0,
+     "nod": -24
+    },
+    {
+     "who": "penny",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "penny",
+     "do": "look",
+     "at": 0.05,
+     "turn": 0,
+     "nod": -24
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "size": [
+      9,
+      3,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "text": "went dark.",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     3.6,
+     1.0,
+     -5
+    ],
+    "penny": [
+     -3.6,
+     1.0,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "chip",
+     "do": "shock",
+     "at": 0.21
+    },
+    {
+     "who": "penny",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "penny",
+     "do": "shock",
+     "at": 0.21
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.21
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "co",
+     "style": "condor",
+     "at": [
+      0,
+      -13,
+      0
+     ],
+     "scale": 2.5,
+     "z_keys": [
+      [
+       0,
+       9
+      ],
+      [
+       0.5999999999999943,
+       -3.5
+      ]
+     ],
+     "flap": 2.0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     1.0
+    ],
+    [
+     "thud",
+     0.21,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "size": [
+      17,
+      6,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Follow for Episode 5.",
+   "set": "chip_roof",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "chip": [
+     3.6,
+     1.2,
+     25
+    ],
+    "penny": [
+     -3.6,
+     1.2,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "chip",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "chip",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "penny",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "penny",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.2
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "co",
+     "style": "condor",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "scale": 2.5,
+     "z_keys": [
+      [
+       0,
+       -3.5
+      ],
+      [
+       2.3570000000000135,
+       -3.0
+      ]
+     ],
+     "hover": 0.3,
+     "flap": 2.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "FOLLOW!",
+     "pos": [
+      0,
+      -1.0,
+      13.4
+     ],
+     "show": 0.0,
+     "size": 1.1,
+     "color": "#facc15",
+     "hide": 0.48
+    },
+    {
+     "text": "EPISODE 5",
+     "pos": [
+      0,
+      -1.0,
+      13.4
+     ],
+     "show": 0.48,
+     "size": 1.1,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.48,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "size": [
+      14,
+      6,
+      15.6
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "use": "golf: the putting green with the hole and its flag, a sand bunker and a pond behind",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -16,
+    -5,
+    16,
+    7
+  ],
+  "lanes": [
+    [
+      -70,
+      -11,
+      70,
+      -11
+    ]
+  ],
+  "spots": [
+    [
+      -14,
+      -6.5,
+      20
+    ],
+    [
+      -11.6,
+      -7.4,
+      -40
+    ],
+    [
+      12,
+      -7.5,
+      20
+    ],
+    [
+      14.4,
+      -7,
+      -30
+    ]
+  ]
+}

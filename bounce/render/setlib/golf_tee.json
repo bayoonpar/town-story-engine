@@ -1,0 +1,32 @@
+{
+  "use": "golf: the tee box of hole 3 (par 3), the fairway runs to screen-right",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -14,
+    -4,
+    8,
+    7
+  ],
+  "lanes": [
+    [
+      -70,
+      -11,
+      70,
+      -11
+    ]
+  ],
+  "spots": [
+    [
+      11,
+      -3.5,
+      30
+    ],
+    [
+      13,
+      -2.5,
+      60
+    ]
+  ]
+}

@@ -30,7 +30,7 @@ Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face
 drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur), get_up,
 help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
-lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
+lie, sleep (on: bed), golf_swing (at = the hit, putt, miss), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
 <= 2.2 s, size/angle variety, follow on walkers, a low kick shot on every fall, a punch on reactions).
 """
@@ -233,6 +233,16 @@ def _turkey_keys(start, legs, pecks, dur, speed=5.5, z0=0.0):
     return keys
 
 
+def _ease_keys(ks, t):
+    if t <= ks[0][0]:
+        return ks[0][1]
+    for (ta, va), (tb, vb) in zip(ks, ks[1:]):
+        if ta <= t <= tb:
+            u = (t - ta) / max(1e-6, tb - ta)
+            return va + (vb - va) * u * u * (3 - 2 * u)
+    return ks[-1][1]
+
+
 def add_turkeys(S, b, at, actors):
     """beat["turkeys"]: [{"id": "t1", "at": [x, y, yaw] or actor name, "show": "w3" (default 0), "hide": "w9",
     "walk": [["w4", x, y], ...], "pecks": ["w12"], "scale": 1.0}] -> animated turkey props.
@@ -279,8 +289,11 @@ def add_turkeys(S, b, at, actors):
             keys = [(t, x_, y_, yw, (_lerp(zk, t, z) if zk else z) + hov * math.sin(t * 2 * math.pi * 1.4), pt,
                      base * _lerp(sk, t, 1.0))
                     for (t, x_, y_, yw, z, pt) in keys]
+        xk = [(at(w), v) for w, v in tk.get("x_keys", [])]     # "x_keys" [["w1", 0], ["w3", 9]]: slides sideways
+        if xk:
+            keys = [(k[0], _ease_keys(xk, k[0])) + tuple(k[2:]) for k in keys]
         S.props.append(dict(kind="turkey", pos=(x, y, 0.0), yaw=yaw, scale=tk.get("scale", 1.0), path=keys,
-                            vis=vis, style=tk.get("style", "turkey")))
+                            vis=vis, style=tk.get("style", "turkey"), flap=tk.get("flap", 7.0)))
         out[tk["id"]] = (x, y)
     return out
 
@@ -438,6 +451,36 @@ def hold_item(a, item, t0, t1):
     a.held.append([item, round(t0, 3), round(t1, 3)])
 
 
+def golf_swing(S, a, t, putt=False, miss=False, t0=0.0, t1=99.0, face=None):
+    """Right-handed golf swing, club in hand from t0 to t1, the hit lands at t. The ball sits ~2.3 studs in front and
+    flies to the golfer's LEFT (yaw 0: toward -x, screen-right). putt = a small one; miss = air shot (no hit sound)."""
+    hold_item(a, "golf_putter" if putt else "golf_club", t0, t1)
+    both = lambda sw, rt, lt, **k: dict({"rarm.swing": sw, "larm.swing": sw, "rarm.twist": rt, "larm.twist": lt,  # noqa: E731
+                                         "rarm.raise": 0, "larm.raise": 0}, **k)
+    if face:
+        a.face(max(t0, t - 0.9), face)
+    addr = both(40, 24, 34, **{"torso.pitch": 13, "head.nod": 2, "torso.twist": 0, "torso.roll": 0})
+    k = 0.3 if putt else 1.0
+    A.pose(a, max(0.0, t - 1.3), addr, dip=False)
+    A.pose(a, max(0.03, t - 0.55), both(40 + 95 * k, 24 - 80 * k, 34 + 34 * k,
+                                       **{"torso.pitch": 10, "head.nod": 0, "torso.twist": -46 * k, "torso.roll": -4 * k}),
+           dur=(8 if not putt else 6) * F, dip=False)
+    A.pose(a, max(0.06, t - 2 * F), addr, dur=2 * F, dip=False)
+    A.pose(a, t + 0.4 * F, both(40 + 105 * k, 24 + 46 * k, 34 - 84 * k,
+                                **{"torso.pitch": 6, "head.nod": 2, "torso.twist": 50 * k, "head.turn": 18 * (1 - k), "torso.roll": 5 * k}),
+           dur=3 * F, dip=False)
+    if not putt:
+        S.effect(max(0.0, t - 0.12), "sfx", name="whoosh", gain=0.7)
+    if not miss:
+        S.effect(t, "sfx", name="wood_knock", gain=0.5 if putt else 1.0)
+        if not putt:
+            yaw = math.radians(a.value("root.yaw", t))
+            k2 = 2.3 * a.size_at(t)
+            bx, by = a.value("root.x", t) - math.sin(yaw) * k2, a.value("root.y", t) + math.cos(yaw) * k2
+            S.effect(t, "impact", pos=(bx, by, 0.5))
+            S.effect(t, "dust", pos=(bx, by, 0.0), n=5, spread=1.4)
+
+
 def _depth_at(a, t):
     d = getattr(a, "sink_start", 0.0)
     for (t0, depth, dur) in sorted(getattr(a, "sink_keys", [])):
@@ -470,6 +513,9 @@ def build_beat(plan, i):
             _sink_layer(actors[name])
             if BELLY:
                 girth_to(actors[name], 0.0, pl[3] / GIRTH_AT, 0.0)
+    for name, sz in {**plan.p.get("sizes", {}), **b.get("sizes", {})}.items():   # "sizes": {"ollie": 0.72} (1 = normal)
+        if name in actors:
+            actors[name].size = float(sz)
     for name, st in (b.get("bugs") or {}).items():      # "bugs": {"lily": 2} = starts the beat at that bug stage
         if name in actors:
             actors[name].bug_start = float(st)
@@ -531,10 +577,23 @@ def build_beat(plan, i):
             FL.get_up(tg, t + 0.6, scene=S)
             straighten(a, t + 0.8)
             S.effect(t + 0.7, "sfx", name="boing", gain=0.4)
-        elif verb == "jump":
-            J.jump(a, t, dx=d.get("dx", 0.0), dy=d.get("dy", 0.0), height=d.get("height"), scene=S)
-        elif verb == "hop":
-            J.hop(a, t, scene=S)
+        elif verb in ("shrink", "grow"):                  # {"who", "do": "shrink", "to": 0.5, "at": "w3"}
+            a.size_to(t, float(d["to"]), d.get("dur", 0.22))
+            S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5 * a.size_at(max(0.0, t - 0.01))))
+            S.effect(t, "sfx", name=d.get("sound", "boing"), gain=d.get("gain", 0.8))
+            reactions.append((t, a))
+        elif verb in ("jump", "hop"):                     # "face": the face to keep (without it: a joyful one)
+            n0, old = len(S.effects), list(a.face_keys)
+            if verb == "jump":
+                J.jump(a, t, dx=d.get("dx", 0.0), dy=d.get("dy", 0.0), height=d.get("height"), scene=S)
+            else:
+                J.hop(a, t, scene=S)
+            if d.get("face"):
+                a.face_keys = sorted(old + [(max(0.0, t - F), d["face"])])
+            for e in S.effects[n0:]:                      # small people make small puffs of dust
+                k = min(1.0, a.size_at(e["t"]))
+                if e["kind"] == "dust" and k < 1.0:
+                    e["size"], e["spread"] = e.get("size", 0.55) * k, e.get("spread", 2.0) * k
         elif verb == "pose":
             A.pose(a, t, d["pose"], face=d.get("face"))
             reactions.append((t, a))
@@ -593,6 +652,10 @@ def build_beat(plan, i):
                 A.pose(a, t, {"rarm.swing": 88, "rarm.raise": -4}, face=d.get("face"))
                 if t_end < dur - 0.2:
                     A.pose(a, t_end, {"rarm.swing": 0, "rarm.raise": 0})
+        elif verb == "golf_swing":                   # {"at": the hit, "putt": true, "miss": true, "from", "until"}
+            golf_swing(S, a, t, putt=d.get("putt", False), miss=d.get("miss", False),
+                       t0=at(d.get("from", 0.0)), t1=at(d["until"]) if "until" in d else dur, face=d.get("face"))
+            reactions.append((t, a))
         elif verb == "selfie":                       # arm up, flash, click, sinks a notch
             A.pose(a, t - 0.25, {"rarm.swing": 150, "rarm.raise": -12, "head.nod": -12, "larm.swing": 0},
                    face=d.get("face", "smug"))
@@ -767,6 +830,9 @@ def build_beat(plan, i):
             for tk in b.get("turkeys", []):
                 if tk["id"] == d.get("id"):
                     tk.setdefault("hide", d.get("at", 0.0))
+    for name, a in actors.items():                   # running and jumping dip a little: only real sinking makes a hole
+        verbs = {e["do"] for e in b.get("do", []) if e.get("who") == name}
+        a.no_pit = not (getattr(a, "sink_keys", None) or getattr(a, "sink_start", 0) or verbs & {"fall", "drop", "fall_back", "slide", "scoop"})
     for name, a in actors.items():
         if name not in busy:
             SI.hold(a, 0.0, dur, kind="alive")
@@ -816,6 +882,18 @@ def build_beat(plan, i):
             if pr.get("path"):          # moving prop: [[t, x, y, yaw(, z, pitch, scale)], ...], t = seconds or "wN"
                 lp["path"] = [tuple([at(k[0]) if isinstance(k[0], str) else at(k[0])] + [float(v) for v in k[1:]])
                               for k in pr["path"]]
+            if pr.get("wear"):          # {"wear": "ollie", "from": "w5", "z": 0.7}: from then on the prop goes where he goes
+                a, t0 = actors[pr["wear"]], at(pr.get("from", 0.0))
+                keep = [k for k in lp.get("path", []) if k[0] < t0]
+                n = max(1, int((dur - t0) * FPS))
+                for j in range(n + 1):
+                    q = t0 + (dur + 0.05 - t0) * j / n
+                    s_ = a.size_at(q)
+                    hop = abs(math.sin((q - t0) * 11)) if pr.get("waddle") else 0.0
+                    keep.append((q, a.value("root.x", q), a.value("root.y", q), a.value("root.yaw", q),
+                                 (pr.get("z", 0.0) + 0.3 * hop) * s_, 0.0, pr.get("scale", 1.0) * s_))
+                lp["path"] = keep
+            if lp.get("path"):
                 for k_ in range(len(lp["path"])):    # pad z with the prop's own height so 4-value keys keep it
                     if len(lp["path"][k_]) == 4:
                         lp["path"][k_] = lp["path"][k_] + (pz,)
@@ -839,12 +917,21 @@ def build_beat(plan, i):
         ys = [a.value("root.y", 0) for a in actors.values()] or [0]
         ko = (min(xs) - 8, min(ys) - 4, max(xs) + 8, max(ys) + 4)
         avoid = tuple(set(cast.values()))           # extras never look like a story character
+        pool = plan.p.get("extras")                 # "extras": ["gus", ...] = who the background people are
         if life[0]:
-            crowd.walkers(S, 0.0, dur, n=life[0], seed=11 + i, keep_out=ko, avoid=avoid)
+            crowd.walkers(S, 0.0, dur, n=life[0], seed=11 + i, keep_out=ko, avoid=avoid, avatars=pool)
         if life[1]:
-            crowd.groups(S, 0.0, dur, n=life[1], seed=61 + i, avoid=avoid)
+            crowd.groups(S, 0.0, dur, n=life[1], seed=61 + i, avoid=avoid, avatars=pool)
     if b.get("bus") is not None:
         bus_pass(S, at(b["bus"]), direction=b.get("bus_dir", 1))
+    for kind, tt, x, y, z, *k in b.get("fx", []):    # "fx": [["impact"|"dust"|"sparkle"|"confetti", "w3", x, y, z(, size)]]
+        k = k[0] if k else 1.0
+        if kind == "confetti":
+            S.effect(at(tt), "sparkle", pos=(x, y, z), n=9, area=3.2, every=2.0)
+        elif kind == "dust":
+            S.effect(at(tt), "dust", pos=(x, y, z), n=12, spread=3.0 * k, size=0.8 * k)
+        else:
+            S.effect(at(tt), kind, pos=(x, y, z), **({"n": 4, "area": 1.4} if kind == "sparkle" else {}))
     for name, tt, g in b.get("sfx", []):
         S.effect(at(tt), "sfx", name=name, gain=g)
     # shots

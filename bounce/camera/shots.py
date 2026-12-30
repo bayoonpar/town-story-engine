@@ -222,7 +222,7 @@ def points(subject, t):
         # sunk below the floor: frame the visible part, but never tighter than a 3.2-stud span (a head alone
         # framed "close" would fill the lens with hair), so a buried kid keeps some floor around him
         z1 = max(z1, 0.1)
-        z0 = min(max(z0, 0.0), z1 - 3.2)
+        z0 = min(max(z0, 0.0), z1 - 3.2 * min(1.0, b.get("size", 1.0)))
         pts = [(x, y, z) for x in (x0, x1) for y in (y0, y1) for z in (z0, z1)]
         hx, hy, _ = b["head"]
         pts.append((hx, hy, b["top"]))
@@ -407,7 +407,8 @@ def frame(S, subject, t, size="medium", height="chest", az=0.0, fov=None, side=0
     ev, eh, cu, cr = _extent(pts, caz, e)
     _, _, up = _basis((0, 0, 0), tuple(-x for x in _u(caz, e)))
     head_u = _dot(tgt, up)                              # target's position on the up axis
-    top_u = max(_dot((h[0], h[1], h[2] + 1.2), up) for h in heads)   # head top incl. hair (bounds: +0.6+0.6)
+    hs_ = [s.size_at(t) if _is_actor(s) else 1.0 for s in subs] + [1.0]       # shrunk people have shrunk hair too
+    top_u = max(_dot((h[0], h[1], h[2] + 1.2 * (hs_[i] if len(heads) == len(subs) else 1.0)), up) for i, h in enumerate(heads))   # head top incl. hair (bounds: +0.6+0.6)
     if face_y is not None:
         v_head = face_y
     elif group or (frac is not None and frac < 0.4):

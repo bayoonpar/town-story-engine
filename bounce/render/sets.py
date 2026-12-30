@@ -89,6 +89,10 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     ambient=dict(color="#b48ad8", strength=0.55),
     sky=[(0.0, "#ffcf8a"), (0.05, "#ff9a62"), (0.2, "#e2607a"), (0.55, "#6a4aa8"), (1.0, "#2d2a6e")],
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
+LOOKS["cavern"] = dict(LOOKS["day"], exposure=0.0, bloom=0.6, bloom_threshold=0.85,   # Tiny Town, deep down a golf hole: warm lamps
+                       haze=dict(color="#6b4128", start=45.0, scale=120.0, max=0.45),
+                       sun=dict(energy=1.7, elev=62.0, az=-30.0, color="#ffe0ae", angle=5.0),
+                       ambient=dict(color="#c79a86", strength=0.5))
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
@@ -1131,7 +1135,7 @@ def update_movers(t, cam_pos, target):
         x, y, z = _mover_pos(m["keys"], t)
         hx, hy, hz = m["half"]
         lo, hi = (x - hx, y - hy, z), (x + hx, y + hy, z + 2 * hz)
-        if ((x - target[0]) ** 2 + (y - target[1]) ** 2) ** 0.5 < 3.0:
+        if ((x - target[0]) ** 2 + (y - target[1]) ** 2) ** 0.5 < max(3.0, hx):      # (giants: anywhere inside their footprint)
             m["blocked"] = False                  # it IS the shot's subject: always visible
             continue
         near = sum((cam_pos[i] - (x, y, z + hz)[i]) ** 2 for i in range(3)) ** 0.5 < 5.0
@@ -1151,9 +1155,9 @@ def occluder_blocks(g, cam_pos, target):
 
 def mover_blocks(m, t, cam_pos, target):
     x, y, z = _mover_pos(m["keys"], t)
-    if ((x - target[0]) ** 2 + (y - target[1]) ** 2) ** 0.5 < 3.0:
-        return False
     hx, hy, hz = m["half"]
+    if ((x - target[0]) ** 2 + (y - target[1]) ** 2) ** 0.5 < max(3.0, hx):
+        return False
     if sum((cam_pos[i] - (x, y, z + hz)[i]) ** 2 for i in range(3)) ** 0.5 < 5.0:
         return True
     d = [target[i] - cam_pos[i] for i in range(3)]
@@ -1228,7 +1232,7 @@ def _sign(p, fps):
     rim = box("sign_rim", (0, -0.03, 0), (w + 0.3, 0.2, 1.7 * sz + 0.3), emit_mat("sign_rim", p.get("color", "#facc15"), 1.5),
               bevel=0.4)
     rim.parent = root
-    t = sets_school.text(txt, (0, 0.2, -0.45 * sz), 1.15 * sz, "#ffffff", emit=2.5)
+    t = sets_school.text(txt, (0, 0.2, 0.0), 1.15 * sz, "#ffffff", emit=1.6)
     t.parent = root
     root.location = (x, y, z)
     s0 = p.get("show", 0.0)

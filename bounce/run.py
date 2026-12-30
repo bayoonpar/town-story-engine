@@ -11,6 +11,7 @@ curves.png.
 """
 import argparse
 import glob
+import hashlib
 import importlib.util
 import json
 import math
@@ -48,6 +49,16 @@ def load_scene(path):
     return mod.build()
 
 
+def scene_key(bake, args, draw):
+    """Changes when anything that shows in the pictures changes: the scene, the size, or the drawing code."""
+    h = hashlib.sha1(("%s %s %s %s %s %s %s" % (args.res, args.samples, args.quality, args.look, args.blur, args.dof, draw)).encode())
+    code = sorted(glob.glob(os.path.join(HERE, "render", "**", "*.py"), recursive=True))
+    for p in [bake] + code + [os.path.join(HERE, "core", "propinfo.py"), os.path.join(HERE, "tools", "post.py")]:
+        with open(p, "rb") as f:
+            h.update(f.read())
+    return h.hexdigest()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("scene")
@@ -61,6 +72,8 @@ def main():
     ap.add_argument("--curves", action="store_true", help="plot channel curves only, no render")
     ap.add_argument("--sheet-only", action="store_true")
     ap.add_argument("--quality", default=None, help="preview | final (renderer default: auto by resolution)")
+    ap.add_argument("--draw", type=float, default=None,
+                    help="draw at this part of the size, then enlarge (default 0.75 for a final without a graphics card, else 1)")
     ap.add_argument("--look", default=None, help="look preset override: day | night | interior")
     args = ap.parse_args()
 
@@ -70,32 +83,54 @@ def main():
     data = sc.bake(args.fps)
     bake = os.path.join(out, "bake.json")
     anim.save(data, bake)
-    import plot_curves
-    plot_curves.plot(sc, os.path.join(out, "curves.png"), fps=30)
+    if args.curves or args.quality != "final":
+        import plot_curves
+        plot_curves.plot(sc, os.path.join(out, "curves.png"), fps=30)
     print("baked", len(data["frames"]), "frames ->", bake)
     if args.curves:
         return
 
-    fdir = os.path.join(out, "frames")
+    fdir, keyf = os.path.join(out, "frames"), os.path.join(out, "key.txt")
+    env = dict(os.environ)
+    if "TSE_ENGINE" not in env and sys.platform.startswith("linux") and not glob.glob("/dev/dri/render*") \
+            and not os.path.exists("/dev/nvidia0"):
+        env["TSE_ENGINE"] = "cycles"            # no graphics card: see cpu_mode() in render/blender_render.py
+    W, H = (int(v) for v in args.res.split("x"))
+    draw = args.draw or float(env.get("TSE_DRAW", 0.75 if env.get("TSE_ENGINE") == "cycles" and args.quality == "final" else 1))
+    dw, dh = (int(round(v * draw / 2)) * 2 for v in (W, H))
+    key = scene_key(bake, args, draw)
+    whole = args.sheet_only and args.quality == "final" and not args.frames and not env.get("TSE_STILLS")
+    if whole and not env.get("TSE_REDO") and os.path.exists(keyf) and open(keyf).read() == key \
+            and len(glob.glob(os.path.join(fdir, "*.png"))) == len(data["frames"]):
+        print("done -> (nothing changed: kept the finished pictures)", out)
+        return
+    if os.path.exists(keyf):
+        os.remove(keyf)
     if os.path.isdir(fdir) and not args.frames:
         for f in glob.glob(os.path.join(fdir, "*.png")):
             os.remove(f)
     cmd = [blender_exe(), "-b", "--python", os.path.join(HERE, "render", "blender_render.py"), "--", bake, fdir,
-           "--res", args.res, "--samples", str(args.samples), "--blur", str(args.blur), "--dof", str(args.dof)]
+           "--res", "%dx%d" % (dw, dh), "--samples", str(args.samples), "--blur", str(args.blur), "--dof", str(args.dof)]
     if args.frames:
         cmd += ["--frames", args.frames]
     if args.quality:
         cmd += ["--quality", args.quality]
     if args.look:
         cmd += ["--look", args.look]
-    r = subprocess.run(cmd, capture_output=True, text=True)
+    r = subprocess.run(cmd, capture_output=True, text=True, env=env)
     if "RENDERED" not in r.stdout:
         print(r.stdout[-4000:])
         print(r.stderr[-4000:])
         sys.exit("render failed")
     import post
+    if (dw, dh) != (W, H):
+        post.enlarge(fdir, W, H)
     post.captions(fdir, data)
-    post.sheet(fdir, out, data["fps"])
+    if args.quality != "final" or not args.sheet_only:       # finals are looked at on the clip's own sheets
+        post.sheet(fdir, out, data["fps"])
+    if whole:
+        with open(keyf, "w") as f:
+            f.write(key)
     if not args.sheet_only:
         post.encode(fdir, os.path.join(out, "out.mp4"), data["fps"])
     print("done ->", out)

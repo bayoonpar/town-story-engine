@@ -1,0 +1,42 @@
+{
+  "use": "golf club house plaza, town meeting, scorecards, mayor",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -20,
+    -4,
+    20,
+    6
+  ],
+  "lanes": [
+    [
+      -70,
+      -5.6,
+      70,
+      -5.6
+    ]
+  ],
+  "spots": [
+    [
+      -9,
+      -5,
+      20
+    ],
+    [
+      -6.6,
+      -5.6,
+      -30
+    ],
+    [
+      8,
+      -5.2,
+      20
+    ],
+    [
+      10.4,
+      -4.8,
+      -40
+    ]
+  ]
+}

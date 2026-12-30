@@ -8,6 +8,7 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   queen       the Cootie Queen: crowned, angry face, purple-spotted, big wings; use scale 3.5-4.5
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
+  bird, eagle, bogeyman, albatross, doublebogey, triplebogey   the golf town (render/golf_kit.py)
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
 Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "style": "queen", "scale": 4, ...}].
@@ -16,7 +17,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey", "duck", "chick", "condor", "croc")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -212,6 +213,12 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
+    elif style in ("bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey", "duck", "chick", "condor"):
+        import golf_kit
+        golf_kit.creature(k, style, arg)
+    elif style == "croc":                            # the crocodile of hole nine (render/mini_kit.py)
+        import mini_kit
+        mini_kit.creature(k, style, arg)
     else:
         raise ValueError("unknown creature style %r" % style_spec)
     k.root.location = loc

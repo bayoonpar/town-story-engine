@@ -1,0 +1,14 @@
+{
+  "use": "golf: the tee of hole eighteen (par 5), a very long fairway running away to a mountain with a giant nest on top",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -14,
+    -4,
+    8,
+    7
+  ],
+  "lanes": [],
+  "spots": []
+}

@@ -1,0 +1,14 @@
+{
+  "use": "golf: the mountain top at the end of hole eighteen, the giant nest next to the cup, the town far below",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -16,
+    -14,
+    16,
+    6
+  ],
+  "lanes": [],
+  "spots": []
+}
