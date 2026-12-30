@@ -4,6 +4,8 @@ Write what worked on your published videos here (views, retention). Claude reads
 Channel: "In this town | Golf" on TikTok, Instagram and YouTube Shorts. Main problem: people leave early.
 Changed by the owner on 30 Dec 2026: the channel becomes "In this town" SPORT, not only golf, for more ideas and a wider
 audience. New stories can be about any sport. Ideas so far: `scripts/sports-ideas.md`.
+Handles seen on 30 Dec 2026: TikTok @in.this.town.sport, Instagram @inthistown_sport, YouTube name "In this town sport"
+(its handle could not be read). They go on the ending screen of every video not posted yet, from now on.
 For every new episode:
 1. The most surprising moment is on screen in the first second.
 2. ONE opening. The owner stopped the A/B tests on 30 Dec 2026: they take too long. Golf Town episode 2 is the last test. Its winner

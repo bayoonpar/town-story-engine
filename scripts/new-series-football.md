@@ -3,7 +3,7 @@
 **The one-line idea:** In this town, if you get a red card, you vanish. Forever. Benny, the kid who never gets off the bench,
 gets himself sent off on purpose to bring back his nan.
 
-status: PLANNED on 30 Dec 2026. The owner picked football and the red card rule. The script is waiting for the owner's OK.
+status: PLANNED on 30 Dec 2026. The owner picked football and the red card rule. Episode 1 script APPROVED by the owner on 30 Dec 2026.
 Two web searches found no other "in this town" story like it (TikTok, YouTube and Instagram were not searched from inside).
 
 **Why it could work**
