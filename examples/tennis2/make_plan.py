@@ -17,7 +17,7 @@ DIN = "dining_room"
 b = B("There's another me at my dinner table. And Mum likes him more.", DIN)
 m, l = T(b, "mum"), T(b, "likes")
 faces(b, specs="scream", double="grin", mum="happy").at(specs=(6.0, -1.6, 90), double=(-4, -10, 0), mum=(-8.3, -9.4, 14)).do("double", "sit", -0.9, on="chair2").do("mum", "hop", l, face="love")
-b.do("specs", "run", 0, to=[-0.4, -1.8]).do("specs", "turn", 0.62, yaw=0)
+b.do("specs", "run", 0, to=[-1.5, -1.8]).do("specs", "turn", 0.62, yaw=0)
 pose(b, "specs", 0.75, "hands_on_head", "scream").do("double", "wave", 0.35, face="grin")
 b.do("mum", "look", m, turn=-36, nod=6).do("mum", "face", l, face="love").do("double", "look", l, turn=30, nod=0).do("double", "face", l, face="smug")
 b.sfx("boing", 0.62, 0.7).sfx("whoosh", 0, 0.9).sfx("sparkle", l, 0.8).sfx("ui_scratch", 0.5, 0.6)
