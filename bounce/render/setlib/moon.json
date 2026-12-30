@@ -1,0 +1,9 @@
+{
+ "use": "the moon: grey dust and craters, the Earth in a black sky, a giant old basketball hoop far away",
+ "look": "moon",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [-9, -9, 9, 7],
+ "lanes": [],
+ "spots": []
+}

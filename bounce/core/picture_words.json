@@ -904,7 +904,7 @@
    "need": [
     "prop:soccer_ball",
     "prop:golf_ball"
-   , "prop:ball_mom", "prop:ball_note"]
+   , "prop:ball_mom", "prop:ball_note", "prop:basketball", "prop:dad_ball"]
   },
   {
    "words": [
@@ -1467,6 +1467,9 @@
     "set:tiny_town",
     "set:school_front"
    ]
-  }
+  },
+  {"words": ["moon"], "need": ["set:moon", "sign"]},
+  {"words": ["footprint", "footprints"], "need": ["prop:footprint"]},
+  {"words": ["bounce", "bounces", "bouncing"], "need": ["prop:basketball", "prop:dad_ball", "sign"]}
  ]
 }

@@ -11,7 +11,7 @@ Suggested plan: one sport = one short series, so people have a reason to follow.
 | Sports day | Drop your egg in the egg and spoon race, and whatever is inside hatches. | Whatever hatches thinks you are its mum. | Mine is still not hatching. And it is growing. |
 | Running | Start before the whistle, and you wake up yesterday. | Go back far enough and you can meet who made the rule. | The person holding the whistle is me. |
 
-## Series 4 pitch (30 Dec 2026, waiting for the owner to pick)
+## Series 4 pitch (30 Dec 2026: the owner picked BASKETBALL, see `scripts/new-series-basketball.md`)
 Mini Golf is finished; football is being made in its own session. Two web searches found no sports story like these (they can't see inside TikTok or YouTube).
 
 | sport | first line | rule | loophole | cliffhanger |

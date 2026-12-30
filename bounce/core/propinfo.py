@@ -131,6 +131,14 @@ PROPS = {
     "pencil_legs":  dict(size=(2.8, 1.8, 4.6)),
     "dad_watch":    dict(size=(1.8, 2.4, 2.0)),
     "night_window": dict(size=(12.0, 3.0, 8.8)),
+    # basketball (render/hoops_kit.py)
+    "basketball":   dict(size=(1.5, 1.5, 1.5)),
+    "dad_ball":     dict(size=(1.5, 1.5, 1.5)),
+    "shot_clock":   dict(size=(22.0, 1.8, 27.2)),
+    "shot_clock_off": dict(size=(22.0, 1.8, 27.2)),
+    "shot_clock_zero": dict(size=(22.0, 1.8, 27.2)),
+    "moon_footprint": dict(size=(7.0, 15.6, 0.3)),
+    "giant_legs":   dict(size=(10.6, 9.0, 24.0)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

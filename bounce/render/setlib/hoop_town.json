@@ -1,0 +1,9 @@
+{
+ "use": "a town street that is a basketball court: hoop at (0, -17) facing us, rim 10 high; houses with hoops behind",
+ "look": "day",
+ "surface": "concrete",
+ "ambience": null,
+ "stage": [-16, -9, 16, 7],
+ "lanes": [],
+ "spots": []
+}

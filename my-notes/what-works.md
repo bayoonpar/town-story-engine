@@ -43,5 +43,7 @@ Instagram: Birdie Town 16.1 s average, 35% skipped in the first 3 s. "Lying abou
 | 5 The Last Mulligan | "This bird took my school. Now she has my dad." | "I just turned into a condor. To save my dad." | | not made yet |
 | Mini Golf 1 | "I'm smaller than a golf ball. And I'm inside a crocodile." | "My big sister just shrank. Now she's my little sister." | | not made yet |
 
+Opening A of Golf Town 2 went up on TikTok on 30 Dec 2026 at 09:38 (TikTok's own clock). Opening B: same caption, planned for 31 Dec, same time.
+
 How to run a test (only if the owner asks for one): change only the opening. Same caption, same hashtags, same time of day, one day apart, on TikTok.
 After 24 hours compare "still there at 3 s". The winner goes to Instagram and YouTube, and the next episode copies it.
