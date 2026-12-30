@@ -3,6 +3,7 @@
 ## TikTok
 
 Whatever you do, DON'T yell "Fore!" in this town 🦆 My whole class found out on Tuesday 😭 Part 5 is the FINALE!
+🔍 Search "in this town sport" for the next episode!
 
 #roblox #robloxstory #golf #golftok #storytime
 
@@ -19,6 +20,7 @@ If you hear someone yell "Fore!", you turn into a duck. 🦆 Now a giant baby bi
 
 Missed Episodes 1 to 3? They're on my channel!
 Follow for Episode 5, the season finale: The Last Mulligan.
+🔍 Search "in this town sport" for the next episode!
 
 #roblox #robloxstory #golf #animation #shorts
 
@@ -33,6 +35,7 @@ One giant hungry baby bird. Forty ducks. And the quietest kid in town has to sto
 
 Send this to your loudest friend 😂
 Follow for the season finale!
+🔍 Search "in this town sport" for the next episode!
 
 #roblox #robloxstory #golf #golfreels #animation
 
