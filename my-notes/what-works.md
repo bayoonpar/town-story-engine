@@ -2,6 +2,8 @@ Write what worked on your published videos here (views, retention). Claude reads
 
 ## The goal (set by the channel owner, 30 Dec 2026)
 Channel: "In this town | Golf" on TikTok, Instagram and YouTube Shorts. Main problem: people leave early.
+Changed by the owner on 30 Dec 2026: the channel becomes "In this town" SPORT, not only golf, for more ideas and a wider
+audience. New stories can be about any sport. Ideas so far: `scripts/sports-ideas.md`.
 For every new episode:
 1. The most surprising moment is on screen in the first second.
 2. Two different openings to test (A and B). `bounce/tools/cold_open.py` makes them from shots already in the video.
