@@ -186,7 +186,7 @@ for i in range(4):
 b.do("benny", "face", r, face="joy").sfx("ui_confirm", r, 0.8).shot(0, (0, -5, 0, 10.4, 6, 9.0), 0.6, 0, "ground").shot(r - 0.1, (0, -1.0, 0, 6.4, 3, 7.4), 0.64, 0, "ground", punch=b.w(6))
 b = B('"Lovely," said Nan.', PITCH)
 faces(b, nanboss="joy").at(nanboss=(0, 0, 0))
-b.do("nanboss", "hold", 0, item="yellow_card", arm="down").sign("LOVELY!", (0, -1.2, 7.6), 0.0, size=0.7, color="#ff5fa8").sfx("ding", 0.02, 0.8).fx("sparkle", b.w(2), 1.4, 1.2, 6)
+b.do("nanboss", "hold", 0, item="yellow_card", arm="down").sign("LOVELY!", (0, -1.2, 7.6), 0.0, size=0.5, color="#ff5fa8").sfx("ding", 0.02, 0.8).fx("sparkle", b.w(2), 1.4, 1.2, 6)
 pose(b, "nanboss", 0.05, CARD_UP, "grin").shot(0, "nanboss", 0.9, 5, punch=0.06, amount=0.3)
 b = B("But somebody kept the red card. And she has whiskers.", GATE, not_shown={"whiskers": "the cat's face, very close"})
 s, w = b.w(6), b.w(9)

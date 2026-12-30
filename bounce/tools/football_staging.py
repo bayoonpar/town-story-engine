@@ -42,9 +42,9 @@ def card(b, who, t, face=None, item="yellow_card", loud=0.5):
     return b.sfx("ref_whistle", t, loud) if loud else b
 
 
-def puff(b, t, x, y, s=1.0, z=0.0, lib="red_puff"):
-    b.prop(lib, (x, y, z), name="puff", show=round(t, 3), hide=round(t + 0.62, 3),
-           path=[[round(t + a, 3), x, y, 0, z + h, 0, k * s] for a, h, k in ((0, 0, 0.45), (0.08, 0, 1.08), (0.2, 0.1, 1.0), (0.42, 0.7, 0.85), (0.62, 1.6, 0.12))])
+def puff(b, t, x, y, s=1.0, z=0.0, lib="red_puff", life=0.62):
+    b.prop(lib, (x, y, z), name="puff", show=round(t, 3), hide=round(t + life, 3),
+           path=[[round(t + a * life / 0.62, 3), x, y, 0, z + h, 0, k * s] for a, h, k in ((0, 0, 0.45), (0.08, 0, 1.08), (0.2, 0.1, 1.0), (0.42, 0.7, 0.85), (0.62, 1.6, 0.12))])
     return b.fx("sparkle", t, x, y + 1.5, z + 3 * s).sfx("punch_light", t, 0.8).sfx("ui_pop", t + 0.02, 0.9)
 
 
@@ -53,10 +53,10 @@ def gone(b, who, t, x, y, s=1.0, z=0.0):
     return puff(b, t, x, y, s, z)
 
 
-def become(b, old, new, t, x, y, s=1.0, face="evil", lib="black_puff"):
+def become(b, old, new, t, x, y, s=1.0, face="evil", lib="black_puff", life=0.5):
     """old turns into new inside a puff: both must be placed at the same spot."""
     b.do(old, "hide", t + 0.08).do(new, "show", t + 0.08).do(new, "face", t + 0.08, face=face)
-    return puff(b, t, x, y, s, lib=lib)
+    return puff(b, t, x, y, s, lib=lib, life=life)
 
 
 def swallow(b, who, t, dur=0.4):
