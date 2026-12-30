@@ -443,7 +443,8 @@
    "need": [
     "set:park",
     "set:school_front",
-    "prop:bench"
+    "prop:bench",
+    "set:foot_pitch"
    ]
   },
   {
@@ -903,7 +904,8 @@
    ],
    "need": [
     "prop:soccer_ball",
-    "prop:golf_ball"
+    "prop:golf_ball",
+    "prop:football"
    ]
   },
   {
@@ -1257,7 +1259,8 @@
     "hat"
    ],
    "need": [
-    "prop:mayor_hat"
+    "prop:mayor_hat",
+    "prop:ref_hat"
    ]
   },
   {
@@ -1466,6 +1469,137 @@
    "need": [
     "set:tiny_town",
     "set:school_front"
+   ]
+  },
+  {
+   "words": [
+    "card",
+    "cards"
+   ],
+   "need": [
+    "held:red_card",
+    "held:yellow_card",
+    "prop:giant_red_card",
+    "prop:giant_yellow_card",
+    "prop:scorecard",
+    "held:scorecard",
+    "held:mulligan"
+   ]
+  },
+  {
+   "words": [
+    "referee",
+    "referee's",
+    "ref"
+   ],
+   "need": [
+    "actor:ref",
+    "actor:refbare"
+   ]
+  },
+  {
+   "words": [
+    "whistle"
+   ],
+   "need": [
+    "held:gold_whistle"
+   ]
+  },
+  {
+   "words": [
+    "scarf"
+   ],
+   "need": [
+    "prop:nan_scarf"
+   ]
+  },
+  {
+   "words": [
+    "clock"
+   ],
+   "need": [
+    "set:foot_pitch",
+    "set:foot_empty"
+   ]
+  },
+  {
+   "words": [
+    "cat"
+   ],
+   "need": [
+    "creature:cat"
+   ]
+  },
+  {
+   "words": [
+    "stadium"
+   ],
+   "need": [
+    "set:foot_pitch",
+    "set:foot_lost"
+   ]
+  },
+  {
+   "words": [
+    "garden"
+   ],
+   "need": [
+    "set:foot_garden",
+    "set:driveway"
+   ]
+  },
+  {
+   "words": [
+    "singing"
+   ],
+   "need": [
+    "prop:music_note"
+   ]
+  },
+  {
+   "words": [
+    "vanish",
+    "vanished"
+   ],
+   "need": [
+    "prop:red_puff",
+    "prop:fans"
+   ]
+  },
+  {
+   "words": [
+    "hat"
+   ],
+   "need": [
+    "prop:ref_hat",
+    "prop:mayor_hat"
+   ]
+  },
+  {
+   "words": [
+    "grass"
+   ],
+   "need": [
+    "set:foot_pitch",
+    "set:golf_green",
+    "set:park"
+   ]
+  },
+  {
+   "words": [
+    "nan"
+   ],
+   "need": [
+    "actor:nan",
+    "actor:nanref"
+   ]
+  },
+  {
+   "words": [
+    "postman"
+   ],
+   "need": [
+    "actor:postman"
    ]
   }
  ]

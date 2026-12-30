@@ -114,6 +114,21 @@ PROPS = {
     "cupcake":      dict(size=(3.9, 3.9, 5.6)),
     "croc_tooth":   dict(size=(3.8, 3.4, 6.5)),
     "mouth_teeth":  dict(size=(29.0, 3.8, 5.0)),
+    # football (render/football_kit.py)
+    "red_card":     dict(size=(1.3, 0.12, 1.8), hand=True, grip=(0.0, 0.0, -0.95), hold_rot=(180.0, 0.0, 0.0)),
+    "yellow_card":  dict(size=(1.3, 0.12, 1.8), hand=True, grip=(0.0, 0.0, -0.95), hold_rot=(180.0, 0.0, 0.0)),
+    "gold_whistle": dict(size=(0.7, 1.2, 0.9), hand=True),
+    "football":     dict(size=(1.44, 1.44, 1.44)),
+    "giant_red_card": dict(size=(5.5, 0.6, 7.9)),
+    "giant_yellow_card": dict(size=(5.5, 0.6, 7.9)),
+    "red_puff":     dict(size=(4.6, 3.6, 5.6)),
+    "nan_scarf":    dict(size=(6.0, 2.0, 1.0)),
+    "ref_hat":      dict(size=(2.9, 2.9, 1.3)),
+    "music_note":   dict(size=(2.0, 0.5, 2.7)),
+    "shout_ring":   dict(size=(2.0, 0.2, 2.0)),
+    "cobweb":       dict(size=(2.5, 0.2, 2.5)),
+    "fans":         dict(size=(12.5, 3.4, 5.6)),
+    "fans2":        dict(size=(12.5, 3.4, 5.6)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
@@ -133,6 +148,7 @@ SEATS = {
     "school_front": {"bench": (30.0, 3.9, 0.0, 1.6)},
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
+    "foot_pitch": {"bench%d" % (i + 1): (x, -23.7, 0.0, 1.47) for i, x in enumerate((15.0, 18.0, 21.0))},
 }
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66
 

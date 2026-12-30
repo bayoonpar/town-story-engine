@@ -1,0 +1,21 @@
+{
+  "name": "nan",
+  "role": "Benny's nan, the loudest fan in town (giant scarf)",
+  "height": 1.1,
+  "body_colors": {
+    "head": "#F2C6A8",
+    "torso": "#F2C6A8",
+    "left_arm": "#F2C6A8",
+    "right_arm": "#F2C6A8",
+    "left_leg": "#F2C6A8",
+    "right_leg": "#F2C6A8"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    101712749746998,
+    114139072462798
+  ],
+  "shirt": 7420745613,
+  "pants": 17629378418,
+  "made_by": "tools/football_cast.py"
+}

@@ -1,0 +1,14 @@
+{
+  "use": "football: the town pitch on match day: goal, bench, a stand full of fans and the broken clock (90 + 9,412)",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}
