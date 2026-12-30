@@ -6,7 +6,9 @@ Changed by the owner on 30 Dec 2026: the channel becomes "In this town" SPORT, n
 audience. New stories can be about any sport. Ideas so far: `scripts/sports-ideas.md`.
 For every new episode:
 1. The most surprising moment is on screen in the first second.
-2. Two different openings to test (A and B). `bounce/tools/cold_open.py` makes them from shots already in the video.
+2. ONE opening. The owner stopped the A/B tests on 30 Dec 2026: they take too long. Golf Town episode 2 is the last test. Its winner
+   (A danger or B surprise) is the kind of opening for every video after it. If it is too close to call, choose the stronger picture.
+   From then on, learn by comparing "still there at 3 s" from one episode to the next. Nothing is posted twice.
 3. It ends on a cliffhanger.
 4. The caption and hashtags come with it (`scripts/captions-episode-N.md`).
 
@@ -39,5 +41,5 @@ Instagram: Birdie Town 16.1 s average, 35% skipped in the first 3 s. "Lying abou
 | 5 The Last Mulligan | "This bird took my school. Now she has my dad." | "I just turned into a condor. To save my dad." | | not made yet |
 | Mini Golf 1 | "I'm smaller than a golf ball. And I'm inside a crocodile." | "My big sister just shrank. Now she's my little sister." | | not made yet |
 
-How to run a test: change only the opening. Same caption, same hashtags, same time of day, one day apart, on TikTok.
+How to run a test (only if the owner asks for one): change only the opening. Same caption, same hashtags, same time of day, one day apart, on TikTok.
 After 24 hours compare "still there at 3 s". The winner goes to Instagram and YouTube, and the next episode copies it.

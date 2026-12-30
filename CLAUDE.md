@@ -57,7 +57,7 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 - **No overlaps, no back-of-head shots, nothing blocked or tiny.** `check` reports all of it.
 - If the user gives their own script, use it word for word unless they ask for changes.
 - **For every new episode of the owner's sports channel** ("In this town | Sport", golf only until 30 Dec 2026; the owner's standing wish; numbers and tests: `my-notes/what-works.md`):
-  the most surprising moment in the first second, two openings to test (`bounce/tools/cold_open.py`), a cliffhanger
+  the most surprising moment in the first second, one strong opening of the winning kind (no more A/B tests after Golf Town episode 2, unless they ask), a cliffhanger
   ending, and the caption and hashtags.
 - You cannot hear the audio. Say so, and ask the user to listen to the voice and music.
 

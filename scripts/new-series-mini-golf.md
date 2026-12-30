@@ -59,7 +59,7 @@ In this town, every bad putt makes you smaller. Forever. My teacher missed one. 
 
 - **Preview:** approved by the owner on 30 Dec 2026. Captions: `scripts/captions-mini-golf-1.md`.
 
-Still to do: the full video with both openings.
+Still to do: the full video. Post only ONE opening, the kind that won the Golf Town episode 2 test.
 
 ## Two spare ideas
 1. **The Caddie**: "In this town, your caddie has to carry everything you say." Say your bag weighs a ton, and it does.

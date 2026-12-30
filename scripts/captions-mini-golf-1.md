@@ -1,6 +1,6 @@
 # Mini Golf, Episode 1 captions: It's Called MINI Golf
 
-Use the same caption with opening A and opening B, so the test is only about the opening.
+The same caption works with either opening. Post only one: the kind that won the Golf Town episode 2 test.
 
 ## TikTok
 
