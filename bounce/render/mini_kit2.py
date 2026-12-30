@@ -4,7 +4,7 @@ Sets: bunker_desert (a sand trap for people smaller than a golf ball), king_gree
 throne behind it, two trophy stands at (-7.5, -10) and (7.5, -10), top 1.2 high: "place": [x, y, yaw, -1.2] stands somebody on one).
 Creature "ant[:open][:mad][:happy][:watch][:leg][:sit]", ~6 tall and 11 long at scale 1. Riders: z 4.4 at its y -0.4, z 5.7 at y -3.6.
 Props: ball_mom, ball_note (golf balls with writing, radius 2.5, origin = the centre), cupcake_flat, lunchbox_flat, ruler (13 long,
-along y), tee_board, sand_swirl, big_crown, chef_hat, big_cookie, matchbox_bed, night_window, pencil_leg, dad_watch.
+along y), tee_board, sand_swirl, big_crown, chef_hat, big_cookie, wig, matchbox_bed, night_window, pencil_leg, dad_watch.
 """
 import math
 import random
@@ -203,6 +203,17 @@ def chef_hat(k):
         a = 2 * math.pi * i / 7
         k.sphere(0.62, (0.62 * math.cos(a), 0.62 * math.sin(a), 1.55), "#ffffff", rough=0.85)
     k.sphere(0.85, (0, 0, 1.75), "#ffffff", rough=0.85)
+
+
+def wig(k):                                                # the baker's hair: a ring of brown curls, open at the front. Origin = head middle
+    rng = random.Random(5)
+    for j, (z, r, n) in enumerate(((-0.55, 1.12, 13), (0.0, 1.2, 14), (0.5, 1.05, 12), (0.95, 0.62, 7))):
+        for i in range(n):
+            a = 2 * math.pi * (i + 0.5 * (j % 2)) / n
+            if math.sin(a) > 0.62 and j < 2:
+                continue
+            k.sphere(rng.uniform(0.42, 0.52), (r * math.cos(a), r * math.sin(a) - 0.1, z), ("#7a3f16", "#8f4d1e")[(i + j) % 2], rough=0.8)
+    k.sphere(0.6, (0, -0.1, 1.15), "#8f4d1e", rough=0.8)
 
 
 def big_cookie(k):

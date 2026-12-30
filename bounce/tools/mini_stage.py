@@ -13,7 +13,7 @@ SEARCH = {"rarm.swing": 148, "rarm.twist": 34, "torso.pitch": 6}
 PUSH = {"arms.swing": [92, 92], "torso.pitch": 16}
 PULL = {"arms.swing": [84, 84], "torso.pitch": -18}
 KING = 1.4
-BIG = dict(ollie=1, ruby=1, king_putt=KING, king_red=KING)
+BIG = dict(ollie=1, ruby=1, king_putt=KING, king_red=KING, king_tiny=0.5)
 CAST = {n: n for n in ("ollie", "ruby", "king_putt", "king_red", "king_tiny", "teacher", "mom", "dad", "dad_gold", "mom_gold", "ruby_gold", "max", "kit",
                        "dot", "ben", "mia", "kai", "earl", "jo", "gus")} | dict(baker="lunchlady", baker_bald="baker_bald", mailman="fogg")
 
@@ -87,7 +87,49 @@ def swap(b, a, c, t, pos, sa=1.0, sc=1.0, yaw=0, **kw):
     return b.prop(c, pos, name=c, scale=sc, yaw=yaw, show=round(t, 3))
 
 
+def dance(b, who, t0, t1, face="joy", step=0.3):
+    k, t = 0, t0
+    while t < t1:
+        s_ = 1 if k % 2 else -1
+        b.do(who, "pose", t, pose={"larm.swing": 150 if k % 2 else 35, "rarm.swing": 35 if k % 2 else 150, "arms.raise": [16, 16], "torso.roll": 9 * s_, "head.tilt": -9 * s_,
+                                   "lleg.raise": 16 if k % 2 else 0, "rleg.raise": 0 if k % 2 else 16}, face=face, keep=True)
+        k, t = k + 1, t + step
+    return b
+
+
+def stuck(b, who, x, y, yaw, depth, face, swirl=True):
+    """Somebody in the quicksand: depth 1 = shins, 2 = the waist, 3.4 = the shoulders."""
+    b.d["place"][who] = [x, y, yaw, depth]
+    b.do(who, "face", 0, face=face)
+    return b.prop("sand_swirl", (x, y, 0), name="swirl_" + who) if swirl else b
+
+
+RIDE = {"legs.swing": [78, 78], "legs.raise": [26, 26], "arms.swing": [62, 62]}
+SURF = {"arms.swing": [30, 30], "arms.raise": [38, 38], "torso.pitch": 6, "legs.raise": [14, 14]}
+
+
+def _face_in():
+    """Two people in one picture turn towards each other: yaw > 0 looks to screen right (-x), so somebody at +x needs yaw > 0.
+    Anybody standing at the side with an outward yaw or outward looks is mirrored (walkers and golfers are left alone)."""
+    for bt in plan_writer.beats:
+        for n, pl in bt["place"].items():
+            mine = [d for d in bt["do"] if d.get("who") == n]
+            if abs(pl[0]) < 0.5 or any(d["do"] in ("walk", "run", "scurry", "golf_swing", "lie") for d in mine):
+                continue
+            sx, turns = 1 if pl[0] > 0 else -1, [d["turn"] for d in mine if d["do"] == "look" and d.get("turn")]
+            if 0 < abs(pl[2]) <= 75 and pl[2] * sx < 0:
+                pl[2] = -pl[2]
+                for d in mine:
+                    if d["do"] == "turn":
+                        d["yaw"] = -d["yaw"]
+            if turns and all(v * sx < 0 for v in turns):
+                for d in mine:
+                    if d["do"] == "look" and d.get("turn"):
+                        d["turn"] = -d["turn"]
+
+
 def finish(cast=None, extras=("buddy", "jo"), **kw):
+    _face_in()
     for bt in plan_writer.beats:                              # a box must fit the tall frame's width too
         fr = {"prop:" + f["name"]: f["size"] for f in bt.get("frames", [])}
         for sh in bt["shots"]:

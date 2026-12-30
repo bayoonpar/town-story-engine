@@ -295,7 +295,7 @@ def add_turkeys(S, b, at, actors):
         if xk:
             keys = [(k[0], _ease_keys(xk, k[0])) + tuple(k[2:]) for k in keys]
         S.props.append(dict(kind="turkey", pos=(x, y, 0.0), yaw=yaw, scale=tk.get("scale", 1.0), path=keys,
-                            vis=vis, style=tk.get("style", "turkey"), flap=tk.get("flap", 7.0), legs_on=tk.get("legs_on", False)))
+                            vis=vis, style=tk.get("style", "turkey"), flap=tk.get("flap", 7.0), legs_on=tk.get("legs_on", False), leg_rate=tk.get("leg_rate", 3.2)))
         out[tk["id"]] = (x, y)
     return out
 
@@ -836,7 +836,7 @@ def build_beat(plan, i):
                     tk.setdefault("hide", d.get("at", 0.0))
     for name, a in actors.items():                   # running and jumping dip a little: only real sinking makes a hole
         verbs = {e["do"] for e in b.get("do", []) if e.get("who") == name}
-        a.no_pit = not (getattr(a, "sink_keys", None) or getattr(a, "sink_start", 0) or verbs & {"fall", "drop", "fall_back", "slide", "scoop"})
+        a.no_pit = b.get("no_pit", False) or not (getattr(a, "sink_keys", None) or getattr(a, "sink_start", 0) or verbs & {"fall", "drop", "fall_back", "slide", "scoop"})
     for name, a in actors.items():
         if name not in busy:
             SI.hold(a, 0.0, dur, kind="alive")

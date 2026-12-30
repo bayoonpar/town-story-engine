@@ -124,6 +124,7 @@ PROPS = {
     "sand_swirl":   dict(size=(8.6, 8.6, 0.2)),
     "big_crown":    dict(size=(5.6, 5.6, 4.0)),
     "chef_hat":     dict(size=(2.4, 2.4, 2.6)),
+    "wig":          dict(size=(3.2, 3.2, 2.6)),
     "big_cookie":   dict(size=(4.6, 0.8, 4.6)),
     "matchbox_bed": dict(size=(6.6, 3.4, 1.8)),
     "pencil_leg":   dict(size=(5.8, 1.8, 1.3)),

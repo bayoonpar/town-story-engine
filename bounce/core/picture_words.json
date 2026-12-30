@@ -122,7 +122,7 @@
     "prop:cookie jar",
     "prop:cookies",
     "held:cookie"
-   ]
+   , "prop:big_cookie"]
   },
   {
    "words": [
@@ -492,7 +492,7 @@
     "creature:albatross",
     "creature:chick",
     "creature:condor"
-   ]
+   , "prop:sand_swirl"]
   },
   {
    "words": [
@@ -535,7 +535,7 @@
    "need": [
     "verb:carry",
     "held:*"
-   ]
+   , "verb:glide"]
   },
   {
    "words": [
@@ -577,7 +577,7 @@
    "need": [
     "verb:jump",
     "verb:hop"
-   ]
+   , "verb:glide"]
   },
   {
    "words": [
@@ -587,7 +587,7 @@
    ],
    "need": [
     "verb:sink"
-   ]
+   , "prop:sand_swirl", "creature:ant"]
   },
   {
    "words": [
@@ -832,7 +832,7 @@
     "set:golf_green",
     "prop:sand_pile",
     "prop:bucket_sand"
-   ]
+   , "set:bunker_desert"]
   },
   {
    "words": [
@@ -990,7 +990,7 @@
    ],
    "need": [
     "prop:statue_broken"
-   ]
+   , "actor:dad_gold", "actor:mom_gold", "actor:ruby_gold"]
   },
   {
    "words": [
@@ -1090,7 +1090,7 @@
     "set:golf_peak",
     "set:mini_nine",
     "set:croc_mouth"
-   ]
+   , "set:king_green"]
   },
   {
    "words": [
