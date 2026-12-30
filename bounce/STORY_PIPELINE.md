@@ -492,9 +492,12 @@ a prop with `"wear": "ollie", "from": "w5", "z": 0.85, "waddle": true` goes wher
 
 Measured on 30 Dec 2026. A 50 s video is 1,200 pictures, and each is drawn from nothing: old parts save building time, not
 drawing time. One full-size picture took 7.3 s: about 5 s working out light and shadow, 1 s cleaning up speckles, 1 s packing the file.
-- `final` now draws at 810x1440 and enlarges to 1080x1920 before the captions go on (`run.py --draw 0.75`): about 3 s a picture, and
-  no difference to see side by side. `TSE_DRAW=1` turns it off. With a graphics card it is off.
+- `final` now draws at 810x1440 and enlarges to 1080x1920 before the captions go on (`run.py --draw 0.75`): about twice as fast (same
+  scene, back to back: outdoors 7.1 -> 3.6 s a picture, Tiny Town 9.6 -> 5.3 s), and no difference to see side by side. `TSE_DRAW=1` turns it off. With a graphics card it is off.
 - Pictures are packed loosely (Blender `compression = 5`). Captions run on all processors.
 - Scenes whose pictures would be the same are kept (`segs/<n>/key.txt`). `TSE_REDO=1` draws them anyway.
 - One opening per video, inside the plan. Two openings cost an extra 20 minutes and a second finishing run.
 - More jobs do not help: 3 is as fast as 4.
+- So a 50 s video takes about 75 to 110 minutes to draw, plus the finishing. Each cloud session has its own computer: two sessions
+  draw two videos at the same time.
+- Tried, no use: fewer light samples (2 instead of 3 saved nothing), no bounces.
