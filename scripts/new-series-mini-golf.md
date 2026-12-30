@@ -62,7 +62,7 @@ In this town, every bad putt makes you smaller. Forever. My teacher missed one. 
   `scripts/mini/mini2.txt` ... `mini5.txt`. Staging: `examples/mini2` ... `mini5`. Videos: `finished_videos/mini_golf_2.mp4` ... `_5.mp4`.
   Captions: `scripts/captions-mini-golf-2.md` ... `-5.md`.
 
-Still to do: the full video. Post only ONE opening, the kind that won the Golf Town episode 2 test.
+Episode 1 is finished in both versions. Post only ONE opening, the kind that won the Golf Town episode 2 test.
 
 ## Two spare ideas
 1. **The Caddie**: "In this town, your caddie has to carry everything you say." Say your bag weighs a ton, and it does.
