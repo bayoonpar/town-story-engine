@@ -1,6 +1,7 @@
 """Building blocks for the tennis series "Out!" (the ball, the call, things that vanish and come back). Used by examples/tennis*/make_plan.py.
 `b` is always a plan_writer.B beat. On screen +x is on the LEFT (the camera looks from +y)."""
 import plan_writer
+import math
 from football_staging import *  # noqa: F401,F403
 from football_staging import cycle, faces, finish, fly, pose, puff as _puff, rings  # noqa: F401
 
@@ -116,3 +117,68 @@ def number(b, who, n, t=0.0, color=GOLD, size=1.0):
     """The number over somebody's head (they must stand still)."""
     x, y = b.d["place"][who][:2]
     return b.sign(str(n), (x, y, b.d.get("_nz", {}).get(who, 7.2)), t, None, size, color)
+
+
+def hill_z(y):
+    d = 1600 - (y + 46) ** 2
+    return max(0.0, d ** 0.5 - 30) if d > 0 else 0.0
+
+
+def dog(b, keys, scale=1.0, name="ace", show=0.0, hide=None, hops=True, wag=0.0, carry=None, carry_scale=1.0, carry_hide=None, ground=None, z0=0.0, reach=0.45):
+    """Ace runs through keys [(t, x, y, yaw), ...] (yaw 0 faces the camera), hopping as he goes. wag > 0: he stays put and wiggles."""
+    path, (t, end) = [], (keys[0][0], b.end + 0.1)
+    i = 0
+    while t <= end + 1e-6:
+        k0 = max((k for k in keys if k[0] <= t + 1e-6), key=lambda k: k[0])
+        nx = [k for k in keys if k[0] > t + 1e-6]
+        if nx:
+            u = (t - k0[0]) / (nx[0][0] - k0[0])
+            x, y, yaw = (k0[j] + (nx[0][j] - k0[j]) * u for j in (1, 2, 3))
+            run = abs(nx[0][1] - k0[1]) + abs(nx[0][2] - k0[2]) > 0.5
+        else:
+            (x, y, yaw), run = k0[1:4], False
+        z = (0.55 * scale if i % 2 else 0.0) if run and hops else 0.0
+        z += z0 + (ground(y) if ground else 0.0)
+        path.append([round(t, 3), round(x, 3), round(y, 3), round(yaw + (wag * (-1) ** i if not run else 0), 2), round(z, 3), (-7 if i % 2 else 7) if run and hops else 0, scale])
+        t, i = t + 0.13, i + 1
+    kw = {} if hide is None else {"hide": round(hide, 3)}
+    if carry:                                              # something in his mouth, turned to the camera
+        cp = []
+        for (tt, x, y, yaw, z, *_r) in path:
+            a, r = math.radians(yaw), (2.7 + reach) * scale
+            cp.append([tt, round(x - math.sin(a) * r, 3), round(y + math.cos(a) * r, 3), round(yaw * 0.25, 2), round(z + 1.75 * scale, 3), 0, carry_scale])
+        ck = kw if carry_hide is None else {"hide": round(carry_hide, 3)}
+        b.prop(carry, (cp[0][1], cp[0][2], cp[0][4]), name="carried", path=cp, scale=carry_scale, show=round(show, 3), **ck)
+    return b.prop("ace_dog", (keys[0][1], keys[0][2], 0), name=name, path=path, scale=scale, show=round(show, 3), **kw)
+
+
+def hearts(b, t, x, y, z=6.2, n=4, lib="tiny_heart"):
+    for i in range(n):
+        a, dx = t + 0.12 * i, (-0.9, 0.8, -0.3, 1.2, -1.3, 0.3)[i % 6]
+        if a + 0.1 < b.end:
+            b.prop(lib, (x + dx, y, z), name="heart", scale=0.5, show=round(a, 3), hide=round(min(b.end, a + 0.7), 3), path=[[round(a, 3), x + dx, y, 0, z, 0, 0.2], [round(a + 0.15, 3), x + dx, y, 0, z + 0.4, 0, 0.55], [round(a + 0.7, 3), x + dx * 1.3, y, 0, z + 1.9, 0, 0.4]])
+    return b
+
+
+def let(b, who, t, x, y=0.0, z=7.6, hide=None, size=1.1):
+    """Somebody shouts "Let!"."""
+    pose(b, who, max(0, t - 0.05), SHOUT, "scream")
+    for i in range(2):                                     # two short rings behind the shouter: they never cover the sign or the next shot
+        a = t + 0.12 * i
+        if a < b.end - 0.1:
+            b.prop("shout_ring", (x, y - 0.7, 4.4), name="ring", show=round(a, 3), hide=round(min(b.end, a + 0.3, (hide or 1e9) - 0.02), 3), path=[[round(a, 3), x, y - 0.7, 0, 4.4, 0, 0.5], [round(a + 0.3, 3), x, y - 0.7, 0, 4.5, 0, 2.6]])
+    return b.sfx("punch", t, 0.9).sfx("whoosh", t, 1.0).sign("LET!", (x, y + 0.2, z), t, hide, size, BLUE)
+
+
+def hopper(b, lib, keys, scale=1.0, h=0.9, step=0.16, name=None, show=0.0, yaw=0, z0=0.0, tilt=6):
+    """A thing that comes hopping along by itself through keys [(t, x, y), ...]."""
+    path, t, i = [], keys[0][0], 0
+    while t <= b.end + 0.1:
+        k0 = max((k for k in keys if k[0] <= t + 1e-6), key=lambda k: k[0])
+        nx = [k for k in keys if k[0] > t + 1e-6]
+        u = (t - k0[0]) / (nx[0][0] - k0[0]) if nx else 0
+        x, y = (k0[j] + ((nx[0][j] - k0[j]) * u if nx else 0) for j in (1, 2))
+        up = i % 2 if nx or i % 6 < 4 else 0
+        path.append([round(t, 3), round(x, 3), round(y, 3), yaw + (tilt if i % 4 < 2 else -tilt), round(z0 + h * up, 3), 0, scale])
+        t, i = t + step, i + 1
+    return b.prop(lib, (keys[0][1], keys[0][2], z0), name=name or lib, path=path, scale=scale, show=round(show, 3))

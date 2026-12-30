@@ -817,7 +817,10 @@ def build_beat(plan, i):
             S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5), n=6, area=1.6)
             S.effect(t, "sfx", name="ui_pop", gain=0.5)
         elif verb == "show":
-            a.visible = [(0.0, False), (t, True)]
+            if any(not v and 0.05 < h < t for h, v in a.visible):      # hidden earlier in this beat: just come back
+                a.visible = sorted(a.visible + [(t, True)])
+            else:
+                a.visible = [(0.0, False), (t, True)]
         else:
             raise ValueError("unknown verb %r in beat %d" % (verb, i))
     for d in b.get("do", []):

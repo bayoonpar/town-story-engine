@@ -531,6 +531,23 @@ def sun_big(k):
         k.box((0.5, 0.3, 1.1), (2.9 * math.sin(math.radians(a)), 0, 2.9 * math.cos(math.radians(a))), "#ffb21f", rot=(0, a, 0), bevel=0.1, emit=1.0)
 
 
-PROPS = {f.__name__: f for f in (tennis_ball, big_ball, ace_ball, basketball, racket, racket_jax, bathtub, house_walls, house_roof, house_mini, house_window, house_door,
+def ace_dog(k):
+    """Ace, Jax's dog, as a thing that can run along a path (his mouth is at (0, 2.7, 1.95))."""
+    __import__("creatures").dog(k)
+    k.sphere(0.2, (0, 1.12, 1.78), GOLD, rough=0.25)
+
+
+def collar(k):
+    k.torus(0.62, 0.13, (0, 0, 0.14), RED, rough=0.5)
+    k.sphere(0.24, (0, 0.72, 0.2), GOLD, rough=0.25)
+
+
+def tiny_heart(k):
+    for sx in (-1, 1):
+        k.sphere(0.5, (sx * 0.36, 0, 0.3), "#ff3f6e", scale=(1, 0.5, 1), emit=0.4)
+    k.box((0.72, 0.42, 0.72), (0, 0, -0.08), "#ff3f6e", rot=(0, 45, 0), bevel=0.08, emit=0.4)
+
+
+PROPS = {f.__name__: f for f in (ace_dog, collar, tiny_heart, tennis_ball, big_ball, ace_ball, basketball, racket, racket_jax, bathtub, house_walls, house_roof, house_mini, house_window, house_door,
                                  door_slab, bakery, ice_van, rule_book, rule_page, paint_bucket, white_splat, out_puff, moustache, glasses, big_cake, cake_boom, cream,
                                  bread, broccoli, cloth, cake_crumb, name_list, red_strike, coin_jar, snow_cap, sun_big)}

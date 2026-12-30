@@ -976,7 +976,8 @@
     "puppy"
    ],
    "need": [
-    "creature:dog"
+    "creature:dog",
+    "prop:ace_dog"
    ]
   },
   {
@@ -1942,6 +1943,30 @@
    ],
    "need": [
     "actor:mia"
+   ]
+  },
+  {
+   "words": [
+    "sunset"
+   ],
+   "need": [
+    "prop:sun_big"
+   ]
+  },
+  {
+   "words": [
+    "winner"
+   ],
+   "need": [
+    "set:tennis_court"
+   ]
+  },
+  {
+   "words": [
+    "disappears"
+   ],
+   "need": [
+    "prop:out_puff"
    ]
   }
  ]

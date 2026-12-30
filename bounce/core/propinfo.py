@@ -129,6 +129,9 @@ PROPS = {
     "paint_roller": dict(size=(1.8, 3.2, 3.6)),
     "offside_chart": dict(size=(6.4, 0.6, 7.0)),
     # tennis (render/tennis_kit.py)
+    "ace_dog":      dict(size=(1.7, 5.0, 3.0)),
+    "collar":       dict(size=(1.5, 1.6, 0.4)),
+    "tiny_heart":   dict(size=(1.6, 0.5, 1.4)),
     "tennis_ball":  dict(size=(0.9, 0.9, 0.9)),
     "big_ball":     dict(size=(3.6, 3.6, 3.6)),
     "ace_ball":     dict(size=(3.0, 3.0, 3.0)),
