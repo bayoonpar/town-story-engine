@@ -44,6 +44,8 @@ STYLES = {
 WORD_FONTS = [(os.path.join(ROOT, "assets", "fonts", "Fredoka-var.ttf"), (700, 100))] + TITLE_FONTS
 STYLES["word"] = dict(fonts=WORD_FONTS, cap=34.0 / 540, base=0.61, pitch=56 / 960, stroke=5.0 / 540, track=0.0,
                       wrap=0.9, color=(255, 255, 255), pop=True)
+# "opening": the words IN THIS TOWN, all three together and bigger, from the very first picture (owner's rule 30 Dec 2026)
+STYLES["opening"] = dict(STYLES["word"], cap=52.0 / 540, base=0.30, stroke=7.0 / 540, wrap=0.98)      # high up: never over a face
 _font_cache = {}
 
 

@@ -8,6 +8,8 @@ Handles seen on 30 Dec 2026: TikTok @in.this.town.sport, Instagram @inthistown_s
 (its handle could not be read). They differ, so the ending screens say SEARCH "in this town sport" instead (the owner's idea).
 For every new episode:
 1. The most surprising moment is on screen in the first second.
+   It ALWAYS starts with the words "In this town", said and written on screen inside the first second. The owner reviewed very viral
+   "in this town" videos on 30 Dec 2026: every one of them starts that way.
 2. ONE opening. The owner stopped the A/B tests on 30 Dec 2026: they take too long. Golf Town episode 2 is the last test. Its winner
    (A danger or B surprise) is the kind of opening for every video after it. If it is too close to call, choose the stronger picture.
    From then on, learn by comparing "still there at 3 s" from one episode to the next. Nothing is posted twice.

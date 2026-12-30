@@ -25,18 +25,18 @@ def legs(b, t=None, y=-8.5, x=0.0):
 
 
 # 0 the hook: Dad falls onto the moon
-b = B("My dad took ten steps.", MOON, not_shown=FAKE)
+b = B("In this town, taking ten steps sends you to the moon.", MOON, not_shown=FAKE)
 b.d["place"]["dad"] = [0, 0, 0, -13]
 b.do("dad", "pose", 0, pose=FALLING, face="scream", keep=True).do("dad", "sink", 0.0, to=0.0, dur=0.26).do("dad", "pose", 0.3, pose={"legs.swing": [0, 0], "legs.raise": [10, 10], "arms.swing": [84, 84], "arms.raise": [36, 36]}, face="scream", keep=True)
 b.fx("dust", 0.25, 0, 0.6, 0.3, 1.7).fx("impact", 0.25, 0, 0.6, 0.4).sfx("thud", 0.24, 1.0).sfx("punch", 0.24, 0.9).sfx("whoosh", 0.0, 0.9)
-b.sign("10 STEPS", (0, 0.4, 8.0), b.w(3), size=0.95).sfx("ui_pop", b.w(3), 0.8).shot(0, (0.4, 0, 0, 9.0, 3, 10.4), 0.6, 0, "ground", kick=0.24).shot(b.w(3, -0.03), (0, 0, 1.6, 6.2, 2, 8.2), 0.6, 0, punch=b.w(3))
-b = B("Now he's on the moon.", MOON)
+b.sign("10 STEPS", (0, 0.4, 8.0), b.w(4), size=0.95).sfx("ui_pop", b.w(4), 0.8).shot(0, (0.4, 0, 0, 9.0, 3, 10.4), 0.6, 0, "ground", kick=0.24).shot(b.w(4, -0.03), (0, 0, 1.6, 6.2, 2, 8.2), 0.6, 0, punch=b.w(4)).shot(b.w(8, -0.03), (1.6, -1, 0, 13, 5, 17.5), 0.62, 0, "ground", punch=b.w(10))
+b = B("My dad just took ten.", MOON)
 t = b.w(4)
 put(b, "dad", -1.0, 0, 0, "shock").do("dad", "look", 0.03, turn=30, nod=-12).do("dad", "pose", t, pose="hands_on_head", face="terror", keep=True).do("dad", "hop", b.w(1), face="shock")
-b.sfx("rise", 0, 0.9).sfx("ding", t, 0.8).shot(0, (1.6, -1, 0, 13, 5, 17.5), 0.62, 0, "ground", punch=t)
+b.sfx("rise", 0, 0.9).sfx("ding", t, 0.8).shot(0, "dad", 0.58, 8, punch=t)
 
 # 2 the town and its rule
-b = B("In this town, you bounce a ball everywhere you go.")
+b = B("Here, you bounce a ball everywhere you go.")
 for n, x, y, yaw, per, ph in (("grandma", 5.6, 0.8, 10, 0.46, 0), ("mia", 2.0, -2.4, 0, 0.42, 0.4), ("mailman", -2.2, 0.2, -8, 0.5, 0.2)):
     put(b, n, x, y, yaw, "happy")
     bounce(b, n, per=per, phase=ph, loud=0.5 if n == "grandma" else 0.25)
@@ -45,7 +45,7 @@ bounce(b, "mayor", per=0.48, track=stride(b, "mayor", (13, -5.4), 0.0, 6.0, 0.26
 b.d["place"]["mayor"][2] = -90
 put(b, "jax", -6.2, 1.4, -14, "joy")
 bounce(b, "jax", per=0.4, phase=0.6, loud=0.3)
-b.shot(0, (0, -1.4, 0, 15.5, 6, 12), 0.6, 0).shot(b.w(4, -0.03), (4.0, 0.4, 0, 8.4, 4, 8.4), 0.58, 14, "ground", punch=b.w(6)).shot(b.w(7, -0.03), (-3.6, 0.4, 0, 9.6, 4, 9.0), 0.58, -14)
+b.shot(0, (0, -1.4, 0, 15.5, 6, 12), 0.6, 0).shot(b.w(2, -0.03), (4.0, 0.4, 0, 8.4, 4, 8.4), 0.58, 14, "ground", punch=b.w(4)).shot(b.w(5, -0.03), (-3.6, 0.4, 0, 9.6, 4, 9.0), 0.58, -14)
 b = B("Because if you walk without bouncing, you travel.", not_shown={"walk": "he walks (stride), carrying his ball"})
 t = b.w(7)
 put(b, "kai", 5.4, 0, 90, "smug")

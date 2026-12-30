@@ -111,8 +111,13 @@ cp = os.path.join(clip, "captions.json")       # a dub (tools/dub.py): staging k
 if os.path.exists(cp):                         # show the spoken language
     c = json.load(open(cp, encoding="utf8"))
     words, times = c["words"], c["times"]
-caps = []
+caps, skip = [], 0
+first = [w.strip('".,!?;:').lower() for w in words[:3]]
+if first in (["in", "this", "town"], ["in", "this", "world"]) and len(words) > 3:      # all three words on the first picture
+    caps, skip = [[0.0, times[3][0], " ".join(first).upper(), "opening"]], 3
 for k, w in enumerate(words):
+    if k < skip:
+        continue
     t0 = times[k][0]
     t1 = times[k + 1][0] if k + 1 < len(words) else tm["duration"]
     text = w.strip('".,!?;:¿¡').lower()

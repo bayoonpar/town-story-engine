@@ -25,6 +25,12 @@ plan.json); `python make_video.py demo` renders it. The steps are:
 | sound | Foley on everything visible: footsteps per surface, body falls, cloth, landings. Story accents (sparkle, ding, boing) on the beats. Quality samples only (assets/sfx). **No ambience beds** (street/hallway/park noise reads as hiss): `story_render.py` leaves them out unless `--ambience` is passed. |
 | voice | `python make_video.py voice <name>` makes it from script.txt with the voice in settings.json (free Microsoft voice by default; Kokoro offline; ElevenLabs with a key). A recording at `audio/vo_raw.mp3` always wins. |
 
+## 0a. The first words: "In this town" (the owner's rule, 30 Dec 2026)
+
+Every episode starts with the words "In this town", spoken inside the first second and written big near the top of the first picture
+(`story_render.py` adds the text by itself). Then the rule, with its most surprising moment already happening on screen. The top
+third of the first picture stays clear for the words. `check` stops anything that opens another way.
+
 ## 0b. The hook: motion from frame 1 (rule 2026-11-18)
 
 The first 1-2 s must show the rule happening AND be full of motion: the first frames are what stops the swipe.
