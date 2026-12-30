@@ -87,7 +87,7 @@ else:
     for i, (n, d) in enumerate((("max", 0), ("kit", 0.1), ("dot", 0.18))):
         b.do(n, "shrink", t[0] + d, to=0.68).do(n, "shrink", t[1] + d, to=0.44).do(n, "shrink", t[2] + d / 2, to=0.26).do(n, "face", t[0] + d, face="scream").do(n, "jump", t[0] + d, height=1.6)
     b.ball((0, t[0], (0.4, -1.5, 0.1), (0.4, -6.4, 1.2), 0.6), (t[0], t[0] + 0.7, (0.4, -6.4, 1.2), (-4, 5, 9), 2), scale=2.0).fx("impact", t[0], 0.4, -6, 1.4).sfx("metal", t[0], 1.0).sfx("metal", t[1], 0.9).sfx("metal", t[2], 0.9)
-    b.sign("FOREVER", (0.9, 1.0, 2.9), b.w(9), size=0.62, color=RED).sfx("thud", b.w(9), 1.0)
+    b.sign("FOREVER", (0.6, -4.0, 13.2), b.w(9), size=1.1, color=RED).sfx("thud", b.w(9), 1.0)
     b.shot(0, (1.4, -1, 0, 11.5, 5, 9.5), 0.56, 0, "ground", kick=t[0]).shot(t[2] - 0.06, (1.4, 0, 0, 10.4, 3, 5.4), 0.4, 0, punch=b.w(9))
 
     # 1 the teacher
@@ -120,8 +120,8 @@ else:
     b = B("I'm Ollie, the shortest kid in town, so I never play.", NINE, sizes=dict(ben=1.12, mia=1.08, kai=1.15, dot=1.1))
     croc(b, "half")
     faces(b, ollie="happy", ben="smug", mia="grin", kai="neutral", dot="grin").at(ollie=(0, 2.0, 0), ben=(3.2, 0.2, 6), mia=(-3.2, 0.2, -6), kai=(6.6, -1.4, 8), dot=(-6.6, -1.4, -8))
-    b.do("ollie", "wave", 0.05).do("ollie", "jump", b.w(3), height=1.1).do("ben", "look", b.w(3), turn=-25, nod=24).do("mia", "look", b.w(3), turn=25, nod=24)
-    b.do("ollie", "pose", b.w(9), pose="arms_crossed", face="sad", keep=True).do("ollie", "face", b.w(8), face="sad").do("ollie", "look", b.w(9), turn=-24, nod=4).do("ollie", "look", b.w(10), turn=24, nod=4).prop("golf_putter", (1.7, 3.0, 0.4), name="putter", yaw=0, scale=0.9, show=round(b.w(7), 3))
+    b.do("ollie", "wave", 0.05).do("ollie", "jump", b.w(3), height=1.1, face="happy").do("ben", "look", b.w(3), turn=-25, nod=24).do("mia", "look", b.w(3), turn=25, nod=24)
+    b.do("ollie", "pose", b.w(9), pose="arms_crossed", face="sad", keep=True).do("ollie", "face", b.w(7), face="sad").do("ollie", "look", b.w(9), turn=-24, nod=4).do("ollie", "look", b.w(10), turn=24, nod=4).prop("golf_putter", (1.7, 3.0, 0.4), name="putter", yaw=0, scale=0.9, show=round(b.w(7), 3))
     b.sfx("ui_pop", 0.03, 0.8).sfx("ui_error", b.w(9), 0.7).shot(0, "ollie", 0.7, 0, punch=0.06).shot(b.w(2), (0, 0.6, 0, 9.6, 3, 7.0), 0.52, 0).shot(b.w(7), "ollie", 0.62, -8)
 
     # 4, 5, 6 the secret rule
