@@ -4,7 +4,7 @@ One line and the hashtags for each app. Put the question in a comment and pin it
 
 ## Part 1: Out!
 
-Video: `finished_videos/tennis_1_out.mp4`
+Video: `finished_videos/tennis_1.mp4`
 
 **TikTok**
 In this town, if you shout OUT, it's gone forever 🎾😳 Part 1
@@ -25,7 +25,7 @@ What's the first thing you'd call out? 👇
 
 ## Part 2: The Double
 
-Video: `finished_videos/tennis_2_the_double.mp4`
+Video: `finished_videos/tennis_2.mp4`
 
 **TikTok**
 There's another me at my dinner table, and Mum likes him more 😳🎾 Part 2
@@ -46,7 +46,7 @@ Everybody is a two. Why is he a three? 👀👇
 
 ## Part 3: Let!
 
-Video: `finished_videos/tennis_3_let.mp4`
+Video: `finished_videos/tennis_3.mp4`
 
 **TikTok**
 In this town, shout LET and you play the whole day again 🔁🎾 Part 3
@@ -67,7 +67,7 @@ Which day would you play again? 🔁👇
 
 ## Part 4: Love
 
-Video: `finished_videos/tennis_4_love.mp4`
+Video: `finished_videos/tennis_4.mp4`
 
 **TikTok**
 In this town, score zero and everybody who loves you forgets you 💔🎾 Part 4
@@ -88,7 +88,7 @@ Was that ball in or out? Watch the line again 👀👇
 
 ## Part 5: Fetch!
 
-Video: `finished_videos/tennis_5_fetch.mp4`
+Video: `finished_videos/tennis_5.mp4`
 
 **TikTok**
 That dog has my whole school in his mouth 🐕🏫 Part 5, the last one!
