@@ -388,6 +388,8 @@ class Actor:
 
     def face_at(self, t):
         cur = None
+        if self.face_keys and self.face_keys[0][0] < 0.06:      # a shot can start a hair before its first key: no default smile flash
+            t = max(t, self.face_keys[0][0])
         for tt, n in self.face_keys:
             if tt <= t:
                 cur = n
