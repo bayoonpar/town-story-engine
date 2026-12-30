@@ -21,19 +21,21 @@ def puffs(b, pts, z=0.3, size=0.7):
 
 
 # 0 the hook: the sand swallows Ruby
-b = B("The sand is eating my sister.")
-stuck(b, "ruby", -1.7, 0, 6, -4.5, "scream").do("ruby", "pose", 0.02, pose="both_arms_up", face="scream", keep=True).do("ruby", "sink", 0.02, to=2.4, dur=0.34).do("ruby", "sink", b.w(3), to=3.5, dur=0.8)
-put(b, "ollie", 3.0, 0.8, -40, "scream").do("ollie", "pose", 0.02, pose=PULL, face="scream", keep=True).do("ollie", "hop", b.w(3), face="terror")
+b = B("In this town, the sand eats people.")
+stuck(b, "ruby", -1.7, 0, 6, -4.5, "scream").do("ruby", "pose", 0.02, pose="both_arms_up", face="scream", keep=True).do("ruby", "sink", 0.02, to=2.4, dur=0.34).do("ruby", "sink", b.w(5), to=3.5, dur=0.8)
+put(b, "ollie", 3.0, 0.8, -40, "scream").do("ollie", "pose", 0.02, pose=PULL, face="scream", keep=True).do("ollie", "hop", b.w(5), face="terror")
 puffs(b, [(0.2, -1.7, 1.2), (0.24, -3.2, 0.4), (0.24, -0.2, 0.8), (0.9, -1.5, 1.4)], size=1.2).sfx("whoosh", 0.0, 1.0).sfx("rise", 0.05, 0.9).sfx("hit_soft", 0.3, 0.9)
-b.shot(0, (0.3, 0.4, 0, 8.0, 3, 6.6), 0.56, 0, "ground", kick=0.22).shot(b.w(4, -0.02), (-1.5, 0.4, 0, 5.4, 2, 4.4), 0.5, 0)
-b = B("And I'm next.")
-stuck(b, "ollie", 0, 0, 0, 0.6, "terror").do("ollie", "look", 0.02, turn=0, nod=26).do("ollie", "sink", b.w(1), to=1.7, dur=0.4).do("ollie", "pose", b.w(2), pose="hands_on_head", face="scream", keep=True).do("ollie", "look", b.w(2), turn=0, nod=0)
-puffs(b, [(b.w(1), 1.2, 1.2), (b.w(2), -1.2, 1.2)]).sfx("hit_soft", b.w(1), 1.0).shot(0, (0, 0.4, 0, 5.8, 2, 5.4), 0.54, -8, punch=b.w(2))
+b.shot(0, (0.3, 0.4, 0, 8.0, 3, 6.6), 0.56, 0, "ground", kick=0.22).shot(b.w(5, -0.02), (-1.5, 0.4, 0, 5.4, 2, 4.4), 0.5, 0)
+b = B("First my sister. And I'm next.")
+stuck(b, "ruby", -2.6, -0.6, 10, 2.9, "scream").do("ruby", "pose", 0.02, pose="both_arms_up", face="scream", keep=True).do("ruby", "sink", b.w(2), to=3.7, dur=0.5)
+stuck(b, "ollie", 1.8, 0, 0, 0.6, "terror").do("ollie", "look", 0.02, turn=-20, nod=16).do("ollie", "sink", b.w(4), to=1.7, dur=0.4).do("ollie", "pose", b.w(5), pose="hands_on_head", face="scream", keep=True).do("ollie", "look", b.w(5), turn=0, nod=0)
+puffs(b, [(b.w(2), -2.6, 1.0), (b.w(4), 3.0, 1.2), (b.w(5), 0.6, 1.2)]).sfx("hit_soft", b.w(2), 0.9).sfx("hit_soft", b.w(4), 1.0)
+b.shot(0, (-0.4, 0.2, 0, 8.6, 2, 6.0), 0.56, 0, "ground", punch=b.w(2)).shot(b.w(3, -0.03), (1.8, 0.4, 0, 5.8, 2, 5.4), 0.54, -8, punch=b.w(5))
 
 # 2 the rule
-b = B("In this town, the bunker is a desert.")
+b = B("The bunker here is a desert.")
 put(b, "ollie", 7, -7, -60, "worried").do("ollie", "run", 0, to=[-7, -5.0], stop=False); put(b, "ruby", 11, -8, -60, "worried").do("ruby", "run", 0, to=[-4, -7.6], stop=False)
-b.sfx("whoosh", 0.05, 0.6).shot(0, (4, -8, 0, 20, 10, 20), 0.62, 0).shot(b.w(4, -0.03), (4, -12, 0, 30, 14, 30), 0.62, -14, "high")
+b.sfx("whoosh", 0.05, 0.6).shot(0, (4, -8, 0, 20, 10, 20), 0.62, 0).shot(b.w(2, -0.03), (4, -12, 0, 30, 14, 30), 0.62, -14, "high")
 b = B("And if you stand still, it swallows you. Forever.")
 s1, s2, g = b.w(3), b.w(6), b.w(8)
 put(b, "kit", 0, 0, 0, "neutral").prop("sand_swirl", (0, 0, 0), name="swirl", show=round(s1, 3))

@@ -53,6 +53,8 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 
 - **First words:** every episode starts with "In this town", spoken AND written on screen, inside the first second (the owner's
   rule, 30 Dec 2026, from the viral videos they studied). `check` refuses anything else; the big words are added by themselves.
+- **Voice:** the narrator is 2 semitones higher than natural (the owner's rule, 30 Dec 2026: the viral videos have higher voices).
+  `audio_tools/mix.py` does it by itself; `settings.json` "voice": {"pitch": 2} changes how much.
 - **Hook:** the rule is visible and something big moves in the first second.
 - **Places:** every line plays in the place it names; backgrounds have extras (`life`); no shot over 3 s.
 - **The picture shows what the line says:** every object, place and action a line names is on screen. `check`

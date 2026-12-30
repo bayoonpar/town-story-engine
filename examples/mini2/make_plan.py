@@ -9,23 +9,23 @@ from mini_stage import B, open_clip  # noqa: E402
 open_clip(sys.argv[1])
 
 # 0 the hook: a giant ball smashes down right behind a tiny kid
-b = B("It's raining golf balls.", TOWN)
+b = B("In this town, it rains golf balls.", TOWN)
 put(b, "ollie", 0.3, -4.6, 0, "scream").do("ollie", "run", 0, to=[0.0, 5.0], stop=False)
 rain(b, -0.6, -6.6, 0.16, 2.9, (-6, 4), h=5).fx("dust", 0.18, 1.5, -5.5, 0.3, 1.0)
 rain(b, 4.0, -4.0, 0.62, 2.4, (4, 3)); rain(b, -4.6, -2.6, 0.98, 2.4, (-4, 3))
-b.sfx("whoosh", 0.0, 1.0).shot(0, (0, -3.6, 0, 9.5, 6, 10.5), 0.62, 0, "ground", kick=0.16).shot(b.w(2, 0.12), "ollie", 0.42, -10, "ground", follow=True, kick=0.98)
+b.sfx("whoosh", 0.0, 1.0).shot(0, (0, -3.6, 0, 9.5, 6, 10.5), 0.62, 0, "ground", kick=0.16).shot(b.w(5, -0.03), "ollie", 0.42, -10, "ground", follow=True, kick=0.98)
 b = B("And they're bigger than me.", TOWN)
 put(b, "ollie", 2.7, 0.4, -20, "terror").do("ollie", "look", 0.05, turn=20, nod=-24).do("ollie", "hop", 0.12, face="terror")
 rain(b, -2.0, -0.8, 0.1, 3.4, None, T=0.2).shot(0, (0.2, 0, 0, 9.4, 4, 8.2), 0.56, 0, "ground", kick=0.1)
 
 # 2 the rule
-b = B("In this town, every lost golf ball falls on us.", TOWN)
-t = b.w(7)
+b = B("Every golf ball you lose falls on us.", TOWN)
+t = b.w(5)
 put(b, "kit", 3.0, -1.5, 40, "scream").do("kit", "run", 0, to=[-9, 0.6], stop=False)
 put(b, "dot", -4.4, -6.0, -60, "scream").do("dot", "run", 0.05, to=[10, -5.4], stop=False)
 put(b, "max", 0.4, 1.6, 0, "shock").do("max", "look", 0.1, turn=0, nod=-28).do("max", "pose", t, pose="hands_on_head", face="scream", keep=True)
 rain(b, 5.4, -6.4, 0.3, 2.6, (6, 2)); rain(b, -5.6, -6.6, 0.95, 2.6, (-6, 2)); rain(b, 3.4, -0.4, t, 2.6, (5, 1)); rain(b, -3.4, -0.8, t + 0.28, 2.6, (-5, 1))
-b.shot(0, (0, -4, 0, 17, 8, 15), 0.6, 0, "ground", kick=0.3).shot(b.w(3, -0.02), (0, -3, 0, 13, 8, 12.5), 0.6, 14, kick=0.95).shot(t - 0.16, (0, 0.6, 0, 8.4, 3, 8.0), 0.56, 0, "ground", kick=t)
+b.shot(0, (0, -4, 0, 17, 8, 15), 0.6, 0, "ground", kick=0.3).shot(b.w(2, -0.02), (0, -3, 0, 13, 8, 12.5), 0.6, 14, kick=0.95).shot(t - 0.16, (0, 0.6, 0, 8.4, 3, 8.0), 0.56, 0, "ground", kick=t)
 
 # 3 the King's part of it
 b = B("And if one hits your house, you work for King Putt. Forever.", TOWN)

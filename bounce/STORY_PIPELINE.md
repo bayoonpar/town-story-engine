@@ -31,6 +31,8 @@ Every episode starts with the words "In this town", spoken inside the first seco
 (`story_render.py` adds the text by itself). Then the rule, with its most surprising moment already happening on screen. The top
 third of the first picture stays clear for the words. `check` stops anything that opens another way.
 
+To give a finished video a new first line, use `bounce/tools/new_opening.py`: only the first scenes are drawn again (about 10 minutes).
+
 ## 0b. The hook: motion from frame 1 (rule 2026-11-18)
 
 The first 1-2 s must show the rule happening AND be full of motion: the first frames are what stops the swipe.
