@@ -495,6 +495,10 @@ behind the hedge at (6.4, -9.3)), `foot_lost` (the lost stadium), `foot_white`. 
 `music_note`, `shout_ring`, `cobweb`, `fans`, `fans2`. Sounds `ref_whistle`, `crowd_sing`. People: `tools/football_cast.py`. The helpers `card`, `gone`, `fball`, `fans`
 and `sway` in `examples/sent_off/make_plan.py` do the red card, the vanishing, the ball and the singing crowd: copy them for episode 2.
 Whoever holds up a card must stand at yaw 0 or be turned towards screen-right, or the card is seen from its thin side.
+Also set `foot_gate` (the lost stadium with the golden gate home). The staging helpers for episodes 2 to 5 live in `bounce/tools/football_staging.py`: `card`, `puff`,
+`gone`, `become` (one person turns into another), `swallow` (the ground opens), `fly`, `gate`, `rings`, `kick_ball`, `ending`, `finish`.
+**A creature must never walk at the camera:** the engine hides creatures between the camera and the middle of the shot, and `check` does not notice.
+Let it walk sideways, and look at a still of every creature beat.
 
 ## How long it takes (cloud computer, 4 processors, no graphics card)
 
