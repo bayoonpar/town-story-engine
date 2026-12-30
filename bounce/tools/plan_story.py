@@ -584,8 +584,6 @@ def build_beat(plan, i):
             reactions.append((t, a))
         elif verb in ("jump", "hop"):                     # "face": the face to keep (without it: a joyful one)
             n0, old = len(S.effects), list(a.face_keys)
-            others = {e["do"] for e in b["do"] if e.get("who") == d["who"]}
-            a.no_pit = not (others & {"sink", "fall", "drop", "fall_back", "pop", "selfie"} or getattr(a, "sink_start", 0))
             if verb == "jump":
                 J.jump(a, t, dx=d.get("dx", 0.0), dy=d.get("dy", 0.0), height=d.get("height"), scene=S)
             else:
@@ -832,6 +830,9 @@ def build_beat(plan, i):
             for tk in b.get("turkeys", []):
                 if tk["id"] == d.get("id"):
                     tk.setdefault("hide", d.get("at", 0.0))
+    for name, a in actors.items():                   # running and jumping dip a little: only real sinking makes a hole
+        verbs = {e["do"] for e in b.get("do", []) if e.get("who") == name}
+        a.no_pit = not (getattr(a, "sink_keys", None) or getattr(a, "sink_start", 0) or verbs & {"fall", "drop", "fall_back", "slide", "scoop"})
     for name, a in actors.items():
         if name not in busy:
             SI.hold(a, 0.0, dur, kind="alive")
