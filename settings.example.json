@@ -2,6 +2,7 @@
   "voice": {
     "provider": "kokoro",
     "speed": 1.0,
+    "pitch": 2,
     "edge_voice": "en-US-AndrewNeural",
     "kokoro_voice": "am_puck",
     "elevenlabs_voice": "TX3LPaxmHKxFdv7VOQHJ"

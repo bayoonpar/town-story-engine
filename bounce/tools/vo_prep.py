@@ -16,6 +16,10 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "audio_tools"))
 import narrate as N  # noqa: E402
+import pitch  # noqa: E402
+
+sys.path.insert(0, ROOT)
+import settings  # noqa: E402
 
 clip, script = sys.argv[1], sys.argv[2]
 target = float(sys.argv[3]) if len(sys.argv) > 3 else 89.0
@@ -49,6 +53,10 @@ write(tight, a, SR)
 out48 = os.path.join(A, "vo.wav")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tight, "-filter:a", "atempo=%.4f" % speed, "-ar", "48000",
                 "-ac", "1", out48], check=True)
+semis = float(settings.load()["voice"].get("pitch") or 0)          # higher or lower, the same speed
+if semis:
+    os.replace(out48, tight)
+    pitch.shift(tight, out48, semis)
 a = read(out48, SR)
 dur = len(a) / SR
 toks = open(script, encoding="utf8").read().split()

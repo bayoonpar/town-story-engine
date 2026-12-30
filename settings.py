@@ -14,7 +14,7 @@ SETTINGS = os.path.join(ROOT, "settings.json")
 KEYS = os.path.join(ROOT, "keys.env")
 
 DEFAULTS = {
-    "voice": {"provider": "kokoro", "speed": 1.0,        # the narrator of every episode on the channel
+    "voice": {"provider": "kokoro", "speed": 1.0, "pitch": 2,        # the narrator of every episode on the channel; pitch = semitones higher
               "edge_voice": "en-US-AndrewNeural", "kokoro_voice": "am_puck", "elevenlabs_voice": "TX3LPaxmHKxFdv7VOQHJ"},
     "blender": "",
     "render_jobs": 3,
