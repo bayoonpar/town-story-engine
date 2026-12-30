@@ -21,28 +21,38 @@ def cake(b, t0, t1, first=False, x=0.0):
     return b.sfx("punch", t1, 1.0).sfx("hit_soft", t1 + 0.05, 1.0).sfx("thud", t1, 0.9)
 
 
+def bits(b, t0):
+    """Crumbs fly out of the cake at t0."""
+    for i, (x, y, s) in enumerate(((-2.6, 0.6, 3), (2.4, 1.2, 4), (0.8, 0.2, 3.4), (-1.0, 1.4, 2.6))):
+        u = 0.55 + 0.05 * i
+        b.prop("cake_crumb", (x, y, 0.3), name="bit", scale=s, show=t0, path=[[round(t0 + u * j / 7, 3), x * j / 7, 0.8 + (y + 4) * j / 7, 60 * j, 3.0 + (4.5 + i) * 4 * (j / 7) * (1 - j / 7) - 2.7 * j / 7, 80 * j, s] for j in range(8)] + [[b.end + 0.1, x, y + 4.8, 420, 0.3, 560, s]])
+
+
 # ------------------------------------------------------------------ the opening and the rule
+b = B('In this town, if you shout "Let!",', HOME)
+l = T(b, "let")
+faces(b, baker="shock").at(baker=(0, -3.6, 0)).prop("bakery", (0, -14, 0), name="bakery")
+cake(b, 0, 0.12, True)
+pose(b, "baker", 0.16, {"arms.swing": [30, 30], "arms.raise": [60, 60]}, "blank")
+b.prop("cream", (0, -3.3, 0), name="cream", show=0.16, scale=1.06).prop("cake_crumb", (0, 0, 0), name="crumb", scale=2.5, show=0.12)
+bits(b, 0.12)
+let(b, "baker", l, 0, -4.4, 8.4, None, 1.3)
+b.shot(0, (0, -1, 0, 8.6, 4, 9.2), 0.62, 0, "ground", kick=0.12, amount=0.1)
+b = B("you play the whole day again.", COURT)
+w = T(b, "whole", -0.1)
+b.prop("sun_big", (0, -31, 15), name="sun", scale=1.2, path=[[0, -14, -31, 0, 9, 0, 1.2], [w * 0.5, -8, -31, 0, 16, 0, 1.2], [w, 0, -31, 0, 19, 0, 1.2], [w + 0.28, 8, -31, 0, 16, 0, 1.2], [w + 0.5, 13, -31, 0, 11, 0, 1.2]])
+b.sign("PART 3", (0, -28, 25), 0, None, 1.9, GOLD).sign("MONDAY", (0, -28, 6.0), T(b, "again", -0.05), None, 2.1, GOLD).sfx("whoosh", 0, 1.0).sfx("rise", 0, 0.8).sfx("ding", T(b, "again"), 0.9)
+b.shot(0, (0, -30, 0, 30, 6, 24), 0.7, 0, "ground", amount=0.3)
 b = B("This cake has exploded nine times. And it's still only Monday.", HOME)
 n, a, m = T(b, "nine"), T(b, "and"), T(b, "monday")
 faces(b, baker="shock").at(baker=(0, -3.6, 0)).prop("bakery", (0, -14, 0), name="bakery")
 cake(b, 0, 0.3, True)
 pose(b, "baker", 0.34, {"arms.swing": [30, 30], "arms.raise": [60, 60]}, "blank")
 b.prop("cream", (0, -3.3, 0), name="cream", show=0.34, scale=1.06).prop("cake_crumb", (0, 0, 0), name="crumb", scale=2.5)
-for i, (x, y, s) in enumerate(((-2.6, 0.6, 3), (2.4, 1.2, 4), (0.8, 0.2, 3.4), (-1.0, 1.4, 2.6))):
-    u = 0.55 + 0.05 * i
-    b.prop("cake_crumb", (x, y, 0.3), name="bit", scale=s, show=0.3, path=[[round(0.3 + u * j / 7, 3), x * j / 7, 0.8 + (y + 4) * j / 7, 60 * j, 3.0 + (4.5 + i) * 4 * (j / 7) * (1 - j / 7) - 2.7 * j / 7, 80 * j, s] for j in range(8)] + [[b.end + 0.1, x, y + 4.8, 420, 0.3, 560, s]])
+bits(b, 0.3)
 b.do("baker", "face", a, face="blank").do("baker", "look", m, turn=0, nod=-14).do("baker", "face", m, face="sob")
 b.sign("x 9", (0, -4.6, 8.3), n, a - 0.03, 1.1, RED).sign("MONDAY", (0, -4.6, 8.3), m, None, 1.0, GOLD).sfx("thud", n, 0.9).sfx("ui_drop", m, 0.9).sfx("boing", 0.36, 0.5)
 b.shot(0, (0, -1, 0, 8.6, 4, 8.2), 0.62, 0, "ground", kick=0.3, amount=0.1).shot(a - 0.03, (0, -3.6, 0.6, 6.4, 3, 8.6), 0.64, 0, punch=m)
-b = B('In this town, if you shout "Let!", you play the whole day again.', COURT)
-l, w, d = T(b, "let"), T(b, "whole"), T(b, "day")
-faces(b, mia="happy", kai="happy").at(mia=(1.9, 0, 0), kai=(-2.2, -0.8, 0))
-let(b, "mia", l, 1.9, 0, 7.6, w - 0.12)
-b.do("mia", "hide", w - 0.12).do("kai", "hide", w - 0.12)
-b.do("kai", "face", l, face="shock").sign("PART 3", (0, -1.0, 9.0), 0, l - 0.05, 0.9, GOLD)
-b.prop("sun_big", (0, -31, 15), name="sun", scale=1.2, show=round(w - 0.12, 3), path=[[w - 0.12, -14, -31, 0, 9, 0, 1.2], [w + 0.1, -8, -31, 0, 16, 0, 1.2], [w + 0.35, 0, -31, 0, 19, 0, 1.2], [w + 0.6, 8, -31, 0, 16, 0, 1.2], [w + 0.8, 13, -31, 0, 11, 0, 1.2]])
-b.sign("MONDAY", (0, -28, 6.0), T(b, "again", -0.05), None, 2.1, GOLD).sfx("whoosh", w, 1.0).sfx("rise", w - 0.1, 0.8).sfx("ding", T(b, "again"), 0.9)
-b.shot(0, (0, 0, 0, 8.4, 3, 9.6), 0.6, 0, amount=0.2).shot(l - 0.12, (0.6, 0, 0, 7.4, 3, 8.4), 0.62, 0, "ground", kick=l).shot(w - 0.12, (0, -30, 0, 30, 6, 24), 0.7, 0, "ground", amount=0.3)
 
 # ------------------------------------------------------------------ baker, teacher, cat
 b = B('The baker wants the perfect cake. "Let!" Boom. "Let!" Boom.', HOME)
