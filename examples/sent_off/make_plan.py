@@ -16,8 +16,9 @@ CAST = dict(benny="benny", bennys="benny_scarf", nan="nan", nanref="nan_ref", re
 CARD_UP = {"rarm.swing": 166, "rarm.raise": -4, "head.nod": -4}
 POCKET = {"rarm.swing": 78, "rarm.twist": 62, "head.nod": 8}
 OPEN_ARMS = {"arms.swing": [84, 84], "arms.raise": [34, 34]}
-FINGER = {"rarm.swing": 168, "rarm.raise": -10, "head.tilt": 8}
-TO_MOUTH = {"rarm.swing": 122, "rarm.twist": 34, "head.nod": 2}
+FINGER = {"rarm.swing": 168, "rarm.raise": 6, "head.tilt": 8, "larm.swing": 0, "larm.twist": 0, "larm.raise": 6}
+TO_MOUTH = {"rarm.swing": 88, "rarm.twist": 36, "rarm.raise": -6, "head.nod": 2}
+HOLD_SCARF = {"rarm.swing": 74, "rarm.twist": 58, "head.tilt": 9, "head.nod": 6}
 SWAY = ({"arms.swing": [160, 160], "arms.raise": [-52, 12], "torso.roll": 9}, {"arms.swing": [160, 160], "arms.raise": [12, -52], "torso.roll": -9})
 
 
@@ -76,17 +77,17 @@ def sway(b, who, t0=0.0, step=0.42, face="joy"):
 
 # ------------------------------------------------------------------ the opening
 b = B("I just got a red card. On purpose.", PITCH)
-faces(b, bennys="shock", ref="happy").at(bennys=(-1.1, 0.8, 0), ref=(3.5, -0.9, 14)).do("bennys", "hop", 0.2, face="grin").do("bennys", "pose", 0.24, pose="both_arms_up", face="grin", keep=True)
+faces(b, bennys="shock", ref="happy").at(bennys=(-1.4, 0.8, 0), ref=(2.9, -0.9, 0)).do("bennys", "hop", 0.2, face="grin").do("bennys", "pose", 0.24, pose="both_arms_up", face="grin", keep=True)
 card(b, "ref", 0.03, loud=0.5)
 b.prop("giant_red_card", (0.2, -3.6, 0), name="card", path=[[0, 1.6, -3.6, 24, 7.5, 30], [0.2, 0.2, -3.6, 0, 0, 0], [0.27, 0.2, -3.6, 0, 0.7, -5], [0.36, 0.2, -3.6, 0, 0, 0], [b.end + 0.1, 0.2, -3.6, 0, 0, 0]])
-b.fx("dust", 0.2, -2.6, -3, 0.3).fx("dust", 0.2, 3, -3, 0.3).sfx("whoosh", 0.0, 1.0).sfx("thud", 0.2, 1.0).sfx("metal_heavy", 0.2, 0.8)
+b.fx("dust", 0.2, 0.4, -4.5, 0.3).sfx("whoosh", 0.0, 1.0).sfx("thud", 0.2, 1.0).sfx("metal_heavy", 0.2, 0.8)
 b.do("bennys", "pose", b.w(6, -0.02), pose="arms_crossed", face="grin", keep=True).fx("sparkle", b.w(7), 0.0, 1.8, 4.6).sfx("ding", b.w(7), 0.8)
-b.shot(0, (0.5, -1, 0, 8.2, 3, 8.8), 0.62, 0, "ground", kick=0.2).shot(b.w(6, -0.04), "bennys", 0.78, -8, punch=b.w(7))
+b.shot(0, (0.5, -1, 0, 8.8, 3, 9.0), 0.62, 0, "ground", kick=0.2, amount=0.08).shot(b.w(6, -0.04), "bennys", 0.78, -8, punch=b.w(7))
 
 # ------------------------------------------------------------------ the rule
 b = B("In this town, if you get a red card, you vanish. Forever.", PITCH)
 t, c = b.w(10), b.w(7)
-faces(b, ref="happy", sid="angry", danny="neutral").at(ref=(2.3, -0.4, 22), sid=(-2.0, 0.2, -16), danny=(-5.6, -7.0, -20), gwen=(5.4, -8.0, 20))
+faces(b, ref="happy", sid="angry", danny="neutral").at(ref=(2.3, -0.4, 0), sid=(-2.0, 0.2, -16), danny=(-5.6, -7.0, -20), gwen=(5.4, -8.0, 20))
 b.do("sid", "pose", 0.05, pose=OPEN_ARMS, face="angry", keep=True).do("ref", "pose", b.w(3), pose=POCKET, face="happy", keep=True).do("sid", "face", c, face="shock").do("sid", "pose", c + 0.06, pose="hands_on_head", face="terror", keep=True)
 card(b, "ref", c, "happy")
 gone(b, "sid", t, -2.0, 0.2).do("danny", "shock", t + 0.05).do("gwen", "shock", t + 0.08)
@@ -112,7 +113,7 @@ b.shot(0, (5.0, -2.5, 0, 9.0, 4, 7.6), 0.56, 0, "ground", kick=d).shot(b.w(4, -0
 
 b = B("Even the cat got one.", PITCH)
 t = b.w(4)
-faces(b, ref="happy").at(ref=(1.9, 0.2, 24)).do("ref", "pose", 0.02, pose={"torso.pitch": 20, "rarm.swing": 78, "rarm.twist": 62, "head.nod": 14}, face="happy", keep=True)
+faces(b, ref="happy").at(ref=(1.9, 0.2, 0)).do("ref", "look", 0, turn=24, nod=14).do("ref", "pose", 0.02, pose={"torso.pitch": 20, "rarm.swing": 78, "rarm.twist": 62, "head.nod": 14}, face="happy", keep=True)
 b.bird("cat", "cat:mad", at=[-1.7, 1.4, -14], scale=0.95, hide=round(t, 3))
 b.do("ref", "hold", b.w(2), item="red_card", arm="down").do("ref", "pose", b.w(2, -0.04), pose=dict(CARD_UP, **{"torso.pitch": 16, "head.nod": 16}), face="happy", keep=True).sfx("ref_whistle", b.w(2), 0.5)
 gone(b, None, t, -1.7, 1.2, 0.7)
@@ -124,10 +125,10 @@ faces(b, benny="happy").at(benny=(18, -21.0, 0), old=(22.6, -21.8, 14)).do("benn
 b.sfx("ui_pop", 0.03, 0.8).shot(0, "benny", 0.72, 0, punch=0.08).shot(b.w(2), (18, -22, 0, 9.4, 3, 8.4), 0.54, 0)
 b = B("Three years on the bench, and I've never touched the ball.", PITCH)
 n = b.w(7)
-faces(b, benny="sad", danny="smug").at(benny=(18, -21.9, 0), danny=(27.5, -18.0, 90)).do("benny", "sit", 0.0, on="bench2", face="sad").prop("cobweb", (18.9, -23.1, 3.6), name="web")
-b.sign("3 YEARS", (18, -22.0, 9.6), b.w(0), b.w(5), 0.8, GOLD).do("benny", "face", n, face="love").do("benny", "pose", n + 0.05, pose={"arms.swing": [84, 84], "torso.pitch": 12}, face="love", keep=True).do("danny", "run", b.w(8, -0.25), to=[12, -18.4], stop=False).do("benny", "face", b.w(10), face="sad")
+faces(b, benny="sad", kai="sleep").at(benny=(18, -21.9, 0), kai=(22.4, -21.9, 0)).do("benny", "sit", 0.0, on="bench2", face="sad").prop("cobweb", (18.9, -23.1, 3.6), name="web")
+b.sign("3 YEARS", (18, -22.0, 9.6), b.w(0), b.w(5), 0.8, GOLD).do("benny", "face", n, face="love").do("benny", "look", n, turn=-34, nod=10).do("benny", "look", b.w(9), turn=34, nod=10).do("benny", "face", b.w(10, 0.05), face="sad")
 k = b.w(10)
-fball(b, (n - 0.35, k, (25.0, -19.6, 0), (18.4, -19.8, 0), 0), (k, k + 0.35, (18.4, -19.8, 0), (10.5, -19.0, 0), 0.6), show=n - 0.35).sfx("hit_soft", k, 0.9).sfx("ui_error", k + 0.05, 0.6)
+fball(b, (n - 0.1, b.end + 0.1, (21.6, -19.4, 0), (15.0, -19.4, 0), 0), show=n - 0.1, spin=420).sfx("whoosh", n, 0.4).sfx("ui_error", k + 0.05, 0.6)
 b.shot(0, (18, -22.5, 0, 8.6, 3, 8.8), 0.58, 0, amount=0.15).shot(b.w(5), (18, -21.5, 0, 7.6, 4, 6.6), 0.54, 0, "ground", punch=n)
 
 b = B("And the match has never finished.", PITCH)
@@ -142,7 +143,7 @@ b.at(benny=(12, -10, 0)).do("benny", "hide", 0).shot(0, (0, -29, 14.6, 21, 2, 10
 NX, NY = -17.0, -19.0
 b = B("Then on Saturday, my nan came to watch.", PITCH)
 c = b.w(5)
-faces(b, nan="happy", mia="happy", kai="grin").at(nan=(NX - 3.4, NY - 4.6, -36), mia=(NX + 6.4, NY - 0.8, 10), kai=(NX + 3.4, NY - 0.8, 6)).do("nan", "walk", 0, to=[NX, NY]).do("nan", "turn", c + 0.1, yaw=0).do("nan", "pose", b.w(7), pose="both_arms_up", face="joy", keep=True).do("mia", "wave", c).do("nan", "hop", b.w(7), face="joy")
+faces(b, nan="happy", mia="happy", kai="grin").at(nan=(NX - 3.4, NY - 4.6, -36), mia=(NX + 8.4, NY - 0.8, 10), kai=(NX + 4.4, NY - 0.8, 6)).do("nan", "walk", 0, to=[NX, NY]).do("nan", "turn", c + 0.1, yaw=0).do("nan", "pose", b.w(7), pose="both_arms_up", face="joy", keep=True).do("mia", "wave", c).do("nan", "hop", b.w(7), face="joy")
 b.sign("SATURDAY", (NX, NY - 2.6, 8.6), b.w(2), c, 0.7, "#38bdf8").fx("sparkle", b.w(7), NX, NY + 1, 6).sfx("ui_confirm", b.w(4), 0.7).shot(0, (NX - 0.4, NY - 1.5, 0, 8.0, 3, 7.4), 0.56, 0).shot(c, (NX, NY, 0, 6.4, 3, 6.6), 0.6, 8, "ground", punch=b.w(7))
 b = B("My nan is the loudest nan in town.", PITCH)
 s = b.w(4)
@@ -180,7 +181,7 @@ faces(b, ref="evil", nan="terror", benny="shock").at(ref=(NX + 3.6, NY + 1.0, 16
 gone(b, "nan", g, SX, NY)
 l = b.w(4)
 b.do("benny", "show", b.w(3, 0.02)).do("benny", "face", b.w(3, 0.03), face="teary").do("benny", "look", l, turn=0, nod=22).do("ref", "hide", b.w(3, 0.02))
-b.prop("nan_scarf", (SX, NY + 0.8, 0), name="scarf", show=round(g + 0.06, 3), scale=1.0, path=[[g + 0.06, SX, NY + 0.8, 30, 4.6, 40], [0.3, SX + 0.7, NY + 0.8, 10, 3.2, -25], [0.5, SX - 0.5, NY + 0.8, -10, 1.8, 20], [l + 0.1, SX, NY + 0.8, 0, 0.0, 0], [b.end + 0.1, SX, NY + 0.8, 0, 0.0, 0]])
+b.prop("nan_scarf", (SX, NY + 0.8, 0), name="scarf", show=round(g + 0.06, 3), scale=0.8, path=[[g + 0.06, SX, NY + 0.8, 30, 4.6, 40], [0.3, SX + 0.7, NY + 0.8, 10, 3.2, -25], [0.5, SX - 0.5, NY + 0.8, -10, 1.8, 20], [l + 0.1, SX, NY + 0.8, 0, 0.0, 0], [b.end + 0.1, SX, NY + 0.8, 0, 0.0, 0]])
 b.sfx("cloth", l + 0.1, 1.0).sfx("ui_drop", l + 0.08, 0.6).shot(0, (NX + 1.1, NY, 0, 8.0, 3, 7.4), 0.58, 0, kick=g).shot(b.w(3, 0.02), (SX, NY, 0, 6.6, 3, 5.6), 0.5, 0, "ground", punch=b.w(6))
 
 # ------------------------------------------------------------------ thinking
@@ -189,18 +190,18 @@ k = b.w(3)
 faces(b, bennys="sad").at(bennys=(0, 0.6, 0), danny=(3.2, -7, -80), tansy=(-3.6, -8.5, 80), gwen=(6.2, -9.5, -80), milo=(-6.4, -6.4, 80))
 for n_, x in (("danny", 1), ("gwen", 1), ("tansy", -1), ("milo", -1)):
     b.do(n_, "walk", 0, to=[b.d["place"][n_][0] + 12 * x, b.d["place"][n_][1] + 2.5], stop=False).do(n_, "face", 0, face="sad")
-b.do("bennys", "look", 0.05, turn=0, nod=14).do("bennys", "pose", k + 0.1, pose="think", face="sus", keep=True).shot(0, (0, -2, 0, 11.5, 4, 8.8), 0.52, 0, amount=0.12).shot(k, "bennys", 0.74, -10).sfx("ui_question", b.w(6), 0.6)
+b.do("bennys", "look", 0.05, turn=0, nod=14).do("bennys", "pose", k + 0.1, pose=HOLD_SCARF, face="sus", keep=True).shot(0, (0, -2, 0, 11.5, 4, 8.8), 0.52, 0, amount=0.12).shot(k, "bennys", 0.74, -10).sfx("ui_question", b.w(6), 0.6)
 b = B("Sent off. Sent off to where?", EMPTY)
 q = b.w(5)
-faces(b, bennys="sus").at(bennys=(0, 0.6, 0)).do("bennys", "pose", 0, pose="think", face="sus", keep=True).do("bennys", "pose", q, pose=OPEN_ARMS, face="shock", keep=True).do("bennys", "hop", q, face="shock")
-b.sign("WHERE?", (0, -1.2, 6.6), q, size=0.75, color=GOLD).sfx("ding", q, 0.9).sfx("rise", b.w(3), 0.6).shot(0, "bennys", 1.0, 8).shot(b.w(3, -0.10), (0, 0.6, 0, 6.0, 2, 7.6), 0.62, 0, "ground", punch=q)
+faces(b, bennys="sus").at(bennys=(0, 0.6, 0)).do("bennys", "pose", 0, pose=HOLD_SCARF, face="sus", keep=True).do("bennys", "pose", q, pose=OPEN_ARMS, face="shock", keep=True).do("bennys", "hop", q, face="shock")
+b.sign("WHERE?", (0, -1.2, 7.7), q, size=0.75, color=GOLD).sfx("ding", q, 0.9).sfx("rise", b.w(3), 0.6).shot(0, "bennys", 1.0, 8).shot(b.w(3, -0.10), (0, 0.6, 0, 6.4, 2, 9.0), 0.66, 0, "ground", punch=q)
 
 # ------------------------------------------------------------------ the plan
 b = B("So I put the ball on the grass.", PITCH)
 p, l = b.w(2), b.w(4, 0.12)
 faces(b, bennys="smug", ref="neutral").at(bennys=(-0.6, 0.0, 0), ref=(3.6, -8.6, -30)).do("bennys", "pose", 0, pose="hold_forward", face="smug", keep=True).do("bennys", "pose", p, pose={"torso.pitch": 44, "arms.swing": [66, 66], "head.nod": -16}, face="smug", keep=True).do("bennys", "pose", l + 0.12, pose="hips", face="grin", keep=True)
 fball(b, (0, p, (-0.6, 1.9, 2.6), (-0.6, 1.9, 2.6), 0), (p, l, (-0.6, 1.9, 2.6), (-0.6, 2.4, 0), 0), (l, b.end + 0.1, (-0.6, 2.4, 0), (-0.6, 2.4, 0), 0), spin=0).sfx("hit_soft", l, 0.8)
-b.shot(0, (0.4, 0.2, 0, 7.4, 3, 6.6), 0.55, 0).shot(b.w(5), (-0.4, 1.2, 0, 5.2, 3, 5.6), 0.62, 0, "ground", punch=b.w(7))
+b.shot(0, (0.4, 0.2, 0, 7.4, 3, 6.6), 0.55, 0).shot(b.w(5), (-0.6, 1.6, -0.6, 5.6, 3, 6.4), 0.6, 0, amount=0.12)
 b = B("And I kicked it, right at the referee's hat.", PITCH)
 k, s2, s3, h = b.w(2, 0.05), b.w(4, -0.04), b.w(6, 0.12), b.w(8, 0.05)
 RX, RY = -13.0, -6.0
@@ -209,11 +210,11 @@ b.do("ref", "look", s3, turn=0, nod=0).do("ref", "hide", h).do("refbare", "show"
 fball(b, (0, k, (0.9, 1.6, 0), (0.9, 1.6, 0), 0), (k, s2, (0.9, 1.6, 0), (-5.5, 6.0, 7.0), 1.0), (s2 + 0.001, s3, (4.6, -9, 5.0), (-4.6, -9, 9.0), 1.2),
       (s3 + 0.001, h, (RX + 8, RY + 3.0, 1.0), (RX + 0.6, RY + 0.4, 6.4), 0.8), (h, b.end + 0.1, (RX + 0.6, RY + 0.4, 6.4), (RX + 3.5, RY + 3, 9.5), 0.6), spin=1100)
 b.prop("ref_hat", (RX, RY, 6.2), name="hat", show=round(h, 3), scale=1.0, path=[[h, RX, RY, 0, 6.3, 0], [h + 0.1, RX - 0.8, RY, 40, 8.0, 80], [b.end + 0.1, RX - 2.4, RY - 0.4, 120, 9.8, 240]])
-b.fx("dust", k, 0.9, 1.4, 0.2).fx("impact", k, 0.9, 1.8, 0.8).fx("impact", h, RX, RY + 1.4, 6.6).sfx("punch", k, 1.0).sfx("whoosh", s2, 1.0).sfx("punch", h, 1.0).sfx("boing", h + 0.03, 0.9)
-b.shot(0, (0.4, 0.6, 0, 6.6, 3, 6.6), 0.6, 0, "ground", kick=k).shot(s2, (0, -9, 3.6, 8.6, 2, 9.2), 0.62, 0, "ground").shot(s3, (RX, RY, 0, 7.4, 3, 9.6), 0.62, 0, kick=h)
+b.fx("impact", k, 0.9, 1.8, 0.8).fx("impact", h, RX, RY + 1.4, 6.6).sfx("punch", k, 1.0).sfx("whoosh", s2, 1.0).sfx("punch", h, 1.0).sfx("boing", h + 0.03, 0.9)
+b.shot(0, (0.4, 0.6, 0, 6.6, 3, 6.6), 0.6, 0, "ground", kick=k).shot(s2, (0, -9, 3.6, 8.6, 2, 9.2), 0.62, 0, "ground").shot(s3, (RX, RY, 0, 6.0, 3, 9.4), 0.74, 0, kick=h)
 b = B("Best shot of my life.", PITCH)
 faces(b, bennys="joy").at(bennys=(0, 0.4, 0), danny=(3.8, -3.6, 14), gwen=(-3.9, -3.8, -14)).do("bennys", "jump", 0.08, height=2.4, face="joy").do("bennys", "pose", 0.05, pose="both_arms_up", face="joy", keep=True).do("bennys", "hop", b.w(4), face="joy").do("danny", "pose", 0.1, pose="hands_on_head", face="shock", keep=True).do("gwen", "pose", 0.16, pose="hands_on_head", face="shock", keep=True)
-b.prop("ref_hat", (2.4, 1.0, 0), name="fallen", path=[[0, 3.4, 0.6, 0, 9.5, 200], [b.w(3), 2.5, 1.4, 90, 0.0, 0], [b.w(3, 0.12), 2.4, 1.5, 100, 0.8, 14], [b.w(4), 2.3, 1.6, 110, 0.0, 0], [b.end + 0.1, 2.3, 1.6, 110, 0.0, 0]])
+b.prop("ref_hat", (2.4, 1.0, 0), name="fallen", path=[[0, 3.4, 0.6, 0, 9.5, 200], [b.w(3), 2.5, -0.6, 90, 0.0, 0], [b.w(3, 0.12), 2.5, -0.5, 100, 0.8, 14], [b.w(4), 2.5, -0.4, 110, 0.0, 0], [b.end + 0.1, 2.5, -0.4, 110, 0.0, 0]])
 b.fx("confetti", 0.1, 0, 1, 6.5).sfx("ui_confirm", 0.05, 0.9).sfx("hit_soft", b.w(3), 0.7).shot(0, (0, -0.6, 0, 8.6, 3, 8.6), 0.58, 0, "ground", punch=b.w(4))
 b = B("The referee smiled.", PITCH)
 faces(b, refbare="blank").at(refbare=(0, 0, 0)).do("refbare", "face", b.w(2), face="evil").do("refbare", "look", b.w(2), turn=0, nod=-6).sfx("ui_question", b.w(2), 0.6).shot(0, "refbare", 0.98, 6, amount=0.35, punch=b.w(2))
@@ -231,23 +232,23 @@ b.sfx("ref_whistle", 0.0, 0.8).sfx("whoosh", 0.0, 1.0).sfx("punch", 0.18, 0.9).s
 
 # ------------------------------------------------------------------ the white nowhere
 b = B("Everything went white.", WHITE, flying=dict(bennys=1.4))
-faces(b, bennys="shock").at(bennys=(0, 0, 0)).do("bennys", "pose", 0.02, pose=OPEN_ARMS, face="shock", keep=True).do("bennys", "look", 0.15, turn=36, nod=-6).do("bennys", "look", b.w(2), turn=-36, nod=6).fx("flash", 0.0, 0, 0, 0).sfx("ui_glitch", 0.0, 0.5).sfx("rise", 0.05, 0.6).shot(0, (0, 0, 0, 8.6, 3, 9.0), 0.56, 0, amount=0.5)
+faces(b, bennys="shock").at(bennys=(0, 0, 0)).do("bennys", "pose", 0.02, pose=OPEN_ARMS, face="shock", keep=True).do("bennys", "look", 0.15, turn=36, nod=-6).do("bennys", "look", b.w(2), turn=-36, nod=6).fx("flash", 0.0, 0, 0, 0).sfx("ui_glitch", 0.0, 0.5).sfx("rise", 0.05, 0.6).shot(0, (0, 0, 0.6, 6.4, 3, 6.6), 0.62, 0, amount=0.4)
 b = B("Then I heard singing.", WHITE)
 s = b.w(3)
 faces(b, bennys="sus").at(bennys=(0, 0, 0)).do("bennys", "pose", b.w(2), pose={"rarm.swing": 150, "rarm.twist": 26, "head.tilt": -14, "head.turn": 14}, face="shock", keep=True)
 for i, (x, z) in enumerate(((3.1, 2.6), (-2.9, 3.4), (2.4, 5.4), (-2.3, 5.8))):
     a = max(0.0, b.w(2) + 0.09 * i)
     b.prop("music_note", (x, -0.6, z), name="singing", scale=0.62, show=round(a, 3), path=[[round(a, 3), x * 1.5, -0.6, 10, z - 0.8, 0, 0.3], [round(a + 0.15, 3), x, -0.6, -8, z, 0, 0.66], [b.end + 0.1, x * 0.92, -0.6, 10, z + 0.7, 0, 0.62]])
-b.sfx("crowd_sing", s - 0.1, 0.5).shot(0, (0, 0, 0, 8.4, 3, 7.4), 0.6, 0, punch=s)
+b.sfx("crowd_sing", s - 0.1, 0.5).shot(0, (0, 0, 0, 8.4, 3, 7.4), 0.68, 0, punch=s)
 
 # ------------------------------------------------------------------ the lost stadium
 b = B("It was a giant stadium, and everybody who ever vanished was in it.", LOST)
 v, e = b.w(5), b.w(9)
-faces(b, bennys="shock", sid="joy").at(bennys=(0, 5.0, 0), sid=(-10.0, -8.0, 0), milo=(-13.9, -8.6, 0), lily=(-6.1, -8.6, 0)).do("bennys", "look", 0.1, turn=30, nod=-14).do("bennys", "look", b.w(3), turn=-30, nod=-14)
+faces(b, bennys="shock", sid="joy").at(bennys=(0, 5.0, 0), sid=(-10.0, -8.0, 0), milo=(-15.2, -8.6, 0), lily=(-4.8, -8.6, 0)).do("bennys", "look", 0.1, turn=30, nod=-14).do("bennys", "look", b.w(3), turn=-30, nod=-14)
 for n_, o in (("sid", 0), ("milo", 0.1), ("lily", 0.2)):
     sway(b, n_, o)
 fans(b, -10, -12.5).sfx("whoosh", 0.03, 0.8)
-fans(b, 3, -14, "fans2", 1).shot(0, (0, -8, 0, 24, 6, 22), 0.6, 0, "ground", amount=0.5).shot(b.w(4, 0.18), (-10, -8.5, 0, 10.6, 4, 8.6), 0.56, 0, punch=v).shot(e - 0.03, (0, -14, 0, 30, 8, 26), 0.6, -14, "high", amount=0.4)
+fans(b, 3, -14, "fans2", 1).shot(0, (0, -8, 0, 24, 6, 22), 0.6, 0, "ground", amount=0.5).shot(b.w(4, 0.18), (-10, -8.5, 0, 12.4, 4, 8.6), 0.56, 0, punch=v).shot(e - 0.03, (0, -14, 0, 30, 8, 26), 0.6, -14, "high", amount=0.4)
 b = B("My teacher. The postman. The cat.", LOST)
 p, c = b.w(2), b.w(4)
 b.at(pe=(9, -3, 0), postman=(0, -3, 0))
@@ -270,7 +271,7 @@ b = B("And my own nan showed me a yellow card.", LOST)
 c = b.w(4)
 faces(b, bennys="worried", nanref="happy").at(bennys=(-2.2, -0.6, -26), nanref=(2.0, -1.0, 24)).do("bennys", "pose", c + 0.1, pose="hands_on_head", face="terror", keep=True).do("bennys", "look", 0.05, turn=-20, nod=0)
 card(b, "nanref", c + 0.05, "evil", "yellow_card", loud=0.6)
-b.sfx("thud", b.w(7), 0.9).shot(0, "bennys", 0.8, -14).shot(c - 0.05, (0, -0.8, 0, 7.8, 3, 7.8), 0.6, 0, "ground", kick=c + 0.05, punch=b.w(7))
+b.sfx("thud", b.w(7), 0.9).shot(0, "bennys", 0.8, -14).shot(c - 0.05, (0.4, -0.8, 0, 8.8, 3, 7.8), 0.6, 0, "ground", kick=c + 0.05, amount=0.1)
 b = B('"One more," she said, "and you\'re one of us."', LOST)
 u = b.w(4)
 faces(b, nanref="evil", ref="evil", helper1="evil", helper2="evil").at(nanref=(0, -2.0, 0), ref=(3.7, -5.0, 10), helper1=(-3.6, -4.4, -10), helper2=(-6.9, -6.8, -12))
@@ -279,7 +280,7 @@ for i, n_ in enumerate(("ref", "helper1", "helper2")):
     b.do(n_, "hold", u + 0.1 * i, item="yellow_card", arm="down").do(n_, "pose", u + 0.1 * i, pose=CARD_UP, face="evil", keep=True).sfx("thud", u + 0.1 * i, 0.8)
 b.shot(0, "nanref", 1.0, 8, amount=0.35).shot(u - 0.05, (0, -3.4, 0, 10.0, 4, 8.6), 0.56, 0, "ground", kick=u + 0.1)
 b = B("Follow for Episode 2.", LOST)
-faces(b, bennys="terror", nanref="evil", ref="evil", helper1="evil").at(bennys=(0, 0.8, 0), nanref=(2.7, -2.8, 12), ref=(-3.0, -3.4, -12), helper1=(5.8, -6.4, 14), helper2=(-6.2, -6.8, -14))
+faces(b, bennys="terror", nanref="evil", ref="evil", helper1="evil").at(bennys=(0, 0.8, 0), nanref=(3.2, -2.8, 6), ref=(-3.2, -3.4, -6), helper1=(7.0, -7.6, 8), helper2=(-7.0, -8.0, -8))
 for n_ in ("nanref", "ref", "helper1", "helper2"):
     b.do(n_, "hold", 0, item="yellow_card", arm="down").do(n_, "pose", 0, pose=CARD_UP, face="evil", keep=True)
 b.do("bennys", "pose", 0.05, pose="hands_on_head", face="terror", keep=True).do("bennys", "hop", 0.06, face="scream").do("bennys", "look", b.w(2), turn=30, nod=0).do("bennys", "look", b.w(3, 0.3), turn=-30, nod=0)

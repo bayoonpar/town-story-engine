@@ -488,6 +488,14 @@ a prop with `"wear": "ollie", "from": "w5", "z": 0.85, "waddle": true` goes wher
 (slides sideways); `hop` / `jump` take `"face"` (without it they grin); an `fx` takes a size as its last value; `flying: {who: h}` lifts somebody.
 `bounce/tools/join_opening.py <opening> <story> <out>` puts a separately staged opening in front of a finished story, to test two openings.
 
+**Football** (`bounce/render/football_kit.py`; pictures: `PART=pitch|empty|garden|lost|white|props python bounce/run.py bounce/scenes/footballtest.py`):
+sets `foot_pitch` (goal, crowd, the clock that never stops; seats `bench1` to `bench3`), `foot_empty` (the same at dusk, empty), `foot_garden` (the Referee fits
+behind the hedge at (6.4, -9.3)), `foot_lost` (the lost stadium), `foot_white`. Creature `cat[:mad|:sing|:happy]`. To hold up: `red_card`, `yellow_card`,
+`gold_whistle`. Props `football` (centre at its middle, so it can spin), `giant_red_card`, `giant_yellow_card`, `red_puff` (somebody vanishes), `nan_scarf`, `ref_hat`,
+`music_note`, `shout_ring`, `cobweb`, `fans`, `fans2`. Sounds `ref_whistle`, `crowd_sing`. People: `tools/football_cast.py`. The helpers `card`, `gone`, `fball`, `fans`
+and `sway` in `examples/sent_off/make_plan.py` do the red card, the vanishing, the ball and the singing crowd: copy them for episode 2.
+Whoever holds up a card must stand at yaw 0 or be turned towards screen-right, or the card is seen from its thin side.
+
 ## How long it takes (cloud computer, 4 processors, no graphics card)
 
 Measured on 30 Dec 2026. A 50 s video is 1,200 pictures, and each is drawn from nothing: old parts save building time, not

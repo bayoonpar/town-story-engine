@@ -170,15 +170,15 @@ def scarf(style="front"):
         rows = []
         for j in range(5):
             a = 2 * math.pi * (i + j / 4) / n
-            rows.append([((0.72 + 0.25 * math.cos(q)) * math.cos(a), 1.04 + 0.27 * math.sin(q) + 0.05 * math.sin(a), (0.60 + 0.25 * math.cos(q)) * math.sin(a))
+            rows.append([((0.72 + 0.25 * math.cos(q)) * math.cos(a), 0.93 + 0.22 * math.sin(q) + 0.15 * math.sin(a), (0.62 + 0.25 * math.cos(q)) * math.sin(a))
                          for q in (2 * math.pi * k / 12 for k in range(12))])
         out.append(_acc("scarf", _shell(rows), (PURPLE, YELLOW)[i % 2]))
     ends = ((0.42, -0.70, 9), (-0.40, -0.74, 7)) if style == "front" else ((0.72, -0.68, 4),)
     for (x, z, m) in ends:
         for c in (0, 1):
-            bx = [((0.56, 0.27, 0.16), (x + 0.012 * k, 0.86 - 0.27 * k, z), 0) for k in range(m) if k % 2 == c]
+            bx = [((0.56, 0.27, 0.16), (x + 0.012 * k, 0.74 - 0.27 * k, z), 0) for k in range(m) if k % 2 == c]
             out.append(_acc("scarf end", _blocks(bx), (YELLOW, PURPLE)[c]))
-        fr = [((0.07, 0.24, 0.1), (x + 0.012 * m - 0.22 + 0.11 * k, 0.86 - 0.27 * m + 0.03, z), 0) for k in range(5)]
+        fr = [((0.07, 0.24, 0.1), (x + 0.012 * m - 0.22 + 0.11 * k, 0.74 - 0.27 * m + 0.03, z), 0) for k in range(5)]
         out.append(_acc("scarf fringe", _blocks(fr), WHITE))
     return out
 
