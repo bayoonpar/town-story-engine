@@ -186,7 +186,7 @@ pose(b, "benny", c, "hands_on_head", "scream").prop("football", (-0.4, 2.0, 0), 
 b.sfx("hit_soft", c + 0.2, 0.9).sfx("thud", c, 0.7).shot(0, (1.4, 0.6, 0, 4.4, 3, 4.8), 0.64, 0, amount=0.3).shot(c - 0.05, (-0.4, 0, 0, 8.0, 3, 6.8), 0.6, 0, "ground", punch=c + 0.2)
 b = B("Follow for Episode 4.", GATE)
 gate(b, -16)
-faces(b, benny="terror", nan="shock", ref="evil").at(benny=(-2.4, -0.4, 0), nan=(2.8, -0.8, 0), ref=(-5.6, -3.6, -12)).bird("cat", "cat:happy", at=[0.3, 1.6, 0], scale=0.85)
+faces(b, benny="terror", nan="shock", ref="evil").at(benny=(-3.5, -0.4, 0), nan=(3.6, -0.8, 0), ref=(0, -3.6, 0)).bird("cat", "cat:happy", at=[-0.2, 2.2, 0], scale=0.6)
 pose(b, "benny", 0.05, "hands_on_head", "terror")
 pose(b, "nan", 0.1, "hands_on_head", "shock")
 ending(b, ("ref",), "red_card").shot(0, (0, -0.6, 0, 9.4, 4, 8.6), 0.56, 0, "ground", amount=0.2)
