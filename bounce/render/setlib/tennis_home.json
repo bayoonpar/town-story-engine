@@ -1,0 +1,14 @@
+{
+  "use": "tennis: a street in town with a lawn at (0, -12) for a building, and a seat 'bath' at (0, -0.9) for the prop bathtub",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

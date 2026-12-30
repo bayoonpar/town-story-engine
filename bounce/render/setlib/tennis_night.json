@@ -1,0 +1,14 @@
+{
+  "use": "tennis: the tennis court at night, nobody there",
+  "look": "night",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

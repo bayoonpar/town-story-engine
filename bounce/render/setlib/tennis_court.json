@@ -1,0 +1,14 @@
+{
+  "use": "tennis: the town tennis court on match day: clay, net, umpire's chair, bench, a stand full of people",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

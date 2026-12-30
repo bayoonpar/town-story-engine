@@ -1,0 +1,14 @@
+{
+  "use": "tennis: the tennis court painted white from edge to edge, the whole town watching",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

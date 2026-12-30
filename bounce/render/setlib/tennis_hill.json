@@ -1,0 +1,14 @@
+{
+  "use": "tennis: the edge of town: a lawn, a white fence and a big round hill at the back",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}
