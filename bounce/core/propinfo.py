@@ -141,6 +141,23 @@ PROPS = {
     "cobweb":       dict(size=(2.5, 0.2, 2.5)),
     "fans":         dict(size=(12.5, 3.4, 5.6)),
     "fans2":        dict(size=(12.5, 3.4, 5.6)),
+    # mini golf, episodes 2-5 (render/mini_kit2.py)
+    "ball_mom":     dict(size=(5.0, 5.0, 5.0)),
+    "ball_note":    dict(size=(5.0, 5.0, 5.0)),
+    "cupcake_flat": dict(size=(5.2, 5.2, 1.7)),
+    "lunchbox_flat": dict(size=(5.2, 3.4, 0.9)),
+    "ruler":        dict(size=(2.6, 13.0, 0.3)),
+    "tee_board":    dict(size=(3.0, 10.0, 2.0)),
+    "sand_swirl":   dict(size=(8.6, 8.6, 0.2)),
+    "big_crown":    dict(size=(5.6, 5.6, 4.0)),
+    "chef_hat":     dict(size=(2.4, 2.4, 2.6)),
+    "wig":          dict(size=(3.2, 3.2, 2.6)),
+    "big_cookie":   dict(size=(4.6, 0.8, 4.6)),
+    "matchbox_bed": dict(size=(6.6, 3.4, 1.8)),
+    "pencil_leg":   dict(size=(5.8, 1.8, 1.3)),
+    "pencil_legs":  dict(size=(2.8, 1.8, 4.6)),
+    "dad_watch":    dict(size=(1.8, 2.4, 2.0)),
+    "night_window": dict(size=(12.0, 3.0, 8.8)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

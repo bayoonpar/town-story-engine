@@ -500,13 +500,33 @@ Also set `foot_gate` (the lost stadium with the golden gate home). The staging h
 **A creature must never walk at the camera:** the engine hides creatures between the camera and the middle of the shot, and `check` does not notice.
 Let it walk sideways, and look at a still of every creature beat.
 
+**Mini Golf Town, episodes 2 to 5** (`bounce/render/mini_kit2.py`; pictures: `PART=ant|sand|green|gold|props|window python
+bounce/run.py bounce/scenes/minitest2.py --fps 24 --sheet-only --out <folder>`): sets `bunker_desert` (quicksand desert) and
+`king_green` (King Putt's hole: cup at (0, -9), throne, castle; the castle wall is at y -31, climb it with yaw 180 + pitch 90).
+Creature `ant[:open][:mad][:happy][:watch][:leg]` (as big as a horse; its legs walk; `"legs_on": true`, `"leg_rate"`, `"pitch": 90` = climbing).
+Props `ball_mom`, `ball_note`, `cupcake_flat`, `lunchbox_flat`, `ruler`, `tee_board`, `sand_swirl`, `big_crown`, `pencil_legs`,
+`pencil_leg`, `wig`, `chef_hat`, `big_cookie`, `matchbox_bed`, `dad_watch`, `night_window`. Characters `dad_gold`, `mom_gold`, `ruby_gold`,
+`king_red`, `king_tiny` (size 0.5), `baker_bald` (`tools/gold_cast.py`). Verb `glide` (carried along: riding, surfing). Beat option
+`"no_pit": true`: a sunk body just disappears in the sand. A 4th `place` number is depth: 2 = in the sand to the waist, -3 = up in the air.
+**Staging helpers for this series: `bounce/tools/mini_stage.py`** (`rain` giant balls, `swap`, `snap`, `ant`, `stuck`, `dance`, `put`; `finish`
+turns two people towards each other). Turning: yaw > 0 = towards screen right (-x), so somebody at +x faces the middle with yaw > 0.
+
 ## How long it takes (cloud computer, 4 processors, no graphics card)
 
 Measured on 30 Dec 2026. A 50 s video is 1,200 pictures, and each is drawn from nothing: old parts save building time, not
 drawing time. One full-size picture took 7.3 s: about 5 s working out light and shadow, 1 s cleaning up speckles, 1 s packing the file.
-- `final` now draws at 810x1440 and enlarges to 1080x1920 before the captions go on (`run.py --draw 0.75`): about 3 s a picture, and
-  no difference to see side by side. `TSE_DRAW=1` turns it off. With a graphics card it is off.
+- `final` now draws at 810x1440 and enlarges to 1080x1920 before the captions go on (`run.py --draw 0.75`): about twice as fast (same
+  scene, back to back: outdoors 7.1 -> 3.6 s a picture, Tiny Town 9.6 -> 5.3 s), and no difference to see side by side. `TSE_DRAW=1` turns it off. With a graphics card it is off.
 - Pictures are packed loosely (Blender `compression = 5`). Captions run on all processors.
 - Scenes whose pictures would be the same are kept (`segs/<n>/key.txt`). `TSE_REDO=1` draws them anyway.
 - One opening per video, inside the plan. Two openings cost an extra 20 minutes and a second finishing run.
 - More jobs do not help: 3 is as fast as 4.
+- So a 50 s video takes about 75 to 110 minutes to draw, plus the finishing. Each cloud session has its own computer: two sessions
+  draw two videos at the same time.
+- Tried, no use: fewer light samples (2 instead of 3 saved nothing), no bounces.
+
+## Disk space
+
+One finished episode leaves about 7 GB of drawn pictures in `bounce/clips/<name>/` (`segs/` about 4-5 GB, `frames/` about 3 GB).
+Once its video is in `finished_videos/` and pushed, delete `frames/`; delete `segs/` too for episodes that won't change again.
+Have 10 GB free (`df -h .`) before a `final`. A full disk cuts pictures short: remove PNGs without an ending before retrying.

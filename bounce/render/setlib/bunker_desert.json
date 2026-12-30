@@ -1,0 +1,14 @@
+{
+ "use": "the bunker, for people smaller than a golf ball: a sand desert with dunes, a KEEP MOVING sign, lost giant things",
+ "look": "day",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -40,
+  -8,
+  40,
+  10
+ ],
+ "lanes": [],
+ "spots": []
+}

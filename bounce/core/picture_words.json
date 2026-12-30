@@ -122,7 +122,7 @@
     "prop:cookie jar",
     "prop:cookies",
     "held:cookie"
-   ]
+   , "prop:big_cookie"]
   },
   {
    "words": [
@@ -439,7 +439,9 @@
     "set:dining_room",
     "prop:gate_frame",
     "set:foot_gate",
-    "set:foot_pitch"
+    "set:foot_pitch",
+    "prop:ball_house",
+    "set:tiny_town"
    ]
   },
   {
@@ -500,7 +502,7 @@
     "creature:albatross",
     "creature:chick",
     "creature:condor"
-   ]
+   , "prop:sand_swirl"]
   },
   {
    "words": [
@@ -543,7 +545,7 @@
    "need": [
     "verb:carry",
     "held:*"
-   ]
+   , "verb:glide"]
   },
   {
    "words": [
@@ -575,7 +577,10 @@
     "verb:fall_back",
     "verb:sink",
     "prop:big_shadow",
-    "prop:red_card"
+    "prop:red_card",
+    "prop:golf_ball",
+    "prop:ball_mom",
+    "prop:ball_note"
    ]
   },
   {
@@ -587,7 +592,7 @@
    "need": [
     "verb:jump",
     "verb:hop"
-   ]
+   , "verb:glide"]
   },
   {
    "words": [
@@ -597,7 +602,7 @@
    ],
    "need": [
     "verb:sink"
-   ]
+   , "prop:sand_swirl", "creature:ant"]
   },
   {
    "words": [
@@ -833,7 +838,8 @@
     "creature:firefly",
     "prop:golf_ball",
     "creature:condor",
-    "prop:ref_hat"
+    "prop:ref_hat",
+    "prop:ball_note"
    ]
   },
   {
@@ -847,7 +853,7 @@
     "set:golf_green",
     "prop:sand_pile",
     "prop:bucket_sand"
-   ]
+   , "set:bunker_desert"]
   },
   {
    "words": [
@@ -922,7 +928,9 @@
     "prop:football",
     "prop:ball_dave",
     "prop:ball_nan",
-    "prop:ball_nan_joy"
+    "prop:ball_nan_joy",
+    "prop:ball_mom",
+    "prop:ball_note"
    ]
   },
   {
@@ -1012,7 +1020,7 @@
    ],
    "need": [
     "prop:statue_broken"
-   ]
+   , "actor:dad_gold", "actor:mom_gold", "actor:ruby_gold"]
   },
   {
    "words": [
@@ -1065,7 +1073,7 @@
     "verb:golf_swing",
     "set:golf_club",
     "prop:golf_ball"
-   ]
+   , "set:tiny_town", "set:mini_nine", "set:king_green", "set:bunker_desert"]
   },
   {
    "words": [
@@ -1112,7 +1120,7 @@
     "set:golf_peak",
     "set:mini_nine",
     "set:croc_mouth"
-   ]
+   , "set:king_green"]
   },
   {
    "words": [
@@ -1292,7 +1300,7 @@
     "creature:triplebogey",
     "actor:mom",
     "creature:condor"
-   ]
+   , "prop:ball_mom", "actor:mom_gold"]
   },
   {
    "words": [
