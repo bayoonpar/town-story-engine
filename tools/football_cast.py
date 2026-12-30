@@ -49,6 +49,17 @@ for _n, _s, _h, _t in (("referee", "#F5CDB0", "principal:Stache", "#e8edf5"), ("
 CAST["pe_teacher"] = dict(role="the PE teacher: tracksuit and whistle", height=1.2, skin="#E0AC86", hair="teacher", whistle=True, hat=None,
                           top=dict(kind="track", color="#0fa3a3", trim=WHITE), bottom=dict(kind="track", color="#0fa3a3", trim=WHITE, shoes=WHITE, socks=WHITE))
 
+# episodes 2 to 5: people who became full referees (they wear the bowler hat), Nan losing her temper, more players
+for _n, _s, _h, _t, _hat, _r in (("pe_ref", "#E0AC86", "teacher", None, 1, "the PE teacher, turned into a referee"),
+                                 ("postman_ref", "#F5CDB0", "fogg", None, 1, "the postman, turned into a referee"),
+                                 ("nan_red", "#ff5a4d", "grandma", None, 0, "Nan, red with anger"),
+                                 ("nan_purple", "#a855f7", "grandma", None, 0, "Nan, purple with anger"),
+                                 ("nan_boss", "#F2C6A8", "grandma", None, 1, "Nan, the new referee (bowler hat)")):
+    CAST[_n] = dict(height=1.1, skin=_s, hair=_h, hair_tint=_t, whistle=True, role=_r, hat=dict(kind="bowler", color=INK, brim=GOLD) if _hat else None,
+                    top=dict(kind="ref", color=INK, trim=WHITE), bottom=dict(kind="kit", color=INK, shoes=INK, socks=INK, trim=WHITE))
+_player("keeper", "a goalkeeper, green shirt, number 1", "#A0704B", "dex", 1, "#16a34a", WHITE, INK, height=1.15)
+_player("dave", "Dave, sent off long ago (blue shirt, number 6)", "#F5CDB0", "gary", 6, "#2563eb", WHITE, WHITE, height=1.05)
+
 
 # ------------------------------------------------------------------ clothes
 

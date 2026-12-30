@@ -1,4 +1,4 @@
-"""Football check: one still per frame. PART=pitch|empty|garden|lost|white|props
+"""Football check: one still per frame. PART=pitch|empty|garden|lost|gate|white|props|props2
     PART=pitch python bounce/run.py bounce/scenes/footballtest.py --fps 24 --res 270x480 --sheet-only --quality preview --out <folder>
 """
 import os, sys
@@ -20,11 +20,22 @@ def cat(S, pos, style):
 
 
 def build():
-    S = anim.Scene("footballtest_" + PART, duration=4 * F, set_name="foot_pitch" if PART == "props" else "foot_" + PART)
+    S = anim.Scene("footballtest_" + PART, duration=4 * F, set_name="foot_pitch" if PART == "props" else "foot_gate" if PART == "props2" else "foot_" + PART)
     b = S.actor("benny", avatar="benny", x=1.8, y=0.0, yaw=0)
     r = S.actor("ref", avatar="referee", x=-2.0, y=-0.5, yaw=0)
     A.pose(r, 0.0, {"rarm.swing": 168, "rarm.raise": -6}, face="smug")
     r.held = [["red_card", 0.0, 9.0]]
+    if PART == "props2":
+        for sx in (-1, 1):
+            lib(S, "gate_leaf", (sx * 4.4, -22, 0), 0 if sx < 0 else 180)
+        for p, x, y, z in (("gate_frame", 0, -22, 0), ("ball_dave", 6, 0, 0.8), ("ball_nan", 8.5, 0, 0.8), ("ball_nan_joy", 11, 0, 0.8), ("football", 13.5, 0, 0.8),
+                           ("offside_chart", -10, -2, 0), ("paint_roller", -15.5, 0, 0), ("pit", -21, 0, 0), ("goal_net", 24, -4, 0), ("brick_wall", 38, -4, 0), ("chalk_line", 0, -12, 0)):
+            lib(S, p, (x, y, z))
+        C.shot(S, 0, dict(pos=(0, -22, 0), size=(14, 2, 14)), size=0.5, height="chest", az=0, move="hold")
+        C.shot(S, 1 * F, dict(pos=(9.7, 0, 0), size=(9.5, 2, 2)), size=0.2, height="chest", az=0, move="hold")
+        C.shot(S, 2 * F, dict(pos=(-15, 0, 0), size=(18, 2, 7)), size=0.25, height="chest", az=0, move="hold")
+        C.shot(S, 3 * F, dict(pos=(30, -4, 0), size=(27, 2, 11)), size=0.25, height="chest", az=0, move="hold")
+        return S
     if PART == "props":
         r.held = [["yellow_card", 0.0, 9.0]]
         b.held = [["gold_whistle", 0.0, 9.0]]

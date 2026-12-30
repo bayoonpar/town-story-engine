@@ -1,0 +1,18 @@
+{
+  "name": "postman_ref",
+  "role": "the postman, turned into a referee",
+  "height": 1.1,
+  "painted": true,
+  "made_by": "tools/football_cast.py",
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "accessories": [
+    129917196677493
+  ]
+}

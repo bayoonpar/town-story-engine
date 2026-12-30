@@ -6,6 +6,7 @@ Sets (actors around the origin, camera on +y):
   foot_empty   the same at sunset, everybody gone.
   foot_garden  a front garden: house, path, picket fence (y -7), hedge, gnome, flower beds.
   foot_lost    the lost stadium: a huge foggy bowl full of everybody who ever vanished.
+  foot_gate    the same bowl with the broken clock where the sign was: for the golden gate and the penalties (props gate_frame, goal_net).
   foot_white   nothing but white (the moment after a red card).
 Creature "cat[:mad|:sing|:happy]" (scale 0.9). Props: red_card, yellow_card, gold_whistle (hand); giant_red_card, giant_yellow_card,
 red_puff (somebody vanishes: grow it with the path's scale), nan_scarf, ref_hat, music_note, shout_ring, cobweb, fans, fans2 (blocks of singing
@@ -93,16 +94,16 @@ def gold_whistle(k):
     k.torus(0.13, 0.04, (0, 0.44, 0.36), "#e0a106", rot=(0, 90, 0), seg=14, ring=6)
 
 
-def red_puff(k):
+def red_puff(k, cols=(RED, "#ff6b72", "#ffffff"), card=RED):
     """The cloud somebody leaves behind: red and white puffs with little cards flying out."""
     rng = random.Random(9)
     for i in range(26):
         a, h = i * 2.4, 0.5 + 4.6 * (i / 26)
         r = 1.0 + 0.9 * math.sin(math.pi * i / 26)
-        k.sphere(rng.uniform(0.6, 1.05), (r * math.cos(a), 0.7 * r * math.sin(a), h), (RED, "#ff6b72", "#ffffff")[i % 3], rough=0.9, emit=0.35)
+        k.sphere(rng.uniform(0.6, 1.05), (r * math.cos(a), 0.7 * r * math.sin(a), h), cols[i % 3], rough=0.9, emit=0.35)
     for i in range(9):
         a = 0.7 * i
-        k.box((0.42, 0.06, 0.6), (3.0 * math.cos(a), 0.6, 2.8 + 2.7 * math.sin(a)), RED, rot=(0, 40 * i, 20), bevel=0.02, emit=0.4)
+        k.box((0.42, 0.06, 0.6), (3.0 * math.cos(a), 0.6, 2.8 + 2.7 * math.sin(a)), card, rot=(0, 40 * i, 20), bevel=0.02, emit=0.4)
 
 
 def nan_scarf(k):
@@ -150,6 +151,123 @@ def football(k):
     for v in [(0, a, b * g) for a in (-1, 1) for b in (-1, 1)] + [(a, b * g, 0) for a in (-1, 1) for b in (-1, 1)] + [(b * g, 0, a) for a in (-1, 1) for b in (-1, 1)]:
         n = math.sqrt(1 + g * g)
         k.sphere(0.235, tuple(0.55 * c / n for c in v), "#15171d", rough=0.35)
+
+
+def _face_ball(k, who, mood):
+    """A football that used to be somebody: the face looks at +y. Origin at its centre, radius 0.72."""
+    football(k)
+    k.sphere(0.7, (0, 0.09, 0), "#ffffff", rough=0.4)                               # a clean white patch for the face
+    ink = "#15171d"
+    for sx in (-1, 1):
+        if mood == "joy":
+            for q in (-1, 1):
+                k.box((0.17, 0.08, 0.06), (sx * 0.27 + q * 0.06, 0.73, 0.17), ink, rot=(0, q * 40, 0), bevel=0.01)
+        else:
+            k.sphere(0.175, (sx * 0.26, 0.63, 0.16), "#ffffff", scale=(1, 0.75, 1.1), rough=0.2, emit=0.2)
+            k.sphere(0.085, (sx * 0.26, 0.76, 0.16), ink, rough=0.2)
+            k.torus(0.175, 0.02, (sx * 0.26, 0.69, 0.16), ink, rot=(90, 0, 0), seg=20, ring=6)
+        if who == "nan":                                                          # her glasses and her two grey buns
+            k.torus(0.225, 0.03, (sx * 0.27, 0.77, 0.15), GOLD, rot=(90, 0, 0), seg=22, ring=6, rough=0.2)
+            k.sphere(0.25, (sx * 0.4, -0.05, 0.92), "#8f96a5", rough=0.8)
+        else:
+            k.box((0.27, 0.1, 0.07), (sx * 0.27, 0.68, 0.43), "#8a8f9c", rot=(0, sx * (-14 if mood == "sad" else 10), 0), bevel=0.02)
+    if who == "nan":
+        k.sphere(0.72, (0, -0.1, 0.13), "#a9afbb", scale=(1.03, 0.95, 0.98), rough=0.8)
+        k.sphere(0.66, (0, 0.02, 0.36), "#a9afbb", scale=(1.0, 1.0, 0.8), rough=0.8)
+        k.box((0.12, 0.05, 0.035), (0, 0.8, 0.17), GOLD, bevel=0)
+        for sx in (-1, 1):
+            k.sphere(0.12, (sx * 0.42, 0.58, -0.1), "#ff9db0", scale=(1, 0.5, 0.7), rough=0.8)
+    if mood == "sad":
+        k.box((0.3, 0.06, 0.06), (0, 0.75, -0.24), ink, bevel=0.02)
+        for sx in (-1, 1):
+            k.box((0.12, 0.06, 0.06), (sx * 0.18, 0.73, -0.28), ink, rot=(0, sx * 35, 0), bevel=0.02)
+    else:
+        k.sphere(0.24, (0, 0.62, -0.24), "#5d0a20", scale=(1.15, 0.6, 0.8 if mood == "joy" else 0.55), rough=0.6)
+        k.box((0.36, 0.05, 0.08), (0, 0.76, -0.14), "#ffffff", bevel=0.02)
+
+
+def gate_frame(k):
+    """The golden gate: posts, arch and a sign. The two leaves are the prop gate_leaf (hinges at x -4.4 and 4.4)."""
+    for sx in (-1, 1):
+        k.box((1.5, 1.5, 11), (sx * 5.3, 0, 5.5), GOLD, bevel=0.12, rough=0.25, emit=0.15)
+        k.box((2.0, 2.0, 0.7), (sx * 5.3, 0, 0.35), "#d99a00", bevel=0.1, rough=0.3)
+        k.box((2.0, 2.0, 0.6), (sx * 5.3, 0, 10.9), "#d99a00", bevel=0.1, rough=0.3)
+        k.sphere(0.85, (sx * 5.3, 0, 11.9), GOLD, rough=0.2, emit=0.2)
+    k.box((12.6, 0.9, 2.3), (0, 0, 12.4), "#7c3aed", bevel=0.15, rough=0.4)
+    k.box((13.0, 0.7, 2.7), (0, -0.05, 12.4), GOLD, bevel=0.15, rough=0.25)
+    o = K.text("WAY HOME", (0, 0.52, 12.4), 1.5, "#ffffff", emit=1.0)
+    o.parent = k.root
+
+
+def gate_leaf(k):
+    """One leaf of the golden gate, 4.4 wide, hinged at x 0. Turn it with a path yaw."""
+    for z in (0.5, 5.0, 9.6):
+        k.box((4.4, 0.35, 0.45), (2.2, 0, z), GOLD, bevel=0.05, rough=0.25, emit=0.15)
+    for i in range(6):
+        k.box((0.3, 0.3, 9.8), (0.25 + 0.78 * i, 0, 4.95), GOLD, bevel=0.05, rough=0.25, emit=0.15)
+        k.cyl(0.24, 0.7, (0.25 + 0.78 * i, 0, 10.1), "#d99a00", r2=0.02, sides=8, bevel=0, rough=0.3)
+    k.sphere(0.32, (4.0, 0.3, 4.6), "#7c3aed", rough=0.3)
+
+
+def brick_wall(k):
+    """What is behind the golden gate."""
+    k.box((9.4, 0.8, 10.6), (0, 0, 5.3), "#e7d3c4", bevel=0.05, rough=0.9)
+    for r in range(10):
+        for c in range(6):
+            x = -4.6 + 1.72 * c + (0.86 if r % 2 else 0)
+            w = 1.6 if x < 3.9 else 0.8
+            if x > 4.4:
+                continue
+            k.box((w, 0.3, 0.9), (x + (0 if w > 1 else -0.4), 0.4, 0.55 + 1.05 * r), ("#c2452d", "#b23a25", "#cf5238")[(r * 2 + c) % 3], bevel=0.05, rough=0.9)
+
+
+def goal_net(k):
+    """A goal that can stand anywhere: 12.8 wide, 6.8 high, the net behind it (-y)."""
+    B = Batch(k.name)
+    _goal(0.0, B=B)
+    for o in B.build():
+        o.parent = k.root
+
+
+def chalk_line(k):
+    """The offside line, 26 wide, freshly painted."""
+    k.box((26, 0.75, 0.09), (0, 0, 0.05), "#ffffff", bevel=0.02, rough=0.7, emit=0.3)
+
+
+def paint_roller(k):
+    """The thing that paints lines (hold it, or push it)."""
+    k.box((1.5, 1.5, 1.0), (0, 0, 0.9), "#ef4444", bevel=0.12, rough=0.4)
+    k.cyl(0.42, 1.1, (0, 0.8, 0.42), "#ffffff", rot=(0, 90, 0), rough=0.6)
+    for sx in (-1, 1):
+        k.cyl(0.35, 0.2, (sx * 0.8, -0.5, 0.35), "#16181f", rot=(0, 90, 0), rough=0.6)
+        k.box((0.13, 0.13, 3.0), (sx * 0.5, -1.3, 2.2), "#cbd5e1", rot=(35, 0, 0), bevel=0.02)
+    k.box((1.3, 0.2, 0.2), (0, -2.1, 3.4), "#16181f", bevel=0.05)
+
+
+def offside_chart(k):
+    """Dave's chart: arrows everywhere."""
+    for sx in (-1, 1):
+        k.box((0.25, 0.25, 7.0), (sx * 2.0, -0.3, 3.4), "#8a5a34", rot=(0, sx * -5, 0), bevel=0.04)
+    k.box((6.4, 0.25, 4.6), (0, 0, 4.6), "#8a5a34", bevel=0.08)
+    k.box((6.0, 0.25, 4.2), (0, 0.06, 4.6), "#ffffff", bevel=0.03, rough=0.6, emit=0.1)
+    rng = random.Random(4)
+    for i in range(9):
+        x, z = -2.3 + 0.58 * i + rng.uniform(-0.2, 0.2), 4.4 + rng.uniform(-1.4, 0.9)
+        k.torus(0.24, 0.06, (x, 0.24, z), ("#ef4444", "#2563eb")[i % 2], rot=(90, 0, 0), seg=16, ring=6)
+        k.box((1.1, 0.05, 0.1), (x + 0.3, 0.24, z + 0.42), "#16181f", rot=(0, rng.uniform(-60, 60), 0), bevel=0)
+    k.box((0.1, 0.05, 3.4), (0.7, 0.24, 4.3), "#16a34a", bevel=0)
+    o = K.text("OFFSIDE", (0, 0.24, 6.1), 0.75, "#7c3aed", emit=0.2)
+    o.parent = k.root
+
+
+def pit(k):
+    """A round hole in the grass (for things; people get their own when they sink)."""
+    k.cyl(2.3, 0.05, (0, 0, 0.05), "#0b0d14", rough=1.0)
+    rng = random.Random(2)
+    for i in range(15):
+        a = 2 * math.pi * i / 15
+        k.box((0.95, 0.6, 0.35), (2.35 * math.cos(a), 2.35 * math.sin(a), 0.1), ("#4a3524", "#5d4430", "#3f8f6e")[i % 3],
+              rot=(rng.uniform(-20, 20), rng.uniform(-20, 20), math.degrees(a) + 90), bevel=0.06, rough=1.0)
 
 
 def cobweb(k):
@@ -223,8 +341,9 @@ def _markings(B, y0=-20.0):
         B.box((8 * math.cos(a), y0 + 10.5 + 8 * math.sin(a), 0.03), (1.5, 0.34, 0.05), mat("fp_line", "#ffffff", 0.7, 0.15), math.degrees(a) + 90)
 
 
-def _goal(y=-20.0, w=6.4, h=6.8):
-    B, wh = Batch("fp_goal"), mat("fp_post", "#ffffff", 0.35, 0.1)
+def _goal(y=-20.0, w=6.4, h=6.8, B=None):
+    own = B is None
+    B, wh = B or Batch("fp_goal"), mat("fp_post", "#ffffff", 0.35, 0.1)
     for sx in (-1, 1):
         B.box((sx * w, y, h / 2), (0.42, 0.42, h), wh)
         B.box((sx * w, y - 3.0, 1.7), (0.18, 0.18, 3.4), wh)
@@ -243,7 +362,8 @@ def _goal(y=-20.0, w=6.4, h=6.8):
     for j in range(6):
         u = j / 6
         B.box((0, y - 3.0 * u, h - (h - 3.4) * u), (2 * w, 0.05, 0.05), net)
-    B.build()
+    if own:
+        B.build()
 
 
 def _stand(rng, rows=11, half=50, y0=-29.0, crowd=True, clock=True):
@@ -427,7 +547,7 @@ def garden(rng):
 
 # ------------------------------------------------------------------ the lost stadium
 
-def lost(rng):
+def lost(rng, clock=False):
     S.plane("rough", -900, -900, 900, 900, 0.0, mat("ls_dark", "#26315c", 0.95))
     g = (G._turf("ls_g1", "#3f8f6e", 0.85), G._turf("ls_g2", "#4ea37d", 0.85))
     for i in range(14):
@@ -476,11 +596,14 @@ def lost(rng):
                 m["no_haze"] = True
                 W.box((x - 5.6 + i * 2.8, y + 1.3, 57.2 + j * 2.8), (2.2, 0.3, 2.2), m)
     sg = mat("ls_sign", "#151a3a", 0.5)
-    W.box((0, -39.6, 21.4), (23, 0.8, 6.6), sg)
+    if clock:
+        _clock(0, -39.6, 21.8)
+    else:
+        W.box((0, -39.6, 21.4), (23, 0.8, 6.6), sg)
     for x in (-10, 10):
         W.box((x, -39.9, 9.5), (0.8, 0.8, 19), sg)
     W.build(shadows=False)
-    for t, z, s, c in (("LOST STADIUM", 22.4, 2.6, "#ffe14d"), ("HOME OF THE SENT OFF", 19.6, 1.35, "#ffffff")):
+    for t, z, s, c in () if clock else (("LOST STADIUM", 22.4, 2.6, "#ffe14d"), ("HOME OF THE SENT OFF", 19.6, 1.35, "#ffffff")):
         o = K.text(t, (0, -39.1, z), s, c, emit=1.4)
         o.data.materials[0]["no_haze"] = True
     fog = mat("ls_fog", "#aebcec", 1.0, 0.25)
@@ -499,7 +622,11 @@ def creature(k, style, arg):
     cat(k, next((a for a in arg.split(":") if a in ("mad", "sing", "happy")), ""))
 
 
-PROPS = dict(football=football, red_card=lambda k: _card(k, RED, "#a80d18"), yellow_card=lambda k: _card(k, YEL, "#c79a00"),
+PROPS = dict(gate_frame=gate_frame, gate_leaf=gate_leaf, brick_wall=brick_wall, goal_net=goal_net, chalk_line=chalk_line,
+             paint_roller=paint_roller, offside_chart=offside_chart, pit=pit,
+             ball_dave=lambda k: _face_ball(k, "dave", "sad"), ball_nan=lambda k: _face_ball(k, "nan", "smile"),
+             ball_nan_joy=lambda k: _face_ball(k, "nan", "joy"),
+             football=football, red_card=lambda k: _card(k, RED, "#a80d18"), yellow_card=lambda k: _card(k, YEL, "#c79a00"),
              giant_red_card=lambda k: _big_card(k, RED, "#a80d18"), giant_yellow_card=lambda k: _big_card(k, YEL, "#c79a00"),
-             gold_whistle=gold_whistle, red_puff=red_puff, nan_scarf=nan_scarf, ref_hat=ref_hat, music_note=music_note,
+             gold_whistle=gold_whistle, red_puff=red_puff, black_puff=lambda k: red_puff(k, ("#23262f", YEL, "#3b404d"), YEL), nan_scarf=nan_scarf, ref_hat=ref_hat, music_note=music_note,
              shout_ring=shout_ring, cobweb=cobweb, fans=fans, fans2=fans2)
