@@ -45,10 +45,15 @@ First picture: Nan mid-shout goes POOF, and only her scarf drops. The Referee tu
 First picture: a giant red card slams into the picture, and Benny is grinning.
 
 Use only ONE: the kind that won the Golf Town episode 2 test. No A/B test for this series.
+Until that result is in, stage opening B; swapping it later only redraws the first scene.
 
 **Then, the story:**
 
 In this town, if you get a red card, you vanish. Forever. My PE teacher argued with the referee. Gone. The postman dived in his own garden. Gone. Even the cat got one. I'm Benny, the substitute. Three years on the bench, and I've never touched the ball. And the match has never finished. Look at the clock. Then on Saturday, my nan came to watch. My nan is the loudest nan in town. "Are you blind, ref?" she shouted. The whole stadium went quiet. The referee walked over. He reached into his pocket. I ran. Too late. Red. All that was left was her scarf. Everybody went home. But I kept thinking. Sent off. Sent off to where? So I put the ball on the grass. And I kicked it, right at the referee's hat. Best shot of my life. The referee smiled. He reached into his pocket. And I smiled too. Because that was the plan. Red. Everything went white. Then I heard singing. It was a giant stadium, and everybody who ever vanished was in it. My teacher. The postman. The cat. And there was Nan, with her back to me. "Nan!" I shouted. She turned around. She was dressed in black. She had a whistle. And my own nan showed me a yellow card. "One more," she said, "and you're one of us." Follow for Episode 2.
+
+## Already made, so do not build it again (`python make_video.py parts`)
+`soccer_ball`, `bleachers`, `grandma` (for Nan), `teacher`, `fogg` (the postman), `dog` (a start for the cat), crowds (`life`), signs, `poof`,
+the camera and jump moves, all sounds. Copy the way of working from `examples/mini1/make_plan.py`.
 
 ## To build
 - **People:** Benny (painted shirt, number 99), Nan (from `grandma`, plus a scarf), the Referee. PE teacher: `teacher` with a whistle.

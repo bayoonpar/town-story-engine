@@ -66,11 +66,11 @@ Explain the three choices in plain words, and recommend the free default:
 
 | choice | cost | what it's like |
 |---|---|---|
-| **Microsoft voice (default)** | free, no account | good natural voices, needs internet |
-| **Kokoro** | free, no account | runs on your own computer, works offline; downloads ~340 MB once |
+| **Microsoft voice** | free, no account | good natural voices, needs internet |
+| **Kokoro (default)** | free, no account | the narrator of every episode so far; runs on your own computer, works offline; downloads ~340 MB once |
 | **ElevenLabs** | free plan ~10 min/month, then paid | the most realistic voices; needs a free account and key |
 
-- Default: keep `"provider": "edge"` in `settings.json`. To hear options: `python audio_tools/make_voice.py --list`.
+- Default: keep `"provider": "kokoro"` in `settings.json` (the narrator of the owner's channel; `python setup_check.py --kokoro` fetches it). To hear options: `python audio_tools/make_voice.py --list`.
   If they want a different narrator (girl, deep voice, British...), change `edge_voice` in `settings.json`.
 - Kokoro: run `python setup_check.py --kokoro`, then set `"provider": "kokoro"`.
 - ElevenLabs: tell them: "Go to https://elevenlabs.io, make a free account, click your profile picture, then

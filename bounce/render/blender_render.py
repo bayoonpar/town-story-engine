@@ -667,6 +667,7 @@ def cpu_mode():
     cy.caustics_reflective = cy.caustics_refractive = False
     cy.sample_clamp_indirect = 3.0
     scene.render.use_persistent_data = True
+    scene.render.image_settings.compression = 5        # packing the picture tightly took 1 s of every 7
     for m in bpy.data.materials:               # the haze is an emission mix: without this every triangle is a lamp
         try:
             m.cycles.emission_sampling = "NONE"

@@ -41,7 +41,8 @@ python make_video.py cast                            who can be in a video (pict
 python make_video.py new <name> --text "script..."   start a video
 python make_video.py voice <name> --target <sec>     narration (free voice by default) + word timings
 python make_video.py check <name>                    finds staging problems: fix every one
-python make_video.py preview <name>                  quick low-res render + contact sheets to look at
+python make_video.py parts                           everything already made: reuse it before building anything
+python make_video.py look <name> [--beats 2,10]      small stills for you to check (2 minutes; not for the user)
 python make_video.py final <name>                    full 1080x1920 -> bounce/clips/<name>/out.mp4
 python new_character.py ...                          make a character (see CHARACTERS.md)
 ```
@@ -60,6 +61,9 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
   the most surprising moment in the first second, one strong opening of the winning kind (no more A/B tests after Golf Town episode 2, unless they ask), a cliffhanger
   ending, and the caption and hashtags.
   Every ending screen says SEARCH "in this town sport" (`bounce/tools/end_search.py`), not an @ handle.
+- **No stills and no draft for the user** (their wish): script approved -> finished video. Check the stills yourself.
+- **Two sessions at once:** each series has its own session and branch. Put new parts in new files (`bounce/render/<series>_kit.py`),
+  keep changes to shared files small, commit often, and tell the user when a branch must be merged into `main`.
 - You cannot hear the audio. Say so, and ask the user to listen to the voice and music.
 
 ## Map
@@ -69,7 +73,7 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `make_video.py` | the one command |
 | `setup_check.py` | checks and installs everything |
 | `settings.json` / `keys.env` | the user's choices (voice etc.) / their private keys (never print these) |
-| `audio_tools/make_voice.py` | voices: edge (free, default), kokoro (free, offline), elevenlabs (key) |
+| `audio_tools/make_voice.py` | voices: kokoro (free, offline, voice am_puck: the narrator of every episode), edge (free), elevenlabs (key) |
 | `new_character.py`, `CHARACTERS.md` | making characters |
 | `bounce/STORY_PIPELINE.md` | all staging rules, sets, verbs, props, checks |
 | `bounce/tools/plan_story.py` | plan.json format (docstring) -> animated segments |

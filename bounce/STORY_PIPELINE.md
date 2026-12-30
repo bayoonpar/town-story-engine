@@ -487,3 +487,14 @@ bounce/scenes/minitest.py --fps 24 --sheet-only --out <folder>`, ~10 s each): se
 a prop with `"wear": "ollie", "from": "w5", "z": 0.85, "waddle": true` goes where he goes (the tooth costume); a creature takes `x_keys`
 (slides sideways); `hop` / `jump` take `"face"` (without it they grin); an `fx` takes a size as its last value; `flying: {who: h}` lifts somebody.
 `bounce/tools/join_opening.py <opening> <story> <out>` puts a separately staged opening in front of a finished story, to test two openings.
+
+## How long it takes (cloud computer, 4 processors, no graphics card)
+
+Measured on 30 Dec 2026. A 50 s video is 1,200 pictures, and each is drawn from nothing: old parts save building time, not
+drawing time. One full-size picture took 7.3 s: about 5 s working out light and shadow, 1 s cleaning up speckles, 1 s packing the file.
+- `final` now draws at 810x1440 and enlarges to 1080x1920 before the captions go on (`run.py --draw 0.75`): about 3 s a picture, and
+  no difference to see side by side. `TSE_DRAW=1` turns it off. With a graphics card it is off.
+- Pictures are packed loosely (Blender `compression = 5`). Captions run on all processors.
+- Scenes whose pictures would be the same are kept (`segs/<n>/key.txt`). `TSE_REDO=1` draws them anyway.
+- One opening per video, inside the plan. Two openings cost an extra 20 minutes and a second finishing run.
+- More jobs do not help: 3 is as fast as 4.
