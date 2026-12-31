@@ -16,7 +16,7 @@ DIN = "dining_room"
 # ------------------------------------------------------------------ the opening and the rule
 b = B("In this town, if something disappears and comes back,", DIN)
 d, c = T(b, "disappears"), T(b, "comes")
-faces(b, specs="scream", double="grin", mum="happy").at(specs=(6.0, -1.6, 90), double=(-4, -10, 0), mum=(-8.3, -9.4, 14)).do("double", "sit", -0.9, on="chair2")
+faces(b, specs="scream", double="grin", mum="happy").at(specs=(1.5, -1.7, 90), double=(-4, -10, 0), mum=(-8.3, -9.4, 14)).do("double", "sit", -0.9, on="chair2")
 b.do("specs", "run", 0, to=[-1.5, -1.8]).do("specs", "turn", 0.62, yaw=0)
 pose(b, "specs", 0.75, "hands_on_head", "scream").do("double", "wave", 0.35, face="grin").do("double", "wave", c, face="grin").do("specs", "hide", d + 0.28)
 b.sfx("boing", 0.62, 0.7).sfx("whoosh", 0, 0.9).sfx("ui_scratch", 0.5, 0.6).sfx("sparkle", c, 0.7)

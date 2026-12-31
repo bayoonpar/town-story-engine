@@ -19,6 +19,7 @@ ap.add_argument("--text", default="in this town sport")
 ap.add_argument("--label", default="SEARCH", help="small word above the bar, or an empty string")
 ap.add_argument("--last", type=float, required=True, help="seconds before the end when the badge appears")
 ap.add_argument("--y", type=float, default=0.2, help="middle of the badge, 0 = top, 1 = bottom")
+ap.add_argument("--crf", type=int, default=17, help="picture quality: 17 = as drawn, 18 = nearly the same and a smaller file (GitHub takes 100 MB at most)")
 ap.add_argument("--still")
 a = ap.parse_args()
 if not a.out and not a.still:
@@ -73,6 +74,6 @@ with tempfile.TemporaryDirectory() as tmp:
     if a.out:
         if os.path.abspath(a.out) == os.path.abspath(a.src):
             raise SystemExit("write to a new file, not over the original")
-        subprocess.run(base + ["-map", "0:a?", "-c:a", "copy", "-c:v", "libx264", "-crf", "17", "-preset", "medium",
+        subprocess.run(base + ["-map", "0:a?", "-c:a", "copy", "-c:v", "libx264", "-crf", str(a.crf), "-preset", "medium",
                                "-movflags", "+faststart", a.out], check=True)
 print("ok", a.out or a.still, "%dx%d bar from %.2f s" % (w, h, t0))
