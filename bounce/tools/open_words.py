@@ -1,4 +1,4 @@
-"""Put the big words "In this town" on the first moment of a video that is already finished (older ones, made before the words were added by themselves).
+"""Put the big words IN THIS TOWN on the first moment of a video that is already finished (older ones, made before the words were added by themselves).
 
     python bounce/tools/open_words.py <in.mp4> <out.mp4> --until 0.6 [--audio final_audio.wav]
 
@@ -25,7 +25,7 @@ a = ap.parse_args()
 if os.path.abspath(a.out) == os.path.abspath(a.src):
     raise SystemExit("write to a new file, not over the original")
 im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
-items, _ = post._layout(im, "In this town", "opening")
+items, _ = post._layout(im, "IN THIS TOWN", "opening")
 post._render(im, items, post.STYLES["opening"]["color"])
 with tempfile.TemporaryDirectory() as tmp:
     png = os.path.join(tmp, "o.png")
