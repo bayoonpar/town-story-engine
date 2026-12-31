@@ -1,12 +1,12 @@
 """Builds scripts/posting/plan.json: what goes out when, with the caption for each app, from the scripts/captions-*.md files.
 
-    python scripts/posting/make_plan.py <commit id on main that holds the videos>
+    python scripts/posting/make_plan.py <commit id that holds the videos> <commit id that holds the Golf Town videos>
 """
 import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-SHA = sys.argv[1]
+SHA, GOLF_SHA = sys.argv[1:3]
 URL = "https://raw.githubusercontent.com/bayoonpar/town-story-engine/%s/finished_videos/%s.mp4"
 read = lambda n: open(os.path.join(ROOT, "scripts", n), encoding="utf-8").read()
 
@@ -28,6 +28,11 @@ def series(name, n):
     return tt, title.strip(), desc.strip(), ig, {"tiktok": p1, "youtube": p2, "instagram": p3}
 
 
+def golf(n):
+    return series("episode", n)
+
+
+GOLF = {2: "albatross", 3: "hole_nineteen", 4: "dont_yell_fore", 5: "the_last_mulligan"}
 FOOT = {2: "two_yellows", 3: "offside_trap", 4: "penalties", 5: "full_time"}
 rows = []
 for n in range(1, 6):
@@ -35,8 +40,12 @@ for n in range(1, 6):
 for n in range(2, 6):
     rows.append(("Mini Golf %d" % n, "2027-01-%02dT17:00:00Z" % (n - 1), "mini_golf_%d" % n, series("mini-golf", n)))
     rows.append(("Football %d" % n, "2027-01-%02dT19:00:00Z" % (n - 1), FOOT[n], series("football", n)))
-plan = [dict(name=a, when=w, video=URL % (SHA, v), tiktok=c[0], youtube_title=c[1], youtube_description=c[2],
+for n in range(2, 6):
+    rows.append(("Golf Town %d" % n, "2027-01-%02dT17:00:00Z" % (n + 3), GOLF[n], golf(n)))
+plan = [dict(name=a, when=w, video=URL % (GOLF_SHA if a.startswith("Golf Town") else SHA, v), tiktok=c[0], youtube_title=c[1], youtube_description=c[2],
              instagram=c[3], pinned=c[4]) for a, w, v, c in sorted(rows, key=lambda r: r[1])]
+for p in plan:
+    p["apps"] = ["youtube", "instagram"] if p["name"] == "Golf Town 2" else ["tiktok", "youtube", "instagram"]      # TikTok had it twice already (the A/B test)
 json.dump(plan, open(os.path.join(HERE, "plan.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p in plan:
     assert len(p["youtube_title"]) <= 100 and "Pinned" not in p["tiktok"] + p["instagram"] + p["youtube_description"]
