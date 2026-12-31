@@ -169,7 +169,7 @@ t = b.w(2) + 0.12
 put(b, "mom", 0, 0, 0, "happy").do("mom", "face", 0.15, face="teary").do("mom", "hide", t)
 b.d["place"]["s_mom"] = [0, 0, 0]
 b.do("s_mom", "face", 0, face="blank").do("s_mom", "show", t).do("s_mom", "hop", t + 0.05, face="blank").do("s_mom", "face", b.w(5), face="evil")
-b.fx("sparkle", t, 0, 1.6, 4.0).fx("dust", t, 0, -1.8, 0.3, 0.6).sfx("ui_glitch", t, 1.0).sfx("metal_heavy", t, 0.8).sfx("rise", 0.0, 0.8).shot(0, (0, 0, 0, 6.8, 3, 8.0), 0.6, 0, "ground", punch=t)
+b.fx("sparkle", t, 0, 1.6, 4.0).sfx("ui_glitch", t, 1.0).sfx("metal_heavy", t, 0.8).sfx("rise", 0.0, 0.8).shot(0, (0, 0, 0, 6.8, 3, 8.0), 0.6, 0, "ground", punch=t)
 
 # 25 the dark
 b = B("Then the sun went down.")

@@ -70,7 +70,7 @@ def freeze(b, t, x, y, kind="ice_block", s=1.0, h=9.0, T=0.3, name="ice", loud=1
     P += [[round(t + 0.05, 3), x, y, yaw, 0, 0, s * 1.09], [round(t + 0.12, 3), x, y, yaw, 0.1, 0, s * 0.97], [round(t + 0.2, 3), x, y, yaw, 0, 0, s], [round(b.end + 0.2, 3), x, y, yaw, 0, 0, s]]
     P = [p for i, p in enumerate(P) if not i or p[0] > P[i - 1][0]]
     b.prop(kind, (x, y, P[0][4]), name=name, scale=s, yaw=yaw, path=P, show=round(max(0.0, t - T), 3), **({"hide": round(end, 3)} if end else {}))
-    return b.fx("dust", t, x, y - 0.5, 0.3, 0.7 * s).fx("sparkle", t, x, y + 2, 4 * s).fx("impact", t, x, y + 1, 0.4).sfx("metal_heavy", t, loud).sfx("plate", t + 0.02, 0.8 * loud).sfx("thud", t, loud)
+    return b.fx("dust", t, x + 3.5 * s, y - 0.5, 0.3, 0.5 * s).fx("dust", t, x - 3.5 * s, y - 0.5, 0.3, 0.5 * s).fx("sparkle", t, x, y + 2, 4 * s).fx("impact", t, x, y + 1, 0.4).sfx("metal_heavy", t, loud).sfx("plate", t + 0.02, 0.8 * loud).sfx("thud", t, loud)
 
 
 def frozen(b, x, y, kind="ice_block", s=1.0, name="ice", yaw=0, **kw):
@@ -89,7 +89,7 @@ def crack(b, t, x, y, s=1.0, kind="ice_block", name="ice", yaw=0, shake=0.35):
     b.prop(kind, (x, y, 0), name=name, scale=s, yaw=yaw, hide=round(t, 3), path=P)
     b.prop("ice_shards", (x, y, 0), name="shards", show=round(t, 3), hide=round(t + 0.6, 3), scale=s,
            path=[[round(t + a, 3), x, y, yaw + 30 * a, h, 0, k * s] for a, h, k in ((0, 0, 0.7), (0.1, 0.5, 1.15), (0.3, 0.6, 1.5), (0.6, -2.5, 1.7))])
-    return b.fx("sparkle", t, x, y + 2, 3.5).fx("dust", t, x, y - 1.6, 0.4, 0.6).sfx("plate", t, 1.0).sfx("sparkle", t, 0.7)
+    return b.fx("sparkle", t, x, y + 2, 3.5).sfx("plate", t, 1.0).sfx("sparkle", t, 0.7)
 
 
 def bell(b, x=7.6, y=-8.5, yaw=-14, hits=(), s=1.0, name="bell"):

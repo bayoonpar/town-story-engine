@@ -22,7 +22,7 @@ def drop(b, t, z=9.0, x=0.0, y=1.0, T=0.35, up=None, face="dizzy"):
     b.d["do"].append(dict(who="boxer", do="sit", at=round(t, 3), on="floor", face=face))
     if up is not None:
         b.do("boxer", "get_up", up).do("boxer", "face", up + 0.15, face="furious")
-    return b.fx("dust", t, x, y - 2.0, 0.2, 0.6).fx("impact", t, x + 0.2, y + 1.6, 0.6).sfx("whoosh", max(0, t - T), 1.0).sfx("bodyfall", t, 1.0).sfx("thud", t, 1.0)
+    return b.fx("dust", t, x + 3.0, y - 1.0, 0.2, 0.5).fx("dust", t, x - 3.0, y - 1.0, 0.2, 0.5).fx("impact", t, x + 0.2, y + 1.6, 0.6).sfx("whoosh", max(0, t - T), 1.0).sfx("bodyfall", t, 1.0).sfx("thud", t, 1.0)
 
 
 # 0 the hook: he falls from the sky
@@ -187,7 +187,7 @@ b.do("jax", "turn", t - 0.14, yaw=8)
 b.d["do"].append(dict(who="jax", do="sit", at=round(t, 3), on="floor", face="joy"))
 b.do("jax", "face", t + 0.22, face="joy")
 pose(b, "boxer", e, UP, "joy")
-b.fx("confetti", e, 0, 0, 8).sfx("bodyfall", t + 0.2, 1.0).sfx("ui_question", 0.1, 0.5).sfx("crowd_cheer", e, 1.0).sfx("boing", t, 0.5).fx("dust", t + 0.2, 2.2, -2.0, 0.2, 0.5).shot(0, (0, 0, 0, 9.4, 4, 8.0), 0.6, 0, "ground", punch=b.w(3)).shot(b.w(4, 0.0), (0, 0, 0, 9.0, 4, 8.4), 0.6, 0, "ground", kick=t + 0.2)
+b.fx("confetti", e, 0, 0, 8).sfx("bodyfall", t + 0.2, 1.0).sfx("ui_question", 0.1, 0.5).sfx("crowd_cheer", e, 1.0).sfx("boing", t, 0.5).fx("dust", t + 0.2, 5.0, -1.6, 0.2, 0.5).shot(0, (0, 0, 0, 9.4, 4, 8.0), 0.6, 0, "ground", punch=b.w(3)).shot(b.w(4, 0.0), (0, 0, 0, 9.0, 4, 8.4), 0.6, 0, "ground", kick=t + 0.2)
 
 # 28 the freezer
 b = B("I put the tiny ice cube in our freezer.", KITCHEN, look=None)

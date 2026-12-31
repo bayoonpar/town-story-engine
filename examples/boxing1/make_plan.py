@@ -142,7 +142,7 @@ b.d["place"]["milo"] = [-3.0, 0.6, -14]
 b.do("milo", "face", 0, face="happy").do("milo", "face", t, face="shock")
 pose(b, "milo", t + 0.08, "hands_on_head", "scream")
 touch(b, ("milo", "mom"))
-b.fx("dust", t + 0.1, 1.0, -0.8, 0.2, 0.6).sfx("ui_scratch", t - 0.1, 1.0).sfx("bodyfall", t + 0.1, 1.0).shot(0, (-0.8, 0, 0, 8.6, 3, 8.2), 0.6, 0, "ground", kick=t + 0.1)
+b.fx("dust", t + 0.1, 4.0, -0.8, 0.2, 0.5).sfx("ui_scratch", t - 0.1, 1.0).sfx("bodyfall", t + 0.1, 1.0).shot(0, (-0.8, 0, 0, 8.6, 3, 8.2), 0.6, 0, "ground", kick=t + 0.1)
 
 
 def pull(b, t0=0.0, face="scream"):
