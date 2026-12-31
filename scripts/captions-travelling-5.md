@@ -24,7 +24,7 @@ Follow for what happens next.
 #roblox #robloxstory #basketball #animation #shorts
 
 Pinned comment:
-A ball fell from the moon with ZEKE's name on it. Who threw it? 👀 Best answer goes in the next story!
+A ball fell from the moon with ZEKE's name on it. Who threw it? 👀👇
 
 ## Instagram Reels
 
