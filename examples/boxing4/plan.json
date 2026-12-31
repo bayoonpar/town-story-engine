@@ -1,0 +1,4402 @@
+{
+ "cast": {
+  "teacher": "teacher",
+  "mia": "mia",
+  "kai": "kai",
+  "mayor": "mayor",
+  "boxer": "milo_box",
+  "mom": "mom",
+  "s_mayor": "mayor_shadow",
+  "s_mom": "mom_shadow",
+  "s_teacher": "teacher_shadow",
+  "s_kai": "kai_shadow",
+  "giant": "jax_shadow"
+ },
+ "extras": [
+  "ben",
+  "buddy"
+ ],
+ "beats": [
+  {
+   "text": "In this town, the lower the sun, the bigger your shadow.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     1.6,
+     -7,
+     0
+    ],
+    "boxer": [
+     -1.6,
+     2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "giant",
+     "do": "grow",
+     "at": -0.9,
+     "to": 1.0,
+     "dur": 0.2,
+     "gain": 0.0
+    },
+    {
+     "who": "giant",
+     "do": "grow",
+     "at": 0.02,
+     "to": 2.4,
+     "dur": 0.7
+    },
+    {
+     "who": "giant",
+     "do": "grow",
+     "at": 1.61,
+     "to": 3.6,
+     "dur": 0.4
+    },
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 1.71,
+     "face": "grin"
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "boxer",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.65
+    },
+    {
+     "at": 1.59,
+     "on": "prop:spot1",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.91
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "sun_big",
+     "pos": [
+      -7.0,
+      -26,
+      27
+     ],
+     "name": "sun_big",
+     "scale": 1.5,
+     "path": [
+      [
+       0,
+       -8.0,
+       -26,
+       0,
+       27,
+       0,
+       1.5
+      ],
+      [
+       0.8,
+       -8.0,
+       -26,
+       0,
+       13,
+       0,
+       1.5
+      ],
+      [
+       1.53,
+       -8.0,
+       -26,
+       0,
+       8.0,
+       0,
+       1.5
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "thud",
+     0.6,
+     1.0
+    ],
+    [
+     "roar",
+     1.71,
+     1.0
+    ],
+    [
+     "rise",
+     0.0,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -3,
+      0
+     ],
+     "size": [
+      13.0,
+      6,
+      14.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      14.0,
+      6,
+      21.5
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And Jax's shadow just got bigger than the school.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "giant",
+     "do": "grow",
+     "at": -0.9,
+     "to": 1.4,
+     "dur": 0.2,
+     "gain": 0.0
+    },
+    {
+     "who": "giant",
+     "do": "grow",
+     "at": 0.95,
+     "to": 3.6,
+     "dur": 0.6
+    },
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 1.87,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.45
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "school_mini",
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "name": "school_mini",
+     "scale": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.0,
+     0.9
+    ],
+    [
+     "thud",
+     1.45,
+     1.0
+    ],
+    [
+     "metal_heavy",
+     1.45,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      14.0,
+      6,
+      21.5
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That's not Jax.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "giant",
+     "do": "look",
+     "at": 0.1,
+     "turn": 0,
+     "nod": 12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.597,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.3
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "ui_error",
+     0.3,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -4,
+      11.0
+     ],
+     "size": [
+      9.0,
+      6,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The real Jax is flat, under its feet.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     0,
+     -5.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.441,
+     "az": 0,
+     "height": "high",
+     "world_az": true,
+     "punch": 1.0
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "flat_jax",
+     "pos": [
+      0,
+      5.0,
+      0
+     ],
+     "name": "flat_0",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 0.0,
+     "hide": 0.26
+    },
+    {
+     "prop": "flat_jax_wave",
+     "pos": [
+      0,
+      5.0,
+      0
+     ],
+     "name": "flat_1",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 0.26,
+     "hide": 0.52
+    },
+    {
+     "prop": "flat_jax",
+     "pos": [
+      0,
+      5.0,
+      0
+     ],
+     "name": "flat_2",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 0.52,
+     "hide": 0.78
+    },
+    {
+     "prop": "flat_jax_wave",
+     "pos": [
+      0,
+      5.0,
+      0
+     ],
+     "name": "flat_3",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 0.78,
+     "hide": 1.04
+    },
+    {
+     "prop": "flat_jax",
+     "pos": [
+      0,
+      5.0,
+      0
+     ],
+     "name": "flat_4",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 1.04,
+     "hide": 1.3
+    },
+    {
+     "prop": "flat_jax_wave",
+     "pos": [
+      0,
+      5.0,
+      0
+     ],
+     "name": "flat_5",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 1.3,
+     "hide": 1.56
+    },
+    {
+     "prop": "flat_jax",
+     "pos": [
+      0,
+      5.0,
+      0
+     ],
+     "name": "flat_6",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 1.56,
+     "hide": 1.82
+    },
+    {
+     "prop": "flat_jax_wave",
+     "pos": [
+      0,
+      5.0,
+      0
+     ],
+     "name": "flat_7",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 1.82,
+     "hide": 2.08
+    },
+    {
+     "prop": "flat_jax",
+     "pos": [
+      0,
+      5.0,
+      0
+     ],
+     "name": "flat_8",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 2.08,
+     "hide": 2.34
+    }
+   ],
+   "signs": [
+    {
+     "text": "HELP!",
+     "pos": [
+      0,
+      1.4,
+      8.6
+     ],
+     "show": 1.0,
+     "size": 0.9,
+     "color": "#ff1f2e"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     1.0,
+     0.8
+    ],
+    [
+     "wood_knock",
+     1.72,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "size": [
+      9.4,
+      8,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "At four o'clock, it was as big as a house.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     -4.6,
+     -4.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "giant",
+     "do": "grow",
+     "at": -0.9,
+     "to": 1.1,
+     "dur": 0.2,
+     "gain": 0.0
+    },
+    {
+     "who": "giant",
+     "do": "grow",
+     "at": 1.023,
+     "to": 2.05,
+     "dur": 0.45
+    },
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 1.523,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "props": [
+    {
+     "prop": "house_mini",
+     "pos": [
+      4.3,
+      -4,
+      0
+     ],
+     "name": "house_mini",
+     "scale": 0.72
+    },
+    {
+     "prop": "clock_4",
+     "pos": [
+      0,
+      -3,
+      17.2
+     ],
+     "name": "clock_4",
+     "scale": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.15,
+     0.9
+    ],
+    [
+     "rise",
+     1.023,
+     0.8
+    ],
+    [
+     "thud",
+     1.523,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.2,
+      -3,
+      0
+     ],
+     "size": [
+      19.0,
+      6,
+      21.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "At five o'clock, it ate the bell. Gulp.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0.67,
+     "face": "scream"
+    },
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 1.34,
+     "face": "blank"
+    },
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 1.78,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.64,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.92
+    },
+    {
+     "at": 1.48,
+     "on": "prop:spot1",
+     "size": 0.597,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.58
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "not_shown": {
+    "ate": "the bell flies into the giant's open mouth"
+   },
+   "props": [
+    {
+     "prop": "clock_5",
+     "pos": [
+      3.9,
+      -4,
+      4.4
+     ],
+     "name": "clock_5",
+     "scale": 0.9,
+     "hide": 1.02
+    },
+    {
+     "prop": "bell_loose",
+     "pos": [
+      -3.0,
+      -3.0,
+      6
+     ],
+     "name": "big_bell",
+     "scale": 1.4,
+     "hide": 1.34,
+     "path": [
+      [
+       0,
+       -3.2,
+       -3,
+       0,
+       7.0,
+       0,
+       1.5
+      ],
+      [
+       0.62,
+       -3.2,
+       -3,
+       0,
+       8.0,
+       0,
+       1.5
+      ],
+      [
+       0.92,
+       -2.0,
+       -3,
+       20,
+       17.5,
+       0,
+       1.4
+      ],
+      [
+       1.12,
+       -0.4,
+       -3.6,
+       40,
+       18.0,
+       0,
+       0.8
+      ],
+      [
+       1.34,
+       0,
+       -5.6,
+       60,
+       15.6,
+       0,
+       0.15
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.12,
+     0.8
+    ],
+    [
+     "bell_ring",
+     0.62,
+     0.5
+    ],
+    [
+     "whoosh",
+     0.92,
+     0.9
+    ],
+    [
+     "gulp",
+     1.58,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "size": [
+      14.6,
+      6,
+      22.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -5,
+      11.0
+     ],
+     "size": [
+      9.0,
+      6,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So now nobody can be saved.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     2.6,
+     0,
+     10
+    ],
+    "boxer": [
+     -2.4,
+     0.3,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.34,
+     "face": "terror"
+    },
+    {
+     "who": "boxer",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.97
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "bell_frame",
+     "pos": [
+      0,
+      -4.4,
+      0
+     ],
+     "name": "bell_frame",
+     "scale": 1.1
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.97,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      9.0,
+      4,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And at sunset, the whole town turns into shadows. Forever.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     4.0,
+     0.4,
+     0
+    ],
+    "mayor": [
+     0.0,
+     0.4,
+     0
+    ],
+    "kai": [
+     -4.0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 1.53,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 1.58,
+     "pose": {
+      "arms.swing": [
+       40,
+       40
+      ],
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 1.65,
+     "face": "terror"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 1.7,
+     "pose": {
+      "arms.swing": [
+       40,
+       40
+      ],
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 1.77,
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 1.82,
+     "pose": {
+      "arms.swing": [
+       40,
+       40
+      ],
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.6300000000000001
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "not_shown": {
+    "shadows": "black shadows stand up behind the people"
+   },
+   "props": [
+    {
+     "prop": "sun_big",
+     "pos": [
+      0,
+      -26,
+      13
+     ],
+     "name": "sun_big",
+     "scale": 2.0,
+     "path": [
+      [
+       0,
+       0,
+       -26,
+       0,
+       20,
+       0,
+       2.0
+      ],
+      [
+       2.84,
+       0,
+       -26,
+       0,
+       12.5,
+       0,
+       2.0
+      ]
+     ]
+    },
+    {
+     "prop": "shade_mom",
+     "pos": [
+      4.0,
+      -1.8,
+      0.1
+     ],
+     "name": "shade0",
+     "scale": 1.45,
+     "show": 1.33,
+     "path": [
+      [
+       1.33,
+       4.0,
+       -1.8,
+       0,
+       0.1,
+       -4,
+       1.45
+      ],
+      [
+       1.63,
+       4.0,
+       -1.8,
+       0,
+       0.1,
+       -96,
+       1.45
+      ],
+      [
+       1.73,
+       4.0,
+       -1.8,
+       0,
+       0.1,
+       -90,
+       1.45
+      ]
+     ]
+    },
+    {
+     "prop": "shade_mayor",
+     "pos": [
+      0.0,
+      -1.8,
+      0.1
+     ],
+     "name": "shade1",
+     "scale": 1.45,
+     "show": 1.45,
+     "path": [
+      [
+       1.45,
+       0.0,
+       -1.8,
+       0,
+       0.1,
+       -4,
+       1.45
+      ],
+      [
+       1.75,
+       0.0,
+       -1.8,
+       0,
+       0.1,
+       -96,
+       1.45
+      ],
+      [
+       1.85,
+       0.0,
+       -1.8,
+       0,
+       0.1,
+       -90,
+       1.45
+      ]
+     ]
+    },
+    {
+     "prop": "shade_milo",
+     "pos": [
+      -4.0,
+      -1.8,
+      0.1
+     ],
+     "name": "shade2",
+     "scale": 1.45,
+     "show": 1.57,
+     "path": [
+      [
+       1.57,
+       -4.0,
+       -1.8,
+       0,
+       0.1,
+       -4,
+       1.45
+      ],
+      [
+       1.87,
+       -4.0,
+       -1.8,
+       0,
+       0.1,
+       -96,
+       1.45
+      ],
+      [
+       1.97,
+       -4.0,
+       -1.8,
+       0,
+       0.1,
+       -90,
+       1.45
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     1.33,
+     0.7
+    ],
+    [
+     "whoosh",
+     1.45,
+     0.7
+    ],
+    [
+     "whoosh",
+     1.57,
+     0.7
+    ],
+    [
+     "rise",
+     0.2,
+     0.8
+    ],
+    [
+     "metal_heavy",
+     2.38,
+     0.9
+    ]
+   ],
+   "contacts": [
+    [
+     "mayor",
+     "mia",
+     -1,
+     "end"
+    ],
+    [
+     "kai",
+     "mayor",
+     -1,
+     "end"
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      12.4,
+      5,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Who wants to fight me?\" it roared.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     0,
+     -9,
+     0
+    ],
+    "mayor": [
+     3.6,
+     3.6,
+     0
+    ],
+    "mia": [
+     0.6,
+     3.6,
+     0
+    ],
+    "boxer": [
+     -2.6,
+     3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "giant",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       30,
+       30
+      ],
+      "arms.raise": [
+       70,
+       70
+      ],
+      "torso.pitch": 10
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "giant",
+     "do": "pose",
+     "at": 0.49,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -18,
+       -18
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.49
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "roar",
+     0.0,
+     1.0
+    ],
+    [
+     "roar",
+     1.35,
+     0.8
+    ],
+    [
+     "thud",
+     0.1,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -3,
+      0
+     ],
+     "size": [
+      14.6,
+      8,
+      24.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobody moved. I didn't move, either.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mayor": [
+     3.7,
+     0,
+     0
+    ],
+    "boxer": [
+     0.0,
+     0.8,
+     0
+    ],
+    "mom": [
+     -3.7,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mayor",
+     "do": "look",
+     "at": 0.35,
+     "turn": 20,
+     "nod": 0
+    },
+    {
+     "who": "mayor",
+     "do": "look",
+     "at": 0.8,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "boxer",
+     "do": "look",
+     "at": 0.35,
+     "turn": 20,
+     "nod": 0
+    },
+    {
+     "who": "boxer",
+     "do": "look",
+     "at": 0.8,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": 0.35,
+     "turn": -20,
+     "nod": 0
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": 0.8,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 1.06,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.448,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.83,
+     "on": "prop:spot1",
+     "size": 0.58,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.06
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "ui_toggle",
+     0.35,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      11.0,
+      4,
+      8.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.8,
+      1.2
+     ],
+     "size": [
+      4.8,
+      3,
+      5.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But my shoelace did.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "boxer": [
+     -1.6,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "boxer",
+     "do": "look",
+     "at": 0.29,
+     "turn": 0,
+     "nod": 24
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0.29,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.473,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.29
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "long_lace",
+     "pos": [
+      -1.0,
+      1.4,
+      0
+     ],
+     "name": "shoelace",
+     "scale": 0.62,
+     "path": [
+      [
+       0.0,
+       -1.0,
+       1.4,
+       -7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       0.1,
+       -1.0,
+       1.4,
+       7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       0.2,
+       -1.0,
+       1.4,
+       -7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       0.3,
+       -0.978,
+       1.4,
+       7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       0.4,
+       -0.758,
+       1.4,
+       -7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       0.5,
+       -0.538,
+       1.4,
+       7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       0.6,
+       -0.318,
+       1.4,
+       -7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       0.7,
+       -0.098,
+       1.4,
+       7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       0.8,
+       0.122,
+       1.4,
+       -7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       0.9,
+       0.342,
+       1.4,
+       7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       1.0,
+       0.562,
+       1.4,
+       -7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       1.1,
+       0.6,
+       1.4,
+       7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       1.2,
+       0.6,
+       1.4,
+       -7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       1.3,
+       0.6,
+       1.4,
+       7,
+       0.0,
+       0,
+       0.62
+      ],
+      [
+       1.4,
+       0.6,
+       1.4,
+       -7,
+       0.0,
+       0,
+       0.62
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     0.29,
+     0.6
+    ],
+    [
+     "ui_toggle",
+     0.43,
+     0.6
+    ],
+    [
+     "ui_toggle",
+     0.57,
+     0.6
+    ],
+    [
+     "ui_toggle",
+     0.71,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      0.8,
+      0
+     ],
+     "size": [
+      6.4,
+      3,
+      5.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I fell forward. Into the ring.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     1.6,
+     -8.4,
+     0
+    ],
+    "boxer": [
+     3.8,
+     1.8,
+     62
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "boxer",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      1.6,
+      1.8
+     ],
+     "dur": 0.1
+    },
+    {
+     "who": "boxer",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "boxer",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "boxer",
+     "do": "fall",
+     "at": 0.1,
+     "face": "scream"
+    },
+    {
+     "who": "giant",
+     "do": "look",
+     "at": 0.99,
+     "turn": 0,
+     "nod": 20
+    },
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0.99,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.448,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.30000000000000004
+    },
+    {
+     "at": 0.7,
+     "on": "prop:spot1",
+     "size": 0.64,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.99
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "step_concrete",
+     0.072,
+     0.6
+    ],
+    [
+     "boing",
+     0.1,
+     0.6
+    ],
+    [
+     "bodyfall",
+     0.3,
+     1.0
+    ],
+    [
+     "bell_ring",
+     0.99,
+     0.6
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     0.3,
+     -1.2,
+     0.4,
+     0.2,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.8,
+      0,
+      0
+     ],
+     "size": [
+      10.0,
+      5,
+      8.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.6,
+      -3,
+      0
+     ],
+     "size": [
+      14.0,
+      8,
+      21.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Everybody gasped.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     3.7,
+     0,
+     0
+    ],
+    "teacher": [
+     0,
+     0.6,
+     0
+    ],
+    "mia": [
+     -3.7,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.41,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0.41,
+     "face": "scream"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.41,
+     "pose": {
+      "arms.swing": [
+       40,
+       40
+      ],
+      "arms.raise": [
+       40,
+       40
+      ],
+      "torso.pitch": -10
+     },
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "teacher",
+     "do": "hop",
+     "at": 0.41,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0.41,
+     "pose": {
+      "arms.swing": [
+       40,
+       40
+      ],
+      "arms.raise": [
+       40,
+       40
+      ],
+      "torso.pitch": -10
+     },
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": 0.41,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.448,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.51
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "contacts": [
+    [
+     "mia",
+     "teacher",
+     -1,
+     "end"
+    ],
+    [
+     "mom",
+     "teacher",
+     -1,
+     "end"
+    ]
+   ],
+   "sfx": [
+    [
+     "crowd_gasp",
+     0.05,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      11.0,
+      4,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It flicked me with one finger. I got up.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "boxer": [
+     0.4,
+     0.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "boxer",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       108,
+       108
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ],
+      "torso.pitch": 6
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "boxer",
+     "do": "glide",
+     "at": 0.15,
+     "to": [
+      -2.6,
+      0.6
+     ],
+     "dur": 0.45
+    },
+    {
+     "who": "boxer",
+     "do": "fall_back",
+     "at": 0.15,
+     "face": "scream"
+    },
+    {
+     "who": "boxer",
+     "do": "get_up",
+     "at": 1.2
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 1.35,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.344,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.15000000000000002
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "shadow_finger",
+     "pos": [
+      9.4,
+      0.6,
+      3.4
+     ],
+     "name": "finger",
+     "scale": 0.62,
+     "path": [
+      [
+       0.0,
+       9.4,
+       0.6,
+       0,
+       3.4,
+       0,
+       0.62
+      ],
+      [
+       0.02,
+       4.800000000000001,
+       0.6,
+       0,
+       3.4,
+       0,
+       0.62
+      ],
+      [
+       0.15,
+       1.15,
+       0.6,
+       0,
+       3.4,
+       0,
+       0.62
+      ],
+      [
+       0.4,
+       1.7999999999999998,
+       0.6,
+       0,
+       3.6,
+       0,
+       0.62
+      ],
+      [
+       1.1,
+       2.3,
+       0.6,
+       0,
+       3.7,
+       0,
+       0.62
+      ],
+      [
+       1.45,
+       9.4,
+       0.6,
+       0,
+       4.0,
+       0,
+       0.62
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     0.15,
+     0.8,
+     1.6,
+     3.6
+    ],
+    [
+     "dust",
+     0.45,
+     -2.6,
+     -1.4,
+     0.2,
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.03,
+     0.9
+    ],
+    [
+     "punch",
+     0.15,
+     1.0
+    ],
+    [
+     "bodyfall",
+     0.45,
+     0.9
+    ],
+    [
+     "ui_confirm",
+     1.55,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.2,
+      0,
+      0
+     ],
+     "size": [
+      11.4,
+      5,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It flicked me again. I got up. And again.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "boxer": [
+     0.4,
+     0.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "boxer",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       108,
+       108
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ],
+      "torso.pitch": 6
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "boxer",
+     "do": "glide",
+     "at": 0.15,
+     "to": [
+      -2.6,
+      0.6
+     ],
+     "dur": 0.45
+    },
+    {
+     "who": "boxer",
+     "do": "fall_back",
+     "at": 0.15,
+     "face": "scream"
+    },
+    {
+     "who": "boxer",
+     "do": "get_up",
+     "at": 0.83
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0.98,
+     "face": "furious"
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 1.48,
+     "face": "scream"
+    },
+    {
+     "who": "boxer",
+     "do": "fall_back",
+     "at": 1.48
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.344,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.15000000000000002
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "shadow_finger",
+     "pos": [
+      9.4,
+      0.6,
+      3.4
+     ],
+     "name": "finger",
+     "scale": 0.62,
+     "path": [
+      [
+       0.0,
+       9.4,
+       0.6,
+       0,
+       3.4,
+       0,
+       0.62
+      ],
+      [
+       0.02,
+       4.800000000000001,
+       0.6,
+       0,
+       3.4,
+       0,
+       0.62
+      ],
+      [
+       0.15,
+       1.15,
+       0.6,
+       0,
+       3.4,
+       0,
+       0.62
+      ],
+      [
+       0.4,
+       1.7999999999999998,
+       0.6,
+       0,
+       3.6,
+       0,
+       0.62
+      ],
+      [
+       1.1,
+       2.3,
+       0.6,
+       0,
+       3.7,
+       0,
+       0.62
+      ],
+      [
+       1.45,
+       9.4,
+       0.6,
+       0,
+       4.0,
+       0,
+       0.62
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     0.15,
+     0.8,
+     1.6,
+     3.6
+    ],
+    [
+     "dust",
+     0.45,
+     -2.6,
+     -1.4,
+     0.2,
+     0.5
+    ],
+    [
+     "impact",
+     1.48,
+     -2.2,
+     1.6,
+     3.6
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.03,
+     0.9
+    ],
+    [
+     "punch",
+     0.15,
+     1.0
+    ],
+    [
+     "bodyfall",
+     0.45,
+     0.9
+    ],
+    [
+     "punch",
+     1.48,
+     1.0
+    ],
+    [
+     "bodyfall",
+     1.73,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.2,
+      0,
+      0
+     ],
+     "size": [
+      11.4,
+      5,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And this time, I couldn't get up.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     1.0,
+     -8.6,
+     0
+    ],
+    "boxer": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "giant",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 22
+    },
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0.84,
+     "face": "grin"
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "boxer",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "dizzy"
+    },
+    {
+     "who": "boxer",
+     "do": "pose",
+     "at": 0.55,
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "head.nod": -10
+     },
+     "keep": true,
+     "face": "dizzy"
+    },
+    {
+     "who": "boxer",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "arms.swing": [
+       16,
+       16
+      ],
+      "head.nod": 14
+     },
+     "keep": true,
+     "face": "dizzy"
+    },
+    {
+     "who": "boxer",
+     "do": "pose",
+     "at": 1.15,
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "head.nod": -10
+     },
+     "keep": true,
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.495,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.84
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "cloth",
+     0.55,
+     0.8
+    ],
+    [
+     "bodyfall",
+     0.94,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.6,
+      5,
+      7.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Five. Six. Seven.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     0,
+     -8.6,
+     0
+    ],
+    "boxer": [
+     0,
+     1.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "giant",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 22
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "boxer",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "worried"
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0.88,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.88
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "5",
+     "pos": [
+      2.0,
+      1.6,
+      6.9
+     ],
+     "show": 0.0,
+     "size": 1.2,
+     "color": "#facc15",
+     "hide": 0.41
+    },
+    {
+     "text": "6",
+     "pos": [
+      2.0,
+      1.6,
+      6.9
+     ],
+     "show": 0.43,
+     "size": 1.2,
+     "color": "#facc15",
+     "hide": 0.86
+    },
+    {
+     "text": "7",
+     "pos": [
+      2.0,
+      1.6,
+      6.9
+     ],
+     "show": 0.88,
+     "size": 1.2,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.0,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.43,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.88,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.2,
+      5,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But in boxing, somebody who loves you can throw in the towel.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 1.43,
+     "face": "love"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 2.48,
+     "face": "furious"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 1.4,
+     "on": "prop:spot1",
+     "size": 0.58,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.48
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "towel",
+     "pos": [
+      0,
+      2.6,
+      3.3
+     ],
+     "name": "towel",
+     "scale": 0.72,
+     "path": [
+      [
+       0,
+       0,
+       2.55,
+       0,
+       3.0,
+       0,
+       0.72
+      ],
+      [
+       2.38,
+       0,
+       2.55,
+       0,
+       3.0,
+       0,
+       0.72
+      ],
+      [
+       2.58,
+       0,
+       2.6,
+       0,
+       3.4,
+       0,
+       0.8
+      ],
+      [
+       3.13,
+       0,
+       2.6,
+       0,
+       3.3,
+       0,
+       0.78
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     2.48,
+     1.2,
+     2.8,
+     4.4
+    ]
+   ],
+   "sfx": [
+    [
+     "ding",
+     2.48,
+     0.8
+    ],
+    [
+     "cloth",
+     0.15,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6.8,
+      3,
+      7.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.6,
+      1.2
+     ],
+     "size": [
+      5.2,
+      3,
+      5.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then the fight is over, and they pay for it.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": 0.2,
+     "turn": 0,
+     "nod": 16
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": 1.19,
+     "turn": 26,
+     "nod": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 1.19,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.29
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "shade_mom",
+     "pos": [
+      0,
+      -1.8,
+      0.1
+     ],
+     "name": "shadow",
+     "scale": 1.7,
+     "show": 0.99,
+     "path": [
+      [
+       0.99,
+       0,
+       -1.8,
+       0,
+       0.1,
+       -4,
+       1.7
+      ],
+      [
+       1.34,
+       0,
+       -1.8,
+       0,
+       0.1,
+       -98,
+       1.7
+      ],
+      [
+       1.44,
+       0,
+       -1.8,
+       0,
+       0.1,
+       -90,
+       1.7
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.67,
+     0.6
+    ],
+    [
+     "rise",
+     1.0,
+     0.9
+    ],
+    [
+     "metal_heavy",
+     1.19,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.5,
+      0
+     ],
+     "size": [
+      8.4,
+      4,
+      10.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Mom, don't!\"",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "boxer": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "boxer",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "scream"
+    },
+    {
+     "who": "boxer",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 104,
+      "larm.swing": 50
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.521,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.45
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "not_shown": {
+    "mom": "Milo calls to her; she is in the picture before and after"
+   },
+   "sfx": [
+    [
+     "ui_error",
+     0.45,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "size": [
+      5.8,
+      3,
+      5.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Mom threw the towel.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     2.0,
+     -0.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 170,
+      "larm.swing": 30,
+      "torso.pitch": -12
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "rarm.swing": 60,
+      "larm.swing": 20,
+      "torso.pitch": 20
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.596,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.3
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "towel",
+     "pos": [
+      1.0,
+      0.6,
+      7.2
+     ],
+     "name": "towel",
+     "scale": 0.7,
+     "path": [
+      [
+       0,
+       0.8,
+       0.4,
+       0,
+       7.0,
+       0,
+       0.7
+      ],
+      [
+       0.3,
+       0.6,
+       0.8,
+       0,
+       7.3,
+       0,
+       0.75
+      ],
+      [
+       0.6,
+       -1.0,
+       2.0,
+       60,
+       9.0,
+       40,
+       0.9
+      ],
+      [
+       0.95,
+       -2.8,
+       3.0,
+       160,
+       7.6,
+       160,
+       1.0
+      ],
+      [
+       1.4,
+       -4.6,
+       4.0,
+       300,
+       3.0,
+       300,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     1.0
+    ],
+    [
+     "cloth",
+     0.4,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "size": [
+      9.4,
+      5,
+      10.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The counting stopped. I was safe.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "boxer": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "boxer",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "terror"
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 1.23,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.23
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "8",
+     "pos": [
+      0,
+      -0.6,
+      8.2
+     ],
+     "show": 0.0,
+     "size": 1.7,
+     "color": "#facc15",
+     "hide": 0.5
+    }
+   ],
+   "props": [
+    {
+     "prop": "towel",
+     "pos": [
+      0,
+      2.6,
+      6
+     ],
+     "name": "towel",
+     "scale": 0.7,
+     "path": [
+      [
+       0,
+       0.6,
+       2.4,
+       0,
+       9.4,
+       0,
+       0.8
+      ],
+      [
+       0.5,
+       0.2,
+       2.6,
+       0,
+       4.6,
+       0,
+       0.8
+      ],
+      [
+       0.75,
+       0.1,
+       3.4,
+       0,
+       0.5,
+       -80,
+       0.8
+      ],
+      [
+       1.91,
+       0.1,
+       3.4,
+       0,
+       0.4,
+       -88,
+       0.8
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     0.5,
+     0.9
+    ],
+    [
+     "cloth",
+     0.7,
+     0.9
+    ],
+    [
+     "ui_confirm",
+     1.23,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "size": [
+      7.4,
+      4,
+      8.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And Mom turned into a shadow.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0,
+     0
+    ],
+    "s_mom": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.15,
+     "face": "teary"
+    },
+    {
+     "who": "mom",
+     "do": "hide",
+     "at": 0.56
+    },
+    {
+     "who": "s_mom",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "s_mom",
+     "do": "show",
+     "at": 0.56
+    },
+    {
+     "who": "s_mom",
+     "do": "hop",
+     "at": 0.61,
+     "face": "blank"
+    },
+    {
+     "who": "s_mom",
+     "do": "face",
+     "at": 0.97,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.56
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "not_shown": {
+    "shadow": "Mom changes into the living shadow s_mom"
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.56,
+     0,
+     1.6,
+     4.0
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     0.56,
+     1.0
+    ],
+    [
+     "metal_heavy",
+     0.56,
+     0.8
+    ],
+    [
+     "rise",
+     0.0,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6.8,
+      3,
+      8.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then the sun went down.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "boxer": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "boxer",
+     "do": "look",
+     "at": 0.1,
+     "turn": 20,
+     "nod": -8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.66
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "sun_big",
+     "pos": [
+      0,
+      -28,
+      9
+     ],
+     "name": "sun_big",
+     "scale": 2.2,
+     "path": [
+      [
+       0,
+       0,
+       -28,
+       0,
+       17,
+       0,
+       2.2
+      ],
+      [
+       0.47,
+       0,
+       -28,
+       0,
+       13.5,
+       0,
+       2.2
+      ],
+      [
+       1.76,
+       0,
+       -28,
+       0,
+       -4.0,
+       0,
+       2.2
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.47,
+     1.0
+    ],
+    [
+     "rise",
+     0,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      9.6,
+      4,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Everything went black.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "boxer": [
+     0,
+     1.6,
+     0
+    ],
+    "s_mom": [
+     4.4,
+     -2.4,
+     0
+    ],
+    "s_mayor": [
+     2.2,
+     -4.4,
+     0
+    ],
+    "s_kai": [
+     -4.4,
+     -2.4,
+     0
+    ],
+    "s_teacher": [
+     -2.2,
+     -4.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "boxer",
+     "do": "look",
+     "at": 0.2,
+     "turn": 24,
+     "nod": 0
+    },
+    {
+     "who": "boxer",
+     "do": "look",
+     "at": 0.6,
+     "turn": -24,
+     "nod": 0
+    },
+    {
+     "who": "s_mom",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "s_mayor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "s_kai",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "s_teacher",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.422,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.64
+    }
+   ],
+   "no_pit": true,
+   "look": {
+    "name": "night",
+    "night": true,
+    "exposure": -0.9,
+    "sat": 1.15,
+    "contrast": 0.1,
+    "bloom": 0.6,
+    "bloom_threshold": 0.9,
+    "bloom_size": 0.6,
+    "haze": {
+     "color": "#1a1c48",
+     "start": 34.0,
+     "scale": 60.0,
+     "max": 0.8
+    },
+    "dof": [
+     [
+      18.0,
+      0.5
+     ],
+     [
+      10.0,
+      2.5
+     ],
+     [
+      5.5,
+      5.0
+     ]
+    ],
+    "sun": {
+     "energy": 0.6,
+     "elev": 42.0,
+     "az": 35.0,
+     "color": "#8f9bff",
+     "angle": 2.0
+    },
+    "ambient": {
+     "color": "#3a3f90",
+     "strength": 0.3
+    }
+   },
+   "sfx": [
+    [
+     "ui_error",
+     0.64,
+     0.7
+    ],
+    [
+     "metal",
+     0.1,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.5,
+      0
+     ],
+     "size": [
+      11.4,
+      5,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And in the dark, a giant hand picked me up.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     0,
+     -13,
+     0
+    ],
+    "boxer": [
+     0,
+     0,
+     0,
+     -0.2
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "giant",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 18
+    },
+    {
+     "who": "giant",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       -24,
+       -24
+      ]
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "boxer",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "terror"
+    },
+    {
+     "who": "boxer",
+     "do": "sink",
+     "at": 1.13,
+     "to": -8.6,
+     "dur": 0.9
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 1.43,
+     "face": "scream"
+    },
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 1.63,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.432,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 1.13,
+     "on": "prop:spot1",
+     "size": 0.64,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.93
+    }
+   ],
+   "no_pit": true,
+   "look": {
+    "name": "night",
+    "night": true,
+    "exposure": -0.1,
+    "sat": 1.15,
+    "contrast": 0.1,
+    "bloom": 0.6,
+    "bloom_threshold": 0.9,
+    "bloom_size": 0.6,
+    "haze": {
+     "color": "#1a1c48",
+     "start": 34.0,
+     "scale": 60.0,
+     "max": 0.8
+    },
+    "dof": [
+     [
+      18.0,
+      0.5
+     ],
+     [
+      10.0,
+      2.5
+     ],
+     [
+      5.5,
+      5.0
+     ]
+    ],
+    "sun": {
+     "energy": 3.4,
+     "elev": 42.0,
+     "az": 35.0,
+     "color": "#c9d2ff",
+     "angle": 2.0
+    },
+    "ambient": {
+     "color": "#6a70d0",
+     "strength": 0.5
+    }
+   },
+   "props": [
+    {
+     "prop": "shadow_hand",
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "name": "hand",
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0.2,
+       0,
+       1.0
+      ],
+      [
+       1.13,
+       0,
+       0,
+       0,
+       0.2,
+       0,
+       1.0
+      ],
+      [
+       2.03,
+       0,
+       0,
+       0,
+       8.6,
+       0,
+       1.0
+      ],
+      [
+       2.84,
+       0,
+       0,
+       0,
+       8.799999999999999,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     1.0
+    ],
+    [
+     "metal_heavy",
+     1.43,
+     0.8
+    ],
+    [
+     "whoosh",
+     1.43,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.6,
+      6,
+      7.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -4,
+      1.0
+     ],
+     "size": [
+      14.0,
+      8,
+      21.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Follow for the finale.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "giant": [
+     0,
+     -13,
+     0
+    ],
+    "boxer": [
+     0,
+     0,
+     0,
+     -8.6
+    ]
+   },
+   "do": [
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "giant",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 18
+    },
+    {
+     "who": "giant",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       -24,
+       -24
+      ]
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "boxer",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "terror"
+    },
+    {
+     "who": "boxer",
+     "do": "look",
+     "at": 0.1,
+     "turn": 24,
+     "nod": -10
+    },
+    {
+     "who": "boxer",
+     "do": "face",
+     "at": 0.59,
+     "face": "scream"
+    },
+    {
+     "who": "giant",
+     "do": "face",
+     "at": 0.59,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.59
+    }
+   ],
+   "no_pit": true,
+   "look": {
+    "name": "night",
+    "night": true,
+    "exposure": -0.1,
+    "sat": 1.15,
+    "contrast": 0.1,
+    "bloom": 0.6,
+    "bloom_threshold": 0.9,
+    "bloom_size": 0.6,
+    "haze": {
+     "color": "#1a1c48",
+     "start": 34.0,
+     "scale": 60.0,
+     "max": 0.8
+    },
+    "dof": [
+     [
+      18.0,
+      0.5
+     ],
+     [
+      10.0,
+      2.5
+     ],
+     [
+      5.5,
+      5.0
+     ]
+    ],
+    "sun": {
+     "energy": 3.4,
+     "elev": 42.0,
+     "az": 35.0,
+     "color": "#c9d2ff",
+     "angle": 2.0
+    },
+    "ambient": {
+     "color": "#6a70d0",
+     "strength": 0.5
+    }
+   },
+   "props": [
+    {
+     "prop": "shadow_hand",
+     "pos": [
+      0,
+      0,
+      8.6
+     ],
+     "name": "hand",
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       0,
+       0,
+       0,
+       8.6,
+       0,
+       1.0
+      ],
+      [
+       0.02,
+       0,
+       0,
+       0,
+       8.6,
+       0,
+       1.0
+      ],
+      [
+       0.6,
+       0,
+       0,
+       0,
+       8.6,
+       0,
+       1.0
+      ],
+      [
+       2.187,
+       0,
+       0,
+       0,
+       8.799999999999999,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FOLLOW!",
+     "pos": [
+      0,
+      -5.0,
+      24.5
+     ],
+     "show": 0.0,
+     "size": 1.7,
+     "color": "#facc15",
+     "hide": 0.59
+    },
+    {
+     "text": "THE FINALE",
+     "pos": [
+      0,
+      -5.0,
+      24.5
+     ],
+     "show": 0.59,
+     "size": 1.7,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.59,
+     0.9
+    ],
+    [
+     "roar",
+     0.59,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -4,
+      3.0
+     ],
+     "size": [
+      14.6,
+      8,
+      24.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sizes": {
+  "zeke": 0.78,
+  "dad": 1.12,
+  "grandma": 0.95,
+  "teacher": 1.05,
+  "mailman": 1.05,
+  "gary": 0.95,
+  "mia": 0.85,
+  "kai": 0.85,
+  "jax": 0.95,
+  "zoe": 0.8,
+  "ben": 0.8,
+  "mayor": 1.1,
+  "stretch": 3.4,
+  "kidstretch": 0.86,
+  "dad2": 1.12,
+  "mayor2": 1.1,
+  "baker": 1.05,
+  "milo": 0.9,
+  "boxer": 0.9,
+  "mom": 1.08,
+  "lunchlady": 1.05,
+  "mayor0": 1.1,
+  "s_milo": 0.9,
+  "s_jax": 0.95,
+  "s_mayor": 1.1,
+  "s_mom": 1.08,
+  "s_grandma": 0.95,
+  "s_teacher": 1.05,
+  "s_mailman": 1.05,
+  "s_mia": 0.85,
+  "s_kai": 0.85,
+  "s_baker": 1.05,
+  "giant": 3.6
+ },
+ "belly": false
+}
