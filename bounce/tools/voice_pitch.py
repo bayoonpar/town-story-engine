@@ -1,6 +1,9 @@
 """Make the voice higher (or lower) without changing its speed: every word keeps its time, so no picture is drawn again.
 
     python bounce/tools/voice_pitch.py bounce/clips/<name> 3        (3 = semitones up; always counted from the voice as it was recorded)
+
+The tennis series has 3 (recorded flat). New videos already get "pitch" from settings.json when the voice is made (audio_tools/pitch.py):
+this tool then adds to that.
 """
 import json
 import os

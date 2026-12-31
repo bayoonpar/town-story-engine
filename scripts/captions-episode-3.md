@@ -3,6 +3,7 @@
 ## TikTok
 
 She stuffed my best friend in a HANDBAG 👜😭 and I'm the worst golfer in town. Wait for the egg... 🥚 Part 4 soon!
+🔍 Search "in this town sport" for the next episode!
 
 #roblox #robloxstory #golf #golftok #storytime
 
@@ -19,6 +20,7 @@ Penny is stuck as an albatross, and the Bogeyman's mom just stomped into town. T
 
 Missed Episodes 1 and 2? They're on my channel!
 Follow for Episode 4: Don't Yell FORE.
+🔍 Search "in this town sport" for the next episode!
 
 #roblox #robloxstory #golf #animation #shorts
 
@@ -33,6 +35,7 @@ Three heads. Six fists. One windmill that hits back. And Chip's shots always go 
 
 Send this to the worst golfer you know 😂
 Follow for Episode 4!
+🔍 Search "in this town sport" for the next episode!
 
 #roblox #robloxstory #golf #golfreels #animation
 

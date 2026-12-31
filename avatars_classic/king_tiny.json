@@ -1,0 +1,18 @@
+{
+  "name": "king_tiny",
+  "role": "King Putt without his crown and robe: he is tiny",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/painted_cast.py",
+  "body_colors": {
+    "head": "#EAB892",
+    "torso": "#EAB892",
+    "left_arm": "#EAB892",
+    "right_arm": "#EAB892",
+    "left_leg": "#EAB892",
+    "right_leg": "#EAB892"
+  },
+  "accessories": [
+    9343077757
+  ]
+}

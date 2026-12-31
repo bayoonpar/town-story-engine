@@ -1305,6 +1305,23 @@ def prop(p, fps=24):
                     w.rotation_euler = (0, math.radians(-sx * (30 + 25 * math.sin(i / fps * 2 * math.pi * rate))),
                                         math.radians(sx * 10))           # V-shaped, beating around 30 deg up
                     w.keyframe_insert("rotation_euler", frame=i + 1)
+        legs = [o for o in _all_children(r) if o.name.startswith("walkleg")]
+        if legs and p.get("path"):            # many-legged walkers (the ant): legs step while the body moves
+            ks = p["path"]
+
+            def _pos(q):
+                for a, b in zip(ks, ks[1:]):
+                    if a[0] <= q <= b[0]:
+                        u = (q - a[0]) / max(1e-6, b[0] - a[0])
+                        return [a[j] + (b[j] - a[j]) * u for j in (1, 2, 4)]
+                return [ks[-1][j] for j in (1, 2, 4)]
+            for i in range(int(ks[-1][0] * fps) + 2):
+                q = i / fps
+                on = p.get("legs_on") or math.dist(_pos(q), _pos(q + 1 / fps)) * fps > 1.5
+                for w in legs:
+                    s_ = math.sin(q * 2 * math.pi * p.get("leg_rate", 3.2) + math.pi * w["phase"]) if on else 0.0
+                    w.rotation_euler = (0, 0.12 * abs(s_), w["base"] + 0.42 * s_)
+                    w.keyframe_insert("rotation_euler", frame=i + 1)
         if p.get("kind") == "turkey" and p.get("path"):
             sc = p.get("scale", 1.0) * (p.get("size_mult", 1.0))
             MOVERS.append(dict(objs=_all_children(r), keys=[(k[0], k[1], k[2], k[4] if len(k) > 4 else z)

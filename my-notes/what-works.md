@@ -7,6 +7,8 @@ audience. New stories can be about any sport. Ideas so far: `scripts/sports-idea
 Handles seen on 30 Dec 2026: TikTok @in.this.town.sport, Instagram @inthistown_sport, YouTube name "In this town sport"
 (its handle could not be read). They differ, so the ending screens say SEARCH "in this town sport" instead (the owner's idea).
 For every new episode:
+0. The first words are "In this town", in the voice and as text, from the very first picture, and then the rule. (The owner, 30 Dec 2026:
+   every viral "in this town" video starts like that.) Surprise lines such as "My PE teacher just turned into a referee" come second.
 1. The most surprising moment is on screen in the first second.
 2. ONE opening. The owner stopped the A/B tests on 30 Dec 2026: they take too long. Golf Town episode 2 is the last test. Its winner
    (A danger or B surprise) is the kind of opening for every video after it. If it is too close to call, choose the stronger picture.
@@ -38,7 +40,7 @@ Instagram: Birdie Town 16.1 s average, 35% skipped in the first 3 s. "Lying abou
 | episode | opening A | opening B | still there at 3 s: A / B | winner |
 |---|---|---|---|---|
 | 2 The Albatross | "This monster just took my dad. And I'm a bird." | "My best friend just turned into a bird. And it's my fault." | | |
-| 3 Hole Nineteen | "That monster just put my best friend in her handbag." | "This windmill just hit my dad. And I'm next." | | not made yet |
+| 3 Hole Nineteen | "That monster just put my best friend in her handbag." | "This windmill just hit my dad. And I'm next." | | finished, not posted yet |
 | 4 Don't Yell FORE | "This giant baby bird thinks my dad is a worm." | "My whole class just turned into ducks." | | not made yet |
 | 5 The Last Mulligan | "This bird took my school. Now she has my dad." | "I just turned into a condor. To save my dad." | | not made yet |
 | Mini Golf 1 | "I'm smaller than a golf ball. And I'm inside a crocodile." | "My big sister just shrank. Now she's my little sister." | | not made yet |

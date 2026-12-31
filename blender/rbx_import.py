@@ -159,5 +159,11 @@ def import_avatar(avatar_dir, name=None):
         ob = make_mesh("%s_%s" % (name, a["name"]), a, mat, col)
         ob.parent = parts[a["part"]]
 
+    if data.get("finish") == "gold":                 # a golden statue (tools/gold_cast.py): shiny
+        for ob in col.objects:
+            for m in (ob.data.materials if ob.type == "MESH" else []):
+                b = next(n for n in m.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
+                b.inputs["Roughness"].default_value, b.inputs["Metallic"].default_value = 0.3, 0.45
+
     return dict(root=root, joints=joints, parts=parts, collection=col, height=data.get("height", 1.0),
                 type=data.get("rig", "R6"), root_part=data.get("root_part", "Torso"), data=data)
