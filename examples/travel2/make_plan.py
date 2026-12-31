@@ -53,12 +53,12 @@ b.sign("HOME", (-1.0, -0.6, 8.2), b.w(6), size=0.9, color=WHITE).sfx("ui_error",
 b = B("Because to get home, you have to bounce a ball for ten steps.", not_shown=FAKE)
 s_, e_ = b.w(4), b.w(12, 0.15)
 put(b, "dad", 5.0, 0.4, 70, "happy")
-tr = stride(b, "dad", (-4.2, 0.4), 0.0, e_, 0.24)
+tr = stride(b, "dad", (-3.2, 0.4), 0.0, e_, 0.24)
 bounce(b, "dad", per=0.42, track=tr, lib="dad_ball", loud=0.6, side=1)
 for i in range(5):
     q = s_ + (e_ - 0.1 - s_) * i / 4
-    b.sign(str(2 * i + 2), (4.0 - 2.1 * i, 0, 7.8), q, size=0.8, color=RED if i == 4 else GOLD).sfx("ui_pop", q, 0.7)
-b.sign("10 STEPS = HOME", (0, -1.0, 10.8), b.w(10), size=0.8, color=WHITE).sfx("ding", b.w(12), 0.8).shot(0, (3.0, 0.2, 0, 8.4, 3, 8.0), 0.58, 0, "ground").shot(b.w(4, -0.03), (0, 0, 0, 12.6, 3, 12.4), 0.62, 0, "ground", punch=b.w(12))
+    b.sign(str(2 * i + 2), (3.3 - 1.65 * i, 0, 7.8), q, size=0.66, color=RED if i == 4 else GOLD).sfx("ui_pop", q, 0.7)
+b.sign("10 STEPS = HOME", (0, -1.0, 10.6), b.w(10), size=0.66, color=WHITE).sfx("ding", b.w(12), 0.8).shot(0, (3.0, 0.2, 0, 8.4, 3, 8.0), 0.58, 0, "ground").shot(b.w(4, -0.03), (0, 0, 0, 14.0, 3, 12.4), 0.62, 0, "ground", punch=b.w(12))
 b = B("Dad can do that. I can't.")
 t = b.w(4)
 put(b, "dad", -2.4, 0, 8, "smug"); bounce(b, "dad", per=0.36, loud=0.6)
