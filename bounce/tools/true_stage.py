@@ -55,12 +55,12 @@ def slam(b, lib, x, y, t, s=1.0, h=26.0, T=0.26, loud=1.0, yaw=0, name=None, out
         P = [[0.0, x, y, yaw, z0, 0, s]] + P
     P += [[t + 0.06, x, y, yaw, 0.35 * s, 0, s], [t + 0.13, x, y, yaw, 0, 0, s]]
     if out is not None:
-        P += [[out, x, y, yaw, 0, 0, s], [out + 0.35, x, y, yaw, h, 0, s]]
+        P += [[out, x, y, yaw, 0, 0, s], [out + 0.3, x, y, yaw, 70, 0, s]]
     P.append([max(b.end, P[-1][0]) + 0.2] + P[-1][1:])
     P = [[round(p[0], 3)] + [round(v, 3) for v in p[1:]] for p in P]
     P = [p for i, p in enumerate(P) if not i or p[0] > P[i - 1][0]]
-    b.prop(lib, (x, y, P[0][4]), name=name or lib, scale=s, yaw=yaw, path=P)
-    return b.fx("dust", t, x + 2.6 * s, y + 1.0, 0.3, 0.6).fx("dust", t, x - 2.6 * s, y + 1.0, 0.3, 0.6).sfx("whoosh", max(0, t - T), 0.8 * loud).sfx("thud", t, loud).sfx("metal_heavy", t, 0.35 * loud)
+    b.prop(lib, (x, y, P[0][4]), name=name or lib, scale=s, yaw=yaw, path=P, **({"show": round(t - T, 3)} if t > T else {}))
+    return b.fx("dust", t, x, y - 3.4 * s, 0.2, 0.5).sfx("whoosh", max(0, t - T), 0.8 * loud).sfx("thud", t, loud).sfx("metal_heavy", t, 0.35 * loud)
 
 
 def pop(b, lib, x, y, z, t, s=1.0, yaw=0, name=None, hide=None, sound="ui_pop", loud=0.8):
@@ -72,4 +72,9 @@ def pop(b, lib, x, y, z, t, s=1.0, yaw=0, name=None, hide=None, sound="ui_pop", 
 
 
 def finish(**kw):
+    import plan_writer
+    for b in plan_writer.beats:                            # the small caddie is filmed close up: dust balls would look like snowballs
+        for a in b["do"]:
+            if a["do"] == "hop":
+                a["puff"] = 0
     _finish(**kw)

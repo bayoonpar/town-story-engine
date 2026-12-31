@@ -12,14 +12,14 @@ b = B("In this town, if you carry the bags, you never get to play. Ever.", LOT, 
 r, e = b.w(5) + 0.06, b.w(13)
 put(b, "eddie", 0, 1.6, 0, "scream")
 bag(b)
-slam(b, "leg_harry", 3.5, 0.4, 0.12, out=r - 0.12)
-slam(b, "leg_ted", -3.5, 0.4, 0.5, out=r - 0.12)
-b.do("eddie", "hop", 0.14, face="scream").do("eddie", "hop", 0.52, face="terror")
+slam(b, "leg_harry", 3.5, 0.4, 0.05, h=20, out=r - 0.12)
+slam(b, "leg_ted", -3.5, 0.4, 0.42, out=r - 0.12)
+b.do("eddie", "hop", 0.05, face="scream").do("eddie", "hop", 0.44, face="terror")
 pose(b, "eddie", 0.0, "hands_on_head", "scream")
-pose(b, "eddie", r + 0.3, STRAP, "shock").do("eddie", "look", r + 0.35, turn=0, nod=-20).do("eddie", "face", e, face="sad")
+pose(b, "eddie", r + 0.3, STRAP, "shock").do("eddie", "look", r + 0.35, turn=0, nod=-20).do("eddie", "look", b.w(8, 0.15), turn=0, nod=0).do("eddie", "face", b.w(8), face="worried").do("eddie", "hop", b.w(10), face="cry").do("eddie", "face", e, face="sad")
 slam(b, "rule_board", 0, -2.6, r + 0.2, T=0.3, h=20)
 b.sign("EVER!", (0, -1.2, 12.9), e, size=1.35, color=RED).sfx("ui_error", e, 0.8)
-b.shot(0, (0, 0.6, 0, 7.6, 5, 7.4), 0.66, 0, "ground", kick=0.12).shot(r, (0, -1.6, 0, 10.0, 4, 14.0), 0.62, 0, "ground", kick=r + 0.2)
+b.shot(0, (0, 0.6, 0, 6.0, 5, 6.4), 0.66, 0, "ground", kick=0.05).shot(r, (0, -1.6, 0, 10.0, 4, 14.0), 0.62, 0, "ground", kick=r + 0.2).shot(b.w(8, 0.1), (0, 1.2, 0, 5.4, 3, 5.6), 0.56, 0, "chest").shot(e - 0.03, (0, -1.6, 0, 10.0, 4, 14.4), 0.64, 0, "ground", kick=e)
 
 # 1 two giants
 b = B("Then two giants came to town.", LOT)
@@ -148,19 +148,21 @@ b.sign("!", (-3.7, -0.4, 5.6), m, size=1.0, color=GOLD).sfx("boing", m, 0.7).sho
 b = B("Four rounds later, Harry, Ted and Francis all had the same score.", CLUB)
 h, t, f, c = b.w(3), b.w(4), b.w(6), b.w(7)
 b.prop("score_board", (0, -2.2, 0), name="scores", hide=round(c - 0.03, 3))
-for z, k in ((6.9, h), (4.75, t), (2.6, f)):
-    b.sign("304", (-2.6, -1.4, z), k, c - 0.03, 1.15, GOLD).sfx("wood_knock", k, 0.8)
+for z, k in ((9.7, h), (7.55, t), (5.4, f)):
+    b.sign("304", (-2.5, -1.4, z), k, c - 0.03, 1.05, GOLD).sfx("wood_knock", k, 0.8)
 b.sfx("rise", 0.1, 0.7).sfx("ui_error", c + 0.05, 0.6)
-for x, y, z, s in ((6.4, -14, 21.5, 2.0), (-6.4, -14, 21.5, 2.0), (1.6, -5.0, 7.8, 1.3)):
+for x, y, z, s in ((6.4, -14, 21.5, 2.0), (-6.4, -14, 21.5, 2.0), (1.6, -0.6, 7.4, 1.1)):
     b.sign("304", (x, y, z), c, None, s, GOLD)
 put(b, "harry", 7.6, -16, 25, "shock"); put(b, "ted", -7.6, -16, -25, "shock")
-put(b, "francis", 1.6, -4.0, 0, "shock"); put(b, "eddie", -1.8, -3.4, 0, "joy")
-bag(b, show=round(c - 0.03, 3))
-for n in ("harry", "ted", "francis", "eddie"):
+put(b, "francis", 1.6, 0.4, 0, "worried"); put(b, "eddie", -1.8, 0.8, 0, "happy")
+bag(b)
+for i, k in enumerate((h, t, f)):
+    b.do("eddie", "hop", k, face="joy").do("francis", "face", k, face=("worried", "shock", "joy")[i])
+for n in ("harry", "ted"):
     b.do(n, "hide", 0).do(n, "show", c - 0.03)
 pose(b, "harry", c, "hands_on_head", "scream"); pose(b, "ted", c + 0.08, "hands_on_head", "scream")
 pose(b, "francis", c, "hands_on_head", "shock").do("eddie", "hop", c + 0.3, face="joy").do("eddie", "hop", c + 0.8, face="joy")
-b.shot(0, (0, -2, 0.6, 10.2, 2, 10.6), 0.64, 0, "chest").shot(c - 0.03, (0, -9, 0, 23, 8, 25), 0.72, 0, "ground", kick=c + 0.05)
+b.shot(0, (0, -1, 0, 11.0, 3, 14.0), 0.66, 0, "ground").shot(c - 0.03, (0, -7, 0, 23, 12, 25), 0.72, 0, "ground", kick=c + 0.05)
 b = B("One last round to settle it.")
 t = b.w(5)
 put(b, "harry", 7.4, -12, 25, "evil"); put(b, "ted", -7.4, -12, -25, "evil")
@@ -177,13 +179,13 @@ t = b.w(6)
 put(b, "eddie", 0, 1.8, 0, "worried").do("eddie", "look", 0.2, turn=30, nod=-16).do("eddie", "look", 0.6, turn=-30, nod=-16).do("eddie", "face", b.w(4), face="terror")
 bag(b)
 pose(b, "eddie", t, "hands_on_head", "scream")
-for n, x, y, x1, y1 in (("boss1", 9.0, -1.0, 3.7, -0.2), ("boss2", -9.0, -1.0, -3.7, -0.2), ("boss3", 0, -12.0, 0, -4.6)):
+for n, x, y, x1, y1 in (("boss1", 7.4, -1.0, 3.7, -0.2), ("boss2", -7.4, -1.0, -3.7, -0.2), ("boss3", 0, -10.0, 0, -4.6)):
     put(b, n, x, y, 0, "furious")
     b.d["place"][n][2] = 35 if x > 0 else -35 if x < 0 else 0
     stride(b, n, (x1, y1), 0.0, t, 0.22, 26, False, "step_grass")
     b.do(n, "look", t, turn=0, nod=26)
     pose(b, n, t, GRAB, "evil")
-b.sfx("rise", 0.0, 0.9).sfx("crowd_gasp", t, 0.8).sfx("thud", t, 0.8).shot(0, (0, 0, 0, 10.6, 5, 8.6), 0.64, 0, "ground").shot(b.w(5), (0, 0.6, 0, 7.6, 4, 8.6), 0.62, 0, "ground", kick=t)
+b.sfx("rise", 0.0, 0.9).sfx("crowd_gasp", t, 0.8).sfx("thud", t, 0.8).shot(0, (0, 0, 0, 8.8, 5, 8.0), 0.64, 0, "ground").shot(b.w(5), (0, 0.6, 0, 7.6, 4, 8.6), 0.62, 0, "ground", kick=t)
 b = B("They wanted somebody with experience on that bag.")
 x, y = b.w(4), b.w(7)
 put(b, "expert", 6.0, -0.4, 40, "smug")
@@ -244,9 +246,12 @@ for who, txt, col, line in (("ted", "78", "#ffffff", "Ted, seventy-eight."), ("h
     put(b, who, 0, -9, 0, "evil")
     pose(b, who, 0, HIPS, "evil")
     pose(b, who, k, "hands_on_head", "scream")
-    b.do(who, "shrink", k + 0.18, to=1.0, dur=0.42).do(who, "face", k + 0.55, face="cry")
-    b.sign(txt, (0, -8.0, 21.6), k, size=3.4, color=RED).sfx("thud", k, 1.0).sfx("ui_drop", k + 0.2, 1.0).fx("dust", k + 0.55, 0, -7.5, 0.3, 0.6)
+    b.do(who, "shrink", k + 0.08, to=1.0, dur=0.3).do(who, "face", k + 0.42, face="cry")
+    cut = k + 0.42 if who == "harry" else None
+    b.sign(txt, (0, -8.0, 21.6), k, cut, 3.4, RED).sfx("thud", k, 1.0).sfx("ui_drop", k + 0.1, 1.0)
     b.shot(0, (0, -8, 0, 15, 7, 25), 0.7, 0, "ground", kick=k)
+    if cut:
+        b.sign(txt, (0, -9.4, 7.4), cut, size=1.3, color=RED).shot(cut, (0, -9, 0, 6.4, 3, 8.0), 0.64, 0, "ground")
 
 b = B("And the boy who carried the bags? Seventy-two.", GREEN, not_shown={"carried": "Eddie stands there with the bag on his back; Francis is the boy who used to carry them"})
 s = b.w(7)
@@ -276,7 +281,7 @@ cheer(b)
 put(b, "francis", 1.5, 0, 0, "joy"); put(b, "eddie", -1.5, 0.6, 0, "joy")
 bag(b)
 pose(b, "francis", 0.05, UPS, "joy").do("eddie", "hop", r, face="joy")
-b.sign("TRUE STORY", (0, -1.0, 8.8), r, size=1.45, color=RED).sfx("thud", r, 1.0).sfx("crowd_cheer", 0, 0.8).shot(0, (0, -1.4, 0, 9.6, 5, 10.0), 0.64, 0, "ground", kick=r)
+b.sign("TRUE STORY", (0, -1.0, 8.8), r, size=1.25, color=RED).sfx("thud", r, 1.0).sfx("crowd_cheer", 0, 0.8).shot(0, (0, -1.4, 0, 9.6, 5, 10.0), 0.64, 0, "ground", kick=r)
 b = B("Francis Ouimet. Nineteen thirteen.", CLUB)
 o, y = b.w(1), b.w(2)
 cheer(b)
@@ -293,7 +298,7 @@ pose(b, "francis", 0.02, {"arms.swing": [160, 160], "arms.raise": [-16, -16]}, "
 b.prop("silver_cup", (0, 0.2, 6.0), name="cup", scale=0.78, path=[[0, 0, 0.2, 0, 5.6, 0, 0.78], [round(u, 3), 0, 0.2, 0, 5.7, 0, 0.78], [round(u + 0.12, 3), 0, 0.2, 0, 6.3, 0, 0.86], [round(u + 0.3, 3), 0, 0.2, 0, 5.7, 0, 0.8], [round(b.end + 0.2, 3), 0, 0.2, 0, 5.7, 0, 0.8]])
 cycle(b, "harry", CLAP, 0.0, None, 0.16, "happy"); cycle(b, "ted", CLAP, 0.08, None, 0.16, "happy")
 b.do("eddie", "hop", f, face="joy").do("eddie", "hop", u, face="joy")
-b.sign("FIRST AMATEUR", (0, -1.0, 11.0), f, u, 1.05, GOLD).sign("US OPEN WINNER", (0, -1.0, 11.0), u, None, 1.0, GOLD)
+b.sign("FIRST AMATEUR", (0, -1.0, 11.0), f, u, 0.88, GOLD).sign("US OPEN WINNER", (0, -1.0, 11.0), u, None, 0.85, GOLD)
 b.fx("confetti", f, 0, 0, 9).fx("sparkle", u, 0, 1.6, 7.4).sfx("crowd_cheer", 0.1, 0.9).sfx("sparkle", u, 0.8)
 b.shot(0, (0, 0, 0, 9.6, 4, 11.4), 0.66, 0, "ground", punch=f).shot(b.w(4), (0, 0, 0, 7.4, 4, 11.8), 0.66, 0, "ground", punch=u)
 

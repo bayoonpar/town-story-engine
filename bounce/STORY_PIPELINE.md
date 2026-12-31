@@ -572,3 +572,12 @@ Have 10 GB free (`df -h .`) before a `final`. A full disk cuts pictures short: r
 - `"look"` of a beat can be a dictionary of single settings (sun height, brightness), not only a name.
 - White dust balls near the camera look like snowballs: put the dust behind the feet and keep it at size 0.6 or less. Somebody flat on the ground needs a `high` shot.
 - **Examples:** `examples/boxing1` to `boxing5`.
+
+## True story parts (Francis Ouimet, 1913)
+
+- **Characters** (`tools/true_cast.py`): `harry` and `ted` (champions: play them at size 3.4, eighteen studs high), `francis`, `eddie` (the small caddie: size 0.52). Made-up faces, no badges.
+- **Props** (`render/bag_kit.py`): `golf_bag`, `bag_back` (worn: it hangs behind somebody), `leg_harry` and `leg_ted` (giant legs with golf shoes), `rule_board`, `low_board`, `score_board`
+  (the numbers are signs at x -2.6), `gold_cup`, `silver_cup`, `calendar_june`, `calendar_sept`, `green_slab` (a piece of golf course).
+- **Staging helpers:** `tools/true_stage.py`: `slam` (something heavy drops out of the sky), `pop`, `bag`, `cycle`, and `CLAP`, `STOP`, `GRAB`.
+- A normal person in front of two giants stands well back (y about -3 to -7), or the camera cuts the feet off.
+- **Facts first:** `scripts/true/<name>-facts.md` lists every fact with two sources, and what was left out. **Example:** `examples/ouimet`.

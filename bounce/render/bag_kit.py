@@ -72,10 +72,10 @@ def rule_board(k):                                           # the town's rule: 
 
 
 def score_board(k):                                          # three names; the numbers come as separate signs at x -2.6
-    _board(k, 9.8, 9.0, 1.2, "#145c39")
-    k.box((9.1, 0.3, 1.7), (0, 0.2, 8.9), GOLD, bevel=0.08)
-    G._label(k, "SCORES", (0, 0.4, 8.9), 1.2, "#3a2416")
-    for body, z in (("HARRY", 6.9), ("TED", 4.75), ("FRANCIS", 2.6)):
+    _board(k, 9.8, 9.0, 4.0, "#145c39")
+    k.box((9.1, 0.3, 1.7), (0, 0.2, 11.7), GOLD, bevel=0.08)
+    G._label(k, "SCORES", (0, 0.4, 11.7), 1.2, "#3a2416")
+    for body, z in (("HARRY", 9.7), ("TED", 7.55), ("FRANCIS", 5.4)):
         o = G._label(k, body, (4.2, 0.36, z), 0.98, "#ffffff")
         o.data.align_x = "LEFT"
 
