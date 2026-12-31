@@ -1,0 +1,18 @@
+{
+  "name": "champ",
+  "role": "the fastest runner in town: red shirt, number 1, golden headband (narrator of The Hungry Bed)",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/true_cast.py",
+  "body_colors": {
+    "head": "#A0704B",
+    "torso": "#A0704B",
+    "left_arm": "#A0704B",
+    "right_arm": "#A0704B",
+    "left_leg": "#A0704B",
+    "right_leg": "#A0704B"
+  },
+  "accessories": [
+    14603381296
+  ]
+}
