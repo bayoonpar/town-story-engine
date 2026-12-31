@@ -635,7 +635,8 @@
     "bug:antennae",
     "verb:pop",
     "prop:handbag_open",
-    "creature:bogeyman"
+    "creature:bogeyman",
+    "prop:jar_lid"
    ]
   },
   {
@@ -1000,7 +1001,11 @@
    ],
    "need": [
     "creature:dog",
-    "prop:ace_dog"
+    "prop:ace_dog",
+    "prop:milo_dog",
+    "prop:milo_dog_bow",
+    "prop:teacher_dog",
+    "prop:mayor_dog"
    ]
   },
   {

@@ -6,7 +6,7 @@ import mini_stage
 import plan_writer
 from mini_stage import finish as _finish, open_clip, put  # noqa: F401
 from plan_writer import B as _B
-from swim_poses import BACK, CRAWL, DOGGY, FLOAT_STAR, FLY, FROG, KICK, SINK  # noqa: F401
+from swim_poses import BACK, BACK_UP, CRAWL, DOGGY, FLOAT_STAR, FLY, FROG, KICK, SINK  # noqa: F401
 from tennis_staging import T, cycle, dog as _dog, faces, hearts, hopper, pose, shake  # noqa: F401
 from football_staging import puff as _puff
 
@@ -171,6 +171,12 @@ def walk(b, who, to, t0, t1, step=0.26, lift=28, sound="step_concrete"):
     return b.do(who, "pose", t1, pose={"legs.swing": [0, 0]}, keep=True)
 
 
+def sizes(b, **kw):
+    """Somebody is bigger or smaller in this beat only: sizes(b, milo=0.7)."""
+    b.d.setdefault("sizes", dict(SIZE)).update(kw)
+    return b
+
+
 def touch(b, *pairs, t0=-1, t1="end"):
     for x, y in pairs:
         b.d.setdefault("contacts", []).append([x, y, t0, t1])
@@ -190,3 +196,20 @@ def finish(**kw):
             if p.get("path") and p["path"][0][0] < 0:
                 p["path"] = [k for k in p["path"] if k[0] >= 0]
     _finish(cast=CAST, extras=("max", "dot"), **kw)
+
+
+def arc(b, lib, *legs, scale=1.0, name=None, show=0.0, hide=None, end=None):
+    """Something that jumps: legs (t0, t1, (x, y, z), (x, y, z), height, yaw0, yaw1, pitch0, pitch1); stays where it lands."""
+    P = []
+    for (a, e, p, q, h, y0, y1, r0, r1) in legs:
+        n = max(2, int(round((e - a) * 24)))
+        for i in range(n + 1):
+            u = i / n
+            t = round(a + (e - a) * u, 3)
+            if P and t <= P[-1][0]:
+                continue
+            P.append([t] + [round(p[k] + (q[k] - p[k]) * u, 3) for k in (0, 1)] + [round(y0 + (y1 - y0) * u, 2), round(p[2] + (q[2] - p[2]) * u + 4 * h * u * (1 - u), 3), round(r0 + (r1 - r0) * u, 2), scale])
+    if P[-1][0] < b.end:
+        P.append([round(b.end + 0.1, 3)] + P[-1][1:])
+    kw = {} if hide is None else {"hide": round(hide, 3)}
+    return b.prop(lib, legs[0][2], name=name or lib, path=P, scale=scale, show=round(show, 3), **kw)

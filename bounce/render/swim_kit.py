@@ -4,7 +4,7 @@ Sets (actors around the origin, camera on +y):
   swim_pool    the town pool on a sunny day. The deck is z 0; the hole is x -14..14, y -34..-4, 9 deep and EMPTY: put the prop
                pool_water in it at z -0.3 (it can go up and down). Lifeguard's chair at (18, -12) (sit on "chair"), hut at (-20, -11).
   swim_moon    the same at night (prop pool_water_night, it glows).
-  swim_hut     inside the hut: shelves full of jars, one small window, a door with a dog flap in the right wall (x -10), a chair ("chair").
+  swim_hut     inside the hut: shelves full of jars, one small window, a dog flap in the wall at x 11 (left on the screen), a chair ("chair").
   swim_bottom  the bottom of the empty deep end: tiled walls, the plughole at (4, -5). Old sign: prop old_sign at (0, -13.4, 3).
   swim_deep    the same place full of water: blue, light rays, the surface far above.
 Props: see PROPS at the bottom; sizes in core/propinfo.py.
@@ -459,7 +459,7 @@ def hut(rng):
             k0 += 1
             r.location, r.scale = (x + rng.uniform(-0.15, 0.15), -5.7, z), (0.98,) * 3
             r.rotation_euler = (0, 0, rng.uniform(-0.25, 0.25))
-    S.box("sw_glow", (0, 1.5, 18.6), (1.4, 1.4, 1.6), emit_mat("sw_glowm", "#ffd98a", 5.0), bevel=0.3)
+    S.box("sw_glow", (0, 1.5, 23.5), (1.4, 1.4, 1.6), emit_mat("sw_glowm", "#ffd98a", 5.0), bevel=0.3)
     _lamp((0, 2.5, 12.0), 2600, "#ffcf8a", 1.2)
     _lamp((8, 3.0, 6.0), 700, "#8fb4ff", 1.2)
     for i, z in enumerate(SHELVES):
@@ -676,6 +676,15 @@ def lever_arm(k):
     k.sphere(0.62, (0, 0.1, 3.6), RED, rough=0.3, emit=0.2)
 
 
+def picket_fence(k):
+    """White garden fence, 11 wide, 3 tall."""
+    for i in range(11):
+        k.box((0.72, 0.16, 2.7), (-5 + i, 0, 1.35), "#f8fafc", bevel=0.05, rough=0.8)
+        k.box((0.5, 0.15, 0.5), (-5 + i, 0, 2.7), "#f8fafc", rot=(0, 45, 0), bevel=0.04, rough=0.8)
+    for z in (0.8, 2.1):
+        k.box((11, 0.14, 0.34), (0, -0.14, z), "#dbe4ee", bevel=0.04, rough=0.8)
+
+
 def big_plug(k):
     """The plug of the pool: 3 wide, with a ring and a chain up to z 7."""
     k.cyl(1.5, 0.9, (0, 0, 0.45), "#1b1d24", r2=1.75, rough=0.6)
@@ -837,7 +846,7 @@ def lane_float(k):
         k.sphere(0.09, (sx * 0.22, 1.06, 1.66), "#111111")
 
 
-PROPS = {f.__name__: f for f in (foam, magic_puff, bfly_blue, bfly_wings, jar, jar_open, jar_kai, jar_milo, jar_lid, jar_heap, pool_water, pool_water_night, flood_water, town_water, big_wave, whirl, bubbles,
+PROPS = {f.__name__: f for f in (foam, picket_fence, magic_puff, bfly_blue, bfly_wings, jar, jar_open, jar_kai, jar_milo, jar_lid, jar_heap, pool_water, pool_water_night, flood_water, town_water, big_wave, whirl, bubbles,
                                  rain_curtain, float_board, float_blue, flippers, bug_net, dog_lead, wave_lever, lever_arm, big_plug, old_sign, old_sign_free, old_sign_style,
                                  milo_dog, milo_dog_bow, teacher_dog, mayor_dog, croc_eyes, jax_fish, fish_bowl, lane_float)}
 PROPS.update(TINY)

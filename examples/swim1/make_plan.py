@@ -79,7 +79,7 @@ swim(b, "kai", KICK, (10, -8.0), (-10, -8.0), 0, w + 0.3, step=0.12, yaw=-42, wa
 mover(b, "float_board", [(0, 8.0, -6.0, -0.6, -42, 80), (w + 0.3, -12.0, -6.0, -0.6, -42, 80)], 0.85, name="floatk")
 for i in range(5):
     splash(b, 0.25 + 0.42 * i, 10 - 20 * (0.25 + 0.42 * i) / (w + 0.3) + 3.4, -10.0, 0.8, loud=0.25)
-b.sfx("whoosh", f, 1.0).shot(0, (4.6, -5, -0.4, 9.4, 4, 5.4), 0.6, 0, "chest", move="hold").shot(f - 0.06, "kai", 0.5, 8, "chest", move="hold", follow=True)
+b.sfx("whoosh", f, 1.0).shot(0, (2.6, -5, -0.4, 9.4, 4, 5.4), 0.6, 0, "chest", move="hold").shot(f - 0.06, "kai", 0.5, 8, "chest", move="hold", follow=True)
 
 # ------------------------------------------------------------------ the big race
 b = B("On Saturday, it was the big race. And Jax had flippers.", POOL)
@@ -172,7 +172,7 @@ b.do("guard", "nod", f).sfx("ui_drop", f, 0.6).shot(0, (0.4, -0.6, 0, 7.8, 3, 7.
 # ------------------------------------------------------------------ the hut
 b = B("That night, I followed him to his hut.", MOON)
 f, h = T(b, "followed"), T(b, "hut")
-faces(b, guard="evil", milo="worried").at(guard=(-10.5, -1.6, 72), milo=(-4.6, 0.6, 62))
+faces(b, guard="evil", milo="worried").at(guard=(-10.5, -1.6, -72), milo=(-4.6, 0.6, -62))
 walk(b, "guard", (-14.6, -2.0), 0, b.end, 0.3)
 b.prop("jar_kai_in", (-9.2, -1.4, 2.6), name="jar", scale=0.7, path=[[0, -11.6, 0.2, 0, 1.4], [b.end, -15.7, -0.2, 0, 1.4]])
 walk(b, "milo", (-8.4, 0.4), 0, b.end, 0.2, 22)
@@ -214,8 +214,8 @@ s = b.w(6, 0.55)
 faces(b, milo="scream", guard="evil").at(milo=(1.7, 0.8, 0), guard=(-1.5, -2.0, 12)).do("guard", "hide", 0).do("guard", "show", s)
 b.prop("jar_milo", (0, 3.0, 0), name="jar", scale=1.25, hide=round(s, 3))
 pose(b, "milo", s + 0.1, "hands_on_head", "scream")
-b.do("guard", "hold", 0, item="bug_net", arm="down")
-pose(b, "guard", s, {"rarm.swing": 150, "rarm.raise": 14}, "evil")
+mover(b, "bug_net", [(s, 0.3, -1.2, 4.6, 90, 4), (s + 0.7, 0.3, -1.2, 4.6, 90, 12), (b.end - 0.25, 0.3, -1.2, 4.6, 90, 16), (b.end, 0.6, -0.6, 4.4, 90, 40)], 0.85, name="net", show=s, wob=1)
+pose(b, "guard", s, {"rarm.swing": 165, "rarm.raise": 0}, "evil")
 b.sfx("ui_error", n, 0.9).sfx("thud", s, 1.2).sfx("rise", s, 0.9)
 b.shot(0, (0, 3.0, 0, 3.6, 2, 4.4), 0.6, 0, "chest", punch=n).shot(s, (0.2, -0.6, 0, 7.0, 4, 10.4), 0.64, 0, "ground", kick=s)
 finish()

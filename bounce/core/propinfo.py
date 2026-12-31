@@ -147,6 +147,7 @@ PROPS = {
     "rain_curtain": dict(size=(1, 1, 0.1)),
     "magic_puff": dict(size=(4.6, 3.6, 5.6)),
     "bfly_blue": dict(size=(3.0, 0.6, 4.0)),
+    "picket_fence": dict(size=(11.0, 0.5, 3.0)),
     "foam": dict(size=(5.0, 5.0, 0.2)),
     "float_board": dict(size=(2.6, 0.5, 3.8)),
     "float_blue": dict(size=(2.6, 0.5, 3.8)),

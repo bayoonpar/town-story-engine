@@ -104,6 +104,7 @@ LOOKS["poolnight"] = dict(LOOKS["dusk"], exposure=0.1, bloom=0.6, bloom_threshol
                           dof=((18.0, 0.0), (10.0, 2.5), (5.5, 5.0)), night=True,
                           sun=dict(energy=1.9, elev=52.0, az=-28.0, color="#c9d6ff", angle=4.0), ambient=dict(color="#6f82dc", strength=0.62),
                           sky=[(0.0, "#3a4fa6"), (0.12, "#26357f"), (0.45, "#141b4d"), (1.0, "#090c2a")], clouds=[(0.5, "#2c3a80"), (0.75, "#4a5cab")])
+LOOKS["pooldark"] = dict(LOOKS["poolnight"], exposure=-1.7, bloom=0.9, sun=dict(energy=0.9, elev=60.0, az=-10.0, color="#9db4ff", angle=4.0), ambient=dict(color="#4f63c4", strength=0.4))         # the bottom of the empty pool, something is down there
 LOOKS["hut"] = dict(LOOKS["room"], exposure=0.25, bloom=0.55, bloom_threshold=0.85, ambient=dict(color="#a58fc4", strength=0.5), night=True)          # the lifeguard's hut: one warm lamp
 LOOKS["deep"] = dict(LOOKS["day"], exposure=0.05, sat=1.15, bloom=0.5, haze=dict(color="#0b63b8", start=9.0, scale=34.0, max=0.9),                         # under water
                      dof=((18.0, 0.0), (10.0, 1.5), (5.5, 3.5)),
