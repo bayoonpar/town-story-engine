@@ -1,0 +1,14 @@
+{
+  "use": "swimming: the town pool at night, lamps on (prop pool_water_night at z -0.3)",
+  "look": "poolnight",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -36,
+    24,
+    10
+  ],
+  "lanes": [],
+  "spots": []
+}

@@ -899,13 +899,17 @@ def build_beat(plan, i):
                     q = t0 + (dur + 0.05 - t0) * j / n
                     s_ = a.size_at(q)
                     hop = abs(math.sin((q - t0) * 11)) if pr.get("waddle") else 0.0
+                    grow = 1.0 if "pop" not in pr else max(0.01, min(1.0, (q - at(pr["pop"])) / 0.12) + 0.45 * max(0.0, 1 - abs(q - at(pr["pop"]) - 0.2) / 0.12))
+                    up = a.world(q)["loc"][2] if pr.get("lift") else 0.0      # "lift": also up and down with him (flying, swimming); "pop": it grows out of him then
                     keep.append((q, a.value("root.x", q), a.value("root.y", q), a.value("root.yaw", q),
-                                 (pr.get("z", 0.0) + 0.3 * hop) * s_, 0.0, pr.get("scale", 1.0) * s_))
+                                 (pr.get("z", 0.0) + 0.3 * hop) * s_ + up, 0.0, pr.get("scale", 1.0) * s_ * grow))
                 lp["path"] = keep
             if lp.get("path"):
                 for k_ in range(len(lp["path"])):    # pad z with the prop's own height so 4-value keys keep it
                     if len(lp["path"][k_]) == 4:
                         lp["path"][k_] = lp["path"][k_] + (pz,)
+            if pr.get("flap"):          # how fast its wings beat (render/sets.py: empties called bugwing_*)
+                lp["flap"] = pr["flap"]
             if pr.get("show") is not None or pr.get("hide") is not None:      # {"show": "w3", "hide": "w9"}
                 sh = at(pr["show"]) if pr.get("show") is not None else 0.0
                 lp["vis"] = [[0.0, sh <= 0.0]] + ([[sh, True]] if sh > 0 else [])

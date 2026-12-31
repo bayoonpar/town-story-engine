@@ -100,6 +100,15 @@ LOOKS["lost"] = dict(LOOKS["dusk"], exposure=0.05, bloom=0.7, bloom_threshold=0.
                      sun=dict(energy=2.3, elev=58.0, az=-25.0, color="#e9edff", angle=5.0),
                      ambient=dict(color="#8f9be6", strength=0.62),
                      sky=[(0.0, "#7f93d2"), (0.12, "#4d5ea6"), (0.45, "#242c66"), (1.0, "#0e1238")], clouds=[(0.5, "#46549a"), (0.75, "#8797d8")])
+LOOKS["poolnight"] = dict(LOOKS["dusk"], exposure=0.1, bloom=0.6, bloom_threshold=0.85, haze=None,           # the swimming pool at night: a glowing blue pool, faces stay easy to read
+                          dof=((18.0, 0.0), (10.0, 2.5), (5.5, 5.0)), night=True,
+                          sun=dict(energy=1.9, elev=52.0, az=-28.0, color="#c9d6ff", angle=4.0), ambient=dict(color="#6f82dc", strength=0.62),
+                          sky=[(0.0, "#3a4fa6"), (0.12, "#26357f"), (0.45, "#141b4d"), (1.0, "#090c2a")], clouds=[(0.5, "#2c3a80"), (0.75, "#4a5cab")])
+LOOKS["hut"] = dict(LOOKS["room"], exposure=0.25, bloom=0.55, bloom_threshold=0.85, ambient=dict(color="#a58fc4", strength=0.5), night=True)          # the lifeguard's hut: one warm lamp
+LOOKS["deep"] = dict(LOOKS["day"], exposure=0.05, sat=1.15, bloom=0.5, haze=dict(color="#0b63b8", start=9.0, scale=34.0, max=0.9),                         # under water
+                     dof=((18.0, 0.0), (10.0, 1.5), (5.5, 3.5)),
+                     sun=dict(energy=2.2, elev=76.0, az=-20.0, color="#c8f2ff", angle=8.0), ambient=dict(color="#58b4ff", strength=0.8),
+                     sky=[(0.0, "#0a4f9e"), (0.5, "#1b86d6"), (1.0, "#7fdcff")], clouds=[(0.5, "#1b86d6"), (0.75, "#1b86d6")])
 LOOKS["white"] = dict(LOOKS["day"], haze=dict(color="#ffffff", start=8.0, scale=14.0, max=1.0), ambient=dict(color="#ffffff", strength=0.95),
                       sun=dict(energy=1.6, elev=70.0, az=-20.0, color="#ffffff", angle=12.0),
                       sky=[(0.0, "#ffffff"), (1.0, "#ffffff")], clouds=[(0.5, "#ffffff"), (0.75, "#ffffff")])
