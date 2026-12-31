@@ -2,8 +2,8 @@
 
     python bounce/tools/voice_pitch.py bounce/clips/<name> 3        (3 = semitones up; always counted from the voice as it was recorded)
 
-The tennis series has 3 (recorded flat). New videos already get "pitch" from settings.json when the voice is made (audio_tools/pitch.py):
-this tool then adds to that.
+The tennis series has 3. Other videos do not need this: audio_tools/mix.py makes every voice 2 higher by itself (settings.json "pitch"), and
+leaves a voice alone when this tool was used on it, so the number here is the total.
 """
 import json
 import os

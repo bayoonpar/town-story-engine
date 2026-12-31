@@ -1,0 +1,18 @@
+{
+  "name": "zeke_dad",
+  "role": "Zeke's dad (basketball shirt number 10)",
+  "height": 1.2,
+  "painted": true,
+  "made_by": "tools/painted_cast.py",
+  "body_colors": {
+    "head": "#A9764F",
+    "torso": "#A9764F",
+    "left_arm": "#A9764F",
+    "right_arm": "#A9764F",
+    "left_leg": "#A9764F",
+    "right_leg": "#A9764F"
+  },
+  "accessories": [
+    78195816190825
+  ]
+}

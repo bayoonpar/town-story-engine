@@ -150,6 +150,13 @@ def cmd_check(a):
     st = _story(d)
     bad = 0
     sys.path.insert(0, os.path.join(B, "tools"))
+    tp = os.path.join(d, "timings.json")
+    if os.path.exists(tp):                  # owner's rule 30 Dec 2026: every episode opens on the words "In this town"
+        tw = json.load(open(tp, encoding="utf8"))
+        said = [w.strip('".,!?;:').lower() for w in tw["words"][:3]]
+        if said not in (["in", "this", "town"], ["in", "this", "world"]) or tw["times"][2][1] > 1.0:
+            bad += 1
+            print("OPENING: the first second must say \"In this town\". It says: %s" % " ".join(tw["words"][:3]))
     pp = os.path.join(d, "plan.json")
     if os.path.exists(pp):                  # the picture shows what the line says (user rule 2026-11-19)
         sys.path.insert(0, os.path.join(B, "tools"))

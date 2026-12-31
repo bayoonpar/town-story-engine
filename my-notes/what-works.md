@@ -10,6 +10,9 @@ For every new episode:
 0. The first words are "In this town", in the voice and as text, from the very first picture, and then the rule. (The owner, 30 Dec 2026:
    every viral "in this town" video starts like that.) Surprise lines such as "My PE teacher just turned into a referee" come second.
 1. The most surprising moment is on screen in the first second.
+   It ALWAYS starts with the words "In this town", said and written on screen inside the first second. The owner reviewed very viral
+   "in this town" videos on 30 Dec 2026: every one of them starts that way.
+   The narrator's voice is slightly higher too (2 semitones), for the same reason. Mini Golf 1 to 5 were given both on 30 Dec 2026.
 2. ONE opening. The owner stopped the A/B tests on 30 Dec 2026: they take too long. Golf Town episode 2 is the last test. Its winner
    (A danger or B surprise) is the kind of opening for every video after it. If it is too close to call, choose the stronger picture.
    From then on, learn by comparing "still there at 3 s" from one episode to the next. Nothing is posted twice.
@@ -44,6 +47,8 @@ Instagram: Birdie Town 16.1 s average, 35% skipped in the first 3 s. "Lying abou
 | 4 Don't Yell FORE | "This giant baby bird thinks my dad is a worm." | "My whole class just turned into ducks." | | not made yet |
 | 5 The Last Mulligan | "This bird took my school. Now she has my dad." | "I just turned into a condor. To save my dad." | | not made yet |
 | Mini Golf 1 | "I'm smaller than a golf ball. And I'm inside a crocodile." | "My big sister just shrank. Now she's my little sister." | | not made yet |
+
+Opening A of Golf Town 2 went up on TikTok on 30 Dec 2026 at 09:38 (TikTok's own clock). Opening B: same caption, planned for 31 Dec, same time.
 
 How to run a test (only if the owner asks for one): change only the opening. Same caption, same hashtags, same time of day, one day apart, on TikTok.
 After 24 hours compare "still there at 3 s". The winner goes to Instagram and YouTube, and the next episode copies it.

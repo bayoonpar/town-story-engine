@@ -21,19 +21,19 @@ def poof(b, t, x, y, z=2.5, big=0.9):
 
 
 # 0 the hook: a golden dad crashes down
-b = B("This golden statue is my dad.")
+b = B("In this town, one word turned my dad into gold.")
 b.d["place"]["dad_gold"] = [0, -1.6, 0, -16]
 b.do("dad_gold", "face", 0, face="shock").do("dad_gold", "pose", 0, pose=OPEN_ARMS, face="shock", keep=True).do("dad_gold", "sink", 0.0, to=0.0, dur=0.24)
 put(b, "ollie", 3.6, 0.8, -18, "shock").do("ollie", "hop", 0.24, face="scream").do("ollie", "pose", 0.4, pose="hands_on_head", face="scream", keep=True); put(b, "ruby", -3.6, 0.8, 18, "shock").do("ruby", "hop", 0.26, face="cry").do("ruby", "pose", 0.42, pose="hands_on_face", face="cry", keep=True)
-b.fx("dust", 0.22, 0, 0, 0.3, 1.5).fx("impact", 0.22, 0, 0, 0.4).fx("sparkle", 0.3, 0.8, 0, 5.8).sfx("metal_heavy", 0.2, 1.0).sfx("thud", 0.2, 1.0).sfx("ding", b.w(1), 0.7).shot(0, (0, -0.8, 0, 10.4, 4, 9.4), 0.58, 0, "ground", kick=0.22).shot(b.w(4, -0.03), (0, -1, 0.6, 7.0, 3, 6.6), 0.56, 0, punch=b.w(5))
+b.fx("dust", 0.22, 0, 0, 0.3, 1.5).fx("impact", 0.22, 0, 0, 0.4).fx("sparkle", 0.3, 0.8, 0, 5.8).sfx("metal_heavy", 0.2, 1.0).sfx("thud", 0.2, 1.0).sfx("ding", b.w(1), 0.7).shot(0, (0, -0.8, 0, 10.4, 4, 9.4), 0.58, 0, "ground", kick=0.22).shot(b.w(5, -0.03), (0, -1, 0.6, 7.0, 3, 6.6), 0.56, 0, punch=b.w(9))
 b = B("And he just blinked.")
 t = b.w(3)
 put(b, "dad_gold", 0, 0, 0, "shock").do("dad_gold", "pose", 0, pose=OPEN_ARMS, face="shock", keep=True).do("dad_gold", "face", t, face="sleep").do("dad_gold", "face", t + 0.17, face="shock").do("dad_gold", "face", t + 0.36, face="sleep").do("dad_gold", "face", t + 0.5, face="worried")
 b.sfx("ui_pop", t, 0.8).sfx("ui_pop", t + 0.36, 0.8).sfx("rise", 0, 0.7).shot(0, (0, 0.4, 3.5, 3.2, 1, 3.0), 0.5, 0, punch=t)
 
 # 2 the rule
-b = B("In this town, if you say gimme, you get anything you want.", TOWN)
-g, a = b.w(6), b.w(9)
+b = B("That word is gimme. Say it, and you get anything you want.", TOWN)
+g, a = b.w(3), b.w(9)
 put(b, "kit", -2.8, 0.8, 14, "happy").do("kit", "pose", g, pose=HANDS, face="joy", keep=True).do("kit", "hop", a, face="joy").do("kit", "pose", b.w(11), pose="both_arms_up", face="joy", keep=True)
 b.sign("GIMME!", (-2.8, 0.6, 7.2), g, a, 0.85, GOLD).prop("golf_cart", (2.8, -1.8, 0), name="golf cart", yaw=30, scale=1.15, show=round(a, 3))
 poof(b, a, 2.8, 0.4, 2.4, 1.3).sfx("ui_confirm", a, 0.9).shot(0, "kit", 0.6, 0, punch=g).shot(b.w(7, -0.03), (0.2, -0.4, 0, 11.4, 5, 8.6), 0.58, 0, "ground", punch=a)

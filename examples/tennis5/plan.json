@@ -8989,7 +8989,7 @@
    "look": "dusk",
    "props": [
     {
-     "prop": "basketball",
+     "prop": "tennis_basketball",
      "pos": [
       -0.987,
       3.26,
@@ -9322,7 +9322,7 @@
      "show": 0.0
     },
     {
-     "prop": "basketball",
+     "prop": "tennis_basketball",
      "pos": [
       -0.6,
       3.2,
@@ -9461,7 +9461,7 @@
    "look": "dusk",
    "props": [
     {
-     "prop": "basketball",
+     "prop": "tennis_basketball",
      "pos": [
       0,
       2.4,
@@ -9600,7 +9600,7 @@
    "look": "dusk",
    "props": [
     {
-     "prop": "basketball",
+     "prop": "tennis_basketball",
      "pos": [
       -1.9,
       1.0,

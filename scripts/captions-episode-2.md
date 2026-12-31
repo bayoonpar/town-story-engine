@@ -19,6 +19,7 @@ Chip made an eagle, so now Chip IS an eagle. 🦅 Then the Double Bogey stomps i
 
 Missed Episode 1? It's on my channel!
 Follow for Episode 3: Hole Nineteen.
+🔍 Search "in this town sport" for the next episode!
 
 #roblox #robloxstory #golf #animation #shorts
 
@@ -33,6 +34,7 @@ Two heads. Four fists. One ball left. And Penny has never played golf before �
 
 Send this to someone who can't play golf 😂
 Follow for Episode 3!
+🔍 Search "in this town sport" for the next episode!
 
 #roblox #robloxstory #golf #golfreels #animation
 

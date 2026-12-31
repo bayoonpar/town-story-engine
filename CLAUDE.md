@@ -51,6 +51,10 @@ python new_character.py ...                          make a character (see CHARA
 
 Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The main ones:
 
+- **First words:** every episode starts with "In this town", spoken AND written on screen, inside the first second (the owner's
+  rule, 30 Dec 2026, from the viral videos they studied). `check` refuses anything else; the big words are added by themselves.
+- **Voice:** the narrator is 2 semitones higher than natural (the owner's rule, 30 Dec 2026: the viral videos have higher voices).
+  `audio_tools/mix.py` does it by itself, and only there (never raise it anywhere else, or it is raised twice); `settings.json` "voice": {"pitch": 2} changes how much.
 - **Hook:** the rule is visible and something big moves in the first second.
 - **Places:** every line plays in the place it names; backgrounds have extras (`life`); no shot over 3 s.
 - **The picture shows what the line says:** every object, place and action a line names is on screen. `check`
@@ -58,7 +62,7 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 - **No overlaps, no back-of-head shots, nothing blocked or tiny.** `check` reports all of it.
 - If the user gives their own script, use it word for word unless they ask for changes.
 - **For every new episode of the owner's sports channel** ("In this town | Sport", golf only until 30 Dec 2026; the owner's standing wish; numbers and tests: `my-notes/what-works.md`):
-  **the voice and the text on screen both start with "In this town" the moment the video starts** (their rule since 30 Dec 2026: every viral one does; how: `examples/football_openings/make_plan.py`; for a voice recorded with another line first: `bounce/tools/rule_first.py`),
+  **the voice and the text on screen both start with "In this town" the moment the video starts** (their rule since 30 Dec 2026: every viral one does; the big words are added by themselves, so no sign or caption for them in the plan; for a voice recorded with another line first: `bounce/tools/rule_first.py`),
   the most surprising moment in the first second, one strong opening of the winning kind (no more A/B tests after Golf Town episode 2, unless they ask), a cliffhanger
   ending, and the caption and hashtags.
   Every ending screen says SEARCH "in this town sport" (`bounce/tools/end_search.py`), not an @ handle.
@@ -75,7 +79,7 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `make_video.py` | the one command |
 | `setup_check.py` | checks and installs everything |
 | `settings.json` / `keys.env` | the user's choices (voice etc.) / their private keys (never print these) |
-| `audio_tools/make_voice.py` | voices: kokoro (free, offline, voice am_puck, 2 semitones higher (`pitch`): the narrator of every episode), edge (free), elevenlabs (key) |
+| `audio_tools/make_voice.py` | voices: kokoro (free, offline, voice am_puck: the narrator of every episode), edge (free), elevenlabs (key) |
 | `new_character.py`, `CHARACTERS.md` | making characters |
 | `bounce/STORY_PIPELINE.md` | all staging rules, sets, verbs, props, checks |
 | `bounce/tools/plan_story.py` | plan.json format (docstring) -> animated segments |

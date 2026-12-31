@@ -40,7 +40,7 @@ def build():
         lib(S, "door_slab", (20.1, 0.1, 0), 40)
         shots(S, (0, 0, 0, 12, 13), (22, 0, 0, 12, 13), (44, 0, 0, 9, 7), (66, 0, 0, 10, 10))
     elif PART == "small":
-        for i, (p, z) in enumerate((("tennis_ball", 0.5), ("ace_ball", 1.5), ("basketball", 1), ("racket", 0.3), ("bread", 0), ("broccoli", 0), ("cloth", 0), ("moustache", 1),
+        for i, (p, z) in enumerate((("tennis_ball", 0.5), ("ace_ball", 1.5), ("tennis_basketball", 1), ("racket", 0.3), ("bread", 0), ("broccoli", 0), ("cloth", 0), ("moustache", 1),
                                     ("glasses", 0), ("coin_jar", 0), ("paint_bucket", 0), ("name_list", 0), ("big_cake", 0), ("cake_boom", 1), ("cream", 0), ("out_puff", 0), ("sun_big", 3))):
             lib(S, p, (i * 4.0 if i < 12 else 40 + (i - 11) * 9, 0, z))
         shots(S, (6, 0, 0, 16, 5), (22, 0, 0, 16, 5), (38, 0, 0, 16, 5), (67, 0, 0, 46, 9))

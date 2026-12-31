@@ -42,7 +42,23 @@ def bed(d):  # 112 bpm, C major I-V-vi-IV, marimba plucks + soft bass + shaker. 
         for k in (0, 0.5): put(smooth(noise(0.05), 3) * env(0.05, 0.002), (b + k) * beat, 0.05)
         b += 1
     return out[:int(d * SR)]
-vo = load('audio/vo.wav'); n = int(float(sys.argv[1]) * SR) if len(sys.argv) > 1 else len(vo) + int(0.35 * SR); pad = lambda x: np.pad(x, (0, max(0, n - len(x))))[:n]; vo = pad(vo)
+# ---- the narrator's pitch: 2 semitones up (owner's rule 30 Dec 2026: viral "in this town" videos have higher voices). Only the pitch
+# moves, never the timing, so an old video only needs its sound put together again. settings.json "voice": {"pitch": 0} = natural.
+def pitch_up(x, semis):
+    if abs(semis) < 0.01:
+        return x
+    save('audio/_p.wav', x)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'audio/_p.wav', '-af', 'rubberband=pitch=%.5f:pitchq=quality:window=short' % (2 ** (semis / 12)), '-ar', str(SR), '-ac', '1', 'audio/vo_pitched.wav'], check=True)
+    y = load('audio/vo_pitched.wav'); os.remove('audio/_p.wav')
+    return np.pad(y, (0, max(0, len(x) - len(y))))[:len(x)]
+try:
+    _set = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'settings.json'), encoding='utf8')).get('voice', {})
+except Exception:
+    _set = {}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pitch as _pitch
+PITCH = float(os.environ.get('VOICE_PITCH', 0 if _pitch.already('audio') else _set.get('pitch', 2)) or 0)      # never raise a voice twice
+vo = pitch_up(load('audio/vo.wav'), PITCH); n = int(float(sys.argv[1]) * SR) if len(sys.argv) > 1 else len(vo) + int(0.35 * SR); pad = lambda x: np.pad(x, (0, max(0, n - len(x))))[:n]; vo = pad(vo)
 mfile = next((f for f in sorted(glob.glob('audio/music.*'))), None)
 music = pad(np.tile(load(mfile), 1 + n // max(1, len(load(mfile))))) if mfile else bed(n / SR)
 # ---- sound effects: assets/sfx samples first (name_0..k.wav random variant, or name.wav), synth SFX as fallback
@@ -96,5 +112,5 @@ music *= 10 ** ((vr - float(os.environ.get("MUSIC_DB", 22)) - rms(music)) / 20);
 mix = vo + music + sfx + amb; fade = int(0.05 * SR); mix[-fade:] *= np.linspace(1, 0, fade)
 save('audio/mix.wav', mix * 0.8)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'audio/mix.wav', '-af', 'acompressor=threshold=-18dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1:LRA=5', '-ar', '48000', '-ac', '2', 'audio/final_audio.wav'], check=True)
-print(json.dumps({'seconds': round(n / SR, 2), 'voice_rms_db': round(float(vr), 1), 'bed_rms_db': round(float(rms(music)), 1), 'sfx_events': int(len(json.load(open('sfx.json')))) if os.path.exists('sfx.json') else 0, 'sfx_rms_db': round(float(rms(sfx[np.abs(sfx) > 1e-4])) if np.abs(sfx).max() > 0 else -99, 1), 'amb_rms_db': round(float(rms(amb)), 1), 'music': mfile or 'synth bed'}))
+print(json.dumps({'voice_pitch': PITCH, 'seconds': round(n / SR, 2), 'voice_rms_db': round(float(vr), 1), 'bed_rms_db': round(float(rms(music)), 1), 'sfx_events': int(len(json.load(open('sfx.json')))) if os.path.exists('sfx.json') else 0, 'sfx_rms_db': round(float(rms(sfx[np.abs(sfx) > 1e-4])) if np.abs(sfx).max() > 0 else -99, 1), 'amb_rms_db': round(float(rms(amb)), 1), 'music': mfile or 'synth bed'}))
 if os.path.exists('audio/_t.wav'): os.remove('audio/_t.wav')

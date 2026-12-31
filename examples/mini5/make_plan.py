@@ -49,7 +49,7 @@ def putt(b, who, h, x, y, end, face="happy", t1=0.45, scale=1.3, stop=None):
 
 
 # 0 the hook
-b = B("The King's legs just fell off.")
+b = B("In this town, the King's legs just fell off.")
 legs_off(b, 0.14, 0, 0, 0.5)
 b.sfx("cannon_boom", 0.1, 0.8).shot(0, (0.6, 0, 0, 10.2, 4, 10.2), 0.6, 0, "ground", kick=0.14)
 b = B("And now he's really mad.")
@@ -59,12 +59,12 @@ b.do("king_tiny", "face", 0, face="angry").do("king_tiny", "face", t, face="furi
 b.prop("big_crown", (1.9, -1.4, 0), name="crown", scale=0.75).sfx("ui_error", t, 0.9).shot(0, (0, 1.2, 0, 4.8, 2, 4.0), 0.5, 0, "ground", punch=t)
 
 # 2 the rule
-b = B("In this town, the smallest number wins. Always.")
-t, g = b.w(5), b.w(7)
+b = B("Here, the smallest number wins. Always.")
+t, g = b.w(3), b.w(5)
 put(b, "king_putt", 0, -1.2, 0, "smug").do("king_putt", "pose", t, pose="both_arms_up", face="joy", keep=True)
 put(b, "teacher", 4.6, 0.6, 10, "neutral").do("teacher", "face", t, face="cry"); put(b, "baker_bald", -4.6, 0.6, -10, "neutral").do("baker_bald", "face", t, face="cry")
-b.sign("7", (4.6, 0.6, 6.7), 0.1, size=1.1, color=WHITE).sign("9", (-4.6, 0.6, 6.7), 0.25, size=1.1, color=WHITE).sign("1", (0, 0.2, 12.0), b.w(4), size=1.6, color=GOLD).fx("confetti", t, 0, 1, 9)
-b.sfx("ui_confirm", t, 0.9).sfx("ding", b.w(4), 0.8).sfx("thud", g, 0.9).shot(0, (0, 0, 0, 12.6, 4, 13.8), 0.6, 0, "ground", punch=t).shot(g - 0.04, "king_putt", "close", 0)
+b.sign("7", (4.6, 0.6, 6.7), 0.1, size=1.1, color=WHITE).sign("9", (-4.6, 0.6, 6.7), 0.25, size=1.1, color=WHITE).sign("1", (0, 0.2, 12.0), b.w(2), size=1.6, color=GOLD).fx("confetti", t, 0, 1, 9)
+b.sfx("ui_confirm", t, 0.9).sfx("ding", b.w(2), 0.8).sfx("thud", g, 0.9).shot(0, (0, 0, 0, 12.6, 4, 13.8), 0.6, 0, "ground", punch=t).shot(g - 0.04, "king_putt", "close", 0)
 b = B("So King Putt never loses.")
 put(b, "king_putt", 0, 0, 0, "smug").do("king_putt", "pose", 0.03, pose="arms_crossed", face="smug", keep=True).do("king_putt", "look", b.w(3), turn=-18, nod=-6).do("king_putt", "look", b.w(4), turn=18, nod=-6).sfx("ui_confirm", b.w(4), 0.6).shot(0, "king_putt", 0.62, 8, "ground")
 b = B("He gets a one, every single time.")

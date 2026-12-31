@@ -193,7 +193,7 @@ def ace_ball(k):
     _label(k, "ACE", (0, 1.47, -0.08), 0.95, "#1b1b1b")
 
 
-def basketball(k):
+def tennis_basketball(k):
     k.sphere(1.0, (0, 0, 0), "#f07a1f", rough=0.8)
     for rot in ((90, 0, 0), (0, 90, 0), (0, 0, 0)):
         k.torus(1.0, 0.035, (0, 0, 0), "#1d1410", rot=rot, seg=40, ring=6)
@@ -548,6 +548,6 @@ def tiny_heart(k):
     k.box((0.72, 0.42, 0.72), (0, 0, -0.08), "#ff3f6e", rot=(0, 45, 0), bevel=0.08, emit=0.4)
 
 
-PROPS = {f.__name__: f for f in (ace_dog, collar, tiny_heart, tennis_ball, big_ball, ace_ball, basketball, racket, racket_jax, bathtub, house_walls, house_roof, house_mini, house_window, house_door,
+PROPS = {f.__name__: f for f in (ace_dog, collar, tiny_heart, tennis_ball, big_ball, ace_ball, tennis_basketball, racket, racket_jax, bathtub, house_walls, house_roof, house_mini, house_window, house_door,
                                  door_slab, bakery, ice_van, rule_book, rule_page, paint_bucket, white_splat, out_puff, moustache, glasses, big_cake, cake_boom, cream,
                                  bread, broccoli, cloth, cake_crumb, name_list, red_strike, coin_jar, snow_cap, sun_big)}

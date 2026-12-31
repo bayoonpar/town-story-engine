@@ -2,17 +2,38 @@
 
     python audio_tools/pitch.py in.wav out.wav 2        2 semitones higher (12 = an octave, -2 = lower)
 
-New videos get it by themselves: settings.json -> "voice" -> "pitch" (bounce/tools/vo_prep.py uses it).
+Only for a sound file on its own. Videos get the higher voice by themselves in audio_tools/mix.py (settings.json -> "voice" -> "pitch"),
+in that one place, so it can never be raised twice.
 """
+import json
+import os
 import re
 import subprocess
 import sys
+import wave
 
 
 def loudness(path):
     """Average level in dB."""
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", path, "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True)
     return float(re.search(r"mean_volume: (-?[\d.]+) dB", r.stderr).group(1))
+
+
+def already(audio):
+    """True if vo.wav in this audio folder is higher already: bounce/tools/voice_pitch.py did it (the tennis series; it writes "pitch" into
+    timings.json), or it was recorded higher (the football series, 30 Dec 2026: vo_prep.py did it then and left a 48 kHz _tight.wav;
+    now that file is always 24 kHz)."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(audio)), "timings.json"), encoding="utf8") as f:
+            if json.load(f).get("pitch"):
+                return True
+    except (OSError, ValueError, AttributeError):
+        pass
+    try:
+        with wave.open(os.path.join(audio, "_tight.wav")) as w:
+            return w.getframerate() == 48000
+    except (OSError, EOFError, wave.Error):
+        return False
 
 
 def shift(src, dst, semitones):
