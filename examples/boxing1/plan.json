@@ -1,0 +1,6022 @@
+{
+ "cast": {
+  "teacher": "teacher",
+  "mailman": "fogg",
+  "gary": "gary",
+  "mia": "mia",
+  "kai": "kai",
+  "jax": "jax_box",
+  "ben": "ben",
+  "mayor": "mayor",
+  "milo": "milo_lace",
+  "mom": "mom",
+  "lunchlady": "lunchlady"
+ },
+ "extras": [
+  "ben",
+  "buddy"
+ ],
+ "beats": [
+  {
+   "text": "In this town, stay down for ten seconds, and you freeze forever.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mayor": [
+     0,
+     0,
+     0
+    ],
+    "kai": [
+     4.7,
+     -1.6,
+     0
+    ],
+    "mia": [
+     -4.6,
+     -1.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mayor",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "scream"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0.1,
+     "to": [
+      6.6,
+      2.0
+     ],
+     "stop": false
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": 0.3,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.452,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.3
+    },
+    {
+     "at": 2.04,
+     "on": "prop:spot1",
+     "size": 0.441,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 2.15
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "ice_block",
+     "pos": [
+      0,
+      0,
+      7.347
+     ],
+     "name": "ice",
+     "scale": 1.0,
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       0,
+       0,
+       0,
+       7.347,
+       0,
+       1.0
+      ],
+      [
+       0.02,
+       0,
+       0,
+       0,
+       7.111,
+       0,
+       1.0
+      ],
+      [
+       0.09,
+       0,
+       0,
+       0,
+       6.0,
+       0,
+       1.0
+      ],
+      [
+       0.16,
+       0,
+       0,
+       0,
+       4.444,
+       0,
+       1.0
+      ],
+      [
+       0.23,
+       0,
+       0,
+       0,
+       2.444,
+       0,
+       1.0
+      ],
+      [
+       0.3,
+       0,
+       0,
+       0,
+       0.0,
+       0,
+       1.0
+      ],
+      [
+       0.35,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1.09
+      ],
+      [
+       0.42,
+       0,
+       0,
+       0,
+       0.1,
+       0,
+       0.97
+      ],
+      [
+       0.5,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       3.46,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1.0
+      ]
+     ],
+     "show": 0.0
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.3,
+     0,
+     -0.5,
+     0.3,
+     0.7
+    ],
+    [
+     "sparkle",
+     0.3,
+     0,
+     2,
+     4.0
+    ],
+    [
+     "impact",
+     0.3,
+     0,
+     1,
+     0.4
+    ]
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     0.3,
+     1.0
+    ],
+    [
+     "plate",
+     0.32,
+     0.8
+    ],
+    [
+     "thud",
+     0.3,
+     1.0
+    ],
+    [
+     "whoosh",
+     0,
+     1.0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "10",
+     "pos": [
+      0,
+      -2.4,
+      8.4
+     ],
+     "show": 1.52,
+     "size": 1.7,
+     "color": "#ff1f2e"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      10.4,
+      5,
+      8.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "size": [
+      6.6,
+      4,
+      5.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "My teacher slipped on a banana.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "teacher": [
+     3.6,
+     0.2,
+     62
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "teacher",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0.9,
+      0.2
+     ],
+     "dur": 0.56
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "fall_back",
+     "at": 0.56,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.423,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.76
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_concrete",
+     0.102,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.272,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.442,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.612,
+     0.6
+    ],
+    [
+     "ui_scratch",
+     0.56,
+     0.9
+    ],
+    [
+     "boing",
+     0.61,
+     0.9
+    ]
+   ],
+   "props": [
+    {
+     "prop": "banana",
+     "pos": [
+      -0.6,
+      0.6,
+      0.05
+     ],
+     "name": "banana",
+     "scale": 1.15,
+     "path": [
+      [
+       0,
+       -0.6,
+       0.6,
+       0,
+       0.05,
+       0,
+       1.15
+      ],
+      [
+       0.56,
+       -0.6,
+       0.6,
+       0,
+       0.05,
+       280.0,
+       1.15
+      ],
+      [
+       0.76,
+       -2.0,
+       1.0,
+       0,
+       4.2,
+       380.0,
+       1.15
+      ],
+      [
+       0.98,
+       -3.4,
+       1.4,
+       0,
+       5.0,
+       490.0,
+       1.15
+      ],
+      [
+       1.36,
+       -4.6,
+       2.2,
+       0,
+       0.1,
+       680.0,
+       1.15
+      ],
+      [
+       1.9,
+       -4.6,
+       2.2,
+       0,
+       0.1,
+       680.0,
+       1.15
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.6,
+      0.2,
+      0
+     ],
+     "size": [
+      9.8,
+      4,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Eight. Nine. Ten. Frozen.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "teacher": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "teacher",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "worried"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0.34,
+     "face": "terror"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0.76,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.21
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "8",
+     "pos": [
+      0.0,
+      -1.0,
+      8.2
+     ],
+     "show": 0.0,
+     "size": 1.5,
+     "color": "#facc15",
+     "hide": 0.32
+    },
+    {
+     "text": "9",
+     "pos": [
+      0.0,
+      -1.0,
+      8.2
+     ],
+     "show": 0.34,
+     "size": 1.5,
+     "color": "#ff1f2e",
+     "hide": 0.74
+    },
+    {
+     "text": "10",
+     "pos": [
+      0.0,
+      -1.0,
+      8.2
+     ],
+     "show": 0.76,
+     "size": 1.5,
+     "color": "#ff1f2e"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.0,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.34,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.76,
+     0.9
+    ],
+    [
+     "metal_heavy",
+     1.21,
+     1.0
+    ],
+    [
+     "plate",
+     1.23,
+     0.8
+    ],
+    [
+     "thud",
+     1.21,
+     1.0
+    ]
+   ],
+   "props": [
+    {
+     "prop": "banana",
+     "pos": [
+      3.0,
+      1.6,
+      0
+     ],
+     "name": "banana"
+    },
+    {
+     "prop": "ice_block",
+     "pos": [
+      0,
+      0,
+      9.0
+     ],
+     "name": "ice",
+     "scale": 1.0,
+     "yaw": 0,
+     "path": [
+      [
+       0.91,
+       0,
+       0,
+       0,
+       9.0,
+       0,
+       1.0
+      ],
+      [
+       0.96,
+       0,
+       0,
+       0,
+       8.75,
+       0,
+       1.0
+      ],
+      [
+       1.01,
+       0,
+       0,
+       0,
+       8.0,
+       0,
+       1.0
+      ],
+      [
+       1.06,
+       0,
+       0,
+       0,
+       6.75,
+       0,
+       1.0
+      ],
+      [
+       1.11,
+       0,
+       0,
+       0,
+       5.0,
+       0,
+       1.0
+      ],
+      [
+       1.16,
+       0,
+       0,
+       0,
+       2.75,
+       0,
+       1.0
+      ],
+      [
+       1.21,
+       0,
+       0,
+       0,
+       0.0,
+       0,
+       1.0
+      ],
+      [
+       1.26,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1.09
+      ],
+      [
+       1.33,
+       0,
+       0,
+       0,
+       0.1,
+       0,
+       0.97
+      ],
+      [
+       1.41,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       1.99,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1.0
+      ]
+     ],
+     "show": 0.91
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     1.21,
+     0,
+     -0.5,
+     0.3,
+     0.7
+    ],
+    [
+     "sparkle",
+     1.21,
+     0,
+     2,
+     4.0
+    ],
+    [
+     "impact",
+     1.21,
+     0,
+     1,
+     0.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.4,
+      3,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The mailman took a nap. Frozen.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mailman": [
+     0,
+     0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "mailman",
+     "do": "sleep",
+     "at": -0.9,
+     "x": 0,
+     "y": 0,
+     "yaw": 90
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.352,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 1.15
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "Z Z Z",
+     "pos": [
+      2.4,
+      -0.6,
+      4.2
+     ],
+     "show": 0.1,
+     "size": 0.8,
+     "color": "#ffffff",
+     "hide": 1.1
+    }
+   ],
+   "props": [
+    {
+     "prop": "ice_long",
+     "pos": [
+      0,
+      0,
+      9.0
+     ],
+     "name": "ice",
+     "scale": 1.0,
+     "yaw": 0,
+     "path": [
+      [
+       0.85,
+       0,
+       0,
+       0,
+       9.0,
+       0,
+       1.0
+      ],
+      [
+       0.9,
+       0,
+       0,
+       0,
+       8.75,
+       0,
+       1.0
+      ],
+      [
+       0.95,
+       0,
+       0,
+       0,
+       8.0,
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       0,
+       0,
+       0,
+       6.75,
+       0,
+       1.0
+      ],
+      [
+       1.05,
+       0,
+       0,
+       0,
+       5.0,
+       0,
+       1.0
+      ],
+      [
+       1.1,
+       0,
+       0,
+       0,
+       2.75,
+       0,
+       1.0
+      ],
+      [
+       1.15,
+       0,
+       0,
+       0,
+       0.0,
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1.09
+      ],
+      [
+       1.27,
+       0,
+       0,
+       0,
+       0.1,
+       0,
+       0.97
+      ],
+      [
+       1.35,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       1.9,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1.0
+      ]
+     ],
+     "show": 0.85
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     1.15,
+     0,
+     -0.5,
+     0.3,
+     0.7
+    ],
+    [
+     "sparkle",
+     1.15,
+     0,
+     2,
+     4.0
+    ],
+    [
+     "impact",
+     1.15,
+     0,
+     1,
+     0.4
+    ]
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     1.15,
+     1.0
+    ],
+    [
+     "plate",
+     1.17,
+     0.8
+    ],
+    [
+     "thud",
+     1.15,
+     1.0
+    ],
+    [
+     "rise",
+     0.2,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.6,
+      4,
+      5.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So nobody ever lies down.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "gary": [
+     3.4,
+     0,
+     0
+    ],
+    "lunchlady": [
+     0,
+     0.7,
+     0
+    ],
+    "ben": [
+     -3.4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "gary",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "torso.roll": 10,
+      "head.tilt": 12
+     },
+     "keep": true,
+     "face": "sleep"
+    },
+    {
+     "who": "gary",
+     "do": "pose",
+     "at": 0.55,
+     "pose": {
+      "torso.roll": -6,
+      "head.tilt": -10
+     },
+     "keep": true,
+     "face": "sleep"
+    },
+    {
+     "who": "gary",
+     "do": "pose",
+     "at": 1.05,
+     "pose": {
+      "torso.roll": 10,
+      "head.tilt": 12
+     },
+     "keep": true,
+     "face": "sleep"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "torso.roll": -10,
+      "head.tilt": -12
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "torso.roll": 6,
+      "head.tilt": 10
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "torso.roll": -10,
+      "head.tilt": -12
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "lunchlady",
+     "do": "pose",
+     "at": 0.76,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.495,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.76
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "NO LYING DOWN",
+     "pos": [
+      0,
+      -1.0,
+      8.4
+     ],
+     "show": 0.12,
+     "size": 0.62,
+     "color": "#ff1f2e"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      10.4,
+      3,
+      9.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "We even sleep standing up.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.7,
+     0,
+     3
+    ],
+    "milo": [
+     -1.8,
+     0,
+     -3
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.roll": 7,
+      "head.nod": 14,
+      "head.tilt": 10
+     },
+     "keep": true,
+     "face": "sleep"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.55,
+     "pose": {
+      "torso.roll": -5,
+      "head.nod": 18,
+      "head.tilt": -8
+     },
+     "keep": true,
+     "face": "sleep"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 1.1,
+     "pose": {
+      "torso.roll": 7,
+      "head.nod": 14,
+      "head.tilt": 10
+     },
+     "keep": true,
+     "face": "sleep"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.25,
+     "pose": {
+      "torso.roll": 7,
+      "head.nod": 14,
+      "head.tilt": 10
+     },
+     "keep": true,
+     "face": "sleep"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "torso.roll": -5,
+      "head.nod": 18,
+      "head.tilt": -8
+     },
+     "keep": true,
+     "face": "sleep"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.574,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.64
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "Z Z Z",
+     "pos": [
+      0,
+      0,
+      7.2
+     ],
+     "show": 0.32,
+     "size": 0.8,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.05,
+     0.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.0,
+      3,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And me? I'm Milo.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "wave",
+     "at": 0.05,
+     "side": "r",
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "hop",
+     "at": 0.67,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.67
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "MILO",
+     "pos": [
+      0,
+      -1,
+      7.6
+     ],
+     "show": 0.67,
+     "size": 1.3,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.67,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6.6,
+      3,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I fall over forty times a day.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     3.8,
+     0,
+     62
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      1.4,
+      0
+     ],
+     "dur": 0.11
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.11,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "fall",
+     "at": 0.27,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.478,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.27
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_concrete",
+     0.072,
+     0.6
+    ],
+    [
+     "ui_pop",
+     0.02,
+     0.8
+    ],
+    [
+     "ui_pop",
+     0.38,
+     0.8
+    ],
+    [
+     "ui_pop",
+     0.51,
+     0.8
+    ],
+    [
+     "boing",
+     0.27,
+     0.6
+    ]
+   ],
+   "signs": [
+    {
+     "text": "38",
+     "pos": [
+      0,
+      -1,
+      7.4
+     ],
+     "show": 0.02,
+     "size": 1.4,
+     "color": "#ffffff",
+     "hide": 0.36
+    },
+    {
+     "text": "39",
+     "pos": [
+      0,
+      -1,
+      7.4
+     ],
+     "show": 0.38,
+     "size": 1.4,
+     "color": "#ffffff",
+     "hide": 0.49
+    },
+    {
+     "text": "40",
+     "pos": [
+      0,
+      -1,
+      7.4
+     ],
+     "show": 0.51,
+     "size": 1.4,
+     "color": "#ff1f2e"
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.27,
+     -1.4,
+     -0.8,
+     0.2,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.4,
+      0,
+      0
+     ],
+     "size": [
+      9.6,
+      4,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It's my shoelace. It never stays tied.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": 0.98,
+     "turn": 0,
+     "nod": 22
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 1.08,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.498,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.33
+    },
+    {
+     "at": 1.33,
+     "on": "prop:spot1",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bow",
+     "pos": [
+      0.45,
+      0.72,
+      0.62
+     ],
+     "name": "shoelace",
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       0.45,
+       0.72,
+       0,
+       0.62,
+       0,
+       0.9
+      ],
+      [
+       1.08,
+       0.45,
+       0.72,
+       0,
+       0.62,
+       0,
+       0.9
+      ],
+      [
+       1.2000000000000002,
+       0.45,
+       1.0,
+       0,
+       1.6,
+       0,
+       1.4
+      ],
+      [
+       1.48,
+       1.6,
+       1.6,
+       0,
+       3.6,
+       200,
+       0.9
+      ],
+      [
+       1.78,
+       3.4,
+       2.0,
+       0,
+       6.0,
+       400,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     1.08,
+     1.0
+    ],
+    [
+     "boing",
+     1.08,
+     0.7
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     1.08,
+     0.45,
+     1.2,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.35,
+      0.8,
+      0
+     ],
+     "size": [
+      3.6,
+      3,
+      3.2
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      5.6,
+      3,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But I always get back up. Every single time.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "milo",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "dizzy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0.2,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "stand",
+     "at": 0.63,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "hop",
+     "at": 1.37,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "hop",
+     "at": 1.99,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.37,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -18,
+       -18
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.58,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 1.34,
+     "on": "prop:spot1",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.99
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "rise",
+     0.1,
+     0.8
+    ],
+    [
+     "ui_confirm",
+     1.37,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "confetti",
+     1.99,
+     0,
+     0.5,
+     6.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6.8,
+      3,
+      7.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Jax is the champion.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -18,
+       -18
+      ]
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.54
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "big_bell",
+     "pos": [
+      6.4,
+      -9,
+      0
+     ],
+     "name": "bell",
+     "scale": 1.0,
+     "yaw": -14,
+     "path": [
+      [
+       0.0,
+       6.4,
+       -9,
+       -14,
+       0,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.54,
+     0,
+     -1,
+     8
+    ]
+   ],
+   "sfx": [
+    [
+     "crowd_cheer",
+     0.02,
+     0.8
+    ],
+    [
+     "ding",
+     0.54,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "CHAMPION",
+     "pos": [
+      0,
+      -1,
+      9.0
+     ],
+     "show": 0.54,
+     "size": 0.95,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.4,
+      3,
+      9.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He has never fallen down. Not once.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": 0.52,
+     "turn": 14,
+     "nod": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 1.45,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.547,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.47
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "basketball",
+     "pos": [
+      11,
+      0.4,
+      6
+     ],
+     "name": "ball1",
+     "scale": 1.3,
+     "path": [
+      [
+       0,
+       11,
+       0.4,
+       0,
+       6,
+       0,
+       1.3
+      ],
+      [
+       0.47,
+       1.75,
+       0.4,
+       0,
+       5.0,
+       188.0,
+       1.3
+      ],
+      [
+       0.67,
+       4.0,
+       1.4,
+       0,
+       6.6,
+       268.0,
+       1.3
+      ],
+      [
+       0.97,
+       7.5,
+       3,
+       0,
+       0.8,
+       388.0,
+       1.3
+      ],
+      [
+       1.27,
+       10,
+       4,
+       0,
+       3,
+       508.0,
+       1.3
+      ],
+      [
+       1.91,
+       10,
+       4,
+       0,
+       3,
+       508.0,
+       1.3
+      ]
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "pos": [
+      -14,
+      0.4,
+      6
+     ],
+     "name": "ball2",
+     "scale": 1.3,
+     "path": [
+      [
+       0,
+       -14,
+       0.4,
+       0,
+       6,
+       0,
+       1.3
+      ],
+      [
+       0.95,
+       -11,
+       0.4,
+       0,
+       5.6,
+       380.0,
+       1.3
+      ],
+      [
+       1.45,
+       -1.75,
+       0.4,
+       0,
+       4.6,
+       580.0,
+       1.3
+      ],
+      [
+       1.65,
+       -4.0,
+       1.4,
+       0,
+       6.6,
+       660.0,
+       1.3
+      ],
+      [
+       1.9,
+       -7.5,
+       3,
+       0,
+       0.8,
+       760.0,
+       1.3
+      ],
+      [
+       1.91,
+       -7.5,
+       3,
+       0,
+       0.8,
+       760.0,
+       1.3
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     0.47,
+     1.6,
+     0.8,
+     4.8
+    ],
+    [
+     "impact",
+     1.45,
+     -1.6,
+     0.8,
+     4.8
+    ]
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.47,
+     1.0
+    ],
+    [
+     "punch",
+     0.47,
+     0.6
+    ],
+    [
+     "hit_soft",
+     1.45,
+     1.0
+    ],
+    [
+     "punch",
+     1.45,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.6,
+      3,
+      8.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And he thinks I'm hilarious.",
+   "set": "box_ring",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     2.0,
+     -0.6,
+     14
+    ],
+    "milo": [
+     -2.2,
+     0.8,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": -16,
+      "head.nod": -14,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "torso.pitch": 12,
+      "head.nod": 6,
+      "arms.swing": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "torso.pitch": -16,
+      "head.nod": -14,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "torso.pitch": 12,
+      "head.nod": 6,
+      "arms.swing": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "torso.pitch": -16,
+      "head.nod": -14,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "torso.pitch": 12,
+      "head.nod": 6,
+      "arms.swing": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "torso.pitch": -16,
+      "head.nod": -14,
+      "arms.swing": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "milo",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "sad"
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": 0.46,
+     "turn": -20,
+     "nod": -10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.6
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "HA HA",
+     "pos": [
+      0.6,
+      -1.4,
+      8.4
+     ],
+     "show": 0.6,
+     "size": 0.95,
+     "color": "#ff1f2e"
+    }
+   ],
+   "sfx": [
+    [
+     "crowd_cheer",
+     0.05,
+     0.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.8,
+      3,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then on Saturday, I tripped again.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     -2.4,
+     0,
+     -4.5
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      -1.9
+     ],
+     "dur": 0.85
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.9,
+     "pose": {
+      "larm.swing": 170,
+      "rarm.swing": 60,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": 14,
+      "torso.roll": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.03,
+     "pose": {
+      "larm.swing": 60,
+      "rarm.swing": 170,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -8,
+      "torso.roll": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.16,
+     "pose": {
+      "larm.swing": 170,
+      "rarm.swing": 60,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": 14,
+      "torso.roll": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.29,
+     "pose": {
+      "larm.swing": 60,
+      "rarm.swing": 170,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -8,
+      "torso.roll": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.42,
+     "pose": {
+      "larm.swing": 170,
+      "rarm.swing": 60,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": 14,
+      "torso.roll": 8
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.9
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "stairs",
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "name": "stairs",
+     "scale": 1.5
+    }
+   ],
+   "sfx": [
+    [
+     "step_concrete",
+     0.132,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.352,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.572,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.792,
+     0.6
+    ],
+    [
+     "ui_scratch",
+     0.9,
+     1.0
+    ],
+    [
+     "boing",
+     0.9,
+     0.6
+    ]
+   ],
+   "signs": [
+    {
+     "text": "SATURDAY",
+     "pos": [
+      0,
+      -3,
+      12.0
+     ],
+     "show": 0.34,
+     "size": 0.8,
+     "color": "#facc15",
+     "hide": 0.87
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -2,
+      4.0
+     ],
+     "size": [
+      6.6,
+      3,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Right at the top of the stairs.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     -1.9,
+     0,
+     -4.5
+    ],
+    "mom": [
+     5.6,
+     3.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.swing": 170,
+      "rarm.swing": 60,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": 14,
+      "torso.roll": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.14,
+     "pose": {
+      "larm.swing": 60,
+      "rarm.swing": 170,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -8,
+      "torso.roll": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "larm.swing": 170,
+      "rarm.swing": 60,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": 14,
+      "torso.roll": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "larm.swing": 60,
+      "rarm.swing": 170,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -8,
+      "torso.roll": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "larm.swing": 170,
+      "rarm.swing": 60,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": 14,
+      "torso.roll": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "larm.swing": 60,
+      "rarm.swing": 170,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -8,
+      "torso.roll": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.84,
+     "pose": {
+      "larm.swing": 170,
+      "rarm.swing": 60,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": 14,
+      "torso.roll": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.98,
+     "pose": {
+      "larm.swing": 60,
+      "rarm.swing": 170,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -8,
+      "torso.roll": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "larm.swing": 170,
+      "rarm.swing": 60,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": 14,
+      "torso.roll": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.26,
+     "pose": {
+      "larm.swing": 60,
+      "rarm.swing": 170,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -8,
+      "torso.roll": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "larm.swing": 170,
+      "rarm.swing": 60,
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": 14,
+      "torso.roll": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "hands_on_head",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.611,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.35
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "stairs",
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "name": "stairs",
+     "scale": 1.5
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.0,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.2,
+      0,
+      0
+     ],
+     "size": [
+      11.0,
+      6,
+      12.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Mom ran. She caught me!",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     6.4,
+     1.2,
+     60
+    ],
+    "milo": [
+     -1.6,
+     -5.6,
+     0,
+     -6.5
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      1.3,
+      1.2
+     ],
+     "dur": 0.95
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -40,
+      "rleg.swing": 40,
+      "larm.swing": 40,
+      "rarm.swing": -40
+     },
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.14,
+     "pose": {
+      "lleg.swing": 40,
+      "rleg.swing": -40,
+      "larm.swing": -40,
+      "rarm.swing": 40
+     },
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "lleg.swing": -40,
+      "rleg.swing": 40,
+      "larm.swing": 40,
+      "rarm.swing": -40
+     },
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 40,
+      "rleg.swing": -40,
+      "larm.swing": -40,
+      "rarm.swing": 40
+     },
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "lleg.swing": -40,
+      "rleg.swing": 40,
+      "larm.swing": 40,
+      "rarm.swing": -40
+     },
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "lleg.swing": 40,
+      "rleg.swing": -40,
+      "larm.swing": -40,
+      "rarm.swing": 40
+     },
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.84,
+     "pose": {
+      "lleg.swing": -40,
+      "rleg.swing": 40,
+      "larm.swing": 40,
+      "rarm.swing": -40
+     },
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.95,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "turn",
+     "at": 0.98,
+     "yaw": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "arms.swing": [
+       92,
+       92
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       20,
+       20
+      ],
+      "legs.raise": [
+       18,
+       18
+      ],
+      "torso.pitch": 20
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -0.9,
+      1.6
+     ],
+     "dur": 1.1
+    },
+    {
+     "who": "milo",
+     "do": "sink",
+     "at": 0.05,
+     "to": 0,
+     "dur": 1.05
+    },
+    {
+     "who": "milo",
+     "do": "hug",
+     "at": 1.15,
+     "to": "mom",
+     "until": 1.58
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.517,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.1
+    }
+   ],
+   "no_pit": true,
+   "not_shown": {
+    "ran": "she runs in from the side (glide with running legs)"
+   },
+   "props": [
+    {
+     "prop": "stairs",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "name": "stairs",
+     "scale": 1.5
+    }
+   ],
+   "sfx": [
+    [
+     "step_concrete",
+     0.084,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.224,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.364,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.504,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.644,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.784,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.924,
+     0.6
+    ],
+    [
+     "whoosh",
+     0.0,
+     1.0
+    ],
+    [
+     "hit_soft",
+     1.1,
+     1.0
+    ],
+    [
+     "ui_confirm",
+     1.15,
+     0.8
+    ]
+   ],
+   "contacts": [
+    [
+     "milo",
+     "mom",
+     -1,
+     "end"
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     1.1,
+     0,
+     0,
+     0.2,
+     0.6
+    ],
+    [
+     "sparkle",
+     1.2,
+     0.2,
+     2,
+     5.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.6,
+      0.6,
+      0
+     ],
+     "size": [
+      10.4,
+      5,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But then Mom slipped.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.0,
+     0,
+     0
+    ],
+    "milo": [
+     -3.0,
+     0.6,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0.49,
+     "on": "floor",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0.59,
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.67,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.534,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.69
+    }
+   ],
+   "no_pit": true,
+   "contacts": [
+    [
+     "milo",
+     "mom",
+     -1,
+     "end"
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     0.69,
+     1.0,
+     -0.8,
+     0.2,
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.49,
+     1.0
+    ],
+    [
+     "bodyfall",
+     0.69,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.8,
+      0,
+      0
+     ],
+     "size": [
+      8.6,
+      3,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One. Two. I pulled her arm.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.2,
+     0,
+     0
+    ],
+    "milo": [
+     -2.7,
+     0.8,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.63,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.87,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.11,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.35,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.74
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tangle",
+     "pos": [
+      1.2,
+      2.3,
+      0
+     ],
+     "name": "shoelace",
+     "scale": 1.0
+    }
+   ],
+   "contacts": [
+    [
+     "milo",
+     "mom",
+     -1,
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "pos": [
+      -0.6,
+      -1.0,
+      8.2
+     ],
+     "show": 0.0,
+     "size": 1.5,
+     "color": "#facc15",
+     "hide": 0.22
+    },
+    {
+     "text": "2",
+     "pos": [
+      -0.6,
+      -1.0,
+      8.2
+     ],
+     "show": 0.24,
+     "size": 1.5,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.0,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.24,
+     0.9
+    ],
+    [
+     "cloth",
+     0.74,
+     0.9
+    ],
+    [
+     "cloth",
+     1.18,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      3,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Three. Four. She was stuck. On my shoelace.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.2,
+     0,
+     0
+    ],
+    "milo": [
+     -2.7,
+     0.8,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.24,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.72,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.44,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.68,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.92,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 2.16,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 2.4,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.99,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.96,
+     "on": "prop:spot1",
+     "size": 0.458,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.17
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tangle",
+     "pos": [
+      1.2,
+      2.3,
+      0
+     ],
+     "name": "shoelace",
+     "scale": 1.0
+    }
+   ],
+   "contacts": [
+    [
+     "milo",
+     "mom",
+     -1,
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "pos": [
+      -0.6,
+      -1.0,
+      8.2
+     ],
+     "show": 0.0,
+     "size": 1.5,
+     "color": "#facc15",
+     "hide": 0.33
+    },
+    {
+     "text": "4",
+     "pos": [
+      -0.6,
+      -1.0,
+      8.2
+     ],
+     "show": 0.35,
+     "size": 1.5,
+     "color": "#facc15",
+     "hide": 0.94
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.0,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.35,
+     0.9
+    ],
+    [
+     "ui_error",
+     0.99,
+     0.8
+    ],
+    [
+     "ding",
+     2.17,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      3,
+      9.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      1.3,
+      2.0,
+      0
+     ],
+     "size": [
+      4.4,
+      3,
+      3.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Five. Six. \"Get up, Mom!\"",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.2,
+     0,
+     0
+    ],
+    "milo": [
+     -2.7,
+     0.8,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.24,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.72,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -24
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.26,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.69
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tangle",
+     "pos": [
+      1.2,
+      2.3,
+      0
+     ],
+     "name": "shoelace",
+     "scale": 1.0
+    }
+   ],
+   "contacts": [
+    [
+     "milo",
+     "mom",
+     -1,
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "pos": [
+      -0.6,
+      -1.0,
+      8.2
+     ],
+     "show": 0.0,
+     "size": 1.5,
+     "color": "#facc15",
+     "hide": 0.24
+    },
+    {
+     "text": "6",
+     "pos": [
+      -0.6,
+      -1.0,
+      8.2
+     ],
+     "show": 0.26,
+     "size": 1.5,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.0,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.26,
+     0.9
+    ],
+    [
+     "cloth",
+     0.69,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.9,
+      0,
+      0
+     ],
+     "size": [
+      7.8,
+      3,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Seven. Eight. She looked at me, and she smiled.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0.9,
+     0,
+     0
+    ],
+    "milo": [
+     -2.6,
+     0.6,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": 0.83,
+     "turn": 16,
+     "nod": -4
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.83,
+     "face": "teary"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 1.56,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.64,
+     "on": "prop:spot1",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.56
+    }
+   ],
+   "no_pit": true,
+   "contacts": [
+    [
+     "milo",
+     "mom",
+     -1,
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "7",
+     "pos": [
+      -0.6,
+      -1.0,
+      8.2
+     ],
+     "show": 0.0,
+     "size": 1.5,
+     "color": "#facc15",
+     "hide": 0.36
+    },
+    {
+     "text": "8",
+     "pos": [
+      -0.6,
+      -1.0,
+      8.2
+     ],
+     "show": 0.38,
+     "size": 1.5,
+     "color": "#facc15",
+     "hide": 0.62
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.0,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.38,
+     0.9
+    ],
+    [
+     "sparkle",
+     1.56,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      3,
+      9.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.9,
+      0,
+      1.0
+     ],
+     "size": [
+      3.8,
+      3,
+      3.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"You always get back up,\" she said.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.2,
+     0,
+     0
+    ],
+    "milo": [
+     -1.9,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.13,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 96,
+      "larm.raise": 24
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "milo",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "cry"
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": 0.1,
+     "turn": -14,
+     "nod": -8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.48,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.94
+    }
+   ],
+   "no_pit": true,
+   "contacts": [
+    [
+     "milo",
+     "mom",
+     -1,
+     "end"
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.66,
+     -0.4,
+     1.0,
+     4.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.3,
+      0,
+      0
+     ],
+     "size": [
+      7.0,
+      3,
+      6.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nine. Ten. Mom froze.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.0,
+     0,
+     0
+    ],
+    "milo": [
+     -4.0,
+     0.8,
+     -26
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.42,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.527,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.09
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "9",
+     "pos": [
+      -0.8,
+      -1.0,
+      8.6
+     ],
+     "show": 0.0,
+     "size": 1.5,
+     "color": "#ff1f2e",
+     "hide": 0.4
+    },
+    {
+     "text": "10",
+     "pos": [
+      -0.8,
+      -1.0,
+      8.6
+     ],
+     "show": 0.42,
+     "size": 1.5,
+     "color": "#ff1f2e"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.0,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.42,
+     0.9
+    ],
+    [
+     "metal_heavy",
+     1.09,
+     1.0
+    ],
+    [
+     "plate",
+     1.11,
+     0.8
+    ],
+    [
+     "thud",
+     1.09,
+     1.0
+    ]
+   ],
+   "props": [
+    {
+     "prop": "ice_block",
+     "pos": [
+      1.0,
+      0,
+      9.0
+     ],
+     "name": "ice",
+     "scale": 1.05,
+     "yaw": 0,
+     "path": [
+      [
+       0.79,
+       1.0,
+       0,
+       0,
+       9.0,
+       0,
+       1.05
+      ],
+      [
+       0.84,
+       1.0,
+       0,
+       0,
+       8.75,
+       0,
+       1.05
+      ],
+      [
+       0.89,
+       1.0,
+       0,
+       0,
+       8.0,
+       0,
+       1.05
+      ],
+      [
+       0.94,
+       1.0,
+       0,
+       0,
+       6.75,
+       0,
+       1.05
+      ],
+      [
+       0.99,
+       1.0,
+       0,
+       0,
+       5.0,
+       0,
+       1.05
+      ],
+      [
+       1.04,
+       1.0,
+       0,
+       0,
+       2.75,
+       0,
+       1.05
+      ],
+      [
+       1.09,
+       1.0,
+       0,
+       0,
+       0.0,
+       0,
+       1.05
+      ],
+      [
+       1.14,
+       1.0,
+       0,
+       0,
+       0,
+       0,
+       1.1445
+      ],
+      [
+       1.21,
+       1.0,
+       0,
+       0,
+       0.1,
+       0,
+       1.0185
+      ],
+      [
+       1.29,
+       1.0,
+       0,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.82,
+       1.0,
+       0,
+       0,
+       0,
+       0,
+       1.05
+      ]
+     ],
+     "show": 0.79
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     1.09,
+     1.0,
+     -0.5,
+     0.3,
+     0.735
+    ],
+    [
+     "sparkle",
+     1.09,
+     1.0,
+     2,
+     4.2
+    ],
+    [
+     "impact",
+     1.09,
+     1.0,
+     1,
+     0.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.8,
+      0,
+      0
+     ],
+     "size": [
+      10.2,
+      4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And it was all my fault.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.6,
+     -1.6,
+     0
+    ],
+    "milo": [
+     -1.8,
+     1.8,
+     -4
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": 0.3,
+     "turn": 0,
+     "nod": 20
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0.63,
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.495,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.63
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "ice_block",
+     "pos": [
+      1.6,
+      -1.6,
+      0
+     ],
+     "name": "ice",
+     "scale": 1.05,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.63,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.2,
+      0.4,
+      0
+     ],
+     "size": [
+      8.6,
+      4,
+      7.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That night, I went back to the ice.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.4,
+     -2.0,
+     0
+    ],
+    "milo": [
+     -7.6,
+     1.0,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "milo",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -2.8,
+      1.0
+     ],
+     "dur": 1.06
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -22,
+      "rleg.swing": 22
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "lleg.swing": 22,
+      "rleg.swing": -22
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": -22,
+      "rleg.swing": 22
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.9,
+     "pose": {
+      "lleg.swing": 22,
+      "rleg.swing": -22
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.06,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.516,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.2
+    }
+   ],
+   "no_pit": true,
+   "look": "night",
+   "props": [
+    {
+     "prop": "ice_block",
+     "pos": [
+      1.4,
+      -2.0,
+      0
+     ],
+     "name": "ice",
+     "scale": 1.05,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "step_concrete",
+     0.18,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.48,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.78,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.08,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.8,
+      -0.5,
+      0
+     ],
+     "size": [
+      10.2,
+      5,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I said sorry.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0.9,
+     -2.4,
+     0
+    ],
+    "milo": [
+     -1.8,
+     1.0,
+     -6
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": 0.11,
+     "turn": 0,
+     "nod": 18
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0.37,
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.515,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.37
+    }
+   ],
+   "no_pit": true,
+   "look": "night",
+   "props": [
+    {
+     "prop": "ice_block",
+     "pos": [
+      0.9,
+      -2.4,
+      0
+     ],
+     "name": "ice",
+     "scale": 1.05,
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -1.0,
+      0.8,
+      1.2
+     ],
+     "size": [
+      5.0,
+      3,
+      4.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And I knocked on it. Twice.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.2,
+     -0.6,
+     0
+    ],
+    "milo": [
+     -2.75,
+     1.4,
+     -62
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.14,
+     "pose": {
+      "larm.swing": 74,
+      "larm.raise": -6
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.24,
+     "pose": {
+      "larm.swing": 98
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "larm.swing": 76
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.83,
+     "pose": {
+      "larm.swing": 74,
+      "larm.raise": -6
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.93,
+     "pose": {
+      "larm.swing": 98
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.03,
+     "pose": {
+      "larm.swing": 76
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.07,
+     "pose": {
+      "larm.swing": 74,
+      "larm.raise": -6
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.17,
+     "pose": {
+      "larm.swing": 98
+     },
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 1.27,
+     "pose": {
+      "larm.swing": 76
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.516,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.93
+    }
+   ],
+   "no_pit": true,
+   "look": "night",
+   "contacts": [
+    [
+     "milo",
+     "mom",
+     -1,
+     "end"
+    ]
+   ],
+   "props": [
+    {
+     "prop": "ice_block",
+     "pos": [
+      1.2,
+      -0.6,
+      0
+     ],
+     "name": "ice",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ice_knock",
+     0.24,
+     1.0
+    ],
+    [
+     "ice_knock",
+     0.93,
+     1.0
+    ],
+    [
+     "ice_knock",
+     1.17,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.24,
+     -1.6,
+     1.6,
+     3.4
+    ],
+    [
+     "sparkle",
+     0.93,
+     -1.6,
+     1.6,
+     3.4
+    ],
+    [
+     "sparkle",
+     1.17,
+     -1.6,
+     1.6,
+     3.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.6,
+      0.6,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then something knocked back.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.2,
+     -0.6,
+     0
+    ],
+    "milo": [
+     -2.75,
+     1.4,
+     -62
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.47,
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0.47,
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0.77,
+     "face": "terror"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.52,
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "arms.raise": [
+       40,
+       40
+      ],
+      "torso.pitch": -12
+     },
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.516,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.47
+    }
+   ],
+   "no_pit": true,
+   "look": "night",
+   "contacts": [
+    [
+     "milo",
+     "mom",
+     -1,
+     "end"
+    ]
+   ],
+   "sfx": [
+    [
+     "ice_knock",
+     0.47,
+     1.0
+    ],
+    [
+     "thud",
+     0.47,
+     0.7
+    ],
+    [
+     "ice_knock",
+     0.73,
+     1.0
+    ],
+    [
+     "thud",
+     0.73,
+     0.7
+    ],
+    [
+     "ice_knock",
+     0.99,
+     1.0
+    ],
+    [
+     "thud",
+     0.99,
+     0.7
+    ]
+   ],
+   "props": [
+    {
+     "prop": "ice_block",
+     "pos": [
+      1.2,
+      -0.6,
+      0
+     ],
+     "name": "ice",
+     "path": [
+      [
+       0,
+       1.2,
+       -0.6,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       0.47,
+       1.2,
+       -0.6,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       0.52,
+       1.32,
+       -0.6,
+       2,
+       0.1,
+       0,
+       1.06
+      ],
+      [
+       0.59,
+       1.1,
+       -0.6,
+       -2,
+       0,
+       0,
+       0.98
+      ],
+      [
+       0.67,
+       1.2,
+       -0.6,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       0.73,
+       1.2,
+       -0.6,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       0.78,
+       1.32,
+       -0.6,
+       2,
+       0.1,
+       0,
+       1.06
+      ],
+      [
+       0.85,
+       1.1,
+       -0.6,
+       -2,
+       0,
+       0,
+       0.98
+      ],
+      [
+       0.93,
+       1.2,
+       -0.6,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       0.99,
+       1.2,
+       -0.6,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       1.04,
+       1.32,
+       -0.6,
+       2,
+       0.1,
+       0,
+       1.06
+      ],
+      [
+       1.11,
+       1.1,
+       -0.6,
+       -2,
+       0,
+       0,
+       0.98
+      ],
+      [
+       1.19,
+       1.2,
+       -0.6,
+       0,
+       0,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     0.47,
+     1.0,
+     2.0,
+     3.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.6,
+      0.6,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Follow for Episode 2.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     1.6,
+     -2.2,
+     0
+    ],
+    "milo": [
+     -1.5,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor",
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": 0.2,
+     "turn": -24,
+     "nod": 0
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": 0.49,
+     "turn": 0,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.49
+    }
+   ],
+   "no_pit": true,
+   "look": "night",
+   "props": [
+    {
+     "prop": "ice_block",
+     "pos": [
+      1.6,
+      -2.2,
+      0
+     ],
+     "name": "ice",
+     "scale": 1.05,
+     "path": [
+      [
+       0.0,
+       1.53,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       0.1,
+       1.6700000000000002,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       0.2,
+       1.53,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       0.3,
+       1.6700000000000002,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       0.4,
+       1.53,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       0.5,
+       1.6700000000000002,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       0.6,
+       1.53,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       0.7,
+       1.6700000000000002,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       0.8,
+       1.53,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       0.9,
+       1.6700000000000002,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.0,
+       1.53,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.1,
+       1.6700000000000002,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.2,
+       1.53,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.3,
+       1.6700000000000002,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.4,
+       1.53,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.5,
+       1.6700000000000002,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.6,
+       1.53,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.7,
+       1.6700000000000002,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.8,
+       1.53,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ],
+      [
+       1.9,
+       1.6700000000000002,
+       -2.2,
+       0,
+       0,
+       0,
+       1.05
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ice_knock",
+     0.1,
+     0.8
+    ],
+    [
+     "ice_knock",
+     0.36,
+     0.8
+    ],
+    [
+     "ice_knock",
+     0.69,
+     0.8
+    ],
+    [
+     "ui_confirm",
+     0.49,
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "FOLLOW!",
+     "pos": [
+      0,
+      -3.0,
+      9.8
+     ],
+     "show": 0.0,
+     "size": 0.95,
+     "color": "#facc15",
+     "hide": 0.49
+    },
+    {
+     "text": "EPISODE 2",
+     "pos": [
+      0,
+      -3.0,
+      9.8
+     ],
+     "show": 0.49,
+     "size": 0.95,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "size": [
+      9.4,
+      3,
+      14.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sizes": {
+  "zeke": 0.78,
+  "dad": 1.12,
+  "grandma": 0.95,
+  "teacher": 1.05,
+  "mailman": 1.05,
+  "gary": 0.95,
+  "mia": 0.85,
+  "kai": 0.85,
+  "jax": 0.95,
+  "zoe": 0.8,
+  "ben": 0.8,
+  "mayor": 1.1,
+  "stretch": 3.4,
+  "kidstretch": 0.86,
+  "dad2": 1.12,
+  "mayor2": 1.1,
+  "baker": 1.05,
+  "milo": 0.9,
+  "boxer": 0.9,
+  "mom": 1.08,
+  "lunchlady": 1.05,
+  "mayor0": 1.1,
+  "s_milo": 0.9,
+  "s_jax": 0.95,
+  "s_mayor": 1.1,
+  "s_mom": 1.08,
+  "s_grandma": 0.95,
+  "s_teacher": 1.05,
+  "s_mailman": 1.05,
+  "s_mia": 0.85,
+  "s_kai": 0.85,
+  "s_baker": 1.05,
+  "giant": 3.6
+ },
+ "belly": false
+}
