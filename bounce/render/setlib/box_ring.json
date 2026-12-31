@@ -1,0 +1,9 @@
+{
+ "use": "a boxing ring in the middle of town: canvas x -12..12, y -13..7, open toward the camera, crowd and houses behind",
+ "look": "day",
+ "surface": "wood",
+ "ambience": null,
+ "stage": [-11, -12, 11, 7],
+ "lanes": [],
+ "spots": []
+}
