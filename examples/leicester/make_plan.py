@@ -63,8 +63,8 @@ def tv(b, lib, t0=0.0, t1=None):
 
 
 def screen(b, t, k=0.62, **kw):
-    """The camera looks straight at the television."""
-    return b.shot(t, (-9.6, -0.6, 1.2, 8.8, 3, 6.0), k, -60, **kw)
+    """The camera looks straight at the television; the score stays above the caption."""
+    return b.shot(t, (-9.6, -0.6, 0.6, 7.6, 3, 5.0), k, -60, amount=0.12, **kw)
 
 
 # ------------------------------------------------------------------ the rule
@@ -282,7 +282,7 @@ for n in ("danny", "tansy"):
 for n in TEAM:
     b.do(n, "look", v, turn=26, nod=0)
 b.do("bo", "wave", b.w(4), face="joy")
-tv(b, "tv_00").sfx("crowd_sing", v, 0.35).sfx("ui_toggle", v, 0.8).shot(0, (-0.4, -4.8, 0, 14.6, 5, 9.4), 0.6, 0, amount=0.15).shot(v - 0.03, (-9.6, -0.6, 1.2, 8.8, 3, 6.0), 0.6, -60, amount=0.25)
+tv(b, "tv_00").sfx("crowd_sing", v, 0.35).sfx("ui_toggle", v, 0.8).shot(0, (-0.4, -4.8, 0, 14.6, 5, 9.4), 0.6, 0, amount=0.15).shot(v - 0.03, (-9.6, -0.6, 0.6, 7.6, 3, 5.0), 0.62, -60, amount=0.12)
 
 b = B("If second place didn't win, we were champions.", ROOM)
 c = b.w(7)
@@ -324,7 +324,7 @@ tv(b, "tv_20", 0, g1)
 tv(b, "tv_21", g1, g2 + 0.0)
 tv(b, "tv_22", g2)
 b.fx("confetti", g2, 0, -3, 9).sfx("punch", g1, 0.9).sfx("crowd_cheer", g1, 0.8).sfx("punch", g2, 1.0).sfx("crowd_cheer", g2, 1.0).sfx("ding", a2, 0.9)
-b.shot(0, (-9.6, -0.6, 1.6, 8.0, 3, 5.6), 0.62, -60, punch=g1).shot(b.w(2), (0, -5.0, 0.8, 10.0, 4, 9.4), 0.64, 0, kick=g2).shot(a2 - 0.03, (-9.6, -0.6, 2.2, 7.0, 3, 5.0), 0.62, -60, punch=a2 + 0.02)
+screen(b, 0, punch=g1).shot(b.w(2), (0, -5.0, 0.8, 10.0, 4, 9.4), 0.64, 0, kick=g2).shot(a2 - 0.03, (-9.6, -0.6, 2.2, 7.0, 3, 5.0), 0.62, -60, punch=a2 + 0.02)
 
 b = B("The whistle blew.", ROOM)
 w = b.w(1)
@@ -383,7 +383,7 @@ b.at(benny=(0, -1.0, 0)).do("benny", "face", r, face="joy")
 bump(b, "benny", r + 0.02)
 pose(b, "benny", r + 0.35, OPEN_ARMS, "joy").do("benny", "face", 0, face="happy")
 b.fx("dust", r, 5, -6, 0.2, 0.6).fx("dust", r, -5, -6, 0.2, 0.6).fx("sparkle", r + 0.2, 4, -5, 12).fx("sparkle", r + 0.3, -4, -5, 10).sfx("whoosh", r - 0.2, 0.9).sfx("thud", r, 1.0).sfx("ui_confirm", r + 0.1, 1.0)
-b.shot(0, (0, -4, 0, 14.6, 5, 16.6), 0.72, 0, "ground", kick=r, amount=0.05)
+b.shot(0, (0, -4, -2.6, 14.6, 5, 16.6), 0.72, 0, "ground", kick=r, amount=0.05)
 
 b = B("Well, not the shrinking.", P)
 s = b.w(3)
@@ -400,7 +400,7 @@ for n, x, yy in (("benny", 0, -2.0), ("danny", 3.9, -3.2), ("bo", -3.9, -3.2), (
     b.at(**{n: (x, yy, 0)})
 cheer(b, *TEAM)
 b.fx("confetti", 0.05, 0, -4, 13).fx("confetti", y, 3, -4, 12).fx("confetti", y + 0.05, -3, -4, 12).sfx("ding", 0.0, 0.9).sfx("crowd_cheer", 0.05, 0.8).sfx("ding", y, 1.0)
-b.shot(0, (0, -5, 0, 14.8, 5, 16.6), 0.72, 0, "ground", amount=0.05).shot(y - 0.05, (0, -6.8, 3.4, 14.4, 1, 13.6), 0.68, 0, punch=y, amount=0.12)
+b.shot(0, (0, -5, -2.6, 14.8, 5, 16.6), 0.72, 0, "ground", amount=0.05).shot(y - 0.05, (0, -6.8, 0.4, 14.4, 1, 13.6), 0.68, 0, punch=y, amount=0.12)
 
 # ------------------------------------------------------------------ the tease
 b = B("But how do you win Olympic gold from last place?", RINK)
