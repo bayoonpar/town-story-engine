@@ -95,6 +95,14 @@ LOOKS["cavern"] = dict(LOOKS["day"], exposure=0.0, bloom=0.6, bloom_threshold=0.
                        ambient=dict(color="#c79a86", strength=0.5))
 LOOKS["moon"] = dict(LOOKS["night"], night=True, haze=None, bloom=0.4, dof=((18.0, 0.0), (10.0, 0.6), (5.5, 1.5)),        # black sky, a hard white sun
                      sun=dict(energy=4.0, elev=44.0, az=-32.0, color="#fffaf0", angle=1.0), ambient=dict(color="#8d93d8", strength=0.5))
+LOOKS["lost"] = dict(LOOKS["dusk"], exposure=0.05, bloom=0.7, bloom_threshold=0.85,         # the lost stadium: moonlit fog and floodlights
+                     haze=dict(color="#7185c4", start=24.0, scale=70.0, max=0.72),
+                     sun=dict(energy=2.3, elev=58.0, az=-25.0, color="#e9edff", angle=5.0),
+                     ambient=dict(color="#8f9be6", strength=0.62),
+                     sky=[(0.0, "#7f93d2"), (0.12, "#4d5ea6"), (0.45, "#242c66"), (1.0, "#0e1238")], clouds=[(0.5, "#46549a"), (0.75, "#8797d8")])
+LOOKS["white"] = dict(LOOKS["day"], haze=dict(color="#ffffff", start=8.0, scale=14.0, max=1.0), ambient=dict(color="#ffffff", strength=0.95),
+                      sun=dict(energy=1.6, elev=70.0, az=-20.0, color="#ffffff", angle=12.0),
+                      sky=[(0.0, "#ffffff"), (1.0, "#ffffff")], clouds=[(0.5, "#ffffff"), (0.75, "#ffffff")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",

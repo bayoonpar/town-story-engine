@@ -1,0 +1,14 @@
+{
+  "use": "nothing but white",
+  "look": "white",
+  "surface": "carpet",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

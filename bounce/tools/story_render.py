@@ -115,6 +115,8 @@ caps, skip = [], 0
 first = [w.strip('".,!?;:').lower() for w in words[:3]]
 if first in (["in", "this", "town"], ["in", "this", "world"]) and len(words) > 3:      # all three words on the first picture
     caps, skip = [[0.0, times[3][0], " ".join(first).upper(), "opening"]], 3
+elif first and first[0] in ("in this town", "in this world") and len(words) > 1:       # the football openings write it as one word
+    caps, skip = [[0.0, times[1][0], first[0].upper(), "opening"]], 1
 for k, w in enumerate(words):
     if k < skip:
         continue

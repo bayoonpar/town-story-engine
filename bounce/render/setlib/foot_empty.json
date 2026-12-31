@@ -1,0 +1,27 @@
+{
+  "use": "football: the town pitch at sunset, everybody has gone home",
+  "look": "dusk",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [
+    [
+      -70,
+      -16,
+      70,
+      -16
+    ],
+    [
+      -70,
+      -12,
+      70,
+      -12
+    ]
+  ],
+  "spots": []
+}

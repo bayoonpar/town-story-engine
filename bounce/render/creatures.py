@@ -17,7 +17,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey", "duck", "chick", "condor", "croc", "ant")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "bird", "eagle", "bogeyman", "albatross", "doublebogey", "triplebogey", "duck", "chick", "condor", "croc", "cat", "ant")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -219,6 +219,9 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "croc":                            # the crocodile of hole nine (render/mini_kit.py)
         import mini_kit
         mini_kit.creature(k, style, arg)
+    elif style == "cat":                             # the cat that got a red card (render/football_kit.py)
+        import football_kit
+        football_kit.creature(k, style, arg)
     elif style == "ant":                             # the friendly giant ant (render/mini_kit2.py)
         import mini_kit2
         mini_kit2.creature(k, style, arg)

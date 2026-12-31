@@ -194,7 +194,8 @@
     "prop:lunch",
     "held:lunch",
     "held:tray",
-    "prop:lunchbox"
+    "prop:lunchbox",
+    "actor:lunch"
    ]
   },
   {
@@ -320,7 +321,9 @@
     "staircase"
    ],
    "need": [
-    "prop:stairs"
+    "prop:stairs",
+    "verb:walk",
+    "verb:backwards"
    ]
   },
   {
@@ -436,8 +439,13 @@
     "sign",
     "set:driveway",
     "set:bedroom",
-    "set:dining_room"
-   , "prop:ball_house", "set:tiny_town"]
+    "set:dining_room",
+    "prop:gate_frame",
+    "set:foot_gate",
+    "set:foot_pitch",
+    "prop:ball_house",
+    "set:tiny_town"
+   ]
   },
   {
    "words": [
@@ -446,7 +454,8 @@
    "need": [
     "set:park",
     "set:school_front",
-    "prop:bench"
+    "prop:bench",
+    "set:foot_pitch"
    ]
   },
   {
@@ -468,7 +477,8 @@
    ],
    "need": [
     "verb:sit",
-    "creature:triplebogey"
+    "creature:triplebogey",
+    "creature:cat"
    ]
   },
   {
@@ -551,7 +561,8 @@
     "verb:give",
     "prop:bucket_sand",
     "prop:sandwich",
-    "prop:pizza_slice"
+    "prop:pizza_slice",
+    "held:mug"
    ]
   },
   {
@@ -568,8 +579,12 @@
     "verb:drop",
     "verb:fall_back",
     "verb:sink",
-    "prop:big_shadow"
-   , "prop:golf_ball", "prop:ball_mom", "prop:ball_note"]
+    "prop:big_shadow",
+    "prop:red_card",
+    "prop:golf_ball",
+    "prop:ball_mom",
+    "prop:ball_note"
+   ]
   },
   {
    "words": [
@@ -689,7 +704,10 @@
     "parade"
    ],
    "need": [
-    "crowd"
+    "crowd",
+    "set:foot_pitch",
+    "set:foot_lost",
+    "set:foot_gate"
    ]
   },
   {
@@ -699,7 +717,8 @@
     "spotted"
    ],
    "need": [
-    "bug:spots"
+    "bug:spots",
+    "prop:football"
    ]
   },
   {
@@ -821,8 +840,10 @@
     "verb:land",
     "creature:firefly",
     "prop:golf_ball",
-    "creature:condor"
-   , "prop:ball_note"]
+    "creature:condor",
+    "prop:ref_hat",
+    "prop:ball_note"
+   ]
   },
   {
    "words": [
@@ -906,8 +927,17 @@
    ],
    "need": [
     "prop:soccer_ball",
-    "prop:golf_ball"
-   , "prop:ball_mom", "prop:ball_note", "prop:basketball", "prop:dad_ball", "prop:zeke_ball"]
+    "prop:golf_ball",
+    "prop:football",
+    "prop:ball_dave",
+    "prop:ball_nan",
+    "prop:ball_nan_joy",
+    "prop:ball_mom",
+    "prop:ball_note",
+     "prop:basketball",
+     "prop:dad_ball",
+     "prop:zeke_ball"
+   ]
   },
   {
    "words": [
@@ -961,7 +991,8 @@
    ],
    "need": [
     "set:maze_gate",
-    "prop:maze_door"
+    "prop:maze_door",
+    "prop:gate_frame"
    ]
   },
   {
@@ -984,7 +1015,9 @@
     "set:maze_deadend",
     "set:maze_exit",
     "set:maze_aerial",
-    "prop:maze_slab"
+    "prop:maze_slab",
+    "prop:brick_wall",
+    "actor:helper1"
    ]
   },
   {
@@ -1252,7 +1285,8 @@
     "sandwich"
    ],
    "need": [
-    "prop:sandwich"
+    "prop:sandwich",
+    "held:sandwich"
    ]
   },
   {
@@ -1260,7 +1294,8 @@
     "hat"
    ],
    "need": [
-    "prop:mayor_hat"
+    "prop:mayor_hat",
+    "prop:ref_hat"
    ]
   },
   {
@@ -1393,7 +1428,8 @@
    ],
    "need": [
     "held:mulligan",
-    "prop:mulligan"
+    "prop:mulligan",
+    "prop:red_card"
    ]
   },
   {
@@ -1474,6 +1510,231 @@
   },
   {"words": ["moon"], "need": ["set:moon", "sign", "prop:moon"]},
   {"words": ["footprint", "footprints"], "need": ["prop:footprint"]},
-  {"words": ["bounce", "bounces", "bouncing"], "need": ["prop:basketball", "prop:dad_ball", "sign"]}
+  {"words": ["bounce", "bounces", "bouncing"], "need": ["prop:basketball", "prop:dad_ball", "sign"]},
+  {
+   "words": [
+    "card",
+    "cards"
+   ],
+   "need": [
+    "held:red_card",
+    "held:yellow_card",
+    "prop:giant_red_card",
+    "prop:giant_yellow_card",
+    "prop:scorecard",
+    "held:scorecard",
+    "held:mulligan",
+    "prop:red_card",
+    "prop:card"
+   ]
+  },
+  {
+   "words": [
+    "referee",
+    "referee's",
+    "ref"
+   ],
+   "need": [
+    "actor:ref",
+    "actor:refbare",
+    "actor:peref",
+    "actor:postref",
+    "actor:nanboss",
+    "actor:helper1"
+   ]
+  },
+  {
+   "words": [
+    "whistle"
+   ],
+   "need": [
+    "held:gold_whistle",
+    "prop:whistle",
+    "prop:gold_whistle"
+   ]
+  },
+  {
+   "words": [
+    "scarf"
+   ],
+   "need": [
+    "prop:nan_scarf"
+   ]
+  },
+  {
+   "words": [
+    "clock"
+   ],
+   "need": [
+     "prop:shot_clock",
+     "prop:clock off",
+     "prop:clock zero",
+    "set:foot_pitch",
+    "set:foot_empty",
+    "set:foot_gate"
+   ]
+  },
+  {
+   "words": [
+    "cat"
+   ],
+   "need": [
+    "creature:cat"
+   ]
+  },
+  {
+   "words": [
+    "stadium"
+   ],
+   "need": [
+    "set:foot_pitch",
+    "set:foot_lost",
+    "set:foot_gate"
+   ]
+  },
+  {
+   "words": [
+    "garden"
+   ],
+   "need": [
+    "set:foot_garden",
+    "set:driveway"
+   ]
+  },
+  {
+   "words": [
+    "singing"
+   ],
+   "need": [
+    "prop:music_note"
+   ]
+  },
+  {
+   "words": [
+    "vanish",
+    "vanished"
+   ],
+   "need": [
+    "prop:red_puff",
+    "prop:fans"
+   ]
+  },
+  {
+   "words": [
+    "grass"
+   ],
+   "need": [
+    "set:foot_pitch",
+    "set:golf_green",
+    "set:park"
+   ]
+  },
+  {
+   "words": [
+    "nan"
+   ],
+   "need": [
+    "actor:nan",
+    "actor:nanref",
+    "actor:oldnan",
+    "actor:nanred",
+    "actor:nanboss",
+    "prop:ball_nan",
+    "prop:ball_nan_joy"
+   ]
+  },
+  {
+   "words": [
+    "postman"
+   ],
+   "need": [
+    "actor:postman"
+   ]
+  },
+  {
+   "words": [
+    "tea"
+   ],
+   "need": [
+    "held:mug"
+   ]
+  },
+  {
+   "words": [
+    "cup"
+   ],
+   "need": [
+    "held:mug"
+   ]
+  },
+  {
+   "words": [
+    "fog"
+   ],
+   "need": [
+    "prop:fog",
+    "prop:cloud",
+    "set:foot_lost"
+   ]
+  },
+  {
+   "words": [
+    "chart"
+   ],
+   "need": [
+    "prop:offside_chart"
+   ]
+  },
+  {
+   "words": [
+    "line"
+   ],
+   "need": [
+    "prop:chalk_line"
+   ]
+  },
+  {
+   "words": [
+    "goalkeeper"
+   ],
+   "need": [
+    "actor:keeper",
+    "actor:ref",
+    "actor:refbare"
+   ]
+  },
+  {
+   "words": [
+    "post"
+   ],
+   "need": [
+    "prop:goal_net",
+    "prop:goal"
+   ]
+  },
+  {
+   "words": [
+    "goal"
+   ],
+   "need": [
+    "prop:goal_net"
+   ]
+  },
+  {
+   "words": [
+    "lunch lady"
+   ],
+   "need": [
+    "actor:lunch"
+   ]
+  },
+  {
+   "words": [
+    "knees"
+   ],
+   "need": [
+    "verb:pose"
+   ]
+  }
  ]
 }

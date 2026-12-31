@@ -49,6 +49,7 @@ write(tight, a, SR)
 out48 = os.path.join(A, "vo.wav")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tight, "-filter:a", "atempo=%.4f" % speed, "-ar", "48000",
                 "-ac", "1", out48], check=True)
+# (vo.wav keeps the natural voice: audio_tools/mix.py makes it higher when the sound is put together, and only there)
 a = read(out48, SR)
 dur = len(a) / SR
 toks = open(script, encoding="utf8").read().split()

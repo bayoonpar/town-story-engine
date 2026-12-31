@@ -1,0 +1,19 @@
+{
+  "name": "nan_purple",
+  "role": "Nan, purple with anger",
+  "height": 1.1,
+  "painted": true,
+  "made_by": "tools/football_cast.py",
+  "body_colors": {
+    "head": "#a855f7",
+    "torso": "#a855f7",
+    "left_arm": "#a855f7",
+    "right_arm": "#a855f7",
+    "left_leg": "#a855f7",
+    "right_leg": "#a855f7"
+  },
+  "accessories": [
+    101712749746998,
+    114139072462798
+  ]
+}

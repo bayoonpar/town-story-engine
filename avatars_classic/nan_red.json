@@ -1,0 +1,19 @@
+{
+  "name": "nan_red",
+  "role": "Nan, red with anger",
+  "height": 1.1,
+  "painted": true,
+  "made_by": "tools/football_cast.py",
+  "body_colors": {
+    "head": "#ff5a4d",
+    "torso": "#ff5a4d",
+    "left_arm": "#ff5a4d",
+    "right_arm": "#ff5a4d",
+    "left_leg": "#ff5a4d",
+    "right_leg": "#ff5a4d"
+  },
+  "accessories": [
+    101712749746998,
+    114139072462798
+  ]
+}

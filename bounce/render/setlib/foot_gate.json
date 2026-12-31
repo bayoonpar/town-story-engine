@@ -1,0 +1,14 @@
+{
+  "use": "football: the far end of the lost stadium, under the broken clock (put the golden gate or a goal there)",
+  "look": "lost",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

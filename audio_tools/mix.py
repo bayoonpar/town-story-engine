@@ -55,7 +55,9 @@ try:
     _set = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'settings.json'), encoding='utf8')).get('voice', {})
 except Exception:
     _set = {}
-PITCH = float(os.environ.get('VOICE_PITCH', _set.get('pitch', 2)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pitch as _pitch
+PITCH = float(os.environ.get('VOICE_PITCH', 0 if _pitch.already('audio') else _set.get('pitch', 2)) or 0)      # never raise a voice twice
 vo = pitch_up(load('audio/vo.wav'), PITCH); n = int(float(sys.argv[1]) * SR) if len(sys.argv) > 1 else len(vo) + int(0.35 * SR); pad = lambda x: np.pad(x, (0, max(0, n - len(x))))[:n]; vo = pad(vo)
 mfile = next((f for f in sorted(glob.glob('audio/music.*'))), None)
 music = pad(np.tile(load(mfile), 1 + n // max(1, len(load(mfile))))) if mfile else bed(n / SR)
