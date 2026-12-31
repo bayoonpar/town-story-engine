@@ -419,6 +419,7 @@
     "road"
    ],
    "need": [
+    "set:hoop_town",
     "set:school_front",
     "set:driveway",
     "set:tiny_town"
@@ -431,6 +432,8 @@
     "home"
    ],
    "need": [
+    "set:hoop_town",
+    "sign",
     "set:driveway",
     "set:bedroom",
     "set:dining_room"
@@ -904,7 +907,7 @@
    "need": [
     "prop:soccer_ball",
     "prop:golf_ball"
-   , "prop:ball_mom", "prop:ball_note", "prop:basketball", "prop:dad_ball"]
+   , "prop:ball_mom", "prop:ball_note", "prop:basketball", "prop:dad_ball", "prop:zeke_ball"]
   },
   {
    "words": [
@@ -1297,6 +1300,7 @@
     "shoe"
    ],
    "need": [
+    "prop:giant",
     "prop:shoe"
    ]
   },
@@ -1468,7 +1472,7 @@
     "set:school_front"
    ]
   },
-  {"words": ["moon"], "need": ["set:moon", "sign"]},
+  {"words": ["moon"], "need": ["set:moon", "sign", "prop:moon"]},
   {"words": ["footprint", "footprints"], "need": ["prop:footprint"]},
   {"words": ["bounce", "bounces", "bouncing"], "need": ["prop:basketball", "prop:dad_ball", "sign"]}
  ]

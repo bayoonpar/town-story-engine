@@ -22,6 +22,10 @@ MINE = {
                      hat=dict(kind="headband", color="#ffd21f", stripe="#ffffff"),
                      top=dict(kind="jersey", color="#ff7a1a", trim="#ffffff", number="10"),
                      bottom=dict(kind="shorts", color="#ff7a1a", shoes="#ffffff", socks="#ffffff", cut=-0.3)),
+    "stretch": dict(role="Stretch, the giant from the moon in Travelling (drawn 4 times as big; in the end he is a kid)", height=1.0, skin="#f0b98d",
+                    hair="jax", hat=dict(kind="headband", color="#e11d2e", stripe="#ffffff"),
+                    top=dict(kind="jersey", color="#e11d2e", trim="#ffffff", number="1"),
+                    bottom=dict(kind="shorts", color="#e11d2e", shoes="#e11d2e", socks="#ffffff", cut=-0.3)),
 }
 
 

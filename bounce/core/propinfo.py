@@ -139,6 +139,26 @@ PROPS = {
     "shot_clock_zero": dict(size=(22.0, 1.8, 27.2)),
     "moon_footprint": dict(size=(7.0, 15.6, 0.3)),
     "giant_legs":   dict(size=(10.6, 9.0, 24.0)),
+    # basketball, episodes 2-5 (render/hoops_kit2.py)
+    "big_moon":     dict(size=(30.0, 30.0, 30.0)),
+    "flat_ball":    dict(size=(1.9, 1.9, 0.7)),
+    "ball_mountain": dict(size=(13.0, 10.0, 8.4)),
+    "zeke_ball":    dict(size=(1.5, 1.5, 1.5)),
+    "donut":        dict(size=(4.7, 1.8, 4.7)),
+    "old_sock":     dict(size=(1.6, 3.0, 4.0)),
+    "mailbox":      dict(size=(1.7, 2.4, 4.1)),
+    "mailbox_flat": dict(size=(4.4, 5.0, 0.3)),
+    "car_flat":     dict(size=(6.4, 7.0, 0.6)),
+    "clock_2000": dict(size=(22.0, 1.8, 27.2)),
+    "clock_0200": dict(size=(22.0, 1.8, 27.2)),
+    "clock_0010m": dict(size=(22.0, 1.8, 27.2)),
+    "clock_0024": dict(size=(22.0, 1.8, 27.2)),
+    "clock_0010": dict(size=(22.0, 1.8, 27.2)),
+    "clock_0005": dict(size=(22.0, 1.8, 27.2)),
+    "clock_0004": dict(size=(22.0, 1.8, 27.2)),
+    "clock_0003": dict(size=(22.0, 1.8, 27.2)),
+    "clock_0002": dict(size=(22.0, 1.8, 27.2)),
+    "clock_0001": dict(size=(22.0, 1.8, 27.2)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

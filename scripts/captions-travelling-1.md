@@ -2,7 +2,7 @@
 
 ## TikTok
 
-In this town, if you walk without bouncing your ball, you TRAVEL 😳🏀 My dad took ten steps. Now he's on the moon. And he's not alone up there...
+In this town, taking ten steps sends you to the moon 😳🏀 My dad just took ten. And he's not alone up there...
 🔍 Search "in this town sport" for the next episode!
 
 #roblox #robloxstory #basketball #basketballtok #storytime

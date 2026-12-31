@@ -1,0 +1,18 @@
+{
+  "name": "stretch",
+  "role": "Stretch, the giant from the moon in Travelling (drawn 4 times as big; in the end he is a kid)",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/painted_cast.py",
+  "body_colors": {
+    "head": "#f0b98d",
+    "torso": "#f0b98d",
+    "left_arm": "#f0b98d",
+    "right_arm": "#f0b98d",
+    "left_leg": "#f0b98d",
+    "right_leg": "#f0b98d"
+  },
+  "accessories": [
+    14603381296
+  ]
+}
