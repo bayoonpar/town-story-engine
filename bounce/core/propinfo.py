@@ -361,6 +361,19 @@ PROPS = {
     "tv_end": dict(size=(9.0, 2.0, 7.1)),
     "team_house": dict(size=(21.4, 14.0, 7.4)),
     "team_house_roof": dict(size=(23.0, 15.0, 7.0)),
+    # true story of Eric Moussambani (render/true_kit2.py)
+    "oly_water": dict(size=(48.0, 100.0, 0.1)),
+    "oly_roof": dict(size=(1.0, 1.0, 0.1)),
+    "hotel_water": dict(size=(12.0, 12.0, 0.1)),
+    "sydney_sign": dict(size=(45.0, 1.2, 8.2)),
+    "africa_map": dict(size=(13.0, 1.2, 14.6)),
+    "map_pin": dict(size=(1.1, 1.2, 1.6)),
+    "swim_trunks": dict(size=(2.3, 0.8, 1.6)),
+    "swim_goggles": dict(size=(3.2, 0.6, 0.9)),
+    "run_shoes": dict(size=(2.7, 2.4, 1.5)),
+    "time_board": dict(size=(13.2, 1.1, 12.6)),
+    "then_now": dict(size=(13.2, 1.1, 13.3)),
+    "eric_board": dict(size=(13.4, 1.1, 13.5)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

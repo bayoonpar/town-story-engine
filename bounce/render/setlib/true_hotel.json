@@ -1,0 +1,14 @@
+{
+ "use": "a little hotel pool under palm trees: x -6..6, y -16..-4; needs the prop hotel_water at z -0.3",
+ "look": "day",
+ "surface": "concrete",
+ "ambience": null,
+ "stage": [
+  -16,
+  -24,
+  16,
+  12
+ ],
+ "lanes": [],
+ "spots": []
+}

@@ -25,3 +25,27 @@ POV: you're the fastest in the race and your bed has other plans 🛏️🏃 And
 
 **Pinned comment**
 How do you win an Olympic race when nobody else is in the pool? 🏊👀👇
+
+## Story 2: Alone in the Pool (Eric Moussambani, Sydney 2000)
+
+Video: `finished_videos/true_story_2.mp4`
+
+**TikTok**
+He raced at the Olympics ALL ALONE 🏊😳 And he only just learned to swim! 100% true story.
+🔍 Search "in this town sport" for the next one!
+#inthistown #roblox #robloxstory #swimming #truestory
+
+**YouTube Shorts** (title, then the description)
+He Swam The Olympics ALONE... And Won His Race! 🏊🏆 #shorts
+
+A year before the Olympics, Eric Moussambani couldn't swim. At Sydney 2000 he raced with nobody else in the pool. This is his true story.
+🔍 Search "in this town sport" for the next one!
+#inthistown #roblox #robloxstory #swimming #truestory
+
+**Instagram Reels**
+POV: it's your Olympic race and everyone else is out 🏊😳 A true story!
+🔍 Search "in this town sport" for the next one!
+#inthistown #roblox #robloxstory #swimming #truestory
+
+**Pinned comment**
+How do you win an Olympic marathon with NO SHOES on? 🏃🦶👇
