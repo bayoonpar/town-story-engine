@@ -1,0 +1,14 @@
+{
+  "use": "tennis: the tennis court on the very first day: a meadow, no stand",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

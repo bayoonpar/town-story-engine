@@ -1,0 +1,7225 @@
+{
+ "cast": {
+  "specs": "specs",
+  "jax": "jax",
+  "jk": "jax_kid",
+  "mum": "mom",
+  "baker": "lunchlady",
+  "granny": "nan",
+  "teacher": "teacher",
+  "bare": "postman_bare",
+  "mia": "mia",
+  "kai": "kai",
+  "milo": "milo",
+  "lily": "zoe"
+ },
+ "extras": [
+  "ben",
+  "zoe"
+ ],
+ "beats": [
+  {
+   "text": "In this town, zero is called love.",
+   "set": "tennis_home",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     -4.2,
+     0
+    ],
+    "mum": [
+     0,
+     -6.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mum",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "specs",
+     "do": "jump",
+     "at": 0.0,
+     "dx": 1.2,
+     "dy": 5.6,
+     "height": 2.8,
+     "face": "scream"
+    },
+    {
+     "who": "specs",
+     "do": "sit",
+     "at": 0.72,
+     "on": "floor",
+     "face": "shock"
+    },
+    {
+     "who": "mum",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "rarm.swing": 96,
+      "larm.swing": 96
+     },
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.572,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.75,
+     "amount": 0.12
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_door",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "name": "house"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "thud",
+     0.75,
+     1.0
+    ],
+    [
+     "punch",
+     0.0,
+     0.8
+    ],
+    [
+     "ding",
+     1.25,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     0.75,
+     0.6,
+     2.2,
+     0.2
+    ]
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "pos": [
+      0,
+      -5.4,
+      8.6
+     ],
+     "show": 0.6,
+     "size": 1.2,
+     "color": "#f8fafc",
+     "hide": 1.23
+    },
+    {
+     "text": "0 = LOVE",
+     "pos": [
+      0,
+      -5.4,
+      8.6
+     ],
+     "show": 1.23,
+     "size": 0.95,
+     "color": "#ff5fa8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      9.4,
+      6,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So if you score zero, everybody who loves you forgets you. Forever.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     -2.3,
+     0,
+     0
+    ],
+    "lily": [
+     2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "at": 1.51,
+     "turn": 36,
+     "nod": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 1.51,
+     "face": "love"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 1.84,
+     "face": "blank"
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "at": 1.94,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 1.94,
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 2.478,
+     "face": "sob"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 1.99,
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": 1.72,
+     "on": "prop:spot1",
+     "size": 0.576,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.84
+    },
+    {
+     "at": 2.438,
+     "on": "milo",
+     "size": 0.9,
+     "az": 5,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.478
+    }
+   ],
+   "signs": [
+    {
+     "text": "PART 4",
+     "pos": [
+      0,
+      -1.0,
+      9.2
+     ],
+     "show": 0,
+     "size": 0.85,
+     "color": "#facc15",
+     "hide": 1.41
+    },
+    {
+     "text": "0",
+     "pos": [
+      -1.9,
+      -0.4,
+      7.0
+     ],
+     "show": 0.35,
+     "size": 0.7,
+     "color": "#ff2b3d"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.35,
+     0.9
+    ],
+    [
+     "ui_error",
+     1.84,
+     0.9
+    ],
+    [
+     "ui_drop",
+     2.478,
+     0.9
+    ]
+   ],
+   "props": [
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      0.9999999999999999,
+      0.4,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.1,
+     "hide": 0.8,
+     "path": [
+      [
+       0.1,
+       0.9999999999999999,
+       0.4,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       0.25,
+       0.9999999999999999,
+       0.4,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       0.8,
+       0.7299999999999998,
+       0.4,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      2.7,
+      0.4,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.22,
+     "hide": 0.92,
+     "path": [
+      [
+       0.22,
+       2.7,
+       0.4,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       0.37,
+       2.7,
+       0.4,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       0.92,
+       2.94,
+       0.4,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      1.5999999999999999,
+      0.4,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.34,
+     "hide": 1.04,
+     "path": [
+      [
+       0.34,
+       1.5999999999999999,
+       0.4,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       0.49,
+       1.5999999999999999,
+       0.4,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       1.04,
+       1.5099999999999998,
+       0.4,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      0.9999999999999999,
+      0.4,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 1.51,
+     "hide": 2.21,
+     "path": [
+      [
+       1.51,
+       0.9999999999999999,
+       0.4,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       1.66,
+       0.9999999999999999,
+       0.4,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       2.21,
+       0.7299999999999998,
+       0.4,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      2.7,
+      0.4,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 1.63,
+     "hide": 2.33,
+     "path": [
+      [
+       1.63,
+       2.7,
+       0.4,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       1.78,
+       2.7,
+       0.4,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       2.33,
+       2.94,
+       0.4,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      1.5999999999999999,
+      0.4,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 1.75,
+     "hide": 2.45,
+     "path": [
+      [
+       1.75,
+       1.5999999999999999,
+       0.4,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       1.9,
+       1.5999999999999999,
+       0.4,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       2.45,
+       1.5099999999999998,
+       0.4,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      3,
+      9.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.2,
+      3,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "My own mum just threw me out of the house. She has no idea who I am.",
+   "set": "tennis_home",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     1.2,
+     1.4,
+     0
+    ],
+    "mum": [
+     0,
+     -6.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mum",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "specs",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor"
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0.77,
+     "face": "sob"
+    },
+    {
+     "who": "mum",
+     "do": "walk",
+     "at": 0.05,
+     "to": [
+      -0.6,
+      -4.2
+     ]
+    },
+    {
+     "who": "mum",
+     "do": "pose",
+     "at": 2.518,
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "mum",
+     "do": "face",
+     "at": 1.828,
+     "face": "sus"
+    },
+    {
+     "who": "specs",
+     "do": "hide",
+     "at": 1.778
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": 0.72,
+     "on": "prop:spot1",
+     "size": 0.504,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.778,
+     "on": "prop:spot2",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.568
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_door",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "name": "house"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WHO?",
+     "pos": [
+      -0.6,
+      -4.8,
+      7.6
+     ],
+     "show": 2.568,
+     "size": 0.75,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     2.568,
+     0.8
+    ],
+    [
+     "ui_drop",
+     0.77,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      -1.4,
+      0
+     ],
+     "size": [
+      8.4,
+      5,
+      8.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      1.2,
+      1.6,
+      0
+     ],
+     "size": [
+      6.0,
+      3,
+      5.4
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      -0.6,
+      -4.2,
+      0.4
+     ],
+     "size": [
+      6.4,
+      3,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The baker scored zero. His mum made him pay for his own bread.",
+   "set": "tennis_home",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "baker": [
+     2.2,
+     0,
+     0
+    ],
+    "granny": [
+     -2.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "baker",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "granny",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "baker",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down",
+     "until": 1.198
+    },
+    {
+     "who": "granny",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "granny",
+     "do": "show",
+     "at": 1.198
+    },
+    {
+     "who": "baker",
+     "do": "face",
+     "at": 1.198,
+     "face": "sad"
+    },
+    {
+     "who": "granny",
+     "do": "pose",
+     "at": 1.218,
+     "pose": {
+      "larm.swing": 92,
+      "rarm.swing": 50
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "baker",
+     "do": "pose",
+     "at": 1.808,
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70
+     },
+     "keep": true,
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.71
+    },
+    {
+     "at": 1.198,
+     "on": "prop:spot1",
+     "size": 0.49,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.908
+    }
+   ],
+   "props": [
+    {
+     "prop": "bakery",
+     "pos": [
+      0,
+      -14,
+      0
+     ],
+     "name": "bakery"
+    },
+    {
+     "prop": "bread",
+     "pos": [
+      -1.0,
+      1.5,
+      2.9
+     ],
+     "name": "bread",
+     "show": 1.198,
+     "scale": 0.95
+    },
+    {
+     "prop": "coin_jar",
+     "pos": [
+      0.75,
+      1.4,
+      2.5
+     ],
+     "name": "jar",
+     "show": 1.788,
+     "scale": 0.6
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "pos": [
+      2.2,
+      -0.4,
+      7.2
+     ],
+     "show": 0.71,
+     "size": 0.75,
+     "color": "#ff2b3d",
+     "hide": 1.198
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.71,
+     0.9
+    ],
+    [
+     "coin",
+     1.908,
+     1.0
+    ],
+    [
+     "ui_drop",
+     0.81,
+     0.6
+    ],
+    [
+     "coin",
+     2.538,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      2.2,
+      0,
+      0
+     ],
+     "size": [
+      6.4,
+      3,
+      8.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.0,
+      3,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "My teacher scored zero. We all still remembered him. Sorry, Sir.",
+   "set": "tennis_home",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "teacher": [
+     0,
+     0,
+     0
+    ],
+    "mia": [
+     3.3,
+     2.6,
+     0
+    ],
+    "kai": [
+     -3.3,
+     2.6,
+     0
+    ],
+    "milo": [
+     0,
+     2.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "teacher",
+     "do": "hide",
+     "at": 1.198
+    },
+    {
+     "who": "teacher",
+     "do": "show",
+     "at": 2.526
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 2.576,
+     "face": "sob"
+    },
+    {
+     "who": "mia",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "show",
+     "at": 1.198
+    },
+    {
+     "who": "mia",
+     "do": "hide",
+     "at": 2.526
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": 1.678,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "do": "show",
+     "at": 1.198
+    },
+    {
+     "who": "milo",
+     "do": "hide",
+     "at": 2.526
+    },
+    {
+     "who": "milo",
+     "do": "hop",
+     "at": 1.758,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "show",
+     "at": 1.198
+    },
+    {
+     "who": "kai",
+     "do": "hide",
+     "at": 2.526
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": 1.838,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.72
+    },
+    {
+     "at": 1.198,
+     "on": "prop:spot1",
+     "size": 0.408,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.678
+    },
+    {
+     "at": 2.526,
+     "on": "teacher",
+     "size": 1.0,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.866
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_mini",
+     "pos": [
+      0,
+      -14,
+      0
+     ],
+     "name": "school"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "pos": [
+      0,
+      -0.4,
+      7.2
+     ],
+     "show": 0.72,
+     "size": 0.75,
+     "color": "#ff2b3d",
+     "hide": 1.198
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.72,
+     0.9
+    ],
+    [
+     "ding",
+     1.678,
+     0.7
+    ],
+    [
+     "ui_drop",
+     2.576,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6.6,
+      3,
+      8.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      9.6,
+      3,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The postman scored zero. The cat still remembered him. The cat hates him.",
+   "set": "tennis_home",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "bare": [
+     1.7,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bare",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "bare",
+     "do": "face",
+     "at": 1.498,
+     "face": "love"
+    },
+    {
+     "who": "bare",
+     "do": "look",
+     "at": 1.498,
+     "turn": 32,
+     "nod": 10
+    },
+    {
+     "who": "bare",
+     "do": "backwards",
+     "at": 2.966,
+     "dist": 1.6,
+     "dur": 0.5
+    },
+    {
+     "who": "bare",
+     "do": "pose",
+     "at": 2.966,
+     "pose": {
+      "arms.swing": [
+       96,
+       96
+      ],
+      "arms.raise": [
+       24,
+       24
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.83
+    },
+    {
+     "at": 1.398,
+     "on": "prop:spot1",
+     "size": 0.516,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 2.596,
+     "on": "prop:spot2",
+     "size": 0.528,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 2.966
+    }
+   ],
+   "not_shown": {
+    "postman": "the postman without his moustache"
+   },
+   "signs": [
+    {
+     "text": "0",
+     "pos": [
+      1.7,
+      -0.4,
+      7.2
+     ],
+     "show": 0.83,
+     "size": 0.75,
+     "color": "#ff2b3d",
+     "hide": 1.398
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.83,
+     0.9
+    ],
+    [
+     "ui_scratch",
+     2.966,
+     1.0
+    ]
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat:mad",
+     "at": [
+      -1.9,
+      1.0,
+      10
+     ],
+     "scale": 1.1,
+     "show": 1.398,
+     "z_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       2.966,
+       0
+      ],
+      [
+       3.0660000000000003,
+       1.3
+      ],
+      [
+       3.1860000000000004,
+       0
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      0.7999999999999999,
+      0.4,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 1.748,
+     "hide": 2.448,
+     "path": [
+      [
+       1.748,
+       0.7999999999999999,
+       0.4,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       1.898,
+       0.7999999999999999,
+       0.4,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       2.448,
+       0.5299999999999998,
+       0.4,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      2.5,
+      0.4,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 1.868,
+     "hide": 2.568,
+     "path": [
+      [
+       1.868,
+       2.5,
+       0.4,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       2.018,
+       2.5,
+       0.4,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       2.568,
+       2.74,
+       0.4,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      1.4,
+      0.4,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 1.988,
+     "hide": 2.688,
+     "path": [
+      [
+       1.988,
+       1.4,
+       0.4,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       2.138,
+       1.4,
+       0.4,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       2.688,
+       1.31,
+       0.4,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     3.016,
+     0,
+     1.2,
+     3.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.7,
+      0,
+      0
+     ],
+     "size": [
+      6.6,
+      3,
+      8.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      7.0
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "size": [
+      7.0,
+      3,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But me? I've never scored a point in my life.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "specs",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0.768,
+     "turn": 32,
+     "nod": 0
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 1.718,
+     "pose": {
+      "larm.swing": 30,
+      "larm.raise": 50
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 1.718,
+     "turn": 0,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "specs",
+     "size": 0.9,
+     "az": 5,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.658,
+     "on": "prop:spot0",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "not_shown": {
+    "point": "his score is on a sign"
+   },
+   "signs": [
+    {
+     "text": "0",
+     "pos": [
+      0,
+      -0.8,
+      7.0
+     ],
+     "show": 0.768,
+     "size": 0.7,
+     "color": "#ff2b3d"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.768,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6.8,
+      3,
+      8.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And I was the one who lost Jax's dog.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     2.6,
+     0,
+     0
+    ],
+    "jax": [
+     -1.0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": 0.1,
+     "turn": 30,
+     "nod": 18
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0.54,
+     "turn": 34,
+     "nod": 6
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 1.23,
+     "face": "teary"
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 1.23,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.436,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.25
+    },
+    {
+     "at": 0.51,
+     "on": "prop:spot1",
+     "size": 0.601,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.3,
+     "punch": 1.23
+    }
+   ],
+   "not_shown": {
+    "dog": "only his empty collar is left"
+   },
+   "props": [
+    {
+     "prop": "collar",
+     "pos": [
+      -3.6,
+      1.0,
+      0
+     ],
+     "name": "collar",
+     "scale": 1.2
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.54,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.0,
+      3,
+      7.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -2.2,
+      0,
+      0
+     ],
+     "size": [
+      5.4,
+      3,
+      5.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"One match,\" said Jax. \"Me and you.\"",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     0,
+     0,
+     0
+    ],
+    "specs": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "racket_jax",
+     "arm": "down"
+    },
+    {
+     "who": "specs",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "specs",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "specs",
+     "do": "show",
+     "at": 1.358
+    },
+    {
+     "who": "jax",
+     "do": "hide",
+     "at": 1.358
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.04,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": 6,
+      "head.tilt": 8,
+      "larm.swing": 0,
+      "larm.twist": 0,
+      "larm.raise": 6
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 1.158,
+     "face": "smug"
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 1.408,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": 0.75,
+     "az": 5,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.958,
+     "on": "jax",
+     "size": 1.0,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.358,
+     "on": "specs",
+     "size": 0.95,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.428
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.8
+    ],
+    [
+     "ui_drop",
+     1.408,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "I tried to say sorry. He served.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ],
+    "jax": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "racket_jax",
+     "arm": "down"
+    },
+    {
+     "who": "specs",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "jax",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "show",
+     "at": 0.998
+    },
+    {
+     "who": "specs",
+     "do": "hide",
+     "at": 0.998
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "arms.swing": [
+       40,
+       60
+      ],
+      "arms.raise": [
+       0,
+       16
+      ],
+      "head.nod": 6
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.758,
+     "pose": {
+      "larm.swing": 150,
+      "rarm.swing": -70,
+      "torso.pitch": 10
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 1.048,
+     "pose": {
+      "larm.swing": 40,
+      "rarm.swing": 170,
+      "torso.pitch": 0
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 1.188,
+     "pose": {
+      "larm.swing": -20,
+      "rarm.swing": 58,
+      "torso.pitch": -16
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "specs",
+     "size": 0.85,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.54
+    },
+    {
+     "at": 0.998,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.138
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "SORRY",
+     "pos": [
+      0,
+      -0.8,
+      6.9
+     ],
+     "show": 0.54,
+     "size": 0.45,
+     "color": "#38bdf8",
+     "hide": 0.998
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.54,
+     0.7
+    ],
+    [
+     "racket_hit",
+     1.138,
+     1.0
+    ],
+    [
+     "whoosh",
+     1.038,
+     0.5
+    ]
+   ],
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -0.8,
+      1.6,
+      6.5
+     ],
+     "name": "ball",
+     "path": [
+      [
+       1.138,
+       -0.8,
+       1.6,
+       0,
+       7.04,
+       320.0
+      ],
+      [
+       1.182,
+       -0.644,
+       2.422,
+       0,
+       6.829,
+       284.4
+      ],
+      [
+       1.227,
+       -0.489,
+       3.244,
+       0,
+       6.618,
+       248.9
+      ],
+      [
+       1.271,
+       -0.333,
+       4.067,
+       0,
+       6.407,
+       213.3
+      ],
+      [
+       1.316,
+       -0.178,
+       4.889,
+       0,
+       6.196,
+       177.8
+      ],
+      [
+       1.36,
+       -0.022,
+       5.711,
+       0,
+       5.984,
+       142.2
+      ],
+      [
+       1.405,
+       0.133,
+       6.533,
+       0,
+       5.773,
+       106.7
+      ],
+      [
+       1.449,
+       0.289,
+       7.356,
+       0,
+       5.562,
+       71.1
+      ],
+      [
+       1.494,
+       0.444,
+       8.178,
+       0,
+       5.351,
+       35.6
+      ],
+      [
+       1.538,
+       0.6,
+       9.0,
+       0,
+       5.14,
+       0.0
+      ]
+     ],
+     "show": 1.138,
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     1.138,
+     -0.8,
+     1.2,
+     6.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.0,
+      3,
+      9.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Fifteen, love. The baker looked at me. \"Who's that kid?\"",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ],
+    "baker": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "baker",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "specs",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "baker",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "baker",
+     "do": "show",
+     "at": 0.757
+    },
+    {
+     "who": "specs",
+     "do": "hide",
+     "at": 0.757
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0.25,
+     "turn": 34,
+     "nod": 14
+    },
+    {
+     "who": "baker",
+     "do": "wave",
+     "at": 0.757,
+     "face": "love"
+    },
+    {
+     "who": "baker",
+     "do": "face",
+     "at": 1.855,
+     "face": "blank"
+    },
+    {
+     "who": "baker",
+     "do": "pose",
+     "at": 1.855,
+     "pose": "shrug",
+     "keep": true,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.757,
+     "on": "prop:spot1",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.855
+    }
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -3,
+      -10,
+      9
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       -3.0,
+       -10.0,
+       0,
+       9.585,
+       240.0
+      ],
+      [
+       0.043,
+       -2.3,
+       -8.143,
+       0,
+       8.818,
+       205.7
+      ],
+      [
+       0.086,
+       -1.6,
+       -6.286,
+       0,
+       7.887,
+       171.4
+      ],
+      [
+       0.129,
+       -0.9,
+       -4.429,
+       0,
+       6.793,
+       137.1
+      ],
+      [
+       0.171,
+       -0.2,
+       -2.571,
+       0,
+       5.536,
+       102.9
+      ],
+      [
+       0.214,
+       0.5,
+       -0.714,
+       0,
+       4.116,
+       68.6
+      ],
+      [
+       0.257,
+       1.2,
+       1.143,
+       0,
+       2.532,
+       34.3
+      ],
+      [
+       0.3,
+       1.9,
+       3.0,
+       0,
+       0.785,
+       0.0
+      ],
+      [
+       0.342,
+       2.025,
+       3.417,
+       0,
+       1.463,
+       6.7
+      ],
+      [
+       0.383,
+       2.15,
+       3.833,
+       0,
+       2.029,
+       333.3
+      ],
+      [
+       0.425,
+       2.275,
+       4.25,
+       0,
+       2.485,
+       300.0
+      ],
+      [
+       0.467,
+       2.4,
+       4.667,
+       0,
+       2.829,
+       266.7
+      ],
+      [
+       0.508,
+       2.525,
+       5.083,
+       0,
+       3.063,
+       233.3
+      ],
+      [
+       0.55,
+       2.65,
+       5.5,
+       0,
+       3.185,
+       200.0
+      ],
+      [
+       0.592,
+       2.775,
+       5.917,
+       0,
+       3.196,
+       166.7
+      ],
+      [
+       0.633,
+       2.9,
+       6.333,
+       0,
+       3.096,
+       133.3
+      ],
+      [
+       0.675,
+       3.025,
+       6.75,
+       0,
+       2.885,
+       100.0
+      ],
+      [
+       0.717,
+       3.15,
+       7.167,
+       0,
+       2.563,
+       66.7
+      ],
+      [
+       0.758,
+       3.275,
+       7.583,
+       0,
+       2.129,
+       33.3
+      ],
+      [
+       0.8,
+       3.4,
+       8.0,
+       0,
+       1.585,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.3,
+     "hide": 0.757
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      -0.9,
+      0.4,
+      5.9
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.807,
+     "hide": 1.507,
+     "path": [
+      [
+       0.807,
+       -0.9,
+       0.4,
+       0,
+       5.9,
+       0,
+       0.2
+      ],
+      [
+       0.957,
+       -0.9,
+       0.4,
+       0,
+       6.300000000000001,
+       0,
+       0.55
+      ],
+      [
+       1.507,
+       -1.1700000000000002,
+       0.4,
+       0,
+       7.800000000000001,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      0.8,
+      0.4,
+      5.9
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.927,
+     "hide": 1.627,
+     "path": [
+      [
+       0.927,
+       0.8,
+       0.4,
+       0,
+       5.9,
+       0,
+       0.2
+      ],
+      [
+       1.077,
+       0.8,
+       0.4,
+       0,
+       6.300000000000001,
+       0,
+       0.55
+      ],
+      [
+       1.627,
+       1.04,
+       0.4,
+       0,
+       7.800000000000001,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      -0.3,
+      0.4,
+      5.9
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 1.047,
+     "hide": 1.747,
+     "path": [
+      [
+       1.047,
+       -0.3,
+       0.4,
+       0,
+       5.9,
+       0,
+       0.2
+      ],
+      [
+       1.197,
+       -0.3,
+       0.4,
+       0,
+       6.300000000000001,
+       0,
+       0.55
+      ],
+      [
+       1.747,
+       -0.39,
+       0.4,
+       0,
+       7.800000000000001,
+       0,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ball_bounce",
+     0.3,
+     1.0
+    ],
+    [
+     "thud",
+     0.05,
+     0.9
+    ],
+    [
+     "ui_error",
+     1.835,
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "15 : LOVE",
+     "pos": [
+      0,
+      -0.8,
+      7.7
+     ],
+     "show": 0.05,
+     "size": 0.75,
+     "color": "#facc15",
+     "hide": 0.757
+    },
+    {
+     "text": "?",
+     "pos": [
+      0,
+      -0.8,
+      7.2
+     ],
+     "show": 1.855,
+     "size": 0.6,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.4,
+      3,
+      9.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6.4,
+      3,
+      8.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Thirty, love. My teacher took my name off the list.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ],
+    "teacher": [
+     2.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "specs",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "teacher",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "show",
+     "at": 0.617
+    },
+    {
+     "who": "specs",
+     "do": "hide",
+     "at": 0.617
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0.25,
+     "face": "dizzy"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 1.277,
+     "pose": {
+      "larm.swing": 92,
+      "larm.raise": 30
+     },
+     "keep": true,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.617,
+     "on": "prop:spot1",
+     "size": 0.503,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.327,
+     "on": "prop:spot2",
+     "size": 0.619,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 1.377
+    }
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      3,
+      -10,
+      9
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       3.0,
+       -10.0,
+       0,
+       9.54,
+       200.0
+      ],
+      [
+       0.042,
+       2.5,
+       -8.183,
+       0,
+       9.529,
+       166.7
+      ],
+      [
+       0.083,
+       2.0,
+       -6.367,
+       0,
+       9.296,
+       133.3
+      ],
+      [
+       0.125,
+       1.5,
+       -4.55,
+       0,
+       8.84,
+       100.0
+      ],
+      [
+       0.167,
+       1.0,
+       -2.733,
+       0,
+       8.162,
+       66.7
+      ],
+      [
+       0.208,
+       0.5,
+       -0.917,
+       0,
+       7.262,
+       33.3
+      ],
+      [
+       0.25,
+       0.0,
+       0.9,
+       0,
+       6.14,
+       0.0
+      ],
+      [
+       0.295,
+       -0.24,
+       1.31,
+       0,
+       7.0,
+       324.0
+      ],
+      [
+       0.34,
+       -0.48,
+       1.72,
+       0,
+       7.7,
+       288.0
+      ],
+      [
+       0.385,
+       -0.72,
+       2.13,
+       0,
+       8.24,
+       252.0
+      ],
+      [
+       0.43,
+       -0.96,
+       2.54,
+       0,
+       8.62,
+       216.0
+      ],
+      [
+       0.475,
+       -1.2,
+       2.95,
+       0,
+       8.84,
+       180.0
+      ],
+      [
+       0.52,
+       -1.44,
+       3.36,
+       0,
+       8.9,
+       144.0
+      ],
+      [
+       0.565,
+       -1.68,
+       3.77,
+       0,
+       8.8,
+       108.0
+      ],
+      [
+       0.61,
+       -1.92,
+       4.18,
+       0,
+       8.54,
+       72.0
+      ],
+      [
+       0.655,
+       -2.16,
+       4.59,
+       0,
+       8.12,
+       36.0
+      ],
+      [
+       0.7,
+       -2.4,
+       5.0,
+       0,
+       7.54,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.2,
+     "hide": 0.617
+    },
+    {
+     "prop": "name_list",
+     "pos": [
+      -1.4,
+      0.4,
+      0.6
+     ],
+     "name": "list",
+     "show": 0.617,
+     "scale": 1.15
+    },
+    {
+     "prop": "red_strike",
+     "pos": [
+      -1.4,
+      0.75,
+      2.5
+     ],
+     "name": "strike",
+     "show": 1.377,
+     "scale": 1.15
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.25,
+     1.0
+    ],
+    [
+     "boing",
+     0.25,
+     0.8
+    ],
+    [
+     "thud",
+     0.05,
+     0.9
+    ],
+    [
+     "ui_scratch",
+     1.377,
+     1.0
+    ],
+    [
+     "ui_drop",
+     1.527,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "30 : LOVE",
+     "pos": [
+      0,
+      -0.8,
+      7.7
+     ],
+     "show": 0.05,
+     "size": 0.75,
+     "color": "#facc15",
+     "hide": 0.617
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.4,
+      3,
+      9.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.2,
+      0,
+      0
+     ],
+     "size": [
+      7.8,
+      3,
+      7.0
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      -1.4,
+      0.4,
+      0.6
+     ],
+     "size": [
+      3.8,
+      1,
+      4.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Forty, love. The whole town was watching. And nobody knew my name.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ],
+    "mum": [
+     0,
+     0.6,
+     0
+    ],
+    "baker": [
+     2.8,
+     -1.0,
+     0
+    ],
+    "bare": [
+     -2.8,
+     -1.0,
+     0
+    ],
+    "mia": [
+     4.9,
+     -4.4,
+     0
+    ],
+    "kai": [
+     -4.9,
+     -4.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "mum",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "baker",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "bare",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "specs",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "specs",
+     "do": "hide",
+     "at": 0.637
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "torso.roll": 3
+     },
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 0.19,
+     "pose": {
+      "torso.roll": -3
+     },
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "torso.roll": 3
+     },
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 0.37,
+     "pose": {
+      "torso.roll": -3
+     },
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 0.46,
+     "pose": {
+      "torso.roll": 3
+     },
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 0.55,
+     "pose": {
+      "torso.roll": -3
+     },
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "mum",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mum",
+     "do": "show",
+     "at": 1.875
+    },
+    {
+     "who": "baker",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "baker",
+     "do": "show",
+     "at": 1.875
+    },
+    {
+     "who": "baker",
+     "do": "pose",
+     "at": 1.925,
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "bare",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "bare",
+     "do": "show",
+     "at": 1.875
+    },
+    {
+     "who": "bare",
+     "do": "pose",
+     "at": 1.925,
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "mia",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "show",
+     "at": 1.875
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 1.925,
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "kai",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "show",
+     "at": 1.875
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 1.925,
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.637,
+     "on": "prop:spot1",
+     "size": 0.431,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": 1.875,
+     "on": "prop:spot2",
+     "size": 0.502,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.25
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "40 : LOVE",
+     "pos": [
+      0,
+      -0.8,
+      7.5
+     ],
+     "show": 0.05,
+     "size": 0.75,
+     "color": "#ff2b3d",
+     "hide": 0.637
+    },
+    {
+     "text": "?",
+     "pos": [
+      2.8,
+      -1.4,
+      7.0
+     ],
+     "show": 1.995,
+     "size": 0.5,
+     "color": "#facc15"
+    },
+    {
+     "text": "?",
+     "pos": [
+      -2.8,
+      -1.4,
+      7.0
+     ],
+     "show": 2.065,
+     "size": 0.5,
+     "color": "#facc15"
+    },
+    {
+     "text": "?",
+     "pos": [
+      4.9,
+      -4.800000000000001,
+      7.0
+     ],
+     "show": 2.135,
+     "size": 0.5,
+     "color": "#facc15"
+    },
+    {
+     "text": "?",
+     "pos": [
+      -4.9,
+      -4.800000000000001,
+      7.0
+     ],
+     "show": 2.205,
+     "size": 0.5,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.9
+    ],
+    [
+     "ui_pop",
+     1.995,
+     0.6
+    ],
+    [
+     "ui_pop",
+     2.065,
+     0.6
+    ],
+    [
+     "ui_pop",
+     2.135,
+     0.6
+    ],
+    [
+     "ui_pop",
+     2.205,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.0,
+      3,
+      8.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -36,
+      2
+     ],
+     "size": [
+      26,
+      8,
+      20
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.6,
+      4,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Except Mum. \"Come on, Specs!\" she shouted.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mum": [
+     0,
+     1.0,
+     0
+    ],
+    "baker": [
+     2.9,
+     -1.6,
+     0
+    ],
+    "bare": [
+     -2.9,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mum",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "baker",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "bare",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mum",
+     "do": "hop",
+     "at": 0.647,
+     "face": "joy"
+    },
+    {
+     "who": "mum",
+     "do": "pose",
+     "at": 0.647,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mum",
+     "size": 0.95,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.567,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.957
+    }
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      -0.9,
+      1.2,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.28,
+     "hide": 0.98,
+     "path": [
+      [
+       0.28,
+       -0.9,
+       1.2,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       0.43,
+       -0.9,
+       1.2,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       0.98,
+       -1.1700000000000002,
+       1.2,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      0.8,
+      1.2,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.4,
+     "hide": 1.1,
+     "path": [
+      [
+       0.4,
+       0.8,
+       1.2,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       0.55,
+       0.8,
+       1.2,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       1.1,
+       1.04,
+       1.2,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      -0.3,
+      1.2,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.52,
+     "hide": 1.22,
+     "path": [
+      [
+       0.52,
+       -0.3,
+       1.2,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       0.67,
+       -0.3,
+       1.2,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       1.22,
+       -0.39,
+       1.2,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      1.2,
+      1.2,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.64,
+     "hide": 1.34,
+     "path": [
+      [
+       0.64,
+       1.2,
+       1.2,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       0.79,
+       1.2,
+       1.2,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       1.34,
+       1.56,
+       1.2,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      -1.3,
+      1.2,
+      5.6
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.76,
+     "hide": 1.46,
+     "path": [
+      [
+       0.76,
+       -1.3,
+       1.2,
+       0,
+       5.6,
+       0,
+       0.2
+      ],
+      [
+       0.91,
+       -1.3,
+       1.2,
+       0,
+       6.0,
+       0,
+       0.55
+      ],
+      [
+       1.46,
+       -1.6900000000000002,
+       1.2,
+       0,
+       7.5,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "shout_ring",
+     "pos": [
+      0,
+      0.3,
+      4.4
+     ],
+     "name": "ring",
+     "show": 0.647,
+     "hide": 1.097,
+     "path": [
+      [
+       0.647,
+       0,
+       0.3,
+       0,
+       4.4,
+       0,
+       0.5
+      ],
+      [
+       1.097,
+       0,
+       0.8999999999999999,
+       0,
+       4.6000000000000005,
+       0,
+       2.8
+      ]
+     ]
+    },
+    {
+     "prop": "shout_ring",
+     "pos": [
+      0,
+      0.3,
+      4.4
+     ],
+     "name": "ring",
+     "show": 0.827,
+     "hide": 1.277,
+     "path": [
+      [
+       0.827,
+       0,
+       0.3,
+       0,
+       4.4,
+       0,
+       0.5
+      ],
+      [
+       1.277,
+       0,
+       0.8999999999999999,
+       0,
+       4.6000000000000005,
+       0,
+       2.8
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.647,
+     0.9
+    ],
+    [
+     "whoosh",
+     0.647,
+     1.0
+    ],
+    [
+     "sparkle",
+     0.28,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "size": [
+      7.4,
+      3,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One more point, and I'd lose her too.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "specs",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0.3,
+     "turn": 32,
+     "nod": 0
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0.75,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0.75,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "specs",
+     "size": 1.0,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "not_shown": {
+    "point": "his frightened face"
+   },
+   "look": "dusk",
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.6
+    ],
+    [
+     "ui_drop",
+     0.75,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "So I made a plan. I didn't need to win. I just needed one point.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 0.35,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": 6,
+      "head.tilt": 8,
+      "larm.swing": 0,
+      "larm.twist": 0,
+      "larm.raise": 6
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 1.348,
+     "pose": {
+      "arms.swing": [
+       20,
+       20
+      ],
+      "arms.raise": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 2.125,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": 6,
+      "head.tilt": 8,
+      "larm.swing": 0,
+      "larm.twist": 0,
+      "larm.raise": 6
+     },
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.4
+    },
+    {
+     "at": 0.828,
+     "on": "prop:spot1",
+     "size": 0.68,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.175
+    }
+   ],
+   "not_shown": {
+    "point": "1 POINT on a sign"
+   },
+   "look": "dusk",
+   "sfx": [
+    [
+     "ding",
+     0.4,
+     0.9
+    ],
+    [
+     "ui_scratch",
+     1.528,
+     0.8
+    ],
+    [
+     "ding",
+     2.175,
+     1.0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "WIN",
+     "pos": [
+      0,
+      -0.8,
+      7.1
+     ],
+     "show": 1.348,
+     "size": 0.75,
+     "color": "#f8fafc",
+     "hide": 2.145
+    },
+    {
+     "text": "1 POINT",
+     "pos": [
+      0,
+      -0.8,
+      7.1
+     ],
+     "show": 2.175,
+     "size": 0.55,
+     "color": "#3ee06a"
+    }
+   ],
+   "props": [
+    {
+     "prop": "red_strike",
+     "pos": [
+      0,
+      0.1,
+      7.1
+     ],
+     "name": "strike",
+     "show": 1.528,
+     "hide": 2.145
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6.8,
+      3,
+      7.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "size": [
+      5.6,
+      3,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Jax served. I ran. I jumped. I hit it.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     0,
+     0,
+     0
+    ],
+    "specs": [
+     6.5,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "racket_jax",
+     "arm": "down"
+    },
+    {
+     "who": "specs",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "jax",
+     "do": "hide",
+     "at": 0.808
+    },
+    {
+     "who": "specs",
+     "do": "show",
+     "at": 0.808
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": -0.06,
+     "pose": {
+      "larm.swing": 150,
+      "rarm.swing": -70,
+      "torso.pitch": 10
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.23,
+     "pose": {
+      "larm.swing": 40,
+      "rarm.swing": 170,
+      "torso.pitch": 0
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.37,
+     "pose": {
+      "larm.swing": -20,
+      "rarm.swing": 58,
+      "torso.pitch": -16
+     },
+     "keep": true
+    },
+    {
+     "who": "specs",
+     "do": "run",
+     "at": 0.808,
+     "to": [
+      2.4,
+      -1.0
+     ],
+     "stop": false
+    },
+    {
+     "who": "specs",
+     "do": "jump",
+     "at": 1.585,
+     "dx": -3.0,
+     "dy": 0,
+     "height": 4.6
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 2.203,
+     "pose": {
+      "larm.swing": 150,
+      "rarm.swing": -70,
+      "torso.pitch": 10
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 2.323,
+     "pose": {
+      "larm.swing": 40,
+      "rarm.swing": 170,
+      "torso.pitch": 0
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.808,
+     "on": "prop:spot1",
+     "size": 0.498,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 1.565,
+     "on": "prop:spot2",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 2.323
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "racket_hit",
+     0.32,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.22,
+     0.5
+    ],
+    [
+     "racket_hit",
+     2.323,
+     1.0
+    ],
+    [
+     "punch",
+     2.323,
+     0.9
+    ],
+    [
+     "whoosh",
+     1.705,
+     0.9
+    ]
+   ],
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -0.8,
+      1.6,
+      6.5
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.32,
+       -0.8,
+       1.6,
+       0,
+       7.04,
+       30.4
+      ],
+      [
+       0.364,
+       -0.673,
+       2.273,
+       0,
+       6.867,
+       354.9
+      ],
+      [
+       0.409,
+       -0.545,
+       2.945,
+       0,
+       6.695,
+       319.4
+      ],
+      [
+       0.453,
+       -0.418,
+       3.618,
+       0,
+       6.522,
+       283.9
+      ],
+      [
+       0.497,
+       -0.291,
+       4.291,
+       0,
+       6.349,
+       248.4
+      ],
+      [
+       0.542,
+       -0.164,
+       4.964,
+       0,
+       6.176,
+       212.9
+      ],
+      [
+       0.586,
+       -0.036,
+       5.636,
+       0,
+       6.004,
+       177.5
+      ],
+      [
+       0.631,
+       0.091,
+       6.309,
+       0,
+       5.831,
+       142.0
+      ],
+      [
+       0.675,
+       0.218,
+       6.982,
+       0,
+       5.658,
+       106.5
+      ],
+      [
+       0.719,
+       0.345,
+       7.655,
+       0,
+       5.485,
+       71.0
+      ],
+      [
+       0.764,
+       0.473,
+       8.327,
+       0,
+       5.313,
+       35.5
+      ],
+      [
+       0.808,
+       0.6,
+       9.0,
+       0,
+       5.14,
+       0.0
+      ]
+     ],
+     "show": 0.32,
+     "scale": 1.2,
+     "hide": 0.808
+    },
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -14,
+      -6,
+      12
+     ],
+     "name": "ball2",
+     "path": [
+      [
+       0.808,
+       -14.0,
+       -6.0,
+       0,
+       12.63,
+       132.0
+      ],
+      [
+       0.85,
+       -13.667,
+       -5.828,
+       0,
+       12.611,
+       98.3
+      ],
+      [
+       0.892,
+       -13.333,
+       -5.656,
+       0,
+       12.589,
+       64.7
+      ],
+      [
+       0.934,
+       -13.0,
+       -5.483,
+       0,
+       12.563,
+       31.0
+      ],
+      [
+       0.976,
+       -12.667,
+       -5.311,
+       0,
+       12.534,
+       357.3
+      ],
+      [
+       1.018,
+       -12.333,
+       -5.139,
+       0,
+       12.5,
+       323.7
+      ],
+      [
+       1.06,
+       -12.0,
+       -4.967,
+       0,
+       12.463,
+       290.0
+      ],
+      [
+       1.103,
+       -11.667,
+       -4.794,
+       0,
+       12.423,
+       256.3
+      ],
+      [
+       1.145,
+       -11.333,
+       -4.622,
+       0,
+       12.378,
+       222.7
+      ],
+      [
+       1.187,
+       -11.0,
+       -4.45,
+       0,
+       12.33,
+       189.0
+      ],
+      [
+       1.229,
+       -10.667,
+       -4.278,
+       0,
+       12.278,
+       155.3
+      ],
+      [
+       1.271,
+       -10.333,
+       -4.106,
+       0,
+       12.223,
+       121.7
+      ],
+      [
+       1.313,
+       -10.0,
+       -3.933,
+       0,
+       12.163,
+       88.0
+      ],
+      [
+       1.355,
+       -9.667,
+       -3.761,
+       0,
+       12.1,
+       54.3
+      ],
+      [
+       1.397,
+       -9.333,
+       -3.589,
+       0,
+       12.034,
+       20.7
+      ],
+      [
+       1.439,
+       -9.0,
+       -3.417,
+       0,
+       11.963,
+       347.0
+      ],
+      [
+       1.481,
+       -8.667,
+       -3.244,
+       0,
+       11.889,
+       313.3
+      ],
+      [
+       1.523,
+       -8.333,
+       -3.072,
+       0,
+       11.811,
+       279.7
+      ],
+      [
+       1.566,
+       -8.0,
+       -2.9,
+       0,
+       11.73,
+       246.0
+      ],
+      [
+       1.608,
+       -7.667,
+       -2.728,
+       0,
+       11.645,
+       212.3
+      ],
+      [
+       1.65,
+       -7.333,
+       -2.556,
+       0,
+       11.556,
+       178.7
+      ],
+      [
+       1.692,
+       -7.0,
+       -2.383,
+       0,
+       11.463,
+       145.0
+      ],
+      [
+       1.734,
+       -6.667,
+       -2.211,
+       0,
+       11.367,
+       111.3
+      ],
+      [
+       1.776,
+       -6.333,
+       -2.039,
+       0,
+       11.267,
+       77.7
+      ],
+      [
+       1.818,
+       -6.0,
+       -1.867,
+       0,
+       11.163,
+       44.0
+      ],
+      [
+       1.86,
+       -5.667,
+       -1.694,
+       0,
+       11.056,
+       10.3
+      ],
+      [
+       1.902,
+       -5.333,
+       -1.522,
+       0,
+       10.945,
+       336.7
+      ],
+      [
+       1.944,
+       -5.0,
+       -1.35,
+       0,
+       10.83,
+       303.0
+      ],
+      [
+       1.986,
+       -4.667,
+       -1.178,
+       0,
+       10.711,
+       269.3
+      ],
+      [
+       2.028,
+       -4.333,
+       -1.006,
+       0,
+       10.589,
+       235.7
+      ],
+      [
+       2.071,
+       -4.0,
+       -0.833,
+       0,
+       10.463,
+       202.0
+      ],
+      [
+       2.113,
+       -3.667,
+       -0.661,
+       0,
+       10.334,
+       168.3
+      ],
+      [
+       2.155,
+       -3.333,
+       -0.489,
+       0,
+       10.2,
+       134.7
+      ],
+      [
+       2.197,
+       -3.0,
+       -0.317,
+       0,
+       10.063,
+       101.0
+      ],
+      [
+       2.239,
+       -2.667,
+       -0.144,
+       0,
+       9.923,
+       67.3
+      ],
+      [
+       2.281,
+       -2.333,
+       0.028,
+       0,
+       9.778,
+       33.7
+      ],
+      [
+       2.323,
+       -2.0,
+       0.2,
+       0,
+       9.63,
+       0.0
+      ],
+      [
+       2.366,
+       -2.182,
+       -1.091,
+       0,
+       10.812,
+       347.6
+      ],
+      [
+       2.41,
+       -2.364,
+       -2.382,
+       0,
+       11.994,
+       312.9
+      ],
+      [
+       2.453,
+       -2.545,
+       -3.673,
+       0,
+       13.175,
+       278.1
+      ],
+      [
+       2.497,
+       -2.727,
+       -4.964,
+       0,
+       14.357,
+       243.3
+      ],
+      [
+       2.54,
+       -2.909,
+       -6.255,
+       0,
+       15.539,
+       208.6
+      ],
+      [
+       2.584,
+       -3.091,
+       -7.545,
+       0,
+       16.721,
+       173.8
+      ],
+      [
+       2.627,
+       -3.273,
+       -8.836,
+       0,
+       17.903,
+       139.1
+      ],
+      [
+       2.671,
+       -3.455,
+       -10.127,
+       0,
+       19.085,
+       104.3
+      ],
+      [
+       2.714,
+       -3.636,
+       -11.418,
+       0,
+       20.266,
+       69.5
+      ],
+      [
+       2.758,
+       -3.818,
+       -12.709,
+       0,
+       21.448,
+       34.8
+      ],
+      [
+       2.801,
+       -4.0,
+       -14.0,
+       0,
+       22.63,
+       0.0
+      ]
+     ],
+     "show": 0.808,
+     "scale": 1.4
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     2.323,
+     -2.0,
+     0.6,
+     9.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.0,
+      3,
+      9.2
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      2.6,
+      -1,
+      0
+     ],
+     "size": [
+      9.0,
+      3,
+      8.0
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      -1,
+      1.0
+     ],
+     "size": [
+      9.0,
+      3,
+      10.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It went up. It went over the net.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.5,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.527,
+     "on": "prop:spot1",
+     "size": 0.591,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      0,
+      -10,
+      8
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.0,
+       -10.0,
+       0,
+       9.17,
+       61.6
+      ],
+      [
+       0.044,
+       0.0,
+       -10.0,
+       0,
+       10.003,
+       26.5
+      ],
+      [
+       0.088,
+       0.0,
+       -10.0,
+       0,
+       10.837,
+       351.3
+      ],
+      [
+       0.132,
+       0.0,
+       -10.0,
+       0,
+       11.67,
+       316.2
+      ],
+      [
+       0.176,
+       0.0,
+       -10.0,
+       0,
+       12.503,
+       281.1
+      ],
+      [
+       0.22,
+       0.0,
+       -10.0,
+       0,
+       13.337,
+       245.9
+      ],
+      [
+       0.263,
+       0.0,
+       -10.0,
+       0,
+       14.17,
+       210.8
+      ],
+      [
+       0.307,
+       0.0,
+       -10.0,
+       0,
+       15.003,
+       175.7
+      ],
+      [
+       0.351,
+       0.0,
+       -10.0,
+       0,
+       15.837,
+       140.5
+      ],
+      [
+       0.395,
+       0.0,
+       -10.0,
+       0,
+       16.67,
+       105.4
+      ],
+      [
+       0.439,
+       0.0,
+       -10.0,
+       0,
+       17.503,
+       70.3
+      ],
+      [
+       0.483,
+       0.0,
+       -10.0,
+       0,
+       18.337,
+       35.1
+      ],
+      [
+       0.527,
+       0.0,
+       -10.0,
+       0,
+       19.17,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 2.6,
+     "hide": 0.527
+    },
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -5.0,
+      -11.4,
+      9.2
+     ],
+     "name": "ball2",
+     "path": [
+      [
+       0.527,
+       -5.0,
+       -11.4,
+       0,
+       10.19,
+       46.4
+      ],
+      [
+       0.571,
+       -4.573,
+       -11.4,
+       0,
+       10.269,
+       11.6
+      ],
+      [
+       0.614,
+       -4.145,
+       -11.4,
+       0,
+       10.326,
+       336.7
+      ],
+      [
+       0.658,
+       -3.718,
+       -11.4,
+       0,
+       10.359,
+       301.9
+      ],
+      [
+       0.701,
+       -3.291,
+       -11.4,
+       0,
+       10.369,
+       267.1
+      ],
+      [
+       0.745,
+       -2.864,
+       -11.4,
+       0,
+       10.355,
+       232.2
+      ],
+      [
+       0.788,
+       -2.436,
+       -11.4,
+       0,
+       10.319,
+       197.4
+      ],
+      [
+       0.832,
+       -2.009,
+       -11.4,
+       0,
+       10.259,
+       162.5
+      ],
+      [
+       0.875,
+       -1.582,
+       -11.4,
+       0,
+       10.177,
+       127.7
+      ],
+      [
+       0.919,
+       -1.155,
+       -11.4,
+       0,
+       10.071,
+       92.9
+      ],
+      [
+       0.962,
+       -0.727,
+       -11.4,
+       0,
+       9.942,
+       58.0
+      ],
+      [
+       1.006,
+       -0.3,
+       -11.4,
+       0,
+       9.79,
+       23.2
+      ],
+      [
+       1.05,
+       0.127,
+       -11.4,
+       0,
+       9.615,
+       348.4
+      ],
+      [
+       1.093,
+       0.555,
+       -11.4,
+       0,
+       9.416,
+       313.5
+      ],
+      [
+       1.137,
+       0.982,
+       -11.4,
+       0,
+       9.195,
+       278.7
+      ],
+      [
+       1.18,
+       1.409,
+       -11.4,
+       0,
+       8.95,
+       243.9
+      ],
+      [
+       1.224,
+       1.836,
+       -11.4,
+       0,
+       8.683,
+       209.0
+      ],
+      [
+       1.267,
+       2.264,
+       -11.4,
+       0,
+       8.392,
+       174.2
+      ],
+      [
+       1.311,
+       2.691,
+       -11.4,
+       0,
+       8.078,
+       139.3
+      ],
+      [
+       1.354,
+       3.118,
+       -11.4,
+       0,
+       7.74,
+       104.5
+      ],
+      [
+       1.398,
+       3.545,
+       -11.4,
+       0,
+       7.38,
+       69.7
+      ],
+      [
+       1.441,
+       3.973,
+       -11.4,
+       0,
+       6.997,
+       34.8
+      ],
+      [
+       1.485,
+       4.4,
+       -11.4,
+       0,
+       6.59,
+       0.0
+      ]
+     ],
+     "show": 0.527,
+     "scale": 2.2
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.8
+    ],
+    [
+     "whoosh",
+     0.767,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -10,
+      11
+     ],
+     "size": [
+      8,
+      4,
+      9
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "size": [
+      11,
+      4,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It landed right on the line. \"In!\" I shouted.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "specs",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "specs",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "specs",
+     "do": "show",
+     "at": 1.298
+    },
+    {
+     "who": "specs",
+     "do": "pose",
+     "at": 1.418,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.35,
+     "az": 0,
+     "height": "high",
+     "world_az": true,
+     "kick": 0.18
+    },
+    {
+     "at": 0.59,
+     "on": "prop:spot1",
+     "size": 0.249,
+     "az": 0,
+     "height": "high",
+     "world_az": true
+    },
+    {
+     "at": 1.298,
+     "on": "prop:spot2",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.418
+    }
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      0,
+      -7,
+      11
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.0,
+       -7.0,
+       0,
+       11.81,
+       144.0
+      ],
+      [
+       0.045,
+       0.0,
+       -4.6,
+       0,
+       9.46,
+       108.0
+      ],
+      [
+       0.09,
+       0.0,
+       -2.2,
+       0,
+       6.86,
+       72.0
+      ],
+      [
+       0.135,
+       0.0,
+       0.2,
+       0,
+       4.01,
+       36.0
+      ],
+      [
+       0.18,
+       0.0,
+       2.6,
+       0,
+       0.91,
+       0.0
+      ],
+      [
+       0.225,
+       0.0,
+       2.64,
+       0,
+       1.378,
+       324.0
+      ],
+      [
+       0.27,
+       0.0,
+       2.68,
+       0,
+       1.742,
+       288.0
+      ],
+      [
+       0.315,
+       0.0,
+       2.72,
+       0,
+       2.002,
+       252.0
+      ],
+      [
+       0.36,
+       0.0,
+       2.76,
+       0,
+       2.158,
+       216.0
+      ],
+      [
+       0.405,
+       0.0,
+       2.8,
+       0,
+       2.21,
+       180.0
+      ],
+      [
+       0.45,
+       0.0,
+       2.84,
+       0,
+       2.158,
+       144.0
+      ],
+      [
+       0.495,
+       0.0,
+       2.88,
+       0,
+       2.002,
+       108.0
+      ],
+      [
+       0.54,
+       0.0,
+       2.92,
+       0,
+       1.742,
+       72.0
+      ],
+      [
+       0.585,
+       0.0,
+       2.96,
+       0,
+       1.378,
+       36.0
+      ],
+      [
+       0.63,
+       0.0,
+       3.0,
+       0,
+       0.91,
+       0.0
+      ],
+      [
+       0.672,
+       0.019,
+       3.0,
+       0,
+       1.004,
+       141.0
+      ],
+      [
+       0.714,
+       0.037,
+       3.0,
+       0,
+       1.085,
+       107.6
+      ],
+      [
+       0.755,
+       0.056,
+       3.0,
+       0,
+       1.154,
+       74.2
+      ],
+      [
+       0.797,
+       0.075,
+       3.0,
+       0,
+       1.21,
+       40.8
+      ],
+      [
+       0.839,
+       0.094,
+       3.0,
+       0,
+       1.254,
+       7.4
+      ],
+      [
+       0.881,
+       0.112,
+       3.0,
+       0,
+       1.285,
+       334.0
+      ],
+      [
+       0.922,
+       0.131,
+       3.0,
+       0,
+       1.304,
+       300.6
+      ],
+      [
+       0.964,
+       0.15,
+       3.0,
+       0,
+       1.31,
+       267.2
+      ],
+      [
+       1.006,
+       0.169,
+       3.0,
+       0,
+       1.304,
+       233.8
+      ],
+      [
+       1.048,
+       0.188,
+       3.0,
+       0,
+       1.285,
+       200.4
+      ],
+      [
+       1.089,
+       0.206,
+       3.0,
+       0,
+       1.254,
+       167.0
+      ],
+      [
+       1.131,
+       0.225,
+       3.0,
+       0,
+       1.21,
+       133.6
+      ],
+      [
+       1.173,
+       0.244,
+       3.0,
+       0,
+       1.154,
+       100.2
+      ],
+      [
+       1.215,
+       0.263,
+       3.0,
+       0,
+       1.085,
+       66.8
+      ],
+      [
+       1.256,
+       0.281,
+       3.0,
+       0,
+       1.004,
+       33.4
+      ],
+      [
+       1.298,
+       0.3,
+       3.0,
+       0,
+       0.91,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.8,
+     "hide": 1.298
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.18,
+     0,
+     2.8,
+     0.2
+    ],
+    [
+     "sparkle",
+     0.71,
+     1.4,
+     3.0,
+     0.8,
+     0.6
+    ],
+    [
+     "confetti",
+     1.418,
+     0,
+     0,
+     8
+    ]
+   ],
+   "sfx": [
+    [
+     "ball_bounce",
+     0.18,
+     1.0
+    ],
+    [
+     "ding",
+     0.71,
+     0.8
+    ],
+    [
+     "crowd_cheer",
+     1.418,
+     0.6
+    ]
+   ],
+   "signs": [
+    {
+     "text": "IN!",
+     "pos": [
+      0,
+      -0.8,
+      7.9
+     ],
+     "show": 1.418,
+     "size": 1.0,
+     "color": "#3ee06a"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      2.2,
+      0
+     ],
+     "size": [
+      6.4,
+      3,
+      4.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      2.8,
+      0
+     ],
+     "size": [
+      3.6,
+      1,
+      1.6
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.2,
+      3,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Out,\" said Jax.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.04,
+     "pose": {
+      "rarm.swing": 20,
+      "rarm.raise": 95,
+      "head.nod": -6
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.44,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": 0.75,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.08
+    },
+    {
+     "at": 0.42,
+     "on": "jax",
+     "size": 1.05,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.35
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "OUT!",
+     "pos": [
+      0,
+      -0.8,
+      6.9
+     ],
+     "show": 0.06,
+     "size": 0.65,
+     "color": "#ff2b3d"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.06,
+     1.0
+    ],
+    [
+     "crowd_gasp",
+     0.15,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Game over. Mum stopped clapping. She looked right at me.",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ],
+    "mum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mum",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "specs",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "mum",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mum",
+     "do": "show",
+     "at": 0.578
+    },
+    {
+     "who": "specs",
+     "do": "hide",
+     "at": 0.578
+    },
+    {
+     "who": "mum",
+     "do": "pose",
+     "at": 0.578,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.twist": [
+       18,
+       18
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "mum",
+     "do": "pose",
+     "at": 0.688,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.twist": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "mum",
+     "do": "pose",
+     "at": 0.798,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.twist": [
+       18,
+       18
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "mum",
+     "do": "pose",
+     "at": 0.908,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.twist": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "mum",
+     "do": "pose",
+     "at": 0.978,
+     "pose": {
+      "arms.swing": [
+       40,
+       40
+      ],
+      "arms.twist": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "mum",
+     "do": "look",
+     "at": 0.958,
+     "turn": 26,
+     "nod": 0
+    },
+    {
+     "who": "mum",
+     "do": "look",
+     "at": 1.826,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "mum",
+     "do": "face",
+     "at": 1.826,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "specs",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.578,
+     "on": "prop:spot0",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.666,
+     "on": "mum",
+     "size": 1.05,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.35
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "GAME OVER",
+     "pos": [
+      0,
+      -0.8,
+      7.2
+     ],
+     "show": 0.04,
+     "size": 0.48,
+     "color": "#ff2b3d",
+     "hide": 0.578
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.04,
+     0.9
+    ],
+    [
+     "ui_glitch",
+     0.858,
+     0.8
+    ],
+    [
+     "ui_drop",
+     1.826,
+     0.7
+    ]
+   ],
+   "props": [
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      -0.9,
+      0.4,
+      5.8
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.618,
+     "hide": 1.318,
+     "path": [
+      [
+       0.618,
+       -0.9,
+       0.4,
+       0,
+       5.8,
+       0,
+       0.2
+      ],
+      [
+       0.768,
+       -0.9,
+       0.4,
+       0,
+       6.2,
+       0,
+       0.55
+      ],
+      [
+       1.318,
+       -1.1700000000000002,
+       0.4,
+       0,
+       7.699999999999999,
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "prop": "tiny_heart",
+     "pos": [
+      0.8,
+      0.4,
+      5.8
+     ],
+     "name": "heart",
+     "scale": 0.5,
+     "show": 0.738,
+     "hide": 1.438,
+     "path": [
+      [
+       0.738,
+       0.8,
+       0.4,
+       0,
+       5.8,
+       0,
+       0.2
+      ],
+      [
+       0.888,
+       0.8,
+       0.4,
+       0,
+       6.2,
+       0,
+       0.55
+      ],
+      [
+       1.438,
+       1.04,
+       0.4,
+       0,
+       7.699999999999999,
+       0,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6.2,
+      3,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Are you lost, love?\"",
+   "set": "tennis_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mum": [
+     0,
+     0,
+     0
+    ],
+    "specs": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mum",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "specs",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "specs",
+     "do": "show",
+     "at": 0.696
+    },
+    {
+     "who": "mum",
+     "do": "hide",
+     "at": 0.696
+    },
+    {
+     "who": "mum",
+     "do": "look",
+     "at": 0.1,
+     "turn": 0,
+     "nod": 8
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0.966,
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mum",
+     "size": 0.9,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.696,
+     "on": "specs",
+     "size": 0.95,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "0",
+     "pos": [
+      0,
+      -0.8,
+      6.8
+     ],
+     "show": 0.716,
+     "size": 0.6,
+     "color": "#ff2b3d"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.716,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "That night, I sat on the court on my own.",
+   "set": "tennis_moon",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "specs",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor"
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0.2,
+     "turn": 0,
+     "nod": 12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.474,
+     "az": 0,
+     "height": "high",
+     "world_az": true,
+     "amount": 0.35
+    },
+    {
+     "at": 0.7,
+     "on": "prop:spot1",
+     "size": 0.52,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      1.9,
+      1.6,
+      0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       1.9,
+       1.6,
+       0,
+       0.63,
+       246.4
+      ],
+      [
+       0.043,
+       1.913,
+       1.605,
+       0,
+       0.63,
+       212.4
+      ],
+      [
+       0.085,
+       1.926,
+       1.61,
+       0,
+       0.63,
+       178.4
+      ],
+      [
+       0.128,
+       1.938,
+       1.615,
+       0,
+       0.63,
+       144.4
+      ],
+      [
+       0.17,
+       1.951,
+       1.621,
+       0,
+       0.63,
+       110.4
+      ],
+      [
+       0.213,
+       1.964,
+       1.626,
+       0,
+       0.63,
+       76.3
+      ],
+      [
+       0.255,
+       1.977,
+       1.631,
+       0,
+       0.63,
+       42.3
+      ],
+      [
+       0.298,
+       1.99,
+       1.636,
+       0,
+       0.63,
+       8.3
+      ],
+      [
+       0.34,
+       2.003,
+       1.641,
+       0,
+       0.63,
+       334.3
+      ],
+      [
+       0.383,
+       2.015,
+       1.646,
+       0,
+       0.63,
+       300.3
+      ],
+      [
+       0.425,
+       2.028,
+       1.651,
+       0,
+       0.63,
+       266.3
+      ],
+      [
+       0.468,
+       2.041,
+       1.656,
+       0,
+       0.63,
+       232.3
+      ],
+      [
+       0.51,
+       2.054,
+       1.662,
+       0,
+       0.63,
+       198.3
+      ],
+      [
+       0.553,
+       2.067,
+       1.667,
+       0,
+       0.63,
+       164.3
+      ],
+      [
+       0.595,
+       2.079,
+       1.672,
+       0,
+       0.63,
+       130.3
+      ],
+      [
+       0.638,
+       2.092,
+       1.677,
+       0,
+       0.63,
+       96.2
+      ],
+      [
+       0.68,
+       2.105,
+       1.682,
+       0,
+       0.63,
+       62.2
+      ],
+      [
+       0.723,
+       2.118,
+       1.687,
+       0,
+       0.63,
+       28.2
+      ],
+      [
+       0.765,
+       2.131,
+       1.692,
+       0,
+       0.63,
+       354.2
+      ],
+      [
+       0.808,
+       2.144,
+       1.697,
+       0,
+       0.63,
+       320.2
+      ],
+      [
+       0.85,
+       2.156,
+       1.703,
+       0,
+       0.63,
+       286.2
+      ],
+      [
+       0.893,
+       2.169,
+       1.708,
+       0,
+       0.63,
+       252.2
+      ],
+      [
+       0.935,
+       2.182,
+       1.713,
+       0,
+       0.63,
+       218.2
+      ],
+      [
+       0.978,
+       2.195,
+       1.718,
+       0,
+       0.63,
+       184.2
+      ],
+      [
+       1.02,
+       2.208,
+       1.723,
+       0,
+       0.63,
+       150.2
+      ],
+      [
+       1.063,
+       2.221,
+       1.728,
+       0,
+       0.63,
+       116.1
+      ],
+      [
+       1.105,
+       2.233,
+       1.733,
+       0,
+       0.63,
+       82.1
+      ],
+      [
+       1.148,
+       2.246,
+       1.738,
+       0,
+       0.63,
+       48.1
+      ],
+      [
+       1.19,
+       2.259,
+       1.744,
+       0,
+       0.63,
+       14.1
+      ],
+      [
+       1.233,
+       2.272,
+       1.749,
+       0,
+       0.63,
+       340.1
+      ],
+      [
+       1.275,
+       2.285,
+       1.754,
+       0,
+       0.63,
+       306.1
+      ],
+      [
+       1.318,
+       2.297,
+       1.759,
+       0,
+       0.63,
+       272.1
+      ],
+      [
+       1.36,
+       2.31,
+       1.764,
+       0,
+       0.63,
+       238.1
+      ],
+      [
+       1.403,
+       2.323,
+       1.769,
+       0,
+       0.63,
+       204.1
+      ],
+      [
+       1.445,
+       2.336,
+       1.774,
+       0,
+       0.63,
+       170.1
+      ],
+      [
+       1.488,
+       2.349,
+       1.779,
+       0,
+       0.63,
+       136.0
+      ],
+      [
+       1.53,
+       2.362,
+       1.785,
+       0,
+       0.63,
+       102.0
+      ],
+      [
+       1.573,
+       2.374,
+       1.79,
+       0,
+       0.63,
+       68.0
+      ],
+      [
+       1.615,
+       2.387,
+       1.795,
+       0,
+       0.63,
+       34.0
+      ],
+      [
+       1.658,
+       2.4,
+       1.8,
+       0,
+       0.63,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.4
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.05,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      13,
+      10,
+      11
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      5.6,
+      3,
+      5.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "There was only one person left who knew my name. And he hated me.",
+   "set": "tennis_moon",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     0,
+     0,
+     0
+    ],
+    "jax": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "specs",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor"
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0.38,
+     "turn": 0,
+     "nod": -6
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 1.44,
+     "face": "teary"
+    },
+    {
+     "who": "jax",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "show",
+     "at": 1.817
+    },
+    {
+     "who": "specs",
+     "do": "hide",
+     "at": 1.817
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 2.067,
+     "face": "furious"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 1.817,
+     "pose": {
+      "arms.swing": [
+       52,
+       52
+      ],
+      "arms.twist": [
+       70,
+       70
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.581,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": 1.817,
+     "on": "jax",
+     "size": 0.85,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 2.067
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "pos": [
+      0,
+      -0.8,
+      5.4
+     ],
+     "show": 0.38,
+     "size": 0.5,
+     "color": "#facc15",
+     "hide": 1.817
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.38,
+     0.6
+    ],
+    [
+     "thud",
+     2.067,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      5.4,
+      3,
+      5.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then somebody sat down next to me. It was Jax.",
+   "set": "tennis_moon",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     2.4,
+     0,
+     0
+    ],
+    "jax": [
+     -6.8,
+     0.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "specs",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor"
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 12
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2.4,
+      0
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "at": 0.14,
+     "yaw": 0
+    },
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0.41,
+     "on": "floor"
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 1.367,
+     "turn": 36,
+     "nod": 0
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 1.517,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.414,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": 1.387,
+     "on": "prop:spot1",
+     "size": 0.5,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.617
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     1.617,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      10,
+      3,
+      7.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -1.6,
+      0,
+      0
+     ],
+     "size": [
+      5.6,
+      3,
+      5.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"At least you still remember me,\" I said.",
+   "set": "tennis_moon",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     2.4,
+     0,
+     0
+    ],
+    "jax": [
+     -2.4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "specs",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor"
+    },
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor"
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0,
+     "turn": 32,
+     "nod": 0
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0.49,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.394,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.9,
+      0,
+      0
+     ],
+     "size": [
+      7.4,
+      3,
+      5.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Jax looked at me for a long time. \"Sorry,\" he said.",
+   "set": "tennis_moon",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     2.4,
+     0,
+     0
+    ],
+    "jax": [
+     -2.4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "specs",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor"
+    },
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor"
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0,
+     "turn": 32,
+     "nod": 0
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": 0.34,
+     "turn": -32,
+     "nod": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 1.767,
+     "face": "sad"
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 1.767,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.382,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": 0.84,
+     "on": "prop:spot1",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.34,
+     0.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.8,
+      3,
+      6.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -2.2,
+      0,
+      0.8
+     ],
+     "size": [
+      3.8,
+      3,
+      3.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Who are you?\"",
+   "set": "tennis_moon",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "specs": [
+     2.4,
+     0,
+     0
+    ],
+    "jax": [
+     -2.4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "specs",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor"
+    },
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": -0.9,
+     "on": "floor"
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0,
+     "turn": 32,
+     "nod": 0
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": 0,
+     "turn": -32,
+     "nod": 0
+    },
+    {
+     "who": "specs",
+     "do": "look",
+     "at": 0.849,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 0.849,
+     "face": "teary"
+    },
+    {
+     "who": "specs",
+     "do": "face",
+     "at": 1.549,
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.519,
+     "on": "prop:spot1",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.5690000000000001
+    },
+    {
+     "at": 1.649,
+     "on": "prop:spot2",
+     "size": 0.46,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "pos": [
+      2.4,
+      -0.6,
+      5.6
+     ],
+     "show": 0.549,
+     "size": 0.65,
+     "color": "#ff2b3d"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.549,
+     0.9
+    ],
+    [
+     "ui_drop",
+     0.649,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -2.1,
+      0,
+      0.6
+     ],
+     "size": [
+      4.4,
+      3,
+      4.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      2.3,
+      0,
+      0.3
+     ],
+     "size": [
+      4.2,
+      3,
+      5.8
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.0,
+      3,
+      7.4
+     ]
+    }
+   ]
+  }
+ ]
+}

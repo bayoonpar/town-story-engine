@@ -691,6 +691,8 @@ def build_beat(plan, i):
             else:
                 st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
             st_["box"] = False
+            if isinstance(d.get("at"), (int, float)) and d["at"] < 0:      # "at": -0.9: already sitting when the scene opens
+                t = float(d["at"])
             done = SI.sit(a, t, seat=st_, scene=S, face=d.get("face"))
             if on.startswith("swing"):
                 done = U.hold_ropes(a, done)
@@ -821,7 +823,10 @@ def build_beat(plan, i):
             S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5), n=6, area=1.6)
             S.effect(t, "sfx", name="ui_pop", gain=0.5)
         elif verb == "show":
-            a.visible = [(0.0, False), (t, True)]
+            if any(not v and 0.05 < h < t for h, v in a.visible):      # hidden earlier in this beat: just come back
+                a.visible = sorted(a.visible + [(t, True)])
+            else:
+                a.visible = [(0.0, False), (t, True)]
         else:
             raise ValueError("unknown verb %r in beat %d" % (verb, i))
     for d in b.get("do", []):

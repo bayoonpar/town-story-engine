@@ -209,7 +209,8 @@
     "set:bedroom",
     "set:maze_deadend",
     "set:maze_exit",
-    "prop:door_leaf"
+    "prop:door_leaf",
+    "prop:house_door"
    ]
   },
   {
@@ -412,7 +413,9 @@
    ],
    "need": [
     "set:park",
-    "set:playground"
+    "set:playground",
+    "prop:swing_set",
+    "prop:slide"
    ]
   },
   {
@@ -443,6 +446,11 @@
     "prop:gate_frame",
     "set:foot_gate",
     "set:foot_pitch",
+    "prop:house_walls",
+    "prop:house_mini",
+    "prop:house_window",
+    "prop:house_door",
+    "prop:house_roof",
     "prop:ball_house",
     "set:tiny_town"
    ]
@@ -455,7 +463,12 @@
     "set:park",
     "set:school_front",
     "prop:bench",
-    "set:foot_pitch"
+    "set:foot_pitch",
+    "set:tennis_court",
+    "set:tennis_white",
+    "set:tennis_empty",
+    "set:tennis_moon",
+    "set:tennis_first"
    ]
   },
   {
@@ -657,7 +670,8 @@
     "sprinted"
    ],
    "need": [
-    "verb:run"
+    "verb:run",
+    "creature:dog"
    ]
   },
   {
@@ -707,7 +721,9 @@
     "crowd",
     "set:foot_pitch",
     "set:foot_lost",
-    "set:foot_gate"
+    "set:foot_gate",
+    "set:tennis_court",
+    "set:tennis_white"
    ]
   },
   {
@@ -842,6 +858,7 @@
     "prop:golf_ball",
     "creature:condor",
     "prop:ref_hat",
+    "prop:tennis_ball",
     "prop:ball_note"
    ]
   },
@@ -932,6 +949,11 @@
     "prop:ball_dave",
     "prop:ball_nan",
     "prop:ball_nan_joy",
+    "prop:tennis_ball",
+    "prop:ace_ball",
+    "prop:big_ball",
+    "prop:tennis_basketball",
+    "held:tennis_ball",
     "prop:ball_mom",
     "prop:ball_note",
      "prop:basketball",
@@ -968,7 +990,8 @@
     "puppy"
    ],
    "need": [
-    "creature:dog"
+    "creature:dog",
+    "prop:ace_dog"
    ]
   },
   {
@@ -1017,7 +1040,9 @@
     "set:maze_aerial",
     "prop:maze_slab",
     "prop:brick_wall",
-    "actor:helper1"
+    "actor:helper1",
+    "prop:house_walls",
+    "prop:tennis_wall"
    ]
   },
   {
@@ -1277,7 +1302,9 @@
     "roof"
    ],
    "need": [
-    "set:chip_roof"
+    "set:chip_roof",
+    "prop:house_roof",
+    "prop:house_mini"
    ]
   },
   {
@@ -1616,7 +1643,8 @@
    ],
    "need": [
     "prop:red_puff",
-    "prop:fans"
+    "prop:fans",
+    "prop:out_puff"
    ]
   },
   {
@@ -1690,7 +1718,13 @@
     "line"
    ],
    "need": [
-    "prop:chalk_line"
+    "prop:chalk_line",
+    "set:tennis_court",
+    "set:tennis_white",
+    "set:tennis_empty",
+    "set:tennis_moon",
+    "set:tennis_first",
+    "prop:rule_page"
    ]
   },
   {
@@ -1734,6 +1768,226 @@
    ],
    "need": [
     "verb:pose"
+   ]
+  },
+  {
+   "words": [
+    "court"
+   ],
+   "need": [
+    "set:tennis_court",
+    "set:tennis_white",
+    "set:tennis_empty",
+    "set:tennis_moon",
+    "set:tennis_first"
+   ]
+  },
+  {
+   "words": [
+    "net"
+   ],
+   "need": [
+    "set:tennis_court",
+    "set:tennis_white",
+    "set:tennis_empty",
+    "set:tennis_moon",
+    "set:tennis_first"
+   ]
+  },
+  {
+   "words": [
+    "bath"
+   ],
+   "need": [
+    "prop:bathtub"
+   ]
+  },
+  {
+   "words": [
+    "bakery"
+   ],
+   "need": [
+    "prop:bakery"
+   ]
+  },
+  {
+   "words": [
+    "baker"
+   ],
+   "need": [
+    "actor:baker"
+   ]
+  },
+  {
+   "words": [
+    "moustache"
+   ],
+   "need": [
+    "prop:moustache",
+    "actor:postman"
+   ]
+  },
+  {
+   "words": [
+    "glasses"
+   ],
+   "need": [
+    "prop:glasses",
+    "actor:double",
+    "actor:specsg",
+    "held:glasses"
+   ]
+  },
+  {
+   "words": [
+    "window"
+   ],
+   "need": [
+    "prop:house_window",
+    "prop:house_mini"
+   ]
+  },
+  {
+   "words": [
+    "van"
+   ],
+   "need": [
+    "prop:ice_van"
+   ]
+  },
+  {
+   "words": [
+    "paint"
+   ],
+   "need": [
+    "prop:paint_bucket"
+   ]
+  },
+  {
+   "words": [
+    "book"
+   ],
+   "need": [
+    "prop:rule_book"
+   ]
+  },
+  {
+   "words": [
+    "page"
+   ],
+   "need": [
+    "prop:rule_page"
+   ]
+  },
+  {
+   "words": [
+    "cake"
+   ],
+   "need": [
+    "prop:big_cake",
+    "prop:cake_boom",
+    "prop:cake_crumb"
+   ]
+  },
+  {
+   "words": [
+    "broccoli"
+   ],
+   "need": [
+    "held:broccoli",
+    "prop:broccoli"
+   ]
+  },
+  {
+   "words": [
+    "bread"
+   ],
+   "need": [
+    "held:bread",
+    "prop:bread"
+   ]
+  },
+  {
+   "words": [
+    "hill"
+   ],
+   "need": [
+    "set:tennis_hill"
+   ]
+  },
+  {
+   "words": [
+    "racket"
+   ],
+   "need": [
+    "held:racket",
+    "held:racket_jax"
+   ]
+  },
+  {
+   "words": [
+    "list"
+   ],
+   "need": [
+    "prop:name_list"
+   ]
+  },
+  {
+   "words": [
+    "umpire"
+   ],
+   "need": [
+    "actor:umpire"
+   ]
+  },
+  {
+   "words": [
+    "sun"
+   ],
+   "need": [
+    "prop:sun_big",
+    "set:tennis_first",
+    "set:tennis_empty"
+   ]
+  },
+  {
+   "words": [
+    "winter"
+   ],
+   "need": [
+    "prop:snow_cap"
+   ]
+  },
+  {
+   "words": [
+    "cheered"
+   ],
+   "need": [
+    "actor:mia"
+   ]
+  },
+  {
+   "words": [
+    "sunset"
+   ],
+   "need": [
+    "prop:sun_big"
+   ]
+  },
+  {
+   "words": [
+    "winner"
+   ],
+   "need": [
+    "set:tennis_court"
+   ]
+  },
+  {
+   "words": [
+    "disappears"
+   ],
+   "need": [
+    "prop:out_puff"
    ]
   }
  ]

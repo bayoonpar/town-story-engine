@@ -1,0 +1,14 @@
+{
+  "use": "tennis: the tennis court at sunset, everybody has gone home",
+  "look": "dusk",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

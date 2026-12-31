@@ -62,7 +62,7 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 - **No overlaps, no back-of-head shots, nothing blocked or tiny.** `check` reports all of it.
 - If the user gives their own script, use it word for word unless they ask for changes.
 - **For every new episode of the owner's sports channel** ("In this town | Sport", golf only until 30 Dec 2026; the owner's standing wish; numbers and tests: `my-notes/what-works.md`):
-  **the voice and the text on screen both start with "In this town" the moment the video starts** (their rule since 30 Dec 2026: every viral one does; the big words are added by themselves, so no sign or caption for them in the plan),
+  **the voice and the text on screen both start with "In this town" the moment the video starts** (their rule since 30 Dec 2026: every viral one does; the big words are added by themselves, so no sign or caption for them in the plan; for a voice recorded with another line first: `bounce/tools/rule_first.py`),
   the most surprising moment in the first second, one strong opening of the winning kind (no more A/B tests after Golf Town episode 2, unless they ask), a cliffhanger
   ending, and the caption and hashtags.
   Every ending screen says SEARCH "in this town sport" (`bounce/tools/end_search.py`), not an @ handle.

@@ -5,6 +5,7 @@
 Only for a sound file on its own. Videos get the higher voice by themselves in audio_tools/mix.py (settings.json -> "voice" -> "pitch"),
 in that one place, so it can never be raised twice.
 """
+import json
 import os
 import re
 import subprocess
@@ -19,8 +20,15 @@ def loudness(path):
 
 
 def already(audio):
-    """True if the voice in this audio folder was made higher when it was recorded (the football series, 30 Dec 2026: vo_prep.py did it
-    then and left a 48 kHz _tight.wav; now that file is always 24 kHz)."""
+    """True if vo.wav in this audio folder is higher already: bounce/tools/voice_pitch.py did it (the tennis series; it writes "pitch" into
+    timings.json), or it was recorded higher (the football series, 30 Dec 2026: vo_prep.py did it then and left a 48 kHz _tight.wav;
+    now that file is always 24 kHz)."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(audio)), "timings.json"), encoding="utf8") as f:
+            if json.load(f).get("pitch"):
+                return True
+    except (OSError, ValueError, AttributeError):
+        pass
     try:
         with wave.open(os.path.join(audio, "_tight.wav")) as w:
             return w.getframerate() == 48000
