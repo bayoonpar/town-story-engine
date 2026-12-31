@@ -8,7 +8,8 @@ import json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-MAIN = GOLF_SHA = "75960cf31f0adb3101d2cec03e3011a42f837c29"
+MAIN = "75960cf31f0adb3101d2cec03e3011a42f837c29"
+GOLF_SHA = "30f0fe661e88b7693cfe802b50eabe7cde6344a8"
 LEICESTER = "d1fa56a0a74f3eeff2e708adb9bebf51cdae7ec9"      # the corrected one: the skaters face the way they go
 URL = "https://raw.githubusercontent.com/bayoonpar/town-story-engine/%s/finished_videos/%s.mp4"
 read = lambda n: open(os.path.join(ROOT, "scripts", n), encoding="utf-8").read()
