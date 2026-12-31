@@ -487,6 +487,19 @@ bounce/scenes/minitest.py --fps 24 --sheet-only --out <folder>`, ~10 s each): se
 a prop with `"wear": "ollie", "from": "w5", "z": 0.85, "waddle": true` goes where he goes (the tooth costume); a creature takes `x_keys`
 (slides sideways); `hop` / `jump` take `"face"` (without it they grin); an `fx` takes a size as its last value; `flying: {who: h}` lifts somebody.
 `bounce/tools/join_opening.py <opening> <story> <out>` puts a separately staged opening in front of a finished story, to test two openings.
+With `--skip N` it leaves out the story's beat N, so a finished video gets a new first line without drawing it all again (`examples/football_openings/make_plan.py`).
+
+**Football** (`bounce/render/football_kit.py`; pictures: `PART=pitch|empty|garden|lost|white|props python bounce/run.py bounce/scenes/footballtest.py`):
+sets `foot_pitch` (goal, crowd, the clock that never stops; seats `bench1` to `bench3`), `foot_empty` (the same at dusk, empty), `foot_garden` (the Referee fits
+behind the hedge at (6.4, -9.3)), `foot_lost` (the lost stadium), `foot_white`. Creature `cat[:mad|:sing|:happy]`. To hold up: `red_card`, `yellow_card`,
+`gold_whistle`. Props `football` (centre at its middle, so it can spin), `giant_red_card`, `giant_yellow_card`, `red_puff` (somebody vanishes), `nan_scarf`, `ref_hat`,
+`music_note`, `shout_ring`, `cobweb`, `fans`, `fans2`. Sounds `ref_whistle`, `crowd_sing`. People: `tools/football_cast.py`. The helpers `card`, `gone`, `fball`, `fans`
+and `sway` in `examples/sent_off/make_plan.py` do the red card, the vanishing, the ball and the singing crowd: copy them for episode 2.
+Whoever holds up a card must stand at yaw 0 or be turned towards screen-right, or the card is seen from its thin side.
+Also set `foot_gate` (the lost stadium with the golden gate home). The staging helpers for episodes 2 to 5 live in `bounce/tools/football_staging.py`: `card`, `puff`,
+`gone`, `become` (one person turns into another), `swallow` (the ground opens), `fly`, `gate`, `rings`, `kick_ball`, `ending`, `finish`.
+**A creature must never walk at the camera:** the engine hides creatures between the camera and the middle of the shot, and `check` does not notice.
+Let it walk sideways, and look at a still of every creature beat.
 
 **Mini Golf Town, episodes 2 to 5** (`bounce/render/mini_kit2.py`; pictures: `PART=ant|sand|green|gold|props|window python
 bounce/run.py bounce/scenes/minitest2.py --fps 24 --sheet-only --out <folder>`): sets `bunker_desert` (quicksand desert) and

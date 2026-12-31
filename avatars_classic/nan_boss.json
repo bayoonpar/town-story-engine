@@ -1,0 +1,19 @@
+{
+  "name": "nan_boss",
+  "role": "Nan, the new referee (bowler hat)",
+  "height": 1.1,
+  "painted": true,
+  "made_by": "tools/football_cast.py",
+  "body_colors": {
+    "head": "#F2C6A8",
+    "torso": "#F2C6A8",
+    "left_arm": "#F2C6A8",
+    "right_arm": "#F2C6A8",
+    "left_leg": "#F2C6A8",
+    "right_leg": "#F2C6A8"
+  },
+  "accessories": [
+    101712749746998,
+    114139072462798
+  ]
+}

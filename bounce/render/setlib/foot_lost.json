@@ -1,0 +1,14 @@
+{
+  "use": "football: the lost stadium, a huge foggy bowl where everybody goes who gets a red card",
+  "look": "lost",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "old_player",
+  "role": "a player who has been on the pitch far too long (grey beard to the belly)",
+  "height": 1.1,
+  "painted": true,
+  "made_by": "tools/football_cast.py",
+  "body_colors": {
+    "head": "#EAB892",
+    "torso": "#EAB892",
+    "left_arm": "#EAB892",
+    "right_arm": "#EAB892",
+    "left_leg": "#EAB892",
+    "right_leg": "#EAB892"
+  },
+  "accessories": [
+    74671705389941,
+    17844708555
+  ]
+}

@@ -1,0 +1,5594 @@
+{
+ "cast": {
+  "benny": "benny_scarf",
+  "nan": "nan_ref",
+  "nanred": "nan_red",
+  "ref": "referee",
+  "danny": "danny",
+  "sid": "sid",
+  "keeper": "keeper",
+  "dave": "dave",
+  "milo": "milo",
+  "mia": "mia",
+  "kai": "kai"
+ },
+ "extras": [
+  "ben",
+  "zoe",
+  "lily"
+ ],
+ "beats": [
+  {
+   "text": "The ground just swallowed our best player.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "danny": [
+     7.5,
+     -0.4,
+     -90
+    ],
+    "benny": [
+     -2.9,
+     0.6,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "danny",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "danny",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1.4,
+      -0.4
+     ]
+    },
+    {
+     "who": "danny",
+     "do": "face",
+     "at": 0.62,
+     "face": "terror"
+    },
+    {
+     "who": "danny",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "danny",
+     "do": "sink",
+     "at": 0.62,
+     "to": 8.5,
+     "dur": 0.38
+    },
+    {
+     "who": "danny",
+     "do": "hide",
+     "at": 1.05
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.68,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "benny",
+     "do": "backwards",
+     "at": 0.7,
+     "dist": 0.8,
+     "dur": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.456,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.1,
+     "kick": 0.62
+    },
+    {
+     "at": 1.05,
+     "on": "prop:spot1",
+     "size": 0.469,
+     "az": 0,
+     "height": "high",
+     "world_az": true,
+     "punch": 1.42
+    }
+   ],
+   "props": [
+    {
+     "prop": "pit",
+     "pos": [
+      1.4,
+      -0.4,
+      0
+     ],
+     "name": "hole",
+     "show": 0.62
+    },
+    {
+     "prop": "football",
+     "pos": [
+      5.6,
+      0.9,
+      0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       5.6,
+       0.9,
+       0,
+       0.72,
+       60.0
+      ],
+      [
+       0.043,
+       5.2,
+       0.907,
+       0,
+       0.72,
+       30.0
+      ],
+      [
+       0.086,
+       4.8,
+       0.914,
+       0,
+       0.72,
+       360.0
+      ],
+      [
+       0.129,
+       4.4,
+       0.921,
+       0,
+       0.72,
+       330.0
+      ],
+      [
+       0.171,
+       4.0,
+       0.929,
+       0,
+       0.72,
+       300.0
+      ],
+      [
+       0.214,
+       3.6,
+       0.936,
+       0,
+       0.72,
+       270.0
+      ],
+      [
+       0.257,
+       3.2,
+       0.943,
+       0,
+       0.72,
+       240.0
+      ],
+      [
+       0.3,
+       2.8,
+       0.95,
+       0,
+       0.72,
+       210.0
+      ],
+      [
+       0.343,
+       2.4,
+       0.957,
+       0,
+       0.72,
+       180.0
+      ],
+      [
+       0.386,
+       2.0,
+       0.964,
+       0,
+       0.72,
+       150.0
+      ],
+      [
+       0.429,
+       1.6,
+       0.971,
+       0,
+       0.72,
+       120.0
+      ],
+      [
+       0.471,
+       1.2,
+       0.979,
+       0,
+       0.72,
+       90.0
+      ],
+      [
+       0.514,
+       0.8,
+       0.986,
+       0,
+       0.72,
+       60.0
+      ],
+      [
+       0.557,
+       0.4,
+       0.993,
+       0,
+       0.72,
+       30.0
+      ],
+      [
+       0.6,
+       0.0,
+       1.0,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       0.644,
+       -0.078,
+       1.044,
+       0,
+       0.957,
+       248.9
+      ],
+      [
+       0.689,
+       -0.156,
+       1.089,
+       0,
+       1.135,
+       217.8
+      ],
+      [
+       0.733,
+       -0.233,
+       1.133,
+       0,
+       1.253,
+       186.7
+      ],
+      [
+       0.778,
+       -0.311,
+       1.178,
+       0,
+       1.313,
+       155.6
+      ],
+      [
+       0.822,
+       -0.389,
+       1.222,
+       0,
+       1.313,
+       124.4
+      ],
+      [
+       0.867,
+       -0.467,
+       1.267,
+       0,
+       1.253,
+       93.3
+      ],
+      [
+       0.911,
+       -0.544,
+       1.311,
+       0,
+       1.135,
+       62.2
+      ],
+      [
+       0.956,
+       -0.622,
+       1.356,
+       0,
+       0.957,
+       31.1
+      ],
+      [
+       1.0,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.043,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.086,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.129,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.172,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.215,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.258,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.301,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.344,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.387,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.43,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.473,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.517,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.56,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.603,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.646,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.689,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.732,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.775,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.818,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.861,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.904,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.947,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       1.99,
+       -0.7,
+       1.4,
+       0,
+       0.72,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.62,
+     1.4,
+     -0.4,
+     0.3
+    ]
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.62,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.67,
+     1.0
+    ],
+    [
+     "rise",
+     0.0,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "size": [
+      8.6,
+      3,
+      7.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "size": [
+      7.4,
+      4,
+      6.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And nobody knows why.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -2.4,
+     0.6,
+     0
+    ],
+    "nan": [
+     2.4,
+     0.2,
+     0
+    ],
+    "keeper": [
+     -5.9,
+     -2.6,
+     0
+    ],
+    "dave": [
+     6.1,
+     -2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "keeper",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "dave",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "shrug",
+     "keep": true
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.19,
+     "pose": "shrug",
+     "keep": true
+    },
+    {
+     "who": "keeper",
+     "do": "pose",
+     "at": 0.28,
+     "pose": "shrug",
+     "keep": true
+    },
+    {
+     "who": "dave",
+     "do": "pose",
+     "at": 0.37,
+     "pose": "shrug",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.341,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.88
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.1,
+     0.6
+    ],
+    [
+     "ui_pop",
+     0.19,
+     0.6
+    ],
+    [
+     "ui_pop",
+     0.28,
+     0.6
+    ],
+    [
+     "ui_pop",
+     0.37,
+     0.6
+    ],
+    [
+     "ui_question",
+     0.88,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      11.5,
+      4,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In the lost stadium, if you're offside, the ground opens. And you're gone.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     5.0,
+     0,
+     -90
+    ],
+    "kai": [
+     6.8,
+     -4,
+     0
+    ],
+    "mia": [
+     -5.6,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "milo",
+     "do": "walk",
+     "at": 0.51,
+     "to": [
+      -2.6,
+      0
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 2.04,
+     "face": "terror"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 2.04,
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "sink",
+     "at": 2.04,
+     "to": 8.5,
+     "dur": 0.45
+    },
+    {
+     "who": "milo",
+     "do": "hide",
+     "at": 2.54
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 2.09,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 2.09,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.532,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": 1.07,
+     "on": "prop:spot1",
+     "size": 0.5,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 2.04
+    },
+    {
+     "at": 2.83,
+     "on": "prop:spot2",
+     "size": 0.438,
+     "az": 0,
+     "height": "high",
+     "world_az": true,
+     "punch": 3.04
+    }
+   ],
+   "props": [
+    {
+     "prop": "chalk_line",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "name": "line",
+     "yaw": 90
+    },
+    {
+     "prop": "pit",
+     "pos": [
+      -2.6,
+      0,
+      0
+     ],
+     "name": "hole",
+     "show": 2.04
+    },
+    {
+     "prop": "fans",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "name": "singers",
+     "path": [
+      [
+       0.0,
+       0,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       0.22,
+       0,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       0.44,
+       0,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       0.66,
+       0,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       0.88,
+       0,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       1.1,
+       0,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       1.32,
+       0,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       1.54,
+       0,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       1.76,
+       0,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       1.98,
+       0,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       2.2,
+       0,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       2.42,
+       0,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       2.64,
+       0,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       2.86,
+       0,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       3.08,
+       0,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       3.3,
+       0,
+       -13,
+       0,
+       0.75
+      ],
+      [
+       3.52,
+       0,
+       -13,
+       0,
+       0.0
+      ],
+      [
+       3.74,
+       0,
+       -13,
+       0,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "OFFSIDE",
+     "pos": [
+      -2.0,
+      -1.0,
+      7.4
+     ],
+     "show": 1.34,
+     "size": 0.8,
+     "color": "#ff1f2e"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     1.34,
+     0.9
+    ],
+    [
+     "thud",
+     2.04,
+     1.0
+    ],
+    [
+     "whoosh",
+     2.09,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     2.04,
+     -2.6,
+     0,
+     0.3
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "size": [
+      20,
+      6,
+      19
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.4,
+      3,
+      8.4
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      -2.6,
+      0,
+      0
+     ],
+     "size": [
+      6.4,
+      5,
+      5.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The referee stepped on my nan's foot.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nan": [
+     1.8,
+     0,
+     0
+    ],
+    "ref": [
+     -1.9,
+     0.2,
+     10
+    ],
+    "benny": [
+     5.8,
+     -2.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0.03,
+     "pose": {
+      "rleg.swing": 74,
+      "rleg.raise": -16,
+      "torso.pitch": -6
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0.74,
+     "pose": {
+      "rleg.swing": 16,
+      "rleg.raise": -20,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.86,
+     "face": "pain"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.91,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.518,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.86
+    },
+    {
+     "at": 1.0,
+     "on": "nan",
+     "size": 0.9,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.42
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -18,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -18,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -18,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     0.86,
+     0.0,
+     1.4,
+     0.7
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.74,
+     1.0
+    ],
+    [
+     "thud",
+     0.86,
+     1.0
+    ],
+    [
+     "punch",
+     0.86,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "size": [
+      8.0,
+      3,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Lovely,\" she said.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nan": [
+     0.6,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.1,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.46,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.58,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "head.tilt": -7,
+      "torso.roll": -2
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "head.tilt": 7,
+      "torso.roll": 2
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nan",
+     "size": 0.92,
+     "az": -5,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.06,
+     "amount": 0.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOVELY!",
+     "pos": [
+      0.6,
+      -1.2,
+      7.1
+     ],
+     "show": 0.0,
+     "size": 0.5,
+     "color": "#ff5fa8"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "So he lost his temper.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ref": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0.26,
+     "face": "furious"
+    },
+    {
+     "who": "ref",
+     "do": "hop",
+     "at": 0.26,
+     "face": "scream"
+    },
+    {
+     "who": "ref",
+     "do": "hop",
+     "at": 0.72,
+     "face": "scream"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "arms.swing": [
+       160,
+       160
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ref",
+     "size": 0.95,
+     "az": 6,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.22,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.56,
+     "punch": 0.72
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.26,
+     -1.6,
+     -0.6,
+     6.6,
+     0.18
+    ],
+    [
+     "dust",
+     0.42,
+     1.6,
+     -0.6,
+     6.6,
+     0.18
+    ],
+    [
+     "dust",
+     0.58,
+     -1.6,
+     -0.6,
+     6.6,
+     0.18
+    ],
+    [
+     "dust",
+     0.74,
+     1.6,
+     -0.6,
+     6.6,
+     0.18
+    ]
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.0,
+     0.8
+    ],
+    [
+     "thud",
+     0.56,
+     1.0
+    ],
+    [
+     "thud",
+     1.02,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6.4,
+      3,
+      9.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He painted a white line in front of the golden gate.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ref": [
+     8.0,
+     -9.4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "ref",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -8.5,
+      -9.4
+     ],
+     "stop": false
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       70,
+       70
+      ],
+      "torso.pitch": 10
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.456,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 1.16,
+     "on": "prop:spot1",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "not_shown": {
+    "line": "he paints it across the picture as he walks"
+   },
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -20,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    },
+    {
+     "prop": "paint_roller",
+     "pos": [
+      5,
+      -9.0,
+      0
+     ],
+     "name": "paint",
+     "yaw": -90,
+     "path": [
+      [
+       0.0,
+       4.6,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.125,
+       3.95,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.25,
+       3.3,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.375,
+       2.65,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.5,
+       2.0,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.625,
+       1.35,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.75,
+       0.7,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.875,
+       0.05,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       1.0,
+       -0.6,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       1.125,
+       -1.25,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       1.25,
+       -1.9,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       1.375,
+       -2.55,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       1.5,
+       -3.2,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       1.625,
+       -3.85,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       1.75,
+       -4.5,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       1.875,
+       -5.15,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       2.0,
+       -5.8,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       2.125,
+       -6.45,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       2.25,
+       -7.1,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       2.375,
+       -7.75,
+       -9.0,
+       -90,
+       0,
+       0
+      ],
+      [
+       2.5,
+       -8.4,
+       -9.0,
+       -90,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "chalk_line",
+     "pos": [
+      16,
+      -9.0,
+      0
+     ],
+     "name": "paintline",
+     "path": [
+      [
+       0.0,
+       17.4,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.125,
+       16.75,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.25,
+       16.1,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.375,
+       15.45,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.5,
+       14.8,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.625,
+       14.15,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.75,
+       13.5,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.875,
+       12.85,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       1.0,
+       12.2,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       1.125,
+       11.55,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       1.25,
+       10.9,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       1.375,
+       10.25,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       1.5,
+       9.6,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       1.625,
+       8.95,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       1.75,
+       8.3,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       1.875,
+       7.65,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       2.0,
+       7.0,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       2.125,
+       6.35,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       2.25,
+       5.7,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       2.375,
+       5.05,
+       -9.0,
+       0,
+       0,
+       0
+      ],
+      [
+       2.5,
+       4.4,
+       -9.0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.1,
+     0.6
+    ],
+    [
+     "ui_scratch",
+     0.8,
+     0.6
+    ],
+    [
+     "sparkle",
+     1.59,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      2.5,
+      -9.0,
+      0
+     ],
+     "size": [
+      8.6,
+      3,
+      7.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -14.5,
+      0
+     ],
+     "size": [
+      14,
+      10,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"You can all go home,\" he said. \"Just don't be offside.\"",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ref": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0.03,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       34,
+       34
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ref",
+     "do": "look",
+     "at": 0.98,
+     "turn": 20,
+     "nod": 0
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": 6,
+      "head.tilt": 8,
+      "larm.swing": 0,
+      "larm.twist": 0,
+      "larm.raise": 6
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 1.36,
+     "on": "ref",
+     "size": 0.98,
+     "az": -8,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.95,
+     "amount": 0.35
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -20,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    },
+    {
+     "prop": "chalk_line",
+     "pos": [
+      0,
+      3.0,
+      0
+     ],
+     "name": "line"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.05,
+     0.6
+    ],
+    [
+     "ui_drop",
+     1.95,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      7.8,
+      3,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But what is offside?",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -1.9,
+     0.8,
+     0
+    ],
+    "nan": [
+     1.9,
+     0.4,
+     0
+    ],
+    "sid": [
+     -5.4,
+     -2.2,
+     0
+    ],
+    "keeper": [
+     5.6,
+     -2.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "sid",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "keeper",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 74,
+      "rarm.twist": 58,
+      "head.tilt": 9
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 74,
+      "rarm.twist": 58,
+      "head.tilt": -9
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "sid",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 74,
+      "rarm.twist": 58,
+      "head.tilt": 9
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "keeper",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 74,
+      "rarm.twist": 58,
+      "head.tilt": -9
+     },
+     "keep": true,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "benny",
+     "size": 0.9,
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.48,
+     "on": "prop:spot0",
+     "size": 0.434,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.9
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      -4.4,
+      -2.0,
+      7.6
+     ],
+     "show": 0.9,
+     "size": 1.1,
+     "color": "#facc15"
+    },
+    {
+     "text": "?",
+     "pos": [
+      -1.4,
+      -2.0,
+      8.2
+     ],
+     "show": 0.96,
+     "size": 1.1,
+     "color": "#ff5fa8"
+    },
+    {
+     "text": "?",
+     "pos": [
+      1.6,
+      -2.0,
+      7.6
+     ],
+     "show": 1.02,
+     "size": 1.1,
+     "color": "#facc15"
+    },
+    {
+     "text": "?",
+     "pos": [
+      4.6,
+      -2.0,
+      8.2
+     ],
+     "show": 1.08,
+     "size": 1.1,
+     "color": "#ff5fa8"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.9,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      11.6,
+      4,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Sid said it's when you're too early. Gone.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "sid": [
+     1.7,
+     0,
+     0
+    ],
+    "benny": [
+     -2.5,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sid",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "sid",
+     "do": "pose",
+     "at": 0.27,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": 6,
+      "head.tilt": 8,
+      "larm.swing": 0,
+      "larm.twist": 0,
+      "larm.raise": 6
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "sid",
+     "do": "face",
+     "at": 1.65,
+     "face": "shock"
+    },
+    {
+     "who": "sid",
+     "do": "face",
+     "at": 1.77,
+     "face": "terror"
+    },
+    {
+     "who": "sid",
+     "do": "pose",
+     "at": 1.77,
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "sid",
+     "do": "sink",
+     "at": 1.77,
+     "to": 8.5,
+     "dur": 0.4
+    },
+    {
+     "who": "sid",
+     "do": "hide",
+     "at": 2.22
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 1.82,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "sid",
+     "size": 0.86,
+     "az": 6,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.02,
+     "on": "prop:spot0",
+     "size": 0.573,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 1.77
+    }
+   ],
+   "signs": [
+    {
+     "text": "TOO EARLY",
+     "pos": [
+      1.7,
+      -1.4,
+      7.7
+     ],
+     "show": 0.62,
+     "size": 0.7,
+     "color": "#38bdf8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pit",
+     "pos": [
+      1.7,
+      0,
+      0
+     ],
+     "name": "hole",
+     "show": 1.77
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     1.77,
+     1.7,
+     0,
+     0.3
+    ]
+   ],
+   "sfx": [
+    [
+     "thud",
+     1.77,
+     1.0
+    ],
+    [
+     "whoosh",
+     1.82,
+     1.0
+    ],
+    [
+     "ding",
+     0.27,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      3,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A goalkeeper said it's when you're too late. Gone.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "keeper": [
+     1.7,
+     0,
+     0
+    ],
+    "benny": [
+     -2.5,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "keeper",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "keeper",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": 6,
+      "head.tilt": 8,
+      "larm.swing": 0,
+      "larm.twist": 0,
+      "larm.raise": 6
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "keeper",
+     "do": "face",
+     "at": 1.85,
+     "face": "shock"
+    },
+    {
+     "who": "keeper",
+     "do": "face",
+     "at": 1.97,
+     "face": "terror"
+    },
+    {
+     "who": "keeper",
+     "do": "pose",
+     "at": 1.97,
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "keeper",
+     "do": "sink",
+     "at": 1.97,
+     "to": 8.5,
+     "dur": 0.4
+    },
+    {
+     "who": "keeper",
+     "do": "hide",
+     "at": 2.42
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 2.02,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "keeper",
+     "size": 0.86,
+     "az": 6,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.22,
+     "on": "prop:spot0",
+     "size": 0.573,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 1.97
+    }
+   ],
+   "signs": [
+    {
+     "text": "TOO LATE",
+     "pos": [
+      1.7,
+      -1.4,
+      7.7
+     ],
+     "show": 0.97,
+     "size": 0.7,
+     "color": "#38bdf8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pit",
+     "pos": [
+      1.7,
+      0,
+      0
+     ],
+     "name": "hole",
+     "show": 1.97
+    },
+    {
+     "prop": "pit",
+     "pos": [
+      6.6,
+      -4,
+      0
+     ],
+     "name": "oldhole"
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     1.97,
+     1.7,
+     0,
+     0.3
+    ]
+   ],
+   "sfx": [
+    [
+     "thud",
+     1.97,
+     1.0
+    ],
+    [
+     "whoosh",
+     2.02,
+     1.0
+    ],
+    [
+     "ding",
+     0.62,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      3,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dave had a chart. He talked for two hours. Then the chart was gone.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dave": [
+     3.2,
+     -0.6,
+     10
+    ],
+    "benny": [
+     -5.2,
+     0.6,
+     16
+    ],
+    "nan": [
+     6.6,
+     -2.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dave",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dave",
+     "do": "point",
+     "at": 0.2,
+     "xy": [
+      -1.6,
+      -1.0
+     ],
+     "face": "grin"
+    },
+    {
+     "who": "dave",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "rarm.swing": 90,
+      "rarm.raise": 30
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "dave",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "rarm.swing": 120,
+      "rarm.raise": 10
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "dave",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "rarm.swing": 90,
+      "rarm.raise": 30
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "dave",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "rarm.swing": 120,
+      "rarm.raise": 10
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "dave",
+     "do": "pose",
+     "at": 1.84,
+     "pose": {
+      "rarm.swing": 90,
+      "rarm.raise": 30
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "dave",
+     "do": "pose",
+     "at": 2.08,
+     "pose": {
+      "rarm.swing": 120,
+      "rarm.raise": 10
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "dave",
+     "do": "pose",
+     "at": 2.32,
+     "pose": {
+      "rarm.swing": 90,
+      "rarm.raise": 30
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 1.28,
+     "face": "sleep"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 1.28,
+     "face": "sleep"
+    },
+    {
+     "who": "dave",
+     "do": "face",
+     "at": 2.64,
+     "face": "shock"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "head.nod": 26,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "sleep"
+    },
+    {
+     "who": "dave",
+     "do": "pose",
+     "at": 2.69,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.473,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.88,
+     "on": "prop:spot1",
+     "size": 0.395,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": 2.02,
+     "on": "prop:spot2",
+     "size": 0.463,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 2.64
+    }
+   ],
+   "props": [
+    {
+     "prop": "offside_chart",
+     "pos": [
+      -1.4,
+      -1.6,
+      0
+     ],
+     "name": "chart",
+     "hide": 3.09,
+     "path": [
+      [
+       0,
+       -1.4,
+       -1.6,
+       0,
+       0,
+       0
+      ],
+      [
+       2.64,
+       -1.4,
+       -1.6,
+       0,
+       0,
+       0
+      ],
+      [
+       3.04,
+       -1.4,
+       -1.6,
+       0,
+       -8.5,
+       0
+      ],
+      [
+       3.250000000000002,
+       -1.4,
+       -1.6,
+       0,
+       -8.5,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pit",
+     "pos": [
+      -1.4,
+      -1.6,
+      0
+     ],
+     "name": "hole",
+     "show": 2.64,
+     "scale": 1.45
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 HOURS LATER",
+     "pos": [
+      -0.3,
+      -2.4,
+      9.2
+     ],
+     "show": 1.28,
+     "size": 0.72,
+     "color": "#facc15",
+     "hide": 2.02
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     1.28,
+     0.8
+    ],
+    [
+     "thud",
+     2.64,
+     1.0
+    ],
+    [
+     "whoosh",
+     2.64,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     2.64,
+     -1.4,
+     -0.4,
+     0.3
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.6,
+      -1,
+      0
+     ],
+     "size": [
+      9.0,
+      3,
+      7.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.6,
+      -1,
+      0
+     ],
+     "size": [
+      13.6,
+      4,
+      9.6
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0.4,
+      -1,
+      0
+     ],
+     "size": [
+      9.2,
+      3,
+      7.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nan explained it with a sandwich. Even the sandwich was offside.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nan": [
+     2.4,
+     -0.4,
+     -6
+    ],
+    "benny": [
+     -3.4,
+     0,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "nan",
+     "do": "point",
+     "at": 0.2,
+     "xy": [
+      0,
+      1.6
+     ],
+     "face": "joy"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 1.58,
+     "face": "smug"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 2.62,
+     "face": "cry"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 2.62,
+     "pose": "facepalm",
+     "keep": true,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.443,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.58,
+     "on": "prop:spot1",
+     "size": 0.373,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.93
+    },
+    {
+     "at": 2.45,
+     "on": "prop:spot2",
+     "size": 0.443,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 2.57
+    }
+   ],
+   "props": [
+    {
+     "prop": "sandwich",
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "name": "sandwich",
+     "scale": 1.35,
+     "hide": 2.97,
+     "path": [
+      [
+       0,
+       0,
+       1.4,
+       0,
+       0,
+       0
+      ],
+      [
+       0.893,
+       0,
+       1.4,
+       0,
+       0,
+       0
+      ],
+      [
+       0.993,
+       0,
+       1.4,
+       25,
+       0.7,
+       0
+      ],
+      [
+       1.093,
+       0,
+       1.4,
+       40,
+       0,
+       0
+      ],
+      [
+       2.57,
+       0,
+       1.4,
+       40,
+       0,
+       0
+      ],
+      [
+       2.92,
+       0,
+       1.4,
+       90,
+       -4,
+       0
+      ],
+      [
+       3.3799999999999977,
+       0,
+       1.4,
+       90,
+       -4,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pit",
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "name": "hole",
+     "show": 2.57,
+     "scale": 0.75
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.893,
+     0.8
+    ],
+    [
+     "thud",
+     2.57,
+     0.9
+    ],
+    [
+     "ui_error",
+     2.67,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.6,
+      4,
+      6.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "size": [
+      5.4,
+      3,
+      3.6
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "size": [
+      8.6,
+      4,
+      6.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobody was left who understood it.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -2.2,
+     0.6,
+     0
+    ],
+    "nan": [
+     2.2,
+     0.2,
+     0
+    ],
+    "dave": [
+     7.4,
+     -7.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "dave",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "benny",
+     "do": "look",
+     "at": 0.58,
+     "turn": 35,
+     "nod": 6
+    },
+    {
+     "who": "benny",
+     "do": "look",
+     "at": 0.99,
+     "turn": -35,
+     "nod": 6
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 1.43,
+     "pose": "shrug",
+     "keep": true,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.394,
+     "az": 0,
+     "height": "high",
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "props": [
+    {
+     "prop": "pit",
+     "pos": [
+      -6.5,
+      -5,
+      0
+     ],
+     "name": "hole"
+    },
+    {
+     "prop": "pit",
+     "pos": [
+      0,
+      -6.5,
+      0
+     ],
+     "name": "hole"
+    },
+    {
+     "prop": "pit",
+     "pos": [
+      6,
+      -3.2,
+      0
+     ],
+     "name": "hole"
+    },
+    {
+     "prop": "pit",
+     "pos": [
+      -3.0,
+      -11,
+      0
+     ],
+     "name": "hole"
+    },
+    {
+     "prop": "pit",
+     "pos": [
+      4.6,
+      -12.5,
+      0
+     ],
+     "name": "hole"
+    },
+    {
+     "prop": "pit",
+     "pos": [
+      -9,
+      -11,
+      0
+     ],
+     "name": "hole"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     1.43,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      13.5,
+      10,
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then the cat walked past.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -3.2,
+     -5,
+     0
+    ],
+    "nan": [
+     3.0,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0.23,
+     "face": "shock"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0.49,
+     "face": "shock"
+    },
+    {
+     "who": "benny",
+     "do": "look",
+     "at": 0.23,
+     "turn": -20,
+     "nod": 10
+    },
+    {
+     "who": "nan",
+     "do": "look",
+     "at": 0.23,
+     "turn": 20,
+     "nod": 10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.411,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -22,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -22,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -22,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat",
+     "at": [
+      6.4,
+      0,
+      -80
+     ],
+     "scale": 1.0,
+     "walk": [
+      [
+       0.0,
+       -4.0,
+       0
+      ]
+     ],
+     "speed": 7.0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.23,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.6,
+      -2,
+      0
+     ],
+     "size": [
+      9.0,
+      5,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "She stopped at the line. She sat down. She waited.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -3.6,
+     -5,
+     0
+    ],
+    "nan": [
+     3.6,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.44,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 1.63,
+     "on": "prop:spot1",
+     "size": 0.519,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.7799999999999998
+    },
+    {
+     "at": 2.44,
+     "on": "prop:spot2",
+     "size": 0.613,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -20,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -20,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    },
+    {
+     "prop": "chalk_line",
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "name": "line"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat",
+     "at": [
+      4.8,
+      -0.9,
+      -80
+     ],
+     "scale": 1.1,
+     "walk": [
+      [
+       0.0,
+       0.0,
+       -0.9
+      ]
+     ],
+     "speed": 6.5,
+     "hide": 1.66
+    },
+    {
+     "id": "cat2",
+     "style": "cat:happy",
+     "at": [
+      0,
+      -0.9,
+      0
+     ],
+     "scale": 1.1,
+     "show": 1.66,
+     "z_keys": [
+      [
+       1.66,
+       0.5
+      ],
+      [
+       1.7799999999999998,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     1.76,
+     0.8
+    ],
+    [
+     "ding",
+     0.7,
+     0.5
+    ],
+    [
+     "wood_knock",
+     2.44,
+     0.4
+    ],
+    [
+     "wood_knock",
+     2.57,
+     0.4
+    ],
+    [
+     "wood_knock",
+     2.7,
+     0.4
+    ],
+    [
+     "wood_knock",
+     2.83,
+     0.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.2,
+      -1,
+      0
+     ],
+     "size": [
+      8.4,
+      4,
+      6.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "size": [
+      5.4,
+      3,
+      5.0
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "size": [
+      4.2,
+      3,
+      4.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I kicked the ball.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     0.6,
+     -0.4,
+     6
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rleg.swing": -48,
+      "larm.swing": 50,
+      "rarm.swing": -40,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.13,
+     "pose": {
+      "rleg.swing": 84,
+      "larm.swing": -30,
+      "rarm.swing": 70,
+      "torso.pitch": -14
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.18
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.18,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.23,
+     1.0
+    ]
+   ],
+   "props": [
+    {
+     "prop": "football",
+     "pos": [
+      0.1,
+      1.6,
+      0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.1,
+       1.6,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       0.045,
+       0.1,
+       1.6,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       0.09,
+       0.1,
+       1.6,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       0.135,
+       0.1,
+       1.6,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       0.18,
+       0.1,
+       1.6,
+       0,
+       0.72,
+       0.0
+      ],
+      [
+       0.223,
+       -0.195,
+       1.884,
+       0,
+       1.235,
+       134.5
+      ],
+      [
+       0.266,
+       -0.489,
+       2.168,
+       0,
+       1.728,
+       87.1
+      ],
+      [
+       0.309,
+       -0.784,
+       2.453,
+       0,
+       2.199,
+       39.6
+      ],
+      [
+       0.353,
+       -1.079,
+       2.737,
+       0,
+       2.648,
+       352.1
+      ],
+      [
+       0.396,
+       -1.374,
+       3.021,
+       0,
+       3.075,
+       304.6
+      ],
+      [
+       0.439,
+       -1.668,
+       3.305,
+       0,
+       3.479,
+       257.2
+      ],
+      [
+       0.482,
+       -1.963,
+       3.589,
+       0,
+       3.861,
+       209.7
+      ],
+      [
+       0.525,
+       -2.258,
+       3.874,
+       0,
+       4.221,
+       162.2
+      ],
+      [
+       0.568,
+       -2.553,
+       4.158,
+       0,
+       4.559,
+       114.7
+      ],
+      [
+       0.612,
+       -2.847,
+       4.442,
+       0,
+       4.875,
+       67.3
+      ],
+      [
+       0.655,
+       -3.142,
+       4.726,
+       0,
+       5.169,
+       19.8
+      ],
+      [
+       0.698,
+       -3.437,
+       5.011,
+       0,
+       5.44,
+       332.3
+      ],
+      [
+       0.741,
+       -3.732,
+       5.295,
+       0,
+       5.69,
+       284.8
+      ],
+      [
+       0.784,
+       -4.026,
+       5.579,
+       0,
+       5.917,
+       237.4
+      ],
+      [
+       0.827,
+       -4.321,
+       5.863,
+       0,
+       6.122,
+       189.9
+      ],
+      [
+       0.871,
+       -4.616,
+       6.147,
+       0,
+       6.304,
+       142.4
+      ],
+      [
+       0.914,
+       -4.911,
+       6.432,
+       0,
+       6.465,
+       94.9
+      ],
+      [
+       0.957,
+       -5.205,
+       6.716,
+       0,
+       6.604,
+       47.5
+      ],
+      [
+       1.0,
+       -5.5,
+       7.0,
+       0,
+       6.72,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     0.18,
+     0.1,
+     1.8,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.2,
+      0.6,
+      0
+     ],
+     "size": [
+      6.8,
+      3,
+      6.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And the cat walked straight across.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -3.4,
+     -5,
+     0
+    ],
+    "nan": [
+     3.4,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.411,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -22,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -22,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -22,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    },
+    {
+     "prop": "chalk_line",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "name": "line",
+     "yaw": 90
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat:happy",
+     "at": [
+      4.4,
+      0,
+      -80
+     ],
+     "scale": 1.1,
+     "walk": [
+      [
+       0.0,
+       -4.6,
+       0
+      ]
+     ],
+     "speed": 5.4
+    }
+   ],
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.7
+    ],
+    [
+     "step_grass",
+     0.38,
+     0.7
+    ],
+    [
+     "step_grass",
+     0.66,
+     0.7
+    ],
+    [
+     "step_grass",
+     0.94,
+     0.7
+    ],
+    [
+     "step_grass",
+     1.22,
+     0.7
+    ],
+    [
+     "rise",
+     0.0,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      9.0,
+      4,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nothing happened.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -2.4,
+     0.4,
+     0
+    ],
+    "nan": [
+     2.2,
+     0,
+     0
+    ],
+    "dave": [
+     6.2,
+     -2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "dave",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.36,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.443,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.36
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat:happy",
+     "at": [
+      -0.2,
+      2.6,
+      0
+     ],
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.0,
+     0.6
+    ],
+    [
+     "wood_knock",
+     0.36,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "size": [
+      8.6,
+      4,
+      6.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Nobody move,\" I whispered. \"Follow that cat.\"",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -0.4,
+     0.4,
+     0
+    ],
+    "nan": [
+     4.0,
+     -1.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.03,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       34,
+       34
+      ]
+     },
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 1.55,
+     "pose": {
+      "larm.swing": 86,
+      "larm.raise": 24,
+      "rarm.swing": 0,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "benny",
+     "size": 0.95,
+     "az": 6,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.52,
+     "on": "prop:spot0",
+     "size": 0.443,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.13
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat:happy",
+     "at": [
+      -3.9,
+      1.4,
+      0
+     ],
+     "scale": 0.75,
+     "show": 1.52
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.03,
+     0.5
+    ],
+    [
+     "ding",
+     2.13,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -1.0,
+      0.4,
+      0
+     ],
+     "size": [
+      8.6,
+      3,
+      6.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So we did. One by one.",
+   "set": "foot_lost",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     7.4,
+     0,
+     -90
+    ],
+    "nan": [
+     11.4,
+     0,
+     -90
+    ],
+    "dave": [
+     15.4,
+     0,
+     -90
+    ],
+    "mia": [
+     19.4,
+     0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -5.6,
+      0
+     ],
+     "stop": false
+    },
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "benny",
+     "do": "look",
+     "at": 0.05,
+     "turn": -58,
+     "nod": 0
+    },
+    {
+     "who": "nan",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.5999999999999996,
+      0
+     ],
+     "stop": false
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nan",
+     "do": "look",
+     "at": 0.05,
+     "turn": -58,
+     "nod": 0
+    },
+    {
+     "who": "dave",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.4000000000000004,
+      0
+     ],
+     "stop": false
+    },
+    {
+     "who": "dave",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "dave",
+     "do": "look",
+     "at": 0.05,
+     "turn": -58,
+     "nod": 0
+    },
+    {
+     "who": "mia",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      6.399999999999999,
+      0
+     ],
+     "stop": false
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": 0.05,
+     "turn": -58,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.313,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": 0.6,
+     "on": "prop:spot1",
+     "size": 0.429,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.2
+    }
+   ],
+   "props": [
+    {
+     "prop": "chalk_line",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "name": "line",
+     "yaw": 90
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat:happy",
+     "at": [
+      0.6,
+      0,
+      -80
+     ],
+     "scale": 0.95,
+     "walk": [
+      [
+       0.0,
+       -14,
+       0
+      ]
+     ],
+     "speed": 8.0
+    }
+   ],
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.32,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.54,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.76,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.98,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.2,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      2.6,
+      0,
+      0
+     ],
+     "size": [
+      13.6,
+      3,
+      7.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -1.0,
+      0,
+      0
+     ],
+     "size": [
+      9.4,
+      3,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Right up to the golden gate.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -3.4,
+     -5.5,
+     180
+    ],
+    "nan": [
+     3.4,
+     -5.5,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -3.4,
+      -10.5
+     ]
+    },
+    {
+     "who": "nan",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3.4,
+      -10.5
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.618,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -16,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -16,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -16,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.53,
+     -4,
+     -14,
+     11
+    ],
+    [
+     "sparkle",
+     0.94,
+     4,
+     -14,
+     7
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.53,
+     1.0
+    ]
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat",
+     "at": [
+      0,
+      -7,
+      180
+     ],
+     "scale": 1.0,
+     "walk": [
+      [
+       0.0,
+       0,
+       -11.5
+      ]
+     ],
+     "speed": 5.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -14,
+      0
+     ],
+     "size": [
+      13.6,
+      4,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then the cat turned around.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.56,
+     "amount": 0.4
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -9,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -9,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -9,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat",
+     "at": [
+      0,
+      0,
+      180
+     ],
+     "scale": 1.1,
+     "hide": 0.56
+    },
+    {
+     "id": "cat2",
+     "style": "cat",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.1,
+     "show": 0.56,
+     "z_keys": [
+      [
+       0.56,
+       0.4
+      ],
+      [
+       0.7,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.56,
+     0.8
+    ],
+    [
+     "rise",
+     0.0,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      5.0,
+      3,
+      5.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And she spoke.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -4.4,
+     -3.4,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.613,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.23,
+     "amount": 0.4
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -9,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -9,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -9,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.1,
+     "hide": 0.23
+    },
+    {
+     "id": "cat2",
+     "style": "cat:sing",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.1,
+     "show": 0.23
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.23,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      4.2,
+      3,
+      4.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"I hope you're good at penalties,\" she said.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -2.6,
+     -0.6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.68,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.611,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": 0.63,
+     "on": "prop:spot1",
+     "size": 0.476,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.8800000000000001
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -16,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -16,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -16,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    },
+    {
+     "prop": "football",
+     "pos": [
+      -0.4,
+      2.0,
+      0
+     ],
+     "name": "penalties",
+     "show": 0.68,
+     "path": [
+      [
+       0.68,
+       -0.4,
+       2.0,
+       0,
+       6,
+       0
+      ],
+      [
+       0.8800000000000001,
+       -0.4,
+       2.0,
+       0,
+       0.72,
+       90
+      ],
+      [
+       1.85,
+       -0.4,
+       2.0,
+       0,
+       0.72,
+       90
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat0",
+     "style": "cat:sing",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 0.0,
+     "hide": 0.14
+    },
+    {
+     "id": "cat1",
+     "style": "cat:happy",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 0.14,
+     "hide": 0.28
+    },
+    {
+     "id": "cat2",
+     "style": "cat:sing",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 0.28,
+     "hide": 0.42
+    },
+    {
+     "id": "cat3",
+     "style": "cat:happy",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 0.42,
+     "hide": 0.56
+    },
+    {
+     "id": "cat4",
+     "style": "cat:sing",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 0.56,
+     "hide": 0.7
+    },
+    {
+     "id": "cat5",
+     "style": "cat:happy",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 0.7,
+     "hide": 0.84
+    },
+    {
+     "id": "cat6",
+     "style": "cat:sing",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 0.84,
+     "hide": 0.98
+    },
+    {
+     "id": "cat7",
+     "style": "cat:happy",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 0.98,
+     "hide": 1.12
+    },
+    {
+     "id": "cat8",
+     "style": "cat:sing",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 1.12,
+     "hide": 1.26
+    },
+    {
+     "id": "cat9",
+     "style": "cat:happy",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 1.26,
+     "hide": 1.4
+    },
+    {
+     "id": "cat10",
+     "style": "cat:sing",
+     "at": [
+      1.4,
+      0.6,
+      0
+     ],
+     "scale": 1.1,
+     "show": 1.4,
+     "hide": 1.95
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.88,
+     0.9
+    ],
+    [
+     "thud",
+     0.68,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.4,
+      0.6,
+      0
+     ],
+     "size": [
+      4.4,
+      3,
+      4.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -0.4,
+      0,
+      0
+     ],
+     "size": [
+      8.0,
+      3,
+      6.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Follow for Episode 4.",
+   "set": "foot_gate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "benny": [
+     -3.1,
+     -0.6,
+     0
+    ],
+    "nan": [
+     3.2,
+     -0.8,
+     0
+    ],
+    "ref": [
+     0,
+     -4.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "benny",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "nan",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ref",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "benny",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "nan",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "ref",
+     "do": "hold",
+     "at": 0,
+     "item": "red_card",
+     "arm": "down"
+    },
+    {
+     "who": "ref",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 166,
+      "rarm.raise": -4,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.512,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "amount": 0.2
+    }
+   ],
+   "props": [
+    {
+     "prop": "gate_frame",
+     "pos": [
+      0.0,
+      -16,
+      0
+     ],
+     "name": "gate"
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      -4.4,
+      -16,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 0
+    },
+    {
+     "prop": "gate_leaf",
+     "pos": [
+      4.4,
+      -16,
+      0
+     ],
+     "name": "leaf",
+     "yaw": 180
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat:happy",
+     "at": [
+      -0.2,
+      2.2,
+      0
+     ],
+     "scale": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.5,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      9.4,
+      4,
+      8.6
+     ]
+    }
+   ]
+  }
+ ]
+}

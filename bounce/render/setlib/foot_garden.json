@@ -1,0 +1,14 @@
+{
+  "use": "a front garden: house, path, picket fence, hedge, gnome, flowers",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}
