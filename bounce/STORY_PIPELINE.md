@@ -548,3 +548,14 @@ Have 10 GB free (`df -h .`) before a `final`. A full disk cuts pictures short: r
 - **Staging helpers:** `tools/hoops_stage.py` (bounce, held, stride, poof) and `tools/hoops_stage2.py`: `giant` (Stretch), `ride` (a kid on
   Dad's shoulders), `fly` (a prop along points), `ball_drop`, `roller` (a giant ball rolls), `floaters` (people drift up), `moon_up`.
 - **Examples:** `examples/travel1` to `travel5`.
+
+## Swimming parts ("Sink or Swim" series)
+
+- **Sets:** `swim_pool` (day), `swim_moon` (night), `swim_hut` (the lifeguard's hut, shelves of jars), `swim_bottom` (the empty deep end),
+  `swim_deep` (under water). `pooldark` is the spooky look for the empty pool.
+- **Props:** `render/swim_kit.py`: jars with people inside, butterfly wings, `milo_dog` and other dogs, a crocodile with four mouths, `whirl`,
+  `big_wave`, `flood_water`, `town_water`, `foam`, `bubbles`, `rain_curtain`, floats, the old sign (three versions), `fish_bowl`, `jax_fish`.
+- **Staging helpers:** `tools/swim_staging.py`: `swim` (a person swims a stroke), `splash`, `foam`, `winged` (wings grow on somebody), `flyer`,
+  `dog`, `arc` (a prop jumps), `mover`, `poof`, `sizes` (a different size in one beat). Strokes: `tools/swim_poses.py`.
+- **Watch out:** an actor's yaw +90 faces the left of the screen, but a dog or crocodile prop is the other way round. Keep splashes behind people.
+- **Examples:** `examples/swim1` to `swim5`.

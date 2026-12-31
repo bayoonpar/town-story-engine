@@ -35,7 +35,7 @@ pose(b, "kidgran", c, {"arms.swing": [90, 90], "arms.raise": [10, 10], "head.nod
 pose(b, "kidgran", o - 0.05, UP, "joy")
 b.do("kidgran", "hop", n)
 foam(b, [(c, 0, -8.2), (b.end, 0, -8.2)], 0.8, show=c, name="foam2")
-b.sign("PART 3", (1.2, -10.4, 4.6), 0.6, c, 0.6, GOLD)
+b.sign("PART 3", (0.2, -9.6, 5.0), 0.6, c, 0.6, GOLD)
 b.sign("1 LENGTH", (0, -9.6, 6.5), o, n - 0.03, 0.66, BLUE).sign("-1 YEAR", (0, -9.6, 6.5), n, None, 0.72, GOLD)
 b.sfx("ding", o, 0.7).sfx("ding", n, 0.9).sfx("sparkle", c, 0.8)
 b.shot(0, (1.4, -6.9, -0.5, 5.6, 3, 3.6), 0.52, 0, "high", kick=0.4, amount=0.1).shot(c, (0, -8.2, -0.5, 5.8, 3, 7.6), 0.62, 0, "chest", punch=n)
