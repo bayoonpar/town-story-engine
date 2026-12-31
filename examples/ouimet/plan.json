@@ -1,0 +1,9005 @@
+{
+ "cast": {
+  "teacher": "teacher",
+  "harry": "harry",
+  "ted": "ted",
+  "francis": "francis",
+  "eddie": "eddie",
+  "expert": "gary",
+  "lad": "kai",
+  "boss1": "mulligan",
+  "boss2": "principal",
+  "boss3": "mayor_nohat",
+  "gus": "gus",
+  "dot": "dot",
+  "jo": "jo",
+  "kit": "kit",
+  "max": "max"
+ },
+ "extras": [
+  "buddy",
+  "wren"
+ ],
+ "beats": [
+  {
+   "text": "In this town, if you carry the bags, you never get to play. Ever.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "eddie": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.14,
+     "face": "scream"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.52,
+     "face": "terror"
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "rarm.swing": 34,
+      "rarm.raise": -16,
+      "larm.swing": 6
+     },
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "eddie",
+     "do": "look",
+     "at": 1.17,
+     "turn": 0,
+     "nod": -20
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 2.4,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.545,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.12
+    },
+    {
+     "at": 0.82,
+     "on": "prop:spot1",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.02
+    }
+   ],
+   "no_pit": true,
+   "not_shown": {
+    "carry": "the big bag hangs on his back the whole time"
+   },
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    },
+    {
+     "prop": "leg_harry",
+     "pos": [
+      3.5,
+      0.4,
+      18.462
+     ],
+     "name": "leg_harry",
+     "scale": 1.0,
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       3.5,
+       0.4,
+       0,
+       18.462,
+       0,
+       1.0
+      ],
+      [
+       0.033,
+       3.5,
+       0.4,
+       0,
+       14.444,
+       0,
+       1.0
+      ],
+      [
+       0.077,
+       3.5,
+       0.4,
+       0,
+       7.944,
+       0,
+       1.0
+      ],
+      [
+       0.12,
+       3.5,
+       0.4,
+       0,
+       0.0,
+       0,
+       1.0
+      ],
+      [
+       0.18,
+       3.5,
+       0.4,
+       0,
+       0.35,
+       0,
+       1.0
+      ],
+      [
+       0.25,
+       3.5,
+       0.4,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       0.7,
+       3.5,
+       0.4,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       1.05,
+       3.5,
+       0.4,
+       0,
+       26.0,
+       0,
+       1.0
+      ],
+      [
+       2.95,
+       3.5,
+       0.4,
+       0,
+       26.0,
+       0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "prop": "leg_ted",
+     "pos": [
+      -3.5,
+      0.4,
+      26.0
+     ],
+     "name": "leg_ted",
+     "scale": 1.0,
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       -3.5,
+       0.4,
+       0,
+       26.0,
+       0,
+       1.0
+      ],
+      [
+       0.24,
+       -3.5,
+       0.4,
+       0,
+       26.0,
+       0,
+       1.0
+      ],
+      [
+       0.283,
+       -3.5,
+       0.4,
+       0,
+       25.278,
+       0,
+       1.0
+      ],
+      [
+       0.327,
+       -3.5,
+       0.4,
+       0,
+       23.111,
+       0,
+       1.0
+      ],
+      [
+       0.37,
+       -3.5,
+       0.4,
+       0,
+       19.5,
+       0,
+       1.0
+      ],
+      [
+       0.413,
+       -3.5,
+       0.4,
+       0,
+       14.444,
+       0,
+       1.0
+      ],
+      [
+       0.457,
+       -3.5,
+       0.4,
+       0,
+       7.944,
+       0,
+       1.0
+      ],
+      [
+       0.5,
+       -3.5,
+       0.4,
+       0,
+       0.0,
+       0,
+       1.0
+      ],
+      [
+       0.56,
+       -3.5,
+       0.4,
+       0,
+       0.35,
+       0,
+       1.0
+      ],
+      [
+       0.63,
+       -3.5,
+       0.4,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       0.7,
+       -3.5,
+       0.4,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       1.05,
+       -3.5,
+       0.4,
+       0,
+       26.0,
+       0,
+       1.0
+      ],
+      [
+       2.95,
+       -3.5,
+       0.4,
+       0,
+       26.0,
+       0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "prop": "rule_board",
+     "pos": [
+      0,
+      -2.6,
+      20
+     ],
+     "name": "rule_board",
+     "scale": 1.0,
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       0,
+       -2.6,
+       0,
+       20,
+       0,
+       1.0
+      ],
+      [
+       0.72,
+       0,
+       -2.6,
+       0,
+       20.0,
+       0,
+       1.0
+      ],
+      [
+       0.77,
+       0,
+       -2.6,
+       0,
+       19.444,
+       0,
+       1.0
+      ],
+      [
+       0.82,
+       0,
+       -2.6,
+       0,
+       17.778,
+       0,
+       1.0
+      ],
+      [
+       0.87,
+       0,
+       -2.6,
+       0,
+       15.0,
+       0,
+       1.0
+      ],
+      [
+       0.92,
+       0,
+       -2.6,
+       0,
+       11.111,
+       0,
+       1.0
+      ],
+      [
+       0.97,
+       0,
+       -2.6,
+       0,
+       6.111,
+       0,
+       1.0
+      ],
+      [
+       1.02,
+       0,
+       -2.6,
+       0,
+       0.0,
+       0,
+       1.0
+      ],
+      [
+       1.08,
+       0,
+       -2.6,
+       0,
+       0.35,
+       0,
+       1.0
+      ],
+      [
+       1.15,
+       0,
+       -2.6,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       2.95,
+       0,
+       -2.6,
+       0,
+       0,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.12,
+     6.1,
+     1.4,
+     0.3,
+     0.6
+    ],
+    [
+     "dust",
+     0.12,
+     0.8999999999999999,
+     1.4,
+     0.3,
+     0.6
+    ],
+    [
+     "dust",
+     0.5,
+     -0.8999999999999999,
+     1.4,
+     0.3,
+     0.6
+    ],
+    [
+     "dust",
+     0.5,
+     -6.1,
+     1.4,
+     0.3,
+     0.6
+    ],
+    [
+     "dust",
+     1.02,
+     2.6,
+     -1.6,
+     0.3,
+     0.6
+    ],
+    [
+     "dust",
+     1.02,
+     -2.6,
+     -1.6,
+     0.3,
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "thud",
+     0.12,
+     1.0
+    ],
+    [
+     "metal_heavy",
+     0.12,
+     0.35
+    ],
+    [
+     "whoosh",
+     0.24,
+     0.8
+    ],
+    [
+     "thud",
+     0.5,
+     1.0
+    ],
+    [
+     "metal_heavy",
+     0.5,
+     0.35
+    ],
+    [
+     "whoosh",
+     0.72,
+     0.8
+    ],
+    [
+     "thud",
+     1.02,
+     1.0
+    ],
+    [
+     "metal_heavy",
+     1.02,
+     0.35
+    ],
+    [
+     "ui_error",
+     2.4,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "EVER!",
+     "pos": [
+      0,
+      -1.2,
+      12.9
+     ],
+     "show": 2.4,
+     "size": 1.35,
+     "color": "#ff1f2e"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "size": [
+      7.6,
+      5,
+      7.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "size": [
+      10.0,
+      4,
+      14.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then two giants came to town.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "harry": [
+     7.4,
+     -24,
+     0
+    ],
+    "ted": [
+     -7.4,
+     -26,
+     0
+    ],
+    "gus": [
+     5.0,
+     0.6,
+     14
+    ],
+    "dot": [
+     -5.0,
+     0.9,
+     -14
+    ],
+    "kit": [
+     0.0,
+     0.2,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "harry",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      7.4,
+      -15
+     ],
+     "dur": 1.2
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26,
+      "larm.swing": 26,
+      "rarm.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26,
+      "larm.swing": -26,
+      "rarm.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26,
+      "larm.swing": 26,
+      "rarm.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.9,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26,
+      "larm.swing": -26,
+      "rarm.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "ted",
+     "do": "glide",
+     "at": 0.1,
+     "to": [
+      -7.4,
+      -16
+     ],
+     "dur": 1.2
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26,
+      "larm.swing": 26,
+      "rarm.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26,
+      "larm.swing": -26,
+      "rarm.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26,
+      "larm.swing": 26,
+      "rarm.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26,
+      "larm.swing": -26,
+      "rarm.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 1.3,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.17,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "gus",
+     "do": "hop",
+     "at": 0.3,
+     "face": "scream"
+    },
+    {
+     "who": "gus",
+     "do": "hop",
+     "at": 0.95,
+     "face": "scream"
+    },
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.27,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "dot",
+     "do": "hop",
+     "at": 0.4,
+     "face": "scream"
+    },
+    {
+     "who": "dot",
+     "do": "hop",
+     "at": 1.05,
+     "face": "scream"
+    },
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.37,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "kit",
+     "do": "hop",
+     "at": 0.5,
+     "face": "scream"
+    },
+    {
+     "who": "kit",
+     "do": "hop",
+     "at": 1.15,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.584,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.37
+    },
+    {
+     "at": 0.93,
+     "on": "prop:spot1",
+     "size": 0.257,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "thud",
+     0.18,
+     0.6
+    ],
+    [
+     "thud",
+     0.48,
+     0.6
+    ],
+    [
+     "thud",
+     0.78,
+     0.6
+    ],
+    [
+     "thud",
+     1.08,
+     0.6
+    ],
+    [
+     "thud",
+     0.28,
+     0.6
+    ],
+    [
+     "thud",
+     0.58,
+     0.6
+    ],
+    [
+     "thud",
+     0.88,
+     0.6
+    ],
+    [
+     "thud",
+     1.18,
+     0.6
+    ],
+    [
+     "crowd_gasp",
+     0.37,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -10,
+      0
+     ],
+     "size": [
+      23,
+      8,
+      24
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -14,
+      9
+     ],
+     "size": [
+      24,
+      5,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Harry had won the British Open five times.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "harry": [
+     0,
+     -12,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       40,
+       40
+      ],
+      "arms.raise": [
+       58,
+       58
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 1.07,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.659,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.07
+    },
+    {
+     "at": 0.5,
+     "on": "prop:spot1",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.07
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "gold_cup",
+     "pos": [
+      0,
+      -8.2,
+      0
+     ],
+     "name": "cup0",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 0.34,
+     "path": [
+      [
+       0,
+       0,
+       -8.2,
+       0,
+       0,
+       0,
+       0.11499999999999999
+      ],
+      [
+       0.34,
+       0,
+       -8.2,
+       0,
+       0,
+       0,
+       0.345
+      ],
+      [
+       0.43,
+       0,
+       -8.2,
+       0,
+       0,
+       0,
+       1.472
+      ],
+      [
+       0.52,
+       0,
+       -8.2,
+       0,
+       0,
+       0,
+       1.15
+      ],
+      [
+       2.02,
+       0,
+       -8.2,
+       0,
+       0,
+       0,
+       1.15
+      ]
+     ]
+    },
+    {
+     "prop": "gold_cup",
+     "pos": [
+      3.7,
+      -8.2,
+      0
+     ],
+     "name": "cup1",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 0.522,
+     "path": [
+      [
+       0,
+       3.7,
+       -8.2,
+       0,
+       0,
+       0,
+       0.11499999999999999
+      ],
+      [
+       0.522,
+       3.7,
+       -8.2,
+       0,
+       0,
+       0,
+       0.345
+      ],
+      [
+       0.612,
+       3.7,
+       -8.2,
+       0,
+       0,
+       0,
+       1.472
+      ],
+      [
+       0.702,
+       3.7,
+       -8.2,
+       0,
+       0,
+       0,
+       1.15
+      ],
+      [
+       2.02,
+       3.7,
+       -8.2,
+       0,
+       0,
+       0,
+       1.15
+      ]
+     ]
+    },
+    {
+     "prop": "gold_cup",
+     "pos": [
+      -3.7,
+      -8.2,
+      0
+     ],
+     "name": "cup2",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 0.705,
+     "path": [
+      [
+       0,
+       -3.7,
+       -8.2,
+       0,
+       0,
+       0,
+       0.11499999999999999
+      ],
+      [
+       0.705,
+       -3.7,
+       -8.2,
+       0,
+       0,
+       0,
+       0.345
+      ],
+      [
+       0.795,
+       -3.7,
+       -8.2,
+       0,
+       0,
+       0,
+       1.472
+      ],
+      [
+       0.885,
+       -3.7,
+       -8.2,
+       0,
+       0,
+       0,
+       1.15
+      ],
+      [
+       2.02,
+       -3.7,
+       -8.2,
+       0,
+       0,
+       0,
+       1.15
+      ]
+     ]
+    },
+    {
+     "prop": "gold_cup",
+     "pos": [
+      7.0,
+      -8.2,
+      0
+     ],
+     "name": "cup3",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 0.887,
+     "path": [
+      [
+       0,
+       7.0,
+       -8.2,
+       0,
+       0,
+       0,
+       0.11499999999999999
+      ],
+      [
+       0.887,
+       7.0,
+       -8.2,
+       0,
+       0,
+       0,
+       0.345
+      ],
+      [
+       0.977,
+       7.0,
+       -8.2,
+       0,
+       0,
+       0,
+       1.472
+      ],
+      [
+       1.067,
+       7.0,
+       -8.2,
+       0,
+       0,
+       0,
+       1.15
+      ],
+      [
+       2.02,
+       7.0,
+       -8.2,
+       0,
+       0,
+       0,
+       1.15
+      ]
+     ]
+    },
+    {
+     "prop": "gold_cup",
+     "pos": [
+      -7.0,
+      -8.2,
+      0
+     ],
+     "name": "cup4",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 1.07,
+     "path": [
+      [
+       0,
+       -7.0,
+       -8.2,
+       0,
+       0,
+       0,
+       0.11499999999999999
+      ],
+      [
+       1.07,
+       -7.0,
+       -8.2,
+       0,
+       0,
+       0,
+       0.345
+      ],
+      [
+       1.16,
+       -7.0,
+       -8.2,
+       0,
+       0,
+       0,
+       1.472
+      ],
+      [
+       1.25,
+       -7.0,
+       -8.2,
+       0,
+       0,
+       0,
+       1.15
+      ],
+      [
+       2.02,
+       -7.0,
+       -8.2,
+       0,
+       0,
+       0,
+       1.15
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.34,
+     0.5
+    ],
+    [
+     "ding",
+     0.522,
+     0.6
+    ],
+    [
+     "ding",
+     0.705,
+     0.7
+    ],
+    [
+     "ding",
+     0.887,
+     0.8
+    ],
+    [
+     "ding",
+     1.07,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     1.07,
+     0.7
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.34,
+     0,
+     -7.3999999999999995,
+     1.8399999999999999
+    ],
+    [
+     "sparkle",
+     0.522,
+     3.7,
+     -7.3999999999999995,
+     1.8399999999999999
+    ],
+    [
+     "sparkle",
+     0.705,
+     -3.7,
+     -7.3999999999999995,
+     1.8399999999999999
+    ],
+    [
+     "sparkle",
+     0.887,
+     7.0,
+     -7.3999999999999995,
+     1.8399999999999999
+    ],
+    [
+     "sparkle",
+     1.07,
+     -7.0,
+     -7.3999999999999995,
+     1.8399999999999999
+    ]
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "pos": [
+      0,
+      -7.6,
+      20.6
+     ],
+     "show": 1.07,
+     "size": 3.0,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -8,
+      0
+     ],
+     "size": [
+      17,
+      7,
+      20
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -8,
+      0
+     ],
+     "size": [
+      15,
+      7,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Ted won it the year before.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ted": [
+     0,
+     -12,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -24,
+       -24
+      ]
+     },
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.7,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.29
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "gold_cup",
+     "pos": [
+      0,
+      -10.2,
+      20.6
+     ],
+     "name": "gold_cup",
+     "scale": 1.9,
+     "yaw": 0,
+     "show": 0.29,
+     "path": [
+      [
+       0,
+       0,
+       -10.2,
+       0,
+       20.6,
+       0,
+       0.19
+      ],
+      [
+       0.29,
+       0,
+       -10.2,
+       0,
+       20.6,
+       0,
+       0.57
+      ],
+      [
+       0.38,
+       0,
+       -10.2,
+       0,
+       20.6,
+       0,
+       2.432
+      ],
+      [
+       0.47,
+       0,
+       -10.2,
+       0,
+       20.6,
+       0,
+       1.9
+      ],
+      [
+       1.71,
+       0,
+       -10.2,
+       0,
+       20.6,
+       0,
+       1.9
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.29,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.29,
+     0,
+     -9.399999999999999,
+     23.64
+    ]
+   ],
+   "signs": [
+    {
+     "text": "LAST YEAR",
+     "pos": [
+      0,
+      -5.4,
+      4.4
+     ],
+     "show": 0.63,
+     "size": 1.5,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -11,
+      0
+     ],
+     "size": [
+      16,
+      7,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The town moved its whole championship, just so they could play.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "gus": [
+     1.6,
+     1.4,
+     90
+    ],
+    "kit": [
+     5.4,
+     1.7,
+     90
+    ],
+    "max": [
+     9.0,
+     1.3,
+     90
+    ],
+    "harry": [
+     9.0,
+     -22,
+     20
+    ],
+    "ted": [
+     -9.0,
+     -22,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       92,
+       92
+      ],
+      "torso.pitch": 26
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "gus",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -5.0,
+      1.4
+     ],
+     "dur": 1.52
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.52,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       92,
+       92
+      ],
+      "torso.pitch": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       92,
+       92
+      ],
+      "torso.pitch": 26
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "kit",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -1.1999999999999993,
+      1.7
+     ],
+     "dur": 1.52
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.52,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       92,
+       92
+      ],
+      "torso.pitch": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       92,
+       92
+      ],
+      "torso.pitch": 26
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "max",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      2.4000000000000004,
+      1.3
+     ],
+     "dur": 1.52
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.52,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       92,
+       92
+      ],
+      "torso.pitch": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 1.62,
+     "face": "joy"
+    },
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 1.62,
+     "face": "joy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 1.62,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 1.72,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 1.48,
+     "on": "prop:spot1",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.62
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "green_slab",
+     "pos": [
+      5.5,
+      -3.2,
+      0
+     ],
+     "name": "championship",
+     "scale": 0.92,
+     "path": [
+      [
+       0,
+       5.5,
+       -3.2,
+       0,
+       0,
+       0,
+       0.92
+      ],
+      [
+       1.52,
+       -1.2,
+       -3.2,
+       0,
+       0,
+       0,
+       0.92
+      ],
+      [
+       2.67,
+       -1.6,
+       -3.2,
+       0,
+       0,
+       0,
+       0.92
+      ]
+     ]
+    },
+    {
+     "prop": "calendar_june",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "name": "june",
+     "scale": 1.15,
+     "hide": 1.52
+    },
+    {
+     "prop": "calendar_sept",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "name": "calendar_sept",
+     "scale": 1.15,
+     "yaw": 0,
+     "show": 1.52,
+     "path": [
+      [
+       0,
+       0,
+       -9,
+       0,
+       0,
+       0,
+       0.11499999999999999
+      ],
+      [
+       1.52,
+       0,
+       -9,
+       0,
+       0,
+       0,
+       0.345
+      ],
+      [
+       1.61,
+       0,
+       -9,
+       0,
+       0,
+       0,
+       1.472
+      ],
+      [
+       1.7,
+       0,
+       -9,
+       0,
+       0,
+       0,
+       1.15
+      ],
+      [
+       2.77,
+       0,
+       -9,
+       0,
+       0,
+       0,
+       1.15
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "step_grass",
+     0.12,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.32,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.52,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.72,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.92,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.12,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.32,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.52,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.12,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.32,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.52,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.72,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.92,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.12,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.32,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.52,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.12,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.32,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.52,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.72,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.92,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.12,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.32,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.52,
+     0.6
+    ],
+    [
+     "ui_maximize",
+     1.52,
+     0.8
+    ],
+    [
+     "ui_scratch",
+     0.1,
+     0.7
+    ],
+    [
+     "ui_scratch",
+     0.6,
+     0.7
+    ],
+    [
+     "thud",
+     1.52,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     1.52,
+     0,
+     -8.2,
+     1.8399999999999999
+    ],
+    [
+     "dust",
+     1.52,
+     2,
+     -1,
+     0.3,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      13,
+      7,
+      13
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "size": [
+      21,
+      8,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And then the boy from across the street walked out to face them.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "francis": [
+     3.0,
+     -7.6,
+     0
+    ],
+    "harry": [
+     7.4,
+     -13,
+     25
+    ],
+    "ted": [
+     -7.4,
+     -13,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "francis",
+     "do": "walk",
+     "at": 0.05,
+     "to": [
+      0.6,
+      -2.0
+     ]
+    },
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "harry",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "harry",
+     "do": "show",
+     "at": 1.33
+    },
+    {
+     "who": "harry",
+     "do": "look",
+     "at": 1.36,
+     "turn": 0,
+     "nod": 26
+    },
+    {
+     "who": "ted",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "ted",
+     "do": "show",
+     "at": 1.33
+    },
+    {
+     "who": "ted",
+     "do": "look",
+     "at": 1.36,
+     "turn": 0,
+     "nod": 26
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.597,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.33,
+     "on": "prop:spot1",
+     "size": 0.68,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.85
+    }
+   ],
+   "no_pit": true,
+   "not_shown": {
+    "street": "the houses across the path are the other side of the street"
+   },
+   "props": [
+    {
+     "prop": "house_mini",
+     "pos": [
+      3.0,
+      -16.0,
+      0
+     ],
+     "name": "house_mini",
+     "scale": 0.8,
+     "hide": 1.33
+    }
+   ],
+   "sfx": [
+    [
+     "door_open",
+     0.0,
+     0.8
+    ],
+    [
+     "rise",
+     0.22,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      2.0,
+      -6.5,
+      0
+     ],
+     "size": [
+      9.0,
+      8,
+      9.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.4,
+      -7,
+      0
+     ],
+     "size": [
+      17,
+      9,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Francis.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "francis": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0.05,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.08
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "FRANCIS",
+     "pos": [
+      0,
+      -0.8,
+      7.2
+     ],
+     "show": 0.03,
+     "size": 0.72,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.03,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "size": [
+      5.0,
+      3,
+      6.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He used to carry the bags.",
+   "set": "golf_club",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "francis": [
+     4.6,
+     0.6,
+     70
+    ],
+    "boss1": [
+     -3.4,
+     -1.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "francis",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0.4,
+      0.9
+     ],
+     "dur": 1.46
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 1.19,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 1.46,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": 20,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "boss1",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "rarm.swing": 88,
+      "larm.swing": 0
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.453,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "sizes": {
+    "francis": 0.72
+   },
+   "sfx": [
+    [
+     "step_concrete",
+     0.102,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.272,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.442,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.612,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.782,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.952,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.122,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.292,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.462,
+     0.6
+    ],
+    [
+     "ui_question",
+     0.38,
+     0.5
+    ]
+   ],
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_francis",
+     "pos": [
+      4.6,
+      0.6,
+      0
+     ],
+     "wear": "francis",
+     "z": 0.0,
+     "scale": 1.05
+    },
+    {
+     "prop": "bag_back",
+     "name": "bag_two",
+     "pos": [
+      4.6,
+      0.6,
+      0
+     ],
+     "wear": "francis",
+     "z": 0.5,
+     "scale": 0.92,
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "size": [
+      9.4,
+      4,
+      7.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But who would carry his? His caddie dropped out.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "francis": [
+     2.6,
+     0,
+     20
+    ],
+    "lad": [
+     -2.8,
+     -0.4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "francis",
+     "do": "look",
+     "at": 0.1,
+     "turn": 20,
+     "nod": 0
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 1.19,
+     "face": "shock"
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.5,
+     "pose": "shrug",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 1.29,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "lad",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "lad",
+     "do": "turn",
+     "at": 0.45,
+     "yaw": 75
+    },
+    {
+     "who": "lad",
+     "do": "glide",
+     "at": 0.6,
+     "to": [
+      -9.5,
+      0.4
+     ],
+     "dur": 1.42
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 30,
+      "rarm.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 0.77,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -30,
+      "rarm.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 0.94,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 30,
+      "rarm.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 1.11,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -30,
+      "rarm.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 30,
+      "rarm.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 1.45,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -30,
+      "rarm.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 1.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 30,
+      "rarm.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 1.79,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -30,
+      "rarm.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 1.96,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 30,
+      "rarm.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "lad",
+     "do": "pose",
+     "at": 2.02,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.523,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.5,
+     "on": "prop:spot1",
+     "size": 0.417,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.31
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "golf_bag",
+     "pos": [
+      -0.2,
+      0.2,
+      0
+     ],
+     "name": "bag",
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.2,
+       0,
+       0,
+       0,
+       0.8
+      ],
+      [
+       1.19,
+       -0.2,
+       0.2,
+       0,
+       0,
+       0,
+       0.8
+      ],
+      [
+       1.37,
+       -0.2,
+       0.8,
+       0,
+       0.6,
+       78,
+       0.8
+      ],
+      [
+       2.12,
+       -0.2,
+       0.8,
+       0,
+       0.6,
+       80,
+       0.8
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "step_grass",
+     0.702,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.872,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.042,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.212,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.382,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.552,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.722,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.892,
+     0.6
+    ],
+    [
+     "step_grass",
+     2.062,
+     0.6
+    ],
+    [
+     "ui_question",
+     0.09,
+     0.8
+    ],
+    [
+     "bodyfall",
+     1.37,
+     0.9
+    ],
+    [
+     "ui_drop",
+     1.19,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      1.0,
+      -1.0,
+      8.2
+     ],
+     "show": 0.09,
+     "size": 2.0,
+     "color": "#facc15",
+     "hide": 0.75
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.0,
+      4,
+      8.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.4,
+      4,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So his caddie's little brother skipped school,",
+   "set": "school_front",
+   "life": [
+    2,
+    1
+   ],
+   "place": {
+    "eddie": [
+     3.6,
+     1.4,
+     62
+    ],
+    "teacher": [
+     6.6,
+     -1.8,
+     62
+    ]
+   },
+   "do": [
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -3.4,
+      1.6
+     ],
+     "dur": 1.62
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.13,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.26,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.39,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.52,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.65,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.78,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.91,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 1.04,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 1.17,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 1.3,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 1.43,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 1.56,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 1.62,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "teacher",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      1.4,
+      -1.6
+     ],
+     "dur": 1.62
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -36,
+      "rleg.swing": 36
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "lleg.swing": 36,
+      "rleg.swing": -36
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "lleg.swing": -36,
+      "rleg.swing": 36
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "lleg.swing": 36,
+      "rleg.swing": -36
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "lleg.swing": -36,
+      "rleg.swing": 36
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "lleg.swing": 36,
+      "rleg.swing": -36
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -36,
+      "rleg.swing": 36
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 1.19,
+     "pose": {
+      "lleg.swing": 36,
+      "rleg.swing": -36
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "lleg.swing": -36,
+      "rleg.swing": 36
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 1.53,
+     "pose": {
+      "lleg.swing": 36,
+      "rleg.swing": -36
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 1.62,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       150,
+       120
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.459,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.98,
+     "on": "prop:spot1",
+     "size": 0.48,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_concrete",
+     0.078,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.208,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.338,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.468,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.598,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.728,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.858,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.988,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.118,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.248,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.378,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.508,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.638,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.102,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.272,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.442,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.612,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.782,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.952,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.122,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.292,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.462,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.632,
+     0.6
+    ],
+    [
+     "bell_ring",
+     0.0,
+     0.8
+    ],
+    [
+     "whoosh",
+     0.05,
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "prop": "homework",
+     "pos": [
+      5,
+      1.6,
+      2
+     ],
+     "name": "homework",
+     "scale": 1.5,
+     "path": [
+      [
+       0,
+       4.6,
+       1.0,
+       0,
+       2.6,
+       0,
+       1.5
+      ],
+      [
+       0.4,
+       3.6,
+       0.6,
+       90,
+       5.4,
+       200,
+       1.5
+      ],
+      [
+       0.95,
+       2.4,
+       0.8,
+       200,
+       0.2,
+       360,
+       1.5
+      ],
+      [
+       1.82,
+       2.4,
+       0.8,
+       200,
+       0.2,
+       360,
+       1.5
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.0,
+      0,
+      0
+     ],
+     "size": [
+      10.5,
+      5,
+      8.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -1.4,
+      0.6,
+      0
+     ],
+     "size": [
+      7.0,
+      4,
+      6.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "and took the job.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "eddie": [
+     4.4,
+     0.6,
+     60
+    ],
+    "francis": [
+     -2.6,
+     -0.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "glide",
+     "at": 0,
+     "to": [
+      0.6,
+      0.6
+     ],
+     "dur": 0.3
+    },
+    {
+     "who": "eddie",
+     "do": "turn",
+     "at": 0.3,
+     "yaw": 0
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       120,
+       60
+      ],
+      "legs.swing": [
+       30,
+       -30
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "rarm.swing": 34,
+      "rarm.raise": -16,
+      "larm.swing": 6
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.32,
+     "face": "joy"
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "francis",
+     "do": "look",
+     "at": 0.1,
+     "turn": -20,
+     "nod": 20
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0.32,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.545,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.32
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag",
+     "pos": [
+      0.6,
+      0.6,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.35,
+     "show": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "hit_soft",
+     0.3,
+     0.8
+    ],
+    [
+     "ding",
+     0.32,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.8,
+      0,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Eddie. Ten years old.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "eddie": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 34,
+      "rarm.raise": -16,
+      "larm.swing": 6
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0.34,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.34,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.34
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "EDDIE",
+     "pos": [
+      0,
+      -0.4,
+      5.2
+     ],
+     "show": 0.03,
+     "size": 0.8,
+     "color": "#facc15",
+     "hide": 0.32
+    },
+    {
+     "text": "AGE 10",
+     "pos": [
+      0,
+      -0.4,
+      5.2
+     ],
+     "show": 0.34,
+     "size": 0.8,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.03,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.4,
+      0.2
+     ],
+     "size": [
+      4.0,
+      2,
+      5.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The smallest caddie in town.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lad": [
+     4.6,
+     -0.4,
+     8
+    ],
+    "expert": [
+     0.4,
+     -0.4,
+     8
+    ],
+    "eddie": [
+     -3.7,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lad",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "lad",
+     "do": "look",
+     "at": 0.07,
+     "turn": 30,
+     "nod": 18
+    },
+    {
+     "who": "lad",
+     "do": "face",
+     "at": 0.07,
+     "face": "shock"
+    },
+    {
+     "who": "expert",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "expert",
+     "do": "look",
+     "at": 0.07,
+     "turn": -30,
+     "nod": 18
+    },
+    {
+     "who": "expert",
+     "do": "face",
+     "at": 0.07,
+     "face": "shock"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.07,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.88,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.387,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.77,
+     "on": "prop:spot1",
+     "size": 0.525,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.88
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_lad",
+     "pos": [
+      4.6,
+      -0.4,
+      0
+     ],
+     "wear": "lad",
+     "z": 0.0,
+     "scale": 0.8
+    },
+    {
+     "prop": "bag_back",
+     "name": "bag_expert",
+     "pos": [
+      0.4,
+      -0.4,
+      0
+     ],
+     "wear": "expert",
+     "z": 0.0,
+     "scale": 0.8
+    },
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      -3.7,
+      0.4,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.2
+    }
+   ],
+   "signs": [
+    {
+     "text": "!",
+     "pos": [
+      -3.7,
+      -0.4,
+      5.6
+     ],
+     "show": 0.07,
+     "size": 1.0,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.07,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.1,
+      0,
+      0
+     ],
+     "size": [
+      11.0,
+      3,
+      7.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -2.6,
+      0,
+      0
+     ],
+     "size": [
+      6.4,
+      3,
+      6.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Four rounds later, Harry, Ted and Francis all had the same score.",
+   "set": "golf_club",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "harry": [
+     7.6,
+     -16,
+     25
+    ],
+    "ted": [
+     -7.6,
+     -16,
+     -25
+    ],
+    "francis": [
+     1.6,
+     -4.0,
+     0
+    ],
+    "eddie": [
+     -1.8,
+     -3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "harry",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "harry",
+     "do": "show",
+     "at": 1.73
+    },
+    {
+     "who": "ted",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "ted",
+     "do": "show",
+     "at": 1.73
+    },
+    {
+     "who": "francis",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "francis",
+     "do": "show",
+     "at": 1.73
+    },
+    {
+     "who": "eddie",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "eddie",
+     "do": "show",
+     "at": 1.73
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 1.76,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 1.84,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 1.76,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 2.06,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 2.56,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.582,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.73,
+     "on": "prop:spot1",
+     "size": 0.609,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.81
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "score_board",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "name": "scores",
+     "hide": 1.73
+    },
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      -1.8,
+      -3.4,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0,
+     "show": 1.73
+    }
+   ],
+   "signs": [
+    {
+     "text": "304",
+     "pos": [
+      -2.6,
+      -1.4,
+      6.9
+     ],
+     "show": 0.68,
+     "size": 1.15,
+     "color": "#facc15",
+     "hide": 1.73
+    },
+    {
+     "text": "304",
+     "pos": [
+      -2.6,
+      -1.4,
+      4.75
+     ],
+     "show": 0.98,
+     "size": 1.15,
+     "color": "#facc15",
+     "hide": 1.73
+    },
+    {
+     "text": "304",
+     "pos": [
+      -2.6,
+      -1.4,
+      2.6
+     ],
+     "show": 1.35,
+     "size": 1.15,
+     "color": "#facc15",
+     "hide": 1.73
+    },
+    {
+     "text": "304",
+     "pos": [
+      6.4,
+      -14,
+      21.5
+     ],
+     "show": 1.76,
+     "size": 2.0,
+     "color": "#facc15"
+    },
+    {
+     "text": "304",
+     "pos": [
+      -6.4,
+      -14,
+      21.5
+     ],
+     "show": 1.76,
+     "size": 2.0,
+     "color": "#facc15"
+    },
+    {
+     "text": "304",
+     "pos": [
+      1.6,
+      -5.0,
+      7.8
+     ],
+     "show": 1.76,
+     "size": 1.3,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.68,
+     0.8
+    ],
+    [
+     "wood_knock",
+     0.98,
+     0.8
+    ],
+    [
+     "wood_knock",
+     1.35,
+     0.8
+    ],
+    [
+     "rise",
+     0.1,
+     0.7
+    ],
+    [
+     "ui_error",
+     1.81,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -2,
+      0.6
+     ],
+     "size": [
+      10.2,
+      2,
+      10.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "size": [
+      23,
+      8,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One last round to settle it.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "harry": [
+     7.4,
+     -12,
+     25
+    ],
+    "ted": [
+     -7.4,
+     -12,
+     -25
+    ],
+    "francis": [
+     1.5,
+     -3.0,
+     0
+    ],
+    "eddie": [
+     -1.5,
+     -2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "torso.pitch": 24,
+      "head.nod": 14,
+      "arms.swing": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "torso.pitch": 24,
+      "head.nod": 14,
+      "arms.swing": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "francis",
+     "do": "look",
+     "at": 0.1,
+     "turn": 0,
+     "nod": -26
+    },
+    {
+     "who": "eddie",
+     "do": "look",
+     "at": 0.1,
+     "turn": 0,
+     "nod": -26
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.678,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.14
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      -1.5,
+      -2.6,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 ROUND LEFT",
+     "pos": [
+      0,
+      -9.0,
+      20.4
+     ],
+     "show": 0.14,
+     "size": 1.9,
+     "color": "#ff1f2e"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.14,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "size": [
+      19,
+      8,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And that's when they came for Eddie.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "eddie": [
+     0,
+     1.8,
+     0
+    ],
+    "boss1": [
+     9.0,
+     -1.0,
+     35
+    ],
+    "boss2": [
+     -9.0,
+     -1.0,
+     -35
+    ],
+    "boss3": [
+     0,
+     -12.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "eddie",
+     "do": "look",
+     "at": 0.2,
+     "turn": 30,
+     "nod": -16
+    },
+    {
+     "who": "eddie",
+     "do": "look",
+     "at": 0.6,
+     "turn": -30,
+     "nod": -16
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0.56,
+     "face": "terror"
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.97,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "boss1",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "boss1",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      3.7,
+      -0.2
+     ],
+     "dur": 0.97
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.97,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "boss1",
+     "do": "look",
+     "at": 0.97,
+     "turn": 0,
+     "nod": 26
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.97,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "boss2",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "boss2",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -3.7,
+      -0.2
+     ],
+     "dur": 0.97
+    },
+    {
+     "who": "boss2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss2",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss2",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss2",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss2",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss2",
+     "do": "pose",
+     "at": 0.97,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "boss2",
+     "do": "look",
+     "at": 0.97,
+     "turn": 0,
+     "nod": 26
+    },
+    {
+     "who": "boss2",
+     "do": "pose",
+     "at": 0.97,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "boss3",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "boss3",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      -4.6
+     ],
+     "dur": 0.97
+    },
+    {
+     "who": "boss3",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss3",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss3",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss3",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "lleg.swing": 26,
+      "rleg.swing": -26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss3",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "lleg.swing": -26,
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "boss3",
+     "do": "pose",
+     "at": 0.97,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "boss3",
+     "do": "look",
+     "at": 0.97,
+     "turn": 0,
+     "nod": 26
+    },
+    {
+     "who": "boss3",
+     "do": "pose",
+     "at": 0.97,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.454,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.82,
+     "on": "prop:spot1",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.97
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "step_grass",
+     0.132,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.352,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.572,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.792,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.012,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.132,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.352,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.572,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.792,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.012,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.132,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.352,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.572,
+     0.6
+    ],
+    [
+     "step_grass",
+     0.792,
+     0.6
+    ],
+    [
+     "step_grass",
+     1.012,
+     0.6
+    ],
+    [
+     "rise",
+     0.0,
+     0.9
+    ],
+    [
+     "crowd_gasp",
+     0.97,
+     0.8
+    ],
+    [
+     "thud",
+     0.97,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      10.6,
+      5,
+      8.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "size": [
+      7.6,
+      4,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "They wanted somebody with experience on that bag.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "expert": [
+     6.0,
+     -0.4,
+     40
+    ],
+    "boss1": [
+     -3.9,
+     -1.6,
+     -20
+    ],
+    "eddie": [
+     -0.9,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "expert",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "expert",
+     "do": "glide",
+     "at": 0.64,
+     "to": [
+      2.4,
+      -0.2
+     ],
+     "dur": 0.4
+    },
+    {
+     "who": "expert",
+     "do": "pose",
+     "at": 1.09,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "expert",
+     "do": "turn",
+     "at": 1.04,
+     "yaw": 10
+    },
+    {
+     "who": "boss1",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 88,
+      "larm.swing": 0
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "eddie",
+     "do": "look",
+     "at": 0.99,
+     "turn": -28,
+     "nod": -20
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0.99,
+     "face": "shock"
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 1.85,
+     "pose": {
+      "arms.swing": [
+       30,
+       30
+      ],
+      "head.nod": 16
+     },
+     "keep": true,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.512,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.99
+    },
+    {
+     "at": 1.68,
+     "on": "prop:spot1",
+     "size": 0.545,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.85
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      -0.9,
+      1.0,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "EXPERT",
+     "pos": [
+      2.0,
+      -1.0,
+      7.6
+     ],
+     "show": 0.99,
+     "size": 0.75,
+     "color": "#facc15"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.99,
+     2.4,
+     1.0,
+     5.6
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.64,
+     0.7
+    ],
+    [
+     "ui_confirm",
+     0.99,
+     0.8
+    ],
+    [
+     "ui_drop",
+     1.85,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "size": [
+      9.4,
+      4,
+      8.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.9,
+      0.2,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It was the biggest day of his life.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "francis": [
+     0,
+     0.8,
+     0
+    ],
+    "expert": [
+     3.3,
+     -1.4,
+     20
+    ],
+    "eddie": [
+     -2.6,
+     0.4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "francis",
+     "do": "look",
+     "at": 0.1,
+     "turn": 34,
+     "nod": 6
+    },
+    {
+     "who": "francis",
+     "do": "look",
+     "at": 0.3,
+     "turn": -34,
+     "nod": 16
+    },
+    {
+     "who": "francis",
+     "do": "look",
+     "at": 0.98,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0.98,
+     "face": "furious"
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       16,
+       16
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "expert",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "expert",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.52,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.64,
+     "on": "prop:spot1",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.98
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      -2.6,
+      0.4,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      0,
+      -0.6,
+      7.6
+     ],
+     "show": 0.3,
+     "size": 1.4,
+     "color": "#facc15",
+     "hide": 0.98
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.3,
+     0.7
+    ],
+    [
+     "rise",
+     0.05,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.2,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      4,
+      7.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.6,
+      1.8
+     ],
+     "size": [
+      4.6,
+      3,
+      5.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And Francis said no.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "francis": [
+     0,
+     0.6,
+     0
+    ],
+    "eddie": [
+     0.2,
+     2.6,
+     0
+    ],
+    "boss1": [
+     4.6,
+     -1.8,
+     25
+    ],
+    "boss2": [
+     -4.6,
+     -1.8,
+     -25
+    ],
+    "expert": [
+     0.0,
+     -6.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.69,
+     "pose": {
+      "larm.swing": 92,
+      "rarm.swing": 92,
+      "arms.raise": [
+       40,
+       40
+      ],
+      "torso.pitch": -4
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0.84,
+     "face": "joy"
+    },
+    {
+     "who": "boss1",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "boss1",
+     "do": "pose",
+     "at": 0.74,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "boss1",
+     "do": "glide",
+     "at": 0.74,
+     "to": [
+      10,
+      -4.8
+     ],
+     "dur": 0.45
+    },
+    {
+     "who": "boss2",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "boss2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "boss2",
+     "do": "pose",
+     "at": 0.74,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "boss2",
+     "do": "glide",
+     "at": 0.74,
+     "to": [
+      -10,
+      -4.8
+     ],
+     "dur": 0.45
+    },
+    {
+     "who": "expert",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "expert",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "expert",
+     "do": "pose",
+     "at": 0.74,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "expert",
+     "do": "glide",
+     "at": 0.74,
+     "to": [
+      0.1,
+      -9.6
+     ],
+     "dur": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.597,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.74
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      0.2,
+      2.6,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 0.9
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO!",
+     "pos": [
+      0,
+      -0.8,
+      8.0
+     ],
+     "show": 0.74,
+     "size": 2.0,
+     "color": "#ff1f2e"
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     0.74,
+     0,
+     1.8,
+     3.0
+    ]
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.74,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.74,
+     0.9
+    ],
+    [
+     "thud",
+     0.74,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.0,
+      4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Eddie stayed.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "eddie": [
+     0.9,
+     0.6,
+     14
+    ],
+    "francis": [
+     -1.6,
+     0,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.05,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.18,
+     "face": "joy"
+    },
+    {
+     "who": "francis",
+     "do": "look",
+     "at": 0.05,
+     "turn": -20,
+     "nod": 20
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.18
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      0.9,
+      0.6,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.05,
+     0,
+     0,
+     6
+    ]
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.05,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.2,
+      0,
+      0
+     ],
+     "size": [
+      5.8,
+      3,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So out they went.",
+   "set": "town_lot",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "harry": [
+     7.8,
+     -14,
+     20
+    ],
+    "ted": [
+     -7.8,
+     -14,
+     -20
+    ],
+    "francis": [
+     1.6,
+     -6.4,
+     0
+    ],
+    "eddie": [
+     -1.4,
+     -6.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "harry",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 24
+    },
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "ted",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 24
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "francis",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      1.6,
+      -2.4
+     ],
+     "dur": 0.75
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 30,
+      "rarm.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -30,
+      "rarm.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 30,
+      "rarm.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -30,
+      "rarm.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.75,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -1.4,
+      -2.0
+     ],
+     "dur": 0.75
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.14,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.75,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.653,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_concrete",
+     0.12,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.32,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.52,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.72,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.084,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.224,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.364,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.504,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.644,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.784,
+     0.6
+    ],
+    [
+     "rise",
+     0,
+     0.7
+    ]
+   ],
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      -1.4,
+      -6.0,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "size": [
+      18,
+      9,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Lowest score wins.",
+   "set": "golf_club",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "eddie": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.504,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.16
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "low_board",
+     "pos": [
+      0,
+      -1.6,
+      15.36
+     ],
+     "name": "low_board",
+     "scale": 1.0,
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       0,
+       -1.6,
+       0,
+       15.36,
+       0,
+       1.0
+      ],
+      [
+       0.027,
+       0,
+       -1.6,
+       0,
+       14.222,
+       0,
+       1.0
+      ],
+      [
+       0.06,
+       0,
+       -1.6,
+       0,
+       12.0,
+       0,
+       1.0
+      ],
+      [
+       0.093,
+       0,
+       -1.6,
+       0,
+       8.889,
+       0,
+       1.0
+      ],
+      [
+       0.127,
+       0,
+       -1.6,
+       0,
+       4.889,
+       0,
+       1.0
+      ],
+      [
+       0.16,
+       0,
+       -1.6,
+       0,
+       0.0,
+       0,
+       1.0
+      ],
+      [
+       0.22,
+       0,
+       -1.6,
+       0,
+       0.35,
+       0,
+       1.0
+      ],
+      [
+       0.29,
+       0,
+       -1.6,
+       0,
+       0,
+       0,
+       1.0
+      ],
+      [
+       1.13,
+       0,
+       -1.6,
+       0,
+       0,
+       0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.16,
+     2.6,
+     -0.6000000000000001,
+     0.3,
+     0.6
+    ],
+    [
+     "dust",
+     0.16,
+     -2.6,
+     -0.6000000000000001,
+     0.3,
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "thud",
+     0.16,
+     1.0
+    ],
+    [
+     "metal_heavy",
+     0.16,
+     0.35
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      10.0,
+      3,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Ted, seventy-eight.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ted": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "hips",
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.35,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "ted",
+     "do": "shrink",
+     "at": 0.53,
+     "to": 1.0,
+     "dur": 0.42
+    },
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0.9,
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.7,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.35
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "78",
+     "pos": [
+      0,
+      -8.0,
+      21.6
+     ],
+     "show": 0.35,
+     "size": 3.4,
+     "color": "#ff1f2e"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.35,
+     1.0
+    ],
+    [
+     "ui_drop",
+     0.55,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     0.9,
+     0,
+     -7.5,
+     0.3,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -8,
+      0
+     ],
+     "size": [
+      15,
+      7,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Harry, seventy-seven.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "harry": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "hips",
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.31,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "harry",
+     "do": "shrink",
+     "at": 0.49,
+     "to": 1.0,
+     "dur": 0.42
+    },
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0.86,
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.7,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.31
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "77",
+     "pos": [
+      0,
+      -8.0,
+      21.6
+     ],
+     "show": 0.31,
+     "size": 3.4,
+     "color": "#ff1f2e"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.31,
+     1.0
+    ],
+    [
+     "ui_drop",
+     0.51,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     0.86,
+     0,
+     -7.5,
+     0.3,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -8,
+      0
+     ],
+     "size": [
+      15,
+      7,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And the boy who carried the bags? Seventy-two.",
+   "set": "golf_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "francis": [
+     7.2,
+     -3.2,
+     0
+    ],
+    "eddie": [
+     1.4,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "francis",
+     "do": "golf_swing",
+     "at": 0.53,
+     "putt": true
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 1.25,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "eddie",
+     "do": "look",
+     "at": 0.1,
+     "turn": 34,
+     "nod": 14
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 1.25,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 1.3,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 1.65,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 1.25,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 1.37,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.477,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.48,
+     "on": "prop:spot1",
+     "size": 0.311,
+     "az": 0,
+     "height": "high",
+     "world_az": true
+    },
+    {
+     "at": 1.21,
+     "on": "prop:spot2",
+     "size": 0.64,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 1.25
+    }
+   ],
+   "no_pit": true,
+   "not_shown": {
+    "carried": "Eddie stands there with the bag on his back; Francis is the boy who used to carry them"
+   },
+   "props": [
+    {
+     "prop": "golf_ball",
+     "name": "ball",
+     "pos": [
+      7.2,
+      -0.9,
+      0
+     ],
+     "path": [
+      [
+       0.0,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       0.0
+      ],
+      [
+       0.044,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       333.5
+      ],
+      [
+       0.088,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       307.0
+      ],
+      [
+       0.133,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       280.5
+      ],
+      [
+       0.177,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       254.0
+      ],
+      [
+       0.221,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       227.5
+      ],
+      [
+       0.265,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       201.0
+      ],
+      [
+       0.309,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       174.5
+      ],
+      [
+       0.353,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       148.0
+      ],
+      [
+       0.398,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       121.5
+      ],
+      [
+       0.442,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       95.0
+      ],
+      [
+       0.486,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       68.5
+      ],
+      [
+       0.53,
+       7.2,
+       -0.9,
+       0,
+       0.45,
+       42.0
+      ],
+      [
+       0.574,
+       7.0,
+       -0.906,
+       0,
+       0.45,
+       15.8
+      ],
+      [
+       0.618,
+       6.8,
+       -0.912,
+       0,
+       0.45,
+       349.5
+      ],
+      [
+       0.661,
+       6.6,
+       -0.919,
+       0,
+       0.45,
+       323.2
+      ],
+      [
+       0.705,
+       6.4,
+       -0.925,
+       0,
+       0.45,
+       297.0
+      ],
+      [
+       0.749,
+       6.2,
+       -0.931,
+       0,
+       0.45,
+       270.8
+      ],
+      [
+       0.792,
+       6.0,
+       -0.938,
+       0,
+       0.45,
+       244.5
+      ],
+      [
+       0.836,
+       5.8,
+       -0.944,
+       0,
+       0.45,
+       218.3
+      ],
+      [
+       0.88,
+       5.6,
+       -0.95,
+       0,
+       0.45,
+       192.0
+      ],
+      [
+       0.924,
+       5.4,
+       -0.956,
+       0,
+       0.45,
+       165.8
+      ],
+      [
+       0.968,
+       5.2,
+       -0.963,
+       0,
+       0.45,
+       139.5
+      ],
+      [
+       1.011,
+       5.0,
+       -0.969,
+       0,
+       0.45,
+       113.2
+      ],
+      [
+       1.055,
+       4.8,
+       -0.975,
+       0,
+       0.45,
+       87.0
+      ],
+      [
+       1.099,
+       4.6,
+       -0.981,
+       0,
+       0.45,
+       60.8
+      ],
+      [
+       1.143,
+       4.4,
+       -0.988,
+       0,
+       0.45,
+       34.5
+      ],
+      [
+       1.186,
+       4.2,
+       -0.994,
+       0,
+       0.45,
+       8.2
+      ],
+      [
+       1.23,
+       4.0,
+       -1.0,
+       0,
+       0.45,
+       342.0
+      ],
+      [
+       1.29,
+       4.0,
+       -1.0,
+       0,
+       -0.15,
+       306.0
+      ],
+      [
+       1.35,
+       4.0,
+       -1.0,
+       0,
+       -0.75,
+       270.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.25
+    },
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      1.4,
+      -0.6,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "72",
+     "pos": [
+      4.2,
+      -4.6,
+      9.4
+     ],
+     "show": 1.25,
+     "size": 3.2,
+     "color": "#facc15"
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     1.25,
+     4,
+     -1,
+     7
+    ],
+    [
+     "sparkle",
+     1.25,
+     4,
+     0,
+     1
+    ]
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     0.8
+    ],
+    [
+     "ding",
+     1.25,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     1.25,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      4.2,
+      -1.6,
+      0
+     ],
+     "size": [
+      9.4,
+      4,
+      8.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      5.2,
+      -0.8,
+      0
+     ],
+     "size": [
+      5.4,
+      2,
+      3.0
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      4.2,
+      -2,
+      0
+     ],
+     "size": [
+      9.6,
+      4,
+      11.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And this really happened.",
+   "set": "golf_club",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "gus": [
+     6.6,
+     -4.4,
+     0
+    ],
+    "dot": [
+     2.3,
+     -6.0,
+     0
+    ],
+    "kit": [
+     -2.3,
+     -6.0,
+     0
+    ],
+    "jo": [
+     -6.6,
+     -4.4,
+     0
+    ],
+    "francis": [
+     1.5,
+     0,
+     0
+    ],
+    "eddie": [
+     -1.5,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.68,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.68,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.68,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "pose",
+     "at": 0.68,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.27,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.583,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.27
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      -1.5,
+      0.6,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "TRUE STORY",
+     "pos": [
+      0,
+      -1.0,
+      8.8
+     ],
+     "show": 0.27,
+     "size": 1.45,
+     "color": "#ff1f2e"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.27,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     0,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "size": [
+      9.6,
+      5,
+      10.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Francis Ouimet. Nineteen thirteen.",
+   "set": "golf_club",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "gus": [
+     6.6,
+     -4.4,
+     0
+    ],
+    "dot": [
+     2.3,
+     -6.0,
+     0
+    ],
+    "kit": [
+     -2.3,
+     -6.0,
+     0
+    ],
+    "jo": [
+     -6.6,
+     -4.4,
+     0
+    ],
+    "francis": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.68,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.02,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.36,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.7,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.68,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.02,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.36,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.7,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.68,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.02,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.36,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.7,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "pose",
+     "at": 0.68,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "pose",
+     "at": 1.02,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "pose",
+     "at": 1.36,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jo",
+     "do": "pose",
+     "at": 1.7,
+     "pose": "rest",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hips",
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0.83,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.68,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.83
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "FRANCIS",
+     "pos": [
+      0,
+      -0.6,
+      11.9
+     ],
+     "show": 0.02,
+     "size": 1.2,
+     "color": "#facc15"
+    },
+    {
+     "text": "OUIMET",
+     "pos": [
+      0,
+      -0.6,
+      10.0
+     ],
+     "show": 0.37,
+     "size": 1.2,
+     "color": "#facc15"
+    },
+    {
+     "text": "1913",
+     "pos": [
+      0,
+      -0.6,
+      7.8
+     ],
+     "show": 0.83,
+     "size": 1.5,
+     "color": "#ffffff"
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.05,
+     0,
+     0,
+     8
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.37,
+     0.8
+    ],
+    [
+     "ding",
+     0.83,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "size": [
+      8.6,
+      4,
+      13.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The first amateur ever to win the US Open.",
+   "set": "golf_club",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "francis": [
+     0,
+     0,
+     0
+    ],
+    "eddie": [
+     -2.0,
+     1.2,
+     0
+    ],
+    "harry": [
+     4.0,
+     -2.0,
+     15
+    ],
+    "ted": [
+     -4.2,
+     -2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "francis",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "harry",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "francis",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       160,
+       160
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 1.44,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 1.76,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 1.92,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "harry",
+     "do": "pose",
+     "at": 2.08,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.08,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.24,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.72,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 1.04,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 1.52,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 1.68,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 1.84,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ted",
+     "do": "pose",
+     "at": 2.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.07,
+     "face": "joy"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 1.33,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.07
+    },
+    {
+     "at": 0.96,
+     "on": "prop:spot1",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.33
+    }
+   ],
+   "no_pit": true,
+   "sizes": {
+    "harry": 1.05,
+    "ted": 1.05
+   },
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      -2.0,
+      1.2,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    },
+    {
+     "prop": "silver_cup",
+     "pos": [
+      0,
+      0.2,
+      6.0
+     ],
+     "name": "cup",
+     "scale": 0.78,
+     "path": [
+      [
+       0,
+       0,
+       0.2,
+       0,
+       5.6,
+       0,
+       0.78
+      ],
+      [
+       1.33,
+       0,
+       0.2,
+       0,
+       5.7,
+       0,
+       0.78
+      ],
+      [
+       1.45,
+       0,
+       0.2,
+       0,
+       6.3,
+       0,
+       0.86
+      ],
+      [
+       1.63,
+       0,
+       0.2,
+       0,
+       5.7,
+       0,
+       0.8
+      ],
+      [
+       2.38,
+       0,
+       0.2,
+       0,
+       5.7,
+       0,
+       0.8
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FIRST AMATEUR",
+     "pos": [
+      0,
+      -1.0,
+      11.0
+     ],
+     "show": 0.07,
+     "size": 1.05,
+     "color": "#facc15",
+     "hide": 1.33
+    },
+    {
+     "text": "US OPEN WINNER",
+     "pos": [
+      0,
+      -1.0,
+      11.0
+     ],
+     "show": 1.33,
+     "size": 1.0,
+     "color": "#facc15"
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.07,
+     0,
+     0,
+     9
+    ],
+    [
+     "sparkle",
+     1.33,
+     0,
+     1.6,
+     7.4
+    ]
+   ],
+   "sfx": [
+    [
+     "crowd_cheer",
+     0.1,
+     0.9
+    ],
+    [
+     "sparkle",
+     1.33,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.6,
+      4,
+      11.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.4,
+      4,
+      11.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So, the biggest day of your life.",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "expert": [
+     2.4,
+     0,
+     14
+    ],
+    "eddie": [
+     -2.0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "expert",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "expert",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "eddie",
+     "do": "look",
+     "at": 0.1,
+     "turn": -30,
+     "nod": -16
+    },
+    {
+     "who": "eddie",
+     "do": "look",
+     "at": 0.99,
+     "turn": 0,
+     "nod": -6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.573,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.69
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      -2.0,
+      0.8,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.0
+    },
+    {
+     "prop": "bag_back",
+     "name": "bag_expert",
+     "pos": [
+      2.4,
+      0,
+      0
+     ],
+     "wear": "expert",
+     "z": 0.0,
+     "scale": 0.85
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.1,
+     0.6
+    ],
+    [
+     "rise",
+     0.2,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.2,
+      0,
+      0
+     ],
+     "size": [
+      8.6,
+      3,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Would you have kept Eddie?",
+   "set": "golf_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "eddie": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "eddie",
+     "do": "look",
+     "at": 0.1,
+     "turn": 0,
+     "nod": -10
+    },
+    {
+     "who": "eddie",
+     "do": "face",
+     "at": 0.56,
+     "face": "happy"
+    },
+    {
+     "who": "eddie",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 34,
+      "rarm.raise": -16,
+      "larm.swing": 6
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 0.56,
+     "face": "happy"
+    },
+    {
+     "who": "eddie",
+     "do": "wave",
+     "at": 1.66,
+     "face": "grin"
+    },
+    {
+     "who": "eddie",
+     "do": "hop",
+     "at": 2.71,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.29
+    },
+    {
+     "at": 1.51,
+     "on": "prop:spot1",
+     "size": 0.64,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "bag_back",
+     "name": "bag_eddie",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "wear": "eddie",
+     "z": 0.0,
+     "scale": 1.15
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.56,
+     0.7
+    ],
+    [
+     "boing",
+     2.71,
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     1.51,
+     0,
+     1.6,
+     3.2
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "size": [
+      4.4,
+      2,
+      4.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "size": [
+      5.6,
+      2,
+      7.4
+     ]
+    }
+   ]
+  }
+ ],
+ "sizes": {
+  "zeke": 0.78,
+  "dad": 1.12,
+  "grandma": 0.95,
+  "teacher": 1.05,
+  "mailman": 1.05,
+  "gary": 0.95,
+  "mia": 0.8,
+  "kai": 0.8,
+  "jax": 0.85,
+  "zoe": 0.8,
+  "ben": 0.8,
+  "mayor": 1.1,
+  "stretch": 3.4,
+  "kidstretch": 0.86,
+  "dad2": 1.12,
+  "mayor2": 1.1,
+  "baker": 1.05,
+  "harry": 3.4,
+  "ted": 3.4,
+  "francis": 0.98,
+  "eddie": 0.52,
+  "expert": 1.12,
+  "lad": 0.95,
+  "boss1": 1.25,
+  "boss2": 1.25,
+  "boss3": 1.25,
+  "gus": 0.95,
+  "dot": 0.95,
+  "jo": 0.95,
+  "kit": 0.95,
+  "earl": 0.95,
+  "max": 0.95
+ },
+ "belly": false
+}
