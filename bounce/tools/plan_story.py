@@ -601,6 +601,8 @@ def build_beat(plan, i):
                 if e["kind"] == "dust" and k < 1.0:
                     e["size"], e["spread"] = e.get("size", 0.55) * k, e.get("spread", 2.0) * k
         elif verb == "pose":
+            if d.get("early"):                       # {"at": -0.4, "early": true}: already in the pose when the scene opens
+                t = float(d["at"])
             A.pose(a, t, d["pose"], face=d.get("face"))
             reactions.append((t, a))
         elif verb == "look":

@@ -628,7 +628,8 @@ def build(name, parent=None):
         import true_kit
         import leicester_kit
         import bag_kit
-        BUILDERS.update({**golf_kit.PROPS, **mini_kit.PROPS, **mini_kit2.PROPS, **football_kit.PROPS, **tennis_kit.PROPS, **hoops_kit.PROPS, **hoops_kit2.PROPS, **swim_kit.PROPS, **box_kit.PROPS, **true_kit.PROPS, **leicester_kit.PROPS, **bag_kit.PROPS})
+        import flight_kit
+        BUILDERS.update({**golf_kit.PROPS, **mini_kit.PROPS, **mini_kit2.PROPS, **football_kit.PROPS, **tennis_kit.PROPS, **hoops_kit.PROPS, **hoops_kit2.PROPS, **swim_kit.PROPS, **box_kit.PROPS, **true_kit.PROPS, **leicester_kit.PROPS, **bag_kit.PROPS, **flight_kit.PROPS})
     k = Kit("prop_" + name)
     BUILDERS[name](k)
     if parent is not None:
