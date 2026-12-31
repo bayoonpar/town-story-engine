@@ -602,3 +602,5 @@ Plan: `examples/littler/make_plan.py`. Kit: `render/littler_kit.py`. People: `to
 - Things: `dart`, `dart_held` (hand), `score_00` to `score_73`, `dart_arch` (the walk-on), `flames`, `fans_180`, `school_banner`, `pound_shop`, `kebab_shop`, `kebab` (hand), `luke_board` (the reveal, z 3.4), `suitcase`, `home_ticket`.
 - People: `luke` (16 and 17), `luke_six`, `luke_baby` (make them small with `size`), `dart_rival`, `dart_vet`, `dart_pro`, `racket_girl`.
 - A frame that starts below the floor (negative z) must not be filmed from `"ground"` in a room: the camera then jumps to the side.
+- The last colour step (`tools/grade.py`) turns warm brown hair ginger: give brown hair a muted tint (like `#5f4a3b`) and check it on a graded picture.
+- The spoken word sits at about 60% of the height: keep faces above 52% or below 64%.

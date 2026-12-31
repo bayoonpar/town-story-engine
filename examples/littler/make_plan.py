@@ -190,14 +190,14 @@ throw(b, HOME, o, T20[1], T=0.2, s=0.75, name="dartB")
 throw(b, HOME, e, T20[2], T=0.2, s=0.75, name="dartC", tilt=9)
 b.sign("AGE 6", (2.1, -1.0, 6.3), s, hide=o, size=0.7, color=GOLD).sfx("ui_pop", s, 0.7)
 b.shot(0, (-0.2, -0.6, -1.4, 9.9, 4, 9.4), 0.64, 0, amount=0.12)
-close(b, h + 0.16, HOME, (0, 0.1), 5.4, 6.0, 0.64, dz=-0.2, punch=e, amount=0.2)
+close(b, h + 0.16, HOME, (0, 0.1), 5.4, 6.0, 0.64, dz=-0.8, punch=e, amount=0.2)
 
 b = B("Three darts.", ROOM)
 put(b, HOME)
 for i, n in enumerate("ABC"):
     stuck(b, HOME, T20[i], 0.75, "dart" + n, (-9, 0, 9)[i])
 b.sfx("ui_confirm", b.w(1), 0.9).fx("sparkle", b.w(1), *on(HOME, 0, 0.75, 0.8))
-b.shot(0, on(HOME, 0, 0.45)[:2] + (3.3, 2.6, 2, 3.4), 0.6, HOME["yaw"] + 8, punch=b.w(1), amount=0.2)
+b.shot(0, on(HOME, 0, 0.45)[:2] + (2.7, 2.6, 2, 3.4), 0.6, HOME["yaw"] + 8, punch=b.w(1), amount=0.2)
 
 b = B("The most you can get.", ROOM)
 q = b.w(1)
@@ -217,7 +217,7 @@ arch(b)
 size(b, luke=1.0)
 b.at(luke=(0, -8.0, 0)).do("luke", "walk", 0.05, to=[0, -0.6], dur=b.end - 0.2).do("luke", "face", 0, face="shock").do("luke", "face", g, face="happy")
 b.sfx("crowd_cheer", 0.0, 0.9).sfx("whoosh", 0.05, 0.8).sfx("crowd_sing", g, 0.6).fx("confetti", g + 0.1, 4, -3, 13).fx("confetti", g + 0.2, -4, -3, 13)
-b.shot(0, (0, -4.4, 0, 8.6, 6, 8.8), 0.64, 0, "ground", amount=0.15).shot(g - 0.04, (0, -5.0, 0, 15.6, 8, 17.5), 0.74, 0, "ground", amount=0.2)
+b.shot(0, (0, -4.4, -1.2, 8.6, 6, 8.8), 0.64, 0, "ground", amount=0.15).shot(g - 0.04, (0, -5.0, 0, 15.6, 8, 17.5), 0.74, 0, "ground", amount=0.2)
 
 b = B("His first time ever.", HALL)
 f = b.w(1)
@@ -252,7 +252,7 @@ b.prop("kebab_shop", (0, -9.0, 0), name="shop")
 b.at(luke=(0.3, 0.4, 0)).do("luke", "hold", 0, item="kebab", arm="down").do("luke", "face", 0, face="love")
 pose(b, "luke", 0, {"rarm.swing": 84, "rarm.raise": 26}, "love")
 pose(b, "luke", k, {"rarm.swing": 100, "rarm.raise": 30, "head.turn": 24}, "love")
-b.sfx("ding", k, 0.8).sfx("sparkle", 0.05, 0.5).fx("sparkle", k, -0.8, 1.4, 4.6).shot(0, (0.3, -1.0, -1.8, 7.0, 4, 12.2), 0.72, 0, "ground", punch=k, amount=0.2)
+b.sfx("ding", k, 0.8).sfx("sparkle", 0.05, 0.5).fx("sparkle", k, -0.8, 1.4, 4.6).shot(0, (0.3, -1.0, -3.2, 7.0, 4, 12.2), 0.72, 0, "chest", punch=k, amount=0.2)
 
 # ------------------------------------------------------------------ he keeps winning
 b = B("Then he wins again.", HALL)
@@ -284,7 +284,7 @@ cheer(b, "luke", t0=h, t1=c - 0.1, step=0.2)
 cycle(b, "dart_vet", CLAP, c - 0.2, None, 0.16, "happy")
 pose(b, "luke", c, {"rarm.swing": 76, "larm.swing": 0, "arms.raise": [4, 4]}, "joy")
 b.sfx("ding", h, 0.8).sfx("crowd_cheer", h, 0.7).sfx("sparkle", f, 0.9)
-b.shot(0, (0, 0, 0, 9.0, 4, 6.6), 0.6, 0, "ground", punch=h, amount=0.1).shot(f - 0.04, (0, -2.4, 0, 15.4, 4, 11.4), 0.7, 0, "ground", amount=0.15)
+b.shot(0, (0, 0, 0, 9.0, 4, 6.6), 0.6, 0, "ground", punch=h, amount=0.1).shot(f - 0.04, (0, -2.4, -2.2, 15.4, 4, 12.0), 0.7, 0, "ground", amount=0.15)
 
 # ------------------------------------------------------------------ the final, and the miss
 b = B("Now he's in the final.", HALL)
@@ -337,8 +337,8 @@ y, k = b.w(1), b.w(5)
 arch(b)
 size(b, luke=1.1)
 b.at(luke=(0, -7.4, 0)).do("luke", "walk", 0.0, to=[0, -0.6], dur=b.end - 0.1).do("luke", "face", 0, face="smug")
-b.sign("1 YEAR LATER", (0, -3.0, 8.4), y, size=1.0, color=GOLD).sfx("ui_confirm", y, 0.8).sfx("crowd_cheer", 0.0, 1.0).sfx("thud", k, 0.7).fx("confetti", k, 3, -3, 12).fx("confetti", k, -3, -3, 12)
-b.shot(0, (0, -4.6, 0, 11.6, 7, 12.6), 0.7, 0, "ground", punch=k, amount=0.25)
+b.sign("1 YEAR LATER", (0, -3.0, 8.05), y, size=1.0, color=GOLD).sfx("ui_confirm", y, 0.8).sfx("crowd_cheer", 0.0, 1.0).sfx("thud", k, 0.7).fx("confetti", k, 3, -3, 12).fx("confetti", k, -3, -3, 12)
+b.shot(0, (0, -4.6, -2.8, 11.6, 7, 12.6), 0.7, 0, "ground", punch=k, amount=0.25)
 
 b = B("Same stage.", HALL)
 q = b.w(1)
@@ -414,28 +414,30 @@ b.prop("trophy", (0, -0.7, 6.3), name="trophy", scale=1.0, path=[[0, 0, -0.7, 0,
 for i in range(5):
     b.fx("confetti", 0.05 + 0.3 * i, (-4, 3, 0, -2, 4)[i], -1, 13)
 b.sfx("ui_confirm", 0.0, 1.0).sfx("crowd_cheer", 0.0, 1.0).sfx("sparkle", w, 0.8)
-b.shot(0, (0, -0.8, 0, 7.4, 3, 11.4), 0.7, 0, "ground", amount=0.12).shot(w - 0.03, (0, -5.0, 0, 15.0, 8, 17.0), 0.74, 0, "ground", punch=w + 0.05, amount=0.12)
+b.shot(0, (0, -0.8, 0.8, 7.4, 3, 11.4), 0.7, 0, "ground", amount=0.12).shot(w - 0.03, (0, -5.0, 0, 15.0, 8, 17.0), 0.74, 0, "ground", punch=w + 0.05, amount=0.12)
 
 # ------------------------------------------------------------------ the reveal
 b = B("And this really happened.", HALL)
 r = b.w(2)
 O = lambda t, z: [round(t, 3), 0, -6, 0, z, 0]  # noqa: E731
 b.prop("luke_board", (0, -6, 0), name="board", path=[O(0, 30), O(r - 0.2, 30), O(r, 3.4), O(r + 0.08, 4.0), O(r + 0.16, 3.4), O(b.end + 0.1, 3.4)])
+size(b, luke=0.85)
 b.at(luke=(0, 0, 0)).do("luke", "face", 0, face="happy")
 pose(b, "luke", r + 0.2, OPEN_ARMS, "joy")
 b.fx("dust", r, 5, -5, 0.2, 0.6).fx("dust", r, -5, -5, 0.2, 0.6).fx("sparkle", r + 0.2, 4, -4, 12).sfx("whoosh", r - 0.2, 0.9).sfx("thud", r, 1.0).sfx("ui_confirm", r + 0.1, 1.0)
-b.shot(0, (0, -3, -2.6, 14.6, 5, 16.6), 0.72, 0, "ground", kick=r, amount=0.05)
+b.shot(0, (0, -3, -1.7, 14.6, 5, 16.6), 0.72, 0, "ground", kick=r, amount=0.05)
 
 b = B("Luke Littler. Twenty twenty-five.", HALL)
 y = b.w(2)
 b.prop("luke_board", (0, -6, 3.4), name="board")
 b.prop("trophy", (3.9, -2.4, 0), name="trophy", scale=0.7)
+size(b, luke=0.85)
 b.at(luke=(0, -1.0, 0))
 cheer(b, "luke")
 for sx in (1, -1):
     fans(b, sx * 9.6, -8.6, lib="fans_180", phase=sx, name="crowd%d" % sx)
 b.fx("confetti", 0.05, 0, -3, 13).fx("confetti", y, 3, -3, 12).fx("confetti", y + 0.05, -3, -3, 12).sfx("ding", 0.0, 0.9).sfx("crowd_cheer", 0.05, 0.8).sfx("ding", y, 1.0)
-b.shot(0, (0, -4, -2.6, 14.8, 5, 16.6), 0.72, 0, "ground", amount=0.05).shot(y - 0.05, (0, -5.8, 0.4, 14.4, 1, 13.6), 0.68, 0, punch=y, amount=0.12)
+b.shot(0, (0, -4, -1.7, 14.8, 5, 16.6), 0.72, 0, "ground", amount=0.05).shot(y - 0.05, (0, -5.8, 0.4, 14.4, 1, 13.6), 0.68, 0, punch=y, amount=0.12)
 
 # ------------------------------------------------------------------ the tease
 b = B("But how do you win a tennis trophy with your flight home already booked?", COURT)

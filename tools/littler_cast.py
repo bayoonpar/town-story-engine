@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import painted_cast as P  # noqa: E402
 
 PURPLE, YEL, NIGHT, INK, WHITE = "#7a2bf0", "#ffe11f", "#3a1480", "#17181f", "#ffffff"
-HAIR = dict(hair="jax", hair_tint="#7d5334", fringe=0.36)
+HAIR = dict(hair="jax", hair_tint="#5f4a3b", fringe=0.36)
 
 
 def darts(color, trim, dark, cut=-0.12, **kw):
@@ -32,11 +32,11 @@ def slacks(color=INK, shoes=INK):
 
 CAST = {
     "luke": dict(role="Luke, the darts player (true stories): purple shirt with yellow sleeves, light beard", height=1.0, skin="#F2C9AC", top=darts(PURPLE, YEL, NIGHT), hat=None,
-                 bottom=slacks(), beard="#8a6040", **HAIR),
+                 bottom=slacks(), beard="#6f5a4b", **HAIR),
     "luke_six": dict(role="Luke when he was six (true stories)", height=1.0, skin="#F2C9AC", top=darts(PURPLE, YEL, PURPLE, 0.1), hat=None,
                      bottom=slacks("#3f6fb0", WHITE), **HAIR),
     "luke_baby": dict(role="Luke when he was one and a half (true stories)", height=1.0, skin="#F2C9AC", top=darts(PURPLE, YEL, PURPLE, 0.1), hat=None,
-                      bottom=dict(kind="shorts", color="#8fb7e8", shoes=WHITE, socks=WHITE), hair="jax", hair_tint="#a8794e", fringe=0.36),
+                      bottom=dict(kind="shorts", color="#8fb7e8", shoes=WHITE, socks=WHITE), hair="jax", hair_tint="#7d6450", fringe=0.36),
     "dart_rival": dict(role="the other man in the darts final (red shirt)", height=1.12, skin="#EAB892", hair="dad", hair_tint=None, fringe=0.34, top=darts("#d61f3a", WHITE, "#8c0f24"), hat=None, bottom=slacks()),
     "dart_vet": dict(role="a five time darts champion (blue shirt, silver moustache)", height=1.12, skin="#F2C6A8", hair="principal", hair_tint="#dfe5ee", top=darts("#1f6fe0", WHITE, "#123f8c"), hat=None, bottom=slacks()),
     "dart_pro": dict(role="a grown-up darts player (green shirt)", height=1.12, skin="#8D5A3B", hair="kai", hair_tint=None, top=darts("#12955a", WHITE, "#0a5a36"), hat=None, bottom=slacks()),
