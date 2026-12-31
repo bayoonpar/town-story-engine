@@ -55,7 +55,7 @@ faces(b, real="joy")
 swim(b, "real", CRAWL, (5.0, -9.0), (1.0, -8.0), 0, 0.5, step=0.13, yaw=-34, face="joy", wash=1.2, loud=0.5, depth=0.9)
 b.do("real", "hide", 0.46)
 splash(b, 0.0, 6.4, -10.6, 1.2)
-poof(b, 0.42, 0.6, -8.6, 0.0, 1.3)
+poof(b, 0.38, 0.6, -12.6, 0.4, 1.3)
 splash(b, 0.46, 3.0, -9.4, 1.5)
 splash(b, 0.5, -3.4, -9.4, 1.3, loud=0.4)
 P = []
