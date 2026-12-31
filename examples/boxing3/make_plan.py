@@ -199,14 +199,14 @@ for i, (n, x, y) in enumerate((("grandma", 4.4, 0), ("gary", 1.5, 0.6), ("mia", 
     pose(b, n, 0.1, UP, "shock")
     b.do(n, "fall_back", t + 0.06 * i).do(n, "face", t + 0.3 + 0.06 * i, face="joy").sfx("bodyfall", t + 0.2 + 0.06 * i, 0.9)
 touch(b, ("grandma", "gary"), ("gary", "mia"), ("mia", "ben"))
-b.fx("dust", t + 0.3, 0, -5.0, 0.2, 0.7).sfx("thud", t + 0.3, 1.0).shot(0, (0, 0, 0, 13.0, 6, 8.0), 0.62, 0, "ground", kick=t + 0.2).shot(t + 0.3, (0, -1.4, 0, 11.6, 6, 3.4), 0.72, 0, "high")
+b.fx("dust", t + 0.3, 0, -5.0, 0.2, 0.7).sfx("thud", t + 0.3, 1.0).shot(0, (0, 0, 0, 13.0, 6, 8.0), 0.62, 0, "ground", kick=t + 0.2).shot(t + 0.3, (0, -1.4, 0, 9.0, 4, 3.0), 0.8, 0, "high")
 b = B("And every single shadow went flat.")
 t = b.w(5)
 for i, (n, lib, x, y) in enumerate((("s_mom", "shade_mom", 4.0, 0), ("s_milo", "shade_milo", 0.0, 0.8), ("s_mayor", "shade_mayor", -4.0, 0))):
     put(b, n, x, y, 0, "scream")
     pose(b, n, 0, "hands_on_head", "scream")
     fall_flat(b, n, lib, t - 0.2 + 0.12 * i, x, y)
-b.sfx("ui_confirm", t + 0.4, 0.8).shot(0, (0, -0.4, 0, 12.2, 6, 8.0), 0.62, 0, "ground").shot(t + 0.02, (0, -1.6, 0, 11.6, 7, 3.6), 0.74, 0, "high", kick=t + 0.2)
+b.sfx("ui_confirm", t + 0.4, 0.8).shot(0, (0, -0.4, 0, 12.2, 6, 8.0), 0.62, 0, "ground").shot(t + 0.02, (0, -1.2, 0, 9.4, 4, 3.0), 0.8, 0, "high", kick=t + 0.2)
 b = B('Eight. Nine. "Now get up!"')
 t = b.w(4)
 for i, (n, x) in enumerate((("grandma", 3.6), ("boxer", 0.0), ("mia", -3.6))):

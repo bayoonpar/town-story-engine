@@ -18,7 +18,7 @@ b = B("In this town, the lower the sun, the bigger your shadow.")
 t = b.w(8)
 big(b, 1.6, -7, 0, "evil", 1.0)
 b.do("giant", "grow", 0.02, to=2.4, dur=0.7).do("giant", "grow", t - 0.1, to=3.6, dur=0.4).do("giant", "face", t, face="grin")
-b.prop("sun_big", (-7.0, -26, 27), name="sun_big", scale=1.5, path=[[0, -8.0, -26, 0, 27, 0, 1.5], [0.8, -8.0, -26, 60, 13, 0, 1.5], [round(b.w(6) + 0.3, 3), -8.0, -26, 90, 8.0, 0, 1.5]])
+b.prop("sun_big", (-7.0, -26, 27), name="sun_big", scale=1.5, path=[[0, -8.0, -26, 0, 27, 0, 1.5], [0.8, -8.0, -26, 0, 13, 0, 1.5], [round(b.w(6) + 0.3, 3), -8.0, -26, 0, 8.0, 0, 1.5]])
 put(b, "boxer", -1.6, 2.6, 0, "scream")
 pose(b, "boxer", 0, "hands_on_head", "scream")
 b.sfx("whoosh", 0, 1.0).sfx("thud", 0.6, 1.0).sfx("roar", t, 1.0).sfx("rise", 0.0, 0.8).shot(0, (0, -3, 0, 13.0, 6, 14.6), 0.56, 0, "ground", kick=0.65).shot(t - 0.12, (0, -4, 0, 14.0, 6, 21.5), 0.62, 0, "ground", kick=t + 0.2)
@@ -61,7 +61,7 @@ pose(b, "boxer", b.w(2), "hands_on_head", "terror")
 b.sfx("ui_error", b.w(5), 0.8).shot(0, (0, -1, 0, 9.0, 4, 9.0), 0.6, 0, "ground", punch=b.w(5))
 b = B("And at sunset, the whole town turns into shadows. Forever.", not_shown={"shadows": "black shadows stand up behind the people"})
 s, f = b.w(6), b.w(9)
-b.prop("sun_big", (0, -26, 13), name="sun_big", scale=2.0, path=[[0, 0, -26, 0, 20, 0, 2.0], [round(b.end, 3), 0, -26, 70, 12.5, 0, 2.0]])
+b.prop("sun_big", (0, -26, 13), name="sun_big", scale=2.0, path=[[0, 0, -26, 0, 20, 0, 2.0], [round(b.end, 3), 0, -26, 0, 12.5, 0, 2.0]])
 for i, (n, x, lib) in enumerate((("mia", 4.0, "shade_mom"), ("mayor", 0.0, "shade_mayor"), ("kai", -4.0, "shade_milo"))):
     q = s + 0.12 * i
     put(b, n, x, 0.4, 0, "worried").do(n, "face", q + 0.2, face="terror")
@@ -132,7 +132,7 @@ b.sfx("cloth", b.w(3), 0.8).sfx("bodyfall", t + 0.1, 0.7).shot(0, (0, 0, 0, 8.6,
 b = B("Five. Six. Seven.")
 big(b, 0, -8.6, 0, "grin").do("giant", "look", 0, turn=0, nod=22)
 down(b, "boxer", 0, 1.8, 0, "worried").do("boxer", "face", b.w(2), face="terror")
-count(b, [("5", b.w(0)), ("6", b.w(1)), ("7", b.w(2))], x=2.7, z=6.9, y=1.6, size=1.25)
+count(b, [("5", b.w(0)), ("6", b.w(1)), ("7", b.w(2))], x=2.0, z=6.9, y=1.6, size=1.2)
 b.shot(0, (0, 0, 0, 8.2, 5, 9.6), 0.6, 0, "ground", punch=b.w(2))
 
 # 17 the towel
@@ -173,7 +173,7 @@ b.fx("sparkle", t, 0, 1.6, 4.0).fx("dust", t, 0, -1.8, 0.3, 0.6).sfx("ui_glitch"
 
 # 25 the dark
 b = B("Then the sun went down.")
-b.prop("sun_big", (0, -28, 9), name="sun_big", scale=2.2, path=[[0, 0, -28, 0, 17, 0, 2.2], [round(b.w(3), 3), 0, -28, 40, 13.5, 0, 2.2], [round(b.end + 0.1, 3), 0, -28, 80, -4.0, 0, 2.2]])
+b.prop("sun_big", (0, -28, 9), name="sun_big", scale=2.2, path=[[0, 0, -28, 0, 17, 0, 2.2], [round(b.w(3), 3), 0, -28, 0, 13.5, 0, 2.2], [round(b.end + 0.1, 3), 0, -28, 0, -4.0, 0, 2.2]])
 put(b, "boxer", 0, 0, 0, "terror").do("boxer", "look", 0.1, turn=20, nod=-8)
 b.sfx("ui_drop", b.w(3), 1.0).sfx("rise", 0, 0.6).shot(0, (0, -1, 0, 9.6, 4, 12.4), 0.62, 0, "ground", punch=b.w(4))
 b = B("Everything went black.", look=BLACKOUT)

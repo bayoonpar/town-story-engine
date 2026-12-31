@@ -179,7 +179,7 @@ b.fx("sparkle", b.w(3), 0, 1.4, 6.4).fx("confetti", 0.1, 0, 0, 8).sfx("sparkle",
 b = B("But that bell wakes up everything that's lying down. Everything.")
 bell(b, 6.2, -9, -10, (0.0, 0.7))
 t, u = b.w(5), b.w(9)
-for i, (lib, x, y, z, s, q) in enumerate((("old_sock", 2.7, 1.4, 0, 0.85, t), ("banana", 0.0, 1.8, 0, 1.1, t + 0.35), ("flat_ball", -2.7, 1.2, 0, 1.1, t + 0.7))):
+for i, (lib, x, y, z, s, q) in enumerate((("old_sock", 2.2, 1.0, 0, 0.85, t), ("banana", 0.0, 1.8, 0, 1.1, t + 0.35), ("flat_ball", -2.7, 1.2, 0, 1.1, t + 0.7))):
     lie_, r = (-88 if lib == "old_sock" else 0), 1.5 if lib == "old_sock" else 0
     P = [[0, x, y + r, 20 * i - 20, 0.6 if lib == "old_sock" else 0, lie_, s], [round(q, 3), x, y + r, 20 * i - 20, 0.6 if lib == "old_sock" else 0, lie_, s]]
     for j in range(1, 12):

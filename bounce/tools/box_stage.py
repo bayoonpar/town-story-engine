@@ -152,7 +152,7 @@ def rise_shadow(b, t, x, y, s=0.95, T=0.45, lib="shade_milo_eyes", who="s_milo",
 DARK = dict(name="night", night=True, exposure=-0.1, sat=1.15, contrast=0.1, bloom=0.6, bloom_threshold=0.9, bloom_size=0.6, haze=dict(color="#1a1c48", start=34.0, scale=60.0, max=0.8),
             dof=((18.0, 0.5), (10.0, 2.5), (5.5, 5.0)), sun=dict(energy=3.4, elev=42.0, az=35.0, color="#c9d2ff", angle=2.0), ambient=dict(color="#6a70d0", strength=0.5))
 BLACKOUT = dict(DARK, exposure=-0.9, sun=dict(energy=0.6, elev=42.0, az=35.0, color="#8f9bff", angle=2.0), ambient=dict(color="#3a3f90", strength=0.3))
-LAMP = dict(DARK, exposure=0.05, sun=dict(energy=4.6, elev=78.0, az=10.0, color="#fff0c4", angle=3.0), ambient=dict(color="#8a84d6", strength=0.6))
+LAMP = dict(DARK, exposure=-0.05, sun=dict(energy=2.7, elev=78.0, az=10.0, color="#fff0c4", angle=3.0), ambient=dict(color="#8a84d6", strength=0.6))
 
 
 def big(b, x=0, y=-9, yaw=0, face="evil", size=None):
