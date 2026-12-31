@@ -1,0 +1,9 @@
+{
+ "use": "a small bright kitchen: counters, a window, room for the props freezer_open / freezer_shut at (3, -5.6)",
+ "look": "room",
+ "surface": "tile",
+ "ambience": null,
+ "stage": [-10, -3, 10, 7],
+ "lanes": [],
+ "spots": []
+}
