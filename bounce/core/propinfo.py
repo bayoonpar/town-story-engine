@@ -241,6 +241,8 @@ PROPS = {
     "shadow_hand": dict(size=(11.0, 13.0, 2.4)),
     "tiny_steps": dict(size=(9.4, 1.0, 0.1)),
     "bow": dict(size=(1.8, 0.4, 1.4)),
+    "long_lace": dict(size=(8.0, 1.2, 0.3)),
+    "shadow_finger": dict(size=(18.0, 5.8, 5.0)),
     "clock_4": dict(size=(6.0, 0.8, 6.0)),
     "clock_5": dict(size=(6.0, 0.8, 6.0)),
     "freezer_open": dict(size=(6.6, 6.0, 10.8)),
@@ -256,6 +258,10 @@ PROPS = {
     "shade_milo": dict(size=(6.0, 6.0, 0.2)),
     "shade_milo_eyes": dict(size=(6.0, 6.0, 0.2)),
     "shade_jax": dict(size=(6.0, 6.0, 0.2)),
+    "flat_kai": dict(size=(6.0, 6.0, 0.2)),
+    "flat_baker": dict(size=(6.0, 6.0, 0.2)),
+    "shade_mom": dict(size=(6.0, 6.0, 0.2)),
+    "shade_mayor": dict(size=(6.0, 6.0, 0.2)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

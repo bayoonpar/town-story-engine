@@ -28,7 +28,7 @@ def puff(c, r, e=0.55, n=20, m=11):
     """A rounded box (superellipsoid) with half sizes r round c."""
     p = lambda v: math.copysign(abs(v) ** e, v)  # noqa: E731
     return P._shell([[(c[0] + r[0] * p(math.cos(q)) * p(math.cos(a)), c[1] + r[1] * p(math.sin(q)), c[2] + r[2] * p(math.cos(q)) * p(math.sin(a)))
-                      for a in (2 * math.pi * j / n for j in range(n))] for q in np.linspace(-1.55, 1.55, m)])
+                      for a in (2 * math.pi * j / n for j in range(n))] for q in np.linspace(-math.pi / 2, math.pi / 2, m)])
 
 
 def tube(pts, r=0.075, n=8):

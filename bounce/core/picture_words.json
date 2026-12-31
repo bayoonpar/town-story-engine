@@ -101,7 +101,9 @@
     "lamp"
    ],
    "need": [
-    "prop:lamp"
+    "prop:lamp",
+    "prop:ring_lamp",
+    "prop:ring_lamp_on"
    ]
   },
   {
@@ -1381,7 +1383,12 @@
     "shadow"
    ],
    "need": [
-    "prop:big_shadow"
+    "prop:big_shadow",
+    "prop:shadow",
+    "actor:s_milo",
+    "actor:s_jax",
+    "actor:s_mayor",
+    "actor:giant"
    ]
   },
   {
@@ -1988,6 +1995,60 @@
    ],
    "need": [
     "prop:out_puff"
+   ]
+  },
+  {
+   "words": [
+    "bell"
+   ],
+   "need": [
+    "prop:big_bell",
+    "prop:bell_loose",
+    "prop:bell_frame"
+   ]
+  },
+  {
+   "words": [
+    "ice"
+   ],
+   "need": [
+    "prop:ice_block",
+    "prop:ice_long"
+   ]
+  },
+  {
+   "words": [
+    "banana"
+   ],
+   "need": [
+    "prop:banana"
+   ]
+  },
+  {
+   "words": [
+    "towel"
+   ],
+   "need": [
+    "prop:towel"
+   ]
+  },
+  {
+   "words": [
+    "freezer"
+   ],
+   "need": [
+    "prop:freezer_open",
+    "prop:freezer_shut"
+   ]
+  },
+  {
+   "words": [
+    "shoelace"
+   ],
+   "need": [
+    "actor:milo",
+    "actor:boxer",
+    "prop:shoelace"
    ]
   }
  ]

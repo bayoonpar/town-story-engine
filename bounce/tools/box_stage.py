@@ -26,7 +26,7 @@ LAUGH = ({"torso.pitch": -16, "head.nod": -14, "arms.swing": [30, 30]}, {"torso.
 PULLING = {"arms.swing": [88, 88], "arms.raise": [-10, -10], "torso.pitch": -20}
 CRY = "hands_on_face"
 TIRED = ({"torso.pitch": 24, "arms.swing": [18, 18], "head.nod": 10}, {"torso.pitch": 14, "arms.swing": [10, 10], "head.nod": -4})
-YELL = {"arms.swing": [132, 132], "arms.twist": [30, 30], "head.nod": -8, "torso.pitch": -4}
+YELL = {"arms.swing": [24, 24], "arms.raise": [52, 52], "head.nod": -10, "torso.pitch": 12}
 
 
 def B(text, set_=LOT, **kw):
@@ -46,7 +46,7 @@ def cycle(b, who, poses, t0=0.0, t1=None, step=0.36, face=None):
 
 
 def down(b, who, x, y, yaw=0, face="worried", t=-0.9):
-    """Sits on the floor (= is down) from the first picture on, or from t."""
+    """Sits on the floor (= is down) from the first picture on, or from t. Poses while sitting: only arms and head (torso.pitch would make him stand)."""
     if who not in b.d["place"]:
         put(b, who, x, y, yaw, face)
     b.d["do"].append(dict(who=who, do="sit", at=t, on="floor", face=face))
@@ -89,7 +89,7 @@ def crack(b, t, x, y, s=1.0, kind="ice_block", name="ice", yaw=0, shake=0.35):
     b.prop(kind, (x, y, 0), name=name, scale=s, yaw=yaw, hide=round(t, 3), path=P)
     b.prop("ice_shards", (x, y, 0), name="shards", show=round(t, 3), hide=round(t + 0.6, 3), scale=s,
            path=[[round(t + a, 3), x, y, yaw + 30 * a, h, 0, k * s] for a, h, k in ((0, 0, 0.7), (0.1, 0.5, 1.15), (0.3, 0.6, 1.5), (0.6, -2.5, 1.7))])
-    return b.fx("sparkle", t, x, y + 2, 3.5).fx("dust", t, x, y + 1, 0.4, 1.2).sfx("plate", t, 1.0).sfx("sparkle", t, 0.7)
+    return b.fx("sparkle", t, x, y + 2, 3.5).fx("dust", t, x, y - 1.6, 0.4, 0.6).sfx("plate", t, 1.0).sfx("sparkle", t, 0.7)
 
 
 def bell(b, x=7.6, y=-8.5, yaw=-14, hits=(), s=1.0, name="bell"):
@@ -107,7 +107,7 @@ def waves(b, x, y, s=1.15, yaw=0, step=0.26, t0=0.0, lib=("flat_jax", "flat_jax_
     """The flat, real Jax waves for help."""
     t, i = t0, 0
     while t < b.end:
-        b.prop(lib[i % 2], (x, y, 0), name="jax flat %d" % i, scale=s, yaw=yaw, show=round(t, 3), hide=round(min(t + step, b.end + 0.2), 3))
+        b.prop(lib[i % 2], (x, y, 0), name="flat_%d" % i, scale=s, yaw=yaw, show=round(t, 3), hide=round(min(t + step, b.end + 0.2), 3))
         t, i = t + step, i + 1
     return b
 
@@ -116,8 +116,59 @@ def flatten(b, who, flat, t, x, y, s=1.0, yaw=0):
     """Somebody is knocked flat: the person goes, the flat one lands."""
     b.do(who, "hide", t)
     b.prop(flat, (x, y + 2.4, 0), name=flat, yaw=yaw, scale=s, show=round(t, 3), path=[[round(t, 3), x, y + 1.2, yaw, 0.2, -88, s], [round(t + 0.16, 3), x, y + 2.4, yaw, 0.05, 0, s], [round(b.end + 0.2, 3), x, y + 2.4, yaw, 0.0, 0, s]])
-    return b.fx("dust", t + 0.16, x, y + 0.5, 0.2, 1.2).sfx("punch", t, 1.0).sfx("ui_drop", t + 0.14, 0.9)
+    return b.fx("dust", t + 0.16, x, y - 3.4, 0.2, 0.5).sfx("punch", t, 1.0).sfx("ui_drop", t + 0.14, 0.9)
 
 
 def finish(**kw):
     _finish(**kw)
+
+
+def knock(b, t, how="blow", up=None, x=-1.8, y=0.4, jx=2.6, face="dizzy", nums=(), jface="smug"):
+    """Jax (screen left) blows, pokes or tickles; Milo (screen right) falls over at t and gets up at `up`."""
+    put(b, "jax", jx, 0, 42, jface)
+    put(b, "boxer", x, y, -46, "worried")
+    b.do("boxer", "fall_back", t).do("boxer", "face", t + 0.24, face=face)
+    if up is not None:
+        b.do("boxer", "get_up", up).do("boxer", "face", up + 0.2, face="happy")
+        pose(b, "boxer", up + 0.42, GUARD)
+    b.fx("dust", t + 0.2, x - 1.6, y - 1.6, 0.2, 0.5).sfx("bodyfall", t + 0.2, 1.0).sfx("ui_drop", t, 0.7)
+    return b
+
+
+def lean_on(b, who, x, y, t, face="evil"):
+    return put(b, who, x, y, 0, face)
+
+
+def rise_shadow(b, t, x, y, s=0.95, T=0.45, lib="shade_milo_eyes", who="s_milo", face="evil"):
+    """A flat shadow stands up at t and becomes a living one."""
+    b.prop(lib, (x, y, 0), name="shadow", scale=s, hide=round(t + T, 3),
+           path=[[0, x, y, 0, 0, 0, s], [round(t, 3), x, y, 0, 0, 0, s], [round(t + T * 0.55, 3), x, y, 0, 0, -60, s], [round(t + T, 3), x, y, 0, 0, -90, s]])
+    b.d["place"][who] = [x, y, 0]
+    b.do(who, "face", 0, face=face).do(who, "show", t + T).do(who, "hop", t + T + 0.04, face=face)
+    return b.fx("dust", t + T, x, y - 1.8, 0.3, 0.45).sfx("whoosh", t, 1.0).sfx("rise", max(0, t - 0.1), 0.8).sfx("metal_heavy", t + T, 0.8)
+
+
+# ---- the giant shadow (episodes 4 and 5)
+DARK = dict(name="night", night=True, exposure=-0.1, sat=1.15, contrast=0.1, bloom=0.6, bloom_threshold=0.9, bloom_size=0.6, haze=dict(color="#1a1c48", start=34.0, scale=60.0, max=0.8),
+            dof=((18.0, 0.5), (10.0, 2.5), (5.5, 5.0)), sun=dict(energy=3.4, elev=42.0, az=35.0, color="#c9d2ff", angle=2.0), ambient=dict(color="#6a70d0", strength=0.5))
+BLACKOUT = dict(DARK, exposure=-0.9, sun=dict(energy=0.6, elev=42.0, az=35.0, color="#8f9bff", angle=2.0), ambient=dict(color="#3a3f90", strength=0.3))
+LAMP = dict(DARK, exposure=0.05, sun=dict(energy=4.6, elev=78.0, az=10.0, color="#fff0c4", angle=3.0), ambient=dict(color="#8a84d6", strength=0.6))
+
+
+def big(b, x=0, y=-9, yaw=0, face="evil", size=None):
+    """The giant shadow of Jax (20 high at its normal size 3.6)."""
+    put(b, "giant", x, y, yaw, face)
+    if size:
+        b.do("giant", "grow", -0.9, to=size, dur=0.2, gain=0.0)
+    return b
+
+
+def flick(b, t, x=0.4, y=0.6, up=None, fly_to=-2.6):
+    """The giant finger comes in from the left and flicks Milo (screen right) at t."""
+    b.prop("shadow_finger", (x + 9, y, 3.4), name="finger", scale=0.62, path=[[0.0, x + 9.0, y, 0, 3.4, 0, 0.62], [round(max(0.02, t - 0.22), 3), x + 4.4, y, 0, 3.4, 0, 0.62], [round(t, 3), x + 0.75, y, 0, 3.4, 0, 0.62], [round(t + 0.25, 3), x + 1.4, y, 0, 3.6, 0, 0.62], [round(t + 0.95, 3), x + 1.9, y, 0, 3.7, 0, 0.62], [round(t + 1.3, 3), x + 9.0, y, 0, 4.0, 0, 0.62]])
+    put(b, "boxer", x, y, 40, "worried")
+    pose(b, "boxer", 0, GUARD, "worried")
+    b.do("boxer", "glide", t, to=[fly_to, y], dur=0.45).do("boxer", "fall_back", t, face="scream")
+    if up is not None:
+        b.do("boxer", "get_up", up).do("boxer", "face", up + 0.15, face="furious")
+    return b.fx("impact", t, x + 0.4, y + 1.0, 3.6).fx("dust", t + 0.3, fly_to, y - 2.0, 0.2, 0.5).sfx("whoosh", max(0, t - 0.12), 0.9).sfx("punch", t, 1.0).sfx("bodyfall", t + 0.3, 0.9)

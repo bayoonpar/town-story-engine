@@ -293,6 +293,8 @@ LOOKS_ = {
     "mayor": dict(skin="#f5cdb0", top="#5b2a9d", leg="#4a2378", hair=None, kind=None),
     "teacher": dict(skin="#f5cdb0", top="#f8fafc", leg="#33363f", hair="#aab0ba", kind="spiky", tie=True),
     "fogg": dict(skin="#f5cdb0", top="#a9c8ef", leg="#4a6a94", hair="#6a4a34", kind="stache"),
+    "kai": dict(skin="#8a5a3a", top="#e0a51c", leg="#3d5a86", hair="#1c1512", kind="afro"),
+    "baker": dict(skin="#f5cdb0", top="#fbfdff", leg="#4a4d57", hair=None, kind="chef"),
 }
 
 
@@ -332,6 +334,9 @@ def _flat(k, who, arms="out", face="worried", ink=None):
     elif L["kind"] == "long":
         k.box((1.75, 1.7, 0.03), (0, hy + 0.1, hz - 0.03), c(L["hair"]), bevel=0.01)
         _disc(k, 0, hy - 0.45, 0.9, 0.55, hz - 0.02, c(L["hair"]))
+    if L["kind"] == "chef":
+        k.box((1.25, 0.8, 0.04), (0, hy - 0.9, hz), c("#e8edf5"), bevel=0.02)
+        _disc(k, 0, hy - 1.4, 0.95, 0.5, hz + 0.01, c("#f8fbff"))
     k.box((1.3, 1.25, 0.04), (0, hy, hz), c(L["skin"]), bevel=0.02, rough=0.9)
     if L["kind"] in ("spiky",):
         for i in range(6):
@@ -378,7 +383,8 @@ def _mk(who, arms="out", face="worried", ink=None):
 SHADE = "#1c1634"
 FLAT = {"flat_mayor": _mk("mayor"), "flat_mom": _mk("mom"), "flat_teacher": _mk("teacher"), "flat_fogg": _mk("fogg", face="scream"),
         "flat_jax": _mk("jax", "wave1", "scream"), "flat_jax_wave": _mk("jax", "wave2", "scream"), "flat_jax_up": _mk("jax", "up", "scream"), "flat_milo": _mk("milo"),
-        "shade_milo": _mk("milo", ink=SHADE, face=None), "shade_milo_eyes": _mk("milo", ink=SHADE, face="grin"), "shade_jax": _mk("jax", ink=SHADE, face=None)}
+        "shade_milo": _mk("milo", ink=SHADE, face=None), "shade_milo_eyes": _mk("milo", ink=SHADE, face="grin"), "shade_jax": _mk("jax", ink=SHADE, face=None),
+        "flat_kai": _mk("kai"), "flat_baker": _mk("baker", face="scream"), "shade_mom": _mk("mom", ink=SHADE, face=None), "shade_mayor": _mk("baker", ink=SHADE, face=None)}
 
 
 # ------------------------------------------------------------------ sets
@@ -480,3 +486,27 @@ def tangle(k):
 
 
 PROPS["tangle"] = tangle
+
+
+def long_lace(k):
+    """Milo's yellow shoelace, long, lying on the ground along x from 0 to 8 (screen left), a loop at the end."""
+    c = "#ffe600"
+    P = [(0.25 * i, 0.38 * math.sin(i * 0.62), 0.12) for i in range(30)]
+    for (x0, y0, z), (x1, y1, _) in zip(P, P[1:]):
+        k.sphere(0.13, (x0, y0, z), c)
+        k.box((math.hypot(x1 - x0, y1 - y0) + 0.05, 0.24, 0.2), ((x0 + x1) / 2, (y0 + y1) / 2, z), c, rot=(0, 0, math.degrees(math.atan2(y1 - y0, x1 - x0))), bevel=0.06)
+    k.box((0.55, 0.3, 0.26), (7.5, P[-1][1], 0.13), "#f8fafc", bevel=0.06)
+
+
+def shadow_finger(k):
+    """The giant's hand flicking: the finger tip is at the origin, the hand is at +x (screen left)."""
+    c, c2 = "#241b42", "#332757"
+    k.box((5.2, 1.6, 1.6), (2.7, 0, 0), c2, bevel=0.55)
+    k.box((4.6, 5.6, 4.8), (7.2, 0, -0.9), c, bevel=0.8)
+    for i in range(3):
+        k.box((2.4, 1.5, 1.7), (5.0, 1.7 - 1.6 * i, -2.3), c2, bevel=0.5)
+    k.box((2.8, 1.7, 1.7), (5.0, 2.0, 0.2), c2, rot=(0, 0, 24), bevel=0.55)
+    k.box((9.0, 4.2, 4.2), (13.4, 0, -0.9), c, bevel=0.8)
+
+
+PROPS.update(long_lace=long_lace, shadow_finger=shadow_finger)
