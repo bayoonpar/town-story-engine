@@ -1,0 +1,14 @@
+{
+  "use": "swimming: inside the lifeguard's hut at night: shelves of jars with butterfly people, a chair, a dog flap at screen left",
+  "look": "hut",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [
+    -24,
+    -36,
+    24,
+    10
+  ],
+  "lanes": [],
+  "spots": []
+}

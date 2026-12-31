@@ -1,0 +1,14 @@
+{
+  "use": "swimming: under water in the deep end: blue, light rays, the surface far above",
+  "look": "deep",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [
+    -24,
+    -36,
+    24,
+    10
+  ],
+  "lanes": [],
+  "spots": []
+}

@@ -1,0 +1,14 @@
+{
+  "use": "swimming: the bottom of the empty deep end at night: tiled walls, plughole at (4, -5), two lamps",
+  "look": "poolnight",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [
+    -24,
+    -36,
+    24,
+    10
+  ],
+  "lanes": [],
+  "spots": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "lifeguard",
+  "role": "the man in the lifeguard's chair (he never gets in the water)",
+  "height": 1.15,
+  "painted": true,
+  "made_by": "tools/swim_cast.py",
+  "body_colors": {
+    "head": "#EAB892",
+    "torso": "#EAB892",
+    "left_arm": "#EAB892",
+    "right_arm": "#EAB892",
+    "left_leg": "#EAB892",
+    "right_leg": "#EAB892"
+  },
+  "accessories": [
+    129917196677493
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "gran_swim",
+  "role": "Milo and Kai's grandma in her swimsuit",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/swim_cast.py",
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "accessories": [
+    101712749746998,
+    114139072462798
+  ]
+}

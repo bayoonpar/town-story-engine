@@ -123,8 +123,9 @@
    "need": [
     "prop:cookie jar",
     "prop:cookies",
-    "held:cookie"
-   , "prop:big_cookie"]
+    "held:cookie",
+    "prop:big_cookie"
+   ]
   },
   {
    "words": [
@@ -163,7 +164,10 @@
    "need": [
     "held:toothbrush",
     "creature:croc",
-    "prop:mouth_teeth"
+    "prop:mouth_teeth",
+    "prop:swim_croc",
+    "prop:swim_croc_shut",
+    "prop:swim_croc_wide"
    ]
   },
   {
@@ -519,8 +523,9 @@
     "verb:eat",
     "creature:albatross",
     "creature:chick",
-    "creature:condor"
-   , "prop:sand_swirl"]
+    "creature:condor",
+    "prop:sand_swirl"
+   ]
   },
   {
    "words": [
@@ -562,8 +567,9 @@
    ],
    "need": [
     "verb:carry",
-    "held:*"
-   , "verb:glide"]
+    "held:*",
+    "verb:glide"
+   ]
   },
   {
    "words": [
@@ -598,7 +604,8 @@
     "prop:red_card",
     "prop:golf_ball",
     "prop:ball_mom",
-    "prop:ball_note"
+    "prop:ball_note",
+    "prop:jar_heap"
    ]
   },
   {
@@ -609,8 +616,9 @@
    ],
    "need": [
     "verb:jump",
-    "verb:hop"
-   , "verb:glide"]
+    "verb:hop",
+    "verb:glide"
+   ]
   },
   {
    "words": [
@@ -619,8 +627,10 @@
     "sinks"
    ],
    "need": [
-    "verb:sink"
-   , "prop:sand_swirl", "creature:ant"]
+    "verb:sink",
+    "prop:sand_swirl",
+    "creature:ant"
+   ]
   },
   {
    "words": [
@@ -631,7 +641,8 @@
     "bug:antennae",
     "verb:pop",
     "prop:handbag_open",
-    "creature:bogeyman"
+    "creature:bogeyman",
+    "prop:jar_lid"
    ]
   },
   {
@@ -762,7 +773,9 @@
     "creature:albatross",
     "creature:bird",
     "creature:condor",
-    "prop:big_wings"
+    "prop:big_wings",
+    "prop:bfly_wings",
+    "prop:bfly_blue"
    ]
   },
   {
@@ -874,8 +887,9 @@
     "set:playground",
     "set:golf_green",
     "prop:sand_pile",
-    "prop:bucket_sand"
-   , "set:bunker_desert"]
+    "prop:bucket_sand",
+    "set:bunker_desert"
+   ]
   },
   {
    "words": [
@@ -958,9 +972,9 @@
     "held:tennis_ball",
     "prop:ball_mom",
     "prop:ball_note",
-     "prop:basketball",
-     "prop:dad_ball",
-     "prop:zeke_ball"
+    "prop:basketball",
+    "prop:dad_ball",
+    "prop:zeke_ball"
    ]
   },
   {
@@ -993,7 +1007,11 @@
    ],
    "need": [
     "creature:dog",
-    "prop:ace_dog"
+    "prop:ace_dog",
+    "prop:milo_dog",
+    "prop:milo_dog_bow",
+    "prop:teacher_dog",
+    "prop:mayor_dog"
    ]
   },
   {
@@ -1044,7 +1062,8 @@
     "prop:brick_wall",
     "actor:helper1",
     "prop:house_walls",
-    "prop:tennis_wall"
+    "prop:tennis_wall",
+    "set:swim_bottom"
    ]
   },
   {
@@ -1052,8 +1071,11 @@
     "statue"
    ],
    "need": [
-    "prop:statue_broken"
-   , "actor:dad_gold", "actor:mom_gold", "actor:ruby_gold"]
+    "prop:statue_broken",
+    "actor:dad_gold",
+    "actor:mom_gold",
+    "actor:ruby_gold"
+   ]
   },
   {
    "words": [
@@ -1091,7 +1113,8 @@
    "need": [
     "verb:rock_race",
     "verb:run",
-    "prop:finish_ribbon"
+    "prop:finish_ribbon",
+    "set:swim_pool"
    ]
   },
   {
@@ -1105,8 +1128,12 @@
     "prop:golf_cart",
     "verb:golf_swing",
     "set:golf_club",
-    "prop:golf_ball"
-   , "set:tiny_town", "set:mini_nine", "set:king_green", "set:bunker_desert"]
+    "prop:golf_ball",
+    "set:tiny_town",
+    "set:mini_nine",
+    "set:king_green",
+    "set:bunker_desert"
+   ]
   },
   {
    "words": [
@@ -1152,8 +1179,9 @@
     "set:golf_18",
     "set:golf_peak",
     "set:mini_nine",
-    "set:croc_mouth"
-   , "set:king_green"]
+    "set:croc_mouth",
+    "set:king_green"
+   ]
   },
   {
    "words": [
@@ -1334,8 +1362,10 @@
    "need": [
     "creature:triplebogey",
     "actor:mom",
-    "creature:condor"
-   , "prop:ball_mom", "actor:mom_gold"]
+    "creature:condor",
+    "prop:ball_mom",
+    "actor:mom_gold"
+   ]
   },
   {
    "words": [
@@ -1472,7 +1502,10 @@
    ],
    "need": [
     "creature:croc",
-    "set:croc_mouth"
+    "set:croc_mouth",
+    "prop:swim_croc",
+    "prop:swim_croc_shut",
+    "prop:swim_croc_wide"
    ]
   },
   {
@@ -1542,9 +1575,37 @@
     "set:school_front"
    ]
   },
-  {"words": ["moon"], "need": ["set:moon", "sign", "prop:moon"]},
-  {"words": ["footprint", "footprints"], "need": ["prop:footprint"]},
-  {"words": ["bounce", "bounces", "bouncing"], "need": ["prop:basketball", "prop:dad_ball", "sign"]},
+  {
+   "words": [
+    "moon"
+   ],
+   "need": [
+    "set:moon",
+    "sign",
+    "prop:moon"
+   ]
+  },
+  {
+   "words": [
+    "footprint",
+    "footprints"
+   ],
+   "need": [
+    "prop:footprint"
+   ]
+  },
+  {
+   "words": [
+    "bounce",
+    "bounces",
+    "bouncing"
+   ],
+   "need": [
+    "prop:basketball",
+    "prop:dad_ball",
+    "sign"
+   ]
+  },
   {
    "words": [
     "card",
@@ -1600,9 +1661,9 @@
     "clock"
    ],
    "need": [
-     "prop:shot_clock",
-     "prop:clock off",
-     "prop:clock zero",
+    "prop:shot_clock",
+    "prop:clock off",
+    "prop:clock zero",
     "set:foot_pitch",
     "set:foot_empty",
     "set:foot_gate"
@@ -1683,7 +1744,9 @@
     "postman"
    ],
    "need": [
-    "actor:postman"
+    "actor:postman",
+    "prop:jar_postman",
+    "prop:fly_postman"
    ]
   },
   {
@@ -1731,7 +1794,9 @@
     "set:tennis_empty",
     "set:tennis_moon",
     "set:tennis_first",
-    "prop:rule_page"
+    "prop:rule_page",
+    "prop:old_sign",
+    "prop:old_sign_free"
    ]
   },
   {
@@ -1798,7 +1863,9 @@
     "set:tennis_white",
     "set:tennis_empty",
     "set:tennis_moon",
-    "set:tennis_first"
+    "set:tennis_first",
+    "held:bug_net",
+    "prop:bug_net"
    ]
   },
   {
@@ -1822,7 +1889,9 @@
     "baker"
    ],
    "need": [
-    "actor:baker"
+    "actor:baker",
+    "prop:jar_baker",
+    "prop:fly_baker"
    ]
   },
   {
@@ -1867,7 +1936,10 @@
     "paint"
    ],
    "need": [
-    "prop:paint_bucket"
+    "prop:paint_bucket",
+    "prop:old_sign",
+    "prop:old_sign_style",
+    "prop:old_sign_free"
    ]
   },
   {
