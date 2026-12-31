@@ -280,7 +280,8 @@
     "bed"
    ],
    "need": [
-    "set:bedroom"
+    "set:bedroom",
+    "prop:bed_low"
    ]
   },
   {
@@ -434,7 +435,8 @@
     "set:hoop_town",
     "set:school_front",
     "set:driveway",
-    "set:tiny_town"
+    "set:tiny_town",
+    "set:race_road"
    ]
   },
   {
@@ -526,7 +528,8 @@
     "creature:albatross",
     "creature:chick",
     "creature:condor",
-    "prop:sand_swirl"
+    "prop:sand_swirl",
+    "prop:bed_low"
    ]
   },
   {
@@ -1118,6 +1121,8 @@
     "verb:rock_race",
     "verb:run",
     "prop:finish_ribbon",
+    "prop:race_start",
+    "prop:race_finish",
     "set:swim_pool"
    ]
   },
@@ -1666,6 +1671,7 @@
     "clock"
    ],
    "need": [
+    "prop:alarm_clock",
     "prop:shot_clock",
     "prop:clock off",
     "prop:clock zero",
