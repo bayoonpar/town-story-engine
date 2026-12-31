@@ -1,0 +1,14 @@
+{
+  "use": "an ice rink with a crowd and a finish line",
+  "look": "day",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

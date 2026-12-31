@@ -1,0 +1,18 @@
+{
+  "name": "eddie",
+  "role": "Eddie, the ten-year-old caddie of 1913 (big red cap)",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/ouimet_cast.py",
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "accessories": [
+    14603381296
+  ]
+}

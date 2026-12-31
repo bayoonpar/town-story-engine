@@ -572,3 +572,34 @@ Have 10 GB free (`df -h .`) before a `final`. A full disk cuts pictures short: r
 - `"look"` of a beat can be a dictionary of single settings (sun height, brightness), not only a name.
 - White dust balls near the camera look like snowballs: put the dust behind the feet and keep it at size 0.6 or less. Somebody flat on the ground needs a `high` shot.
 - **Examples:** `examples/boxing1` to `boxing5`.
+
+## True stories parts ("And this really happened")
+
+- **Set:** `race_road` (`render/true_kit.py`): a long country road along y; the runners come toward the camera. Potato field at screen left, houses and hills far away.
+- **The hungry bed:** `bed_low` + `bed_lid` (the quilt with teeth) + `bed_eyes`, `bed_eyes_shock` or `bed_eyes_sleep`. Always place it with `bed(...)` from `tools/true_stage.py`: it can
+  drive, open, chew, tremble and breathe. `legs` = two legs stick out (`leg_red`, `leg_farm`, `leg_purple`, `leg_orange`), `spit` = it fires somebody out, `chomp`, `snore`.
+- **Props:** `alarm_clock`, `night_table`, `straw_hat`, `potato`, `potato_sack`, `money_bag`, `race_start`, `race_finish`, `tape`, `zzz`, and `true_board` (the reveal: name and year. For the
+  next story make another board with its own words).
+- **Characters** (`tools/true_cast.py`): `champ` (red, number 1, golden headband) and `farmer` (straw hat, big white moustache). Made up on purpose: never copy a real face.
+- **Sounds** (`tools/make_true_sfx.py`): `snore`, `alarm_clock`.
+- **Staging helpers:** `go` (runs toward us), `shuffle`, `ringing`, `confetti`, `fans`. Both arms up: a negative `arms.raise`, or the arms cover the face.
+- Every story keeps its facts and sources in `scripts/true-stories/<name>-facts.md`.
+- **Example:** `examples/true1`.
+
+## Leicester parts (true story "The Shrinking Team")
+
+Plan: `examples/leicester/make_plan.py`. Kit: `render/leicester_kit.py`. People: `tools/leicester_cast.py`.
+- Sets: `lei_pitch` (the football pitch without the broken clock), `lei_snow` (the same at Christmas), `lei_lounge` (living room at night: `sit` on `sofa1`-`sofa3`, `back1`/`back2` = the top of the sofa; a `tv_*` goes at (-9.6, -0.6) yaw -60, camera az -60), `lei_rink` (ice rink, finish line at x -9).
+- Things: `giant_leg` (giant's boot and leg), `team_shoe`, `league_low` / `league_top`, `odds_board`, `reveal_board` (both have long legs: put them at z 3 so people fit in front), `big_pizza` (pitch -70 shows its top), `xmas_tree`, `snowfall`, `trophy`, `gold_medal`, `tv_00` / `tv_20` / `tv_21` / `tv_22` / `tv_end`, `team_house` + `team_house_roof` (roof at z 7.4).
+- People: `pia` (5) and `bo` (3) join `benny`, `danny`, `tansy` in the purple team; `skate_last`, `skate_1` to `skate_4`.
+- Use `bump()` in the plan (up and down with `sink`) instead of `hop` when the camera is close: a hop's dust balls look like snow.
+
+## Golf 1913 parts (true story "The Boy Who Carried the Bags")
+
+- **Characters** (`tools/ouimet_cast.py`): `harry` and `ted` (champions: play them at size 3.4, eighteen studs high), `francis`, `eddie` (the small caddie: size 0.52). Made-up faces, no badges.
+- **Props** (`render/bag_kit.py`): `golf_bag`, `bag_back` (worn: it hangs behind somebody), `leg_harry` and `leg_ted` (giant legs with golf shoes), `rule_board`, `low_board`, `score_board`
+  (the numbers are signs at x -2.6), `gold_cup`, `silver_cup`, `calendar_june`, `calendar_sept`, `green_slab` (a piece of golf course).
+- **Staging helpers:** `tools/ouimet_stage.py`: `slam` (something heavy drops out of the sky), `pop`, `bag`, `cycle`, and `CLAP`, `STOP`, `GRAB`.
+- A normal person in front of two giants stands well back (y about -3 to -7), or the camera cuts the feet off.
+- **Facts first:** `scripts/true-stories/<name>-facts.md` lists every fact with two sources, and what was left out. **Example:** `examples/ouimet`.
+- `"puff": 0` on a `hop` or `jump` leaves out the dust balls (close-ups). The spoken words sit at 0.6 of the picture height: keep signs above that.
