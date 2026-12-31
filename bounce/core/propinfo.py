@@ -342,6 +342,25 @@ PROPS = {
     "race_finish": dict(size=(18.6, 2.0, 12.8)),
     "tape": dict(size=(15.6, 0.1, 0.5)),
     "true_board": dict(size=(13.4, 0.8, 11.6)),
+    # the true story of Leicester (render/leicester_kit.py)
+    "giant_leg": dict(size=(5.6, 2.6, 17.0)),
+    "team_shoe": dict(size=(7.6, 3.2, 3.4)),
+    "league_low": dict(size=(9.6, 1.1, 12.0)),
+    "league_top": dict(size=(9.6, 1.1, 12.0)),
+    "odds_board": dict(size=(15.8, 1.2, 11.2)),
+    "reveal_board": dict(size=(14.0, 1.2, 13.2)),
+    "big_pizza": dict(size=(6.6, 6.6, 0.6)),
+    "xmas_tree": dict(size=(6.4, 6.4, 9.8)),
+    "snowfall": dict(size=(1.0, 1.0, 0.1)),
+    "trophy": dict(size=(4.8, 3.2, 4.3)),
+    "gold_medal": dict(size=(4.4, 0.6, 8.0)),
+    "tv_00": dict(size=(9.0, 2.0, 7.1)),
+    "tv_20": dict(size=(9.0, 2.0, 7.1)),
+    "tv_21": dict(size=(9.0, 2.0, 7.1)),
+    "tv_22": dict(size=(9.0, 2.0, 7.1)),
+    "tv_end": dict(size=(9.0, 2.0, 7.1)),
+    "team_house": dict(size=(21.4, 14.0, 7.4)),
+    "team_house_roof": dict(size=(23.0, 15.0, 7.0)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
@@ -370,6 +389,8 @@ SEATS = {
     "tennis_empty": {"chair": (9.2, -13.5, 0.0, 5.9), "bench1": (-10.2, -10.5, 0.0, 1.58), "bench2": (-7.2, -10.5, 0.0, 1.58)},
     "tennis_moon": {"chair": (9.2, -13.5, 0.0, 5.9), "bench1": (-10.2, -10.5, 0.0, 1.58), "bench2": (-7.2, -10.5, 0.0, 1.58)},
     "tennis_first": {"chair": (9.2, -13.5, 0.0, 5.9), "bench1": (-10.2, -10.5, 0.0, 1.58), "bench2": (-7.2, -10.5, 0.0, 1.58)},
+    "lei_lounge": {"sofa%d" % (i + 1): (x, -4.9, 0.0, 1.56) for i, x in enumerate((4.0, 0.0, -4.0))}
+    | {"back%d" % (i + 1): (x, -7.0, 0.0, 4.8) for i, x in enumerate((2.0, -2.0))},
     "foot_pitch": {"bench%d" % (i + 1): (x, -23.7, 0.0, 1.47) for i, x in enumerate((15.0, 18.0, 21.0))},
 }
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66

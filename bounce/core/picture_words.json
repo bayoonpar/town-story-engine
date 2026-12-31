@@ -460,7 +460,9 @@
     "prop:house_door",
     "prop:house_roof",
     "prop:ball_house",
-    "set:tiny_town"
+    "set:tiny_town",
+    "set:lei_lounge",
+    "prop:team_house"
    ]
   },
   {
@@ -645,7 +647,8 @@
     "verb:pop",
     "prop:handbag_open",
     "creature:bogeyman",
-    "prop:jar_lid"
+    "prop:jar_lid",
+    "verb:shrink"
    ]
   },
   {
@@ -943,7 +946,8 @@
    ],
    "need": [
     "prop:console",
-    "prop:tv"
+    "prop:tv",
+    "prop:tv_00"
    ]
   },
   {
@@ -1339,7 +1343,8 @@
    "need": [
     "set:chip_roof",
     "prop:house_roof",
-    "prop:house_mini"
+    "prop:house_mini",
+    "prop:team_house_roof"
    ]
   },
   {
@@ -1829,7 +1834,10 @@
     "goal"
    ],
    "need": [
-    "prop:goal_net"
+    "prop:goal_net",
+    "set:lei_pitch",
+    "prop:tv_21",
+    "prop:tv_22"
    ]
   },
   {

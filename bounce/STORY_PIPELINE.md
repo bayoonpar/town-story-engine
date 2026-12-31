@@ -585,3 +585,11 @@ Have 10 GB free (`df -h .`) before a `final`. A full disk cuts pictures short: r
 - **Staging helpers:** `go` (runs toward us), `shuffle`, `ringing`, `confetti`, `fans`. Both arms up: a negative `arms.raise`, or the arms cover the face.
 - Every story keeps its facts and sources in `scripts/true-stories/<name>-facts.md`.
 - **Example:** `examples/true1`.
+
+## Leicester parts (true story "The Shrinking Team")
+
+Plan: `examples/leicester/make_plan.py`. Kit: `render/leicester_kit.py`. People: `tools/leicester_cast.py`.
+- Sets: `lei_pitch` (the football pitch without the broken clock), `lei_snow` (the same at Christmas), `lei_lounge` (living room at night: `sit` on `sofa1`-`sofa3`, `back1`/`back2` = the top of the sofa; a `tv_*` goes at (-9.6, -0.6) yaw -60, camera az -60), `lei_rink` (ice rink, finish line at x -9).
+- Things: `giant_leg` (giant's boot and leg), `team_shoe`, `league_low` / `league_top`, `odds_board`, `reveal_board` (both have long legs: put them at z 3 so people fit in front), `big_pizza` (pitch -70 shows its top), `xmas_tree`, `snowfall`, `trophy`, `gold_medal`, `tv_00` / `tv_20` / `tv_21` / `tv_22` / `tv_end`, `team_house` + `team_house_roof` (roof at z 7.4).
+- People: `pia` (5) and `bo` (3) join `benny`, `danny`, `tansy` in the purple team; `skate_last`, `skate_1` to `skate_4`.
+- Use `bump()` in the plan (up and down with `sink`) instead of `hop` when the camera is close: a hop's dust balls look like snow.
