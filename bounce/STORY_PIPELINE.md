@@ -593,3 +593,12 @@ Plan: `examples/leicester/make_plan.py`. Kit: `render/leicester_kit.py`. People:
 - Things: `giant_leg` (giant's boot and leg), `team_shoe`, `league_low` / `league_top`, `odds_board`, `reveal_board` (both have long legs: put them at z 3 so people fit in front), `big_pizza` (pitch -70 shows its top), `xmas_tree`, `snowfall`, `trophy`, `gold_medal`, `tv_00` / `tv_20` / `tv_21` / `tv_22` / `tv_end`, `team_house` + `team_house_roof` (roof at z 7.4).
 - People: `pia` (5) and `bo` (3) join `benny`, `danny`, `tansy` in the purple team; `skate_last`, `skate_1` to `skate_4`.
 - Use `bump()` in the plan (up and down with `sink`) instead of `hop` when the camera is close: a hop's dust balls look like snow.
+
+## One Dart parts (true story of the youngest darts world champion)
+
+Plan: `examples/littler/make_plan.py`. Kit: `render/littler_kit.py`. People: `tools/littler_cast.py`.
+- Set: `dart_hall` (thousands of fans, use it with its own look). Home scenes use `lei_lounge`, the shops `town_lot`, the tease `tennis_court`.
+- Boards: `dart_wall` (the big stage), `home_board`, `toy_stand` (at home), `toy_board` (from the shop). In the plan: `spot(20, "treble")` gives a place on a board, `throw(b, WALL, t, spot(...))` makes a dart hit it at time t, `stuck(...)` leaves one in, `close(...)` films it straight on. `stop=0.9` is slow motion: the dart never arrives.
+- Things: `dart`, `dart_held` (hand), `score_00` to `score_73`, `dart_arch` (the walk-on), `flames`, `fans_180`, `school_banner`, `pound_shop`, `kebab_shop`, `kebab` (hand), `luke_board` (the reveal, z 3.4), `suitcase`, `home_ticket`.
+- People: `luke` (16 and 17), `luke_six`, `luke_baby` (make them small with `size`), `dart_rival`, `dart_vet`, `dart_pro`, `racket_girl`.
+- A frame that starts below the floor (negative z) must not be filmed from `"ground"` in a room: the camera then jumps to the side.

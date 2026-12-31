@@ -462,7 +462,8 @@
     "prop:ball_house",
     "set:tiny_town",
     "set:lei_lounge",
-    "prop:team_house"
+    "prop:team_house",
+    "prop:home_ticket"
    ]
   },
   {
@@ -742,7 +743,8 @@
     "set:foot_lost",
     "set:foot_gate",
     "set:tennis_court",
-    "set:tennis_white"
+    "set:tennis_white",
+    "set:dart_hall"
    ]
   },
   {
@@ -1476,7 +1478,8 @@
     "prop:school_mini",
     "set:school_front",
     "set:school_hall",
-    "set:cafeteria"
+    "set:cafeteria",
+    "prop:school_banner"
    ]
   },
   {
