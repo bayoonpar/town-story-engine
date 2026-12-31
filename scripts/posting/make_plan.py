@@ -1,12 +1,15 @@
 """Builds scripts/posting/plan.json: what goes out when, with the caption for each app, from the scripts/captions-*.md files.
 
-    python scripts/posting/make_plan.py <commit id that holds the videos> <commit id that holds the Golf Town videos>
+    python scripts/posting/make_plan.py
+
+MAIN, GOLF_SHA and LEICESTER are the commits that hold the videos: a link to a commit never changes, even when a video is replaced later.
 """
-import json, os, re, sys
+import json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-SHA, GOLF_SHA = sys.argv[1:3]
+MAIN = GOLF_SHA = "75960cf31f0adb3101d2cec03e3011a42f837c29"
+LEICESTER = "d1fa56a0a74f3eeff2e708adb9bebf51cdae7ec9"      # the corrected one: the skaters face the way they go
 URL = "https://raw.githubusercontent.com/bayoonpar/town-story-engine/%s/finished_videos/%s.mp4"
 read = lambda n: open(os.path.join(ROOT, "scripts", n), encoding="utf-8").read()
 
@@ -33,6 +36,17 @@ def golf(n):
     return series("episode", n)
 
 
+def true_story(text):
+    """The true stories: one video, its captions under **TikTok**, **YouTube Shorts**, **Instagram Reels** and perhaps one **Pinned comment**."""
+    b = {k: v.strip() for k, v in re.findall(r"^\*\*(.+?)\*\*[^\n]*\n(.*?)(?=^\*\*|\Z)", text, re.S | re.M)}
+    out, pins = {}, {}
+    for key, app in (("TikTok", "tiktok"), ("YouTube Shorts", "youtube"), ("Instagram Reels", "instagram")):
+        body, _, pin = b[key].partition("Pinned comment:")
+        out[app], pins[app] = body.strip(), pin.strip() or b["Pinned comment"]
+    title, desc = re.sub(r"^(Title|Description):\n", "", out["youtube"], flags=re.M).split("\n", 1)
+    return out["tiktok"], title.strip(), desc.strip(), out["instagram"], pins
+
+
 GOLF = {2: "albatross", 3: "hole_nineteen", 4: "dont_yell_fore", 5: "the_last_mulligan"}
 FOOT = {2: "two_yellows", 3: "offside_trap", 4: "penalties", 5: "full_time"}
 rows = []
@@ -46,7 +60,13 @@ for n in range(2, 6):
     rows.append(("Football %d" % n, "2027-01-%02dT19:00:00Z" % (n - 1), FOOT[n], series("football", n)))
 for n in range(2, 6):
     rows.append(("Golf Town %d" % n, "2027-01-%02dT17:00:00Z" % (n + 3), GOLF[n], golf(n)))
-plan = [dict(name=a, when=w, video=URL % (GOLF_SHA if a.startswith("Golf Town") else SHA, v), tiktok=c[0], youtube_title=c[1], youtube_description=c[2],
+# true stories, 7pm from 10 January: a story that teases another one goes the day before it
+hungry = re.search(r"## Story 1:.*?(?=\n## Story|\Z)", read("captions-true-stories.md"), re.S).group(0)
+rows.append(("True story: The Hungry Bed", "2027-01-10T19:00:00Z", "true_story_1", true_story(hungry)))
+rows.append(("True story: The Shrinking Team", "2027-01-12T19:00:00Z", "leicester_true_story", true_story(read("captions-leicester.md"))))
+rows.append(("True story: The Boy Who Carried the Bags", "2027-01-13T19:00:00Z", "the_boy_who_carried_the_bags", true_story(read("captions-ouimet.md"))))
+sha = lambda name: GOLF_SHA if name.startswith("Golf Town") else LEICESTER if "Shrinking" in name else MAIN
+plan = [dict(name=a, when=w, video=URL % (sha(a), v), tiktok=c[0], youtube_title=c[1], youtube_description=c[2],
              instagram=c[3], pinned=c[4]) for a, w, v, c in sorted(rows, key=lambda r: r[1])]
 for p in plan:
     p["apps"] = ["youtube", "instagram"] if p["name"] == "Golf Town 2" else ["tiktok", "youtube", "instagram"]      # TikTok had it twice already (the A/B test)
