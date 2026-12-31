@@ -162,7 +162,10 @@
    "need": [
     "held:toothbrush",
     "creature:croc",
-    "prop:mouth_teeth"
+    "prop:mouth_teeth",
+    "prop:swim_croc",
+    "prop:swim_croc_shut",
+    "prop:swim_croc_wide"
    ]
   },
   {
@@ -599,7 +602,8 @@
     "prop:red_card",
     "prop:golf_ball",
     "prop:ball_mom",
-    "prop:ball_note"
+    "prop:ball_note",
+    "prop:jar_heap"
    ]
   },
   {
@@ -1056,7 +1060,8 @@
     "prop:brick_wall",
     "actor:helper1",
     "prop:house_walls",
-    "prop:tennis_wall"
+    "prop:tennis_wall",
+    "set:swim_bottom"
    ]
   },
   {
@@ -1490,7 +1495,10 @@
    ],
    "need": [
     "creature:croc",
-    "set:croc_mouth"
+    "set:croc_mouth",
+    "prop:swim_croc",
+    "prop:swim_croc_shut",
+    "prop:swim_croc_wide"
    ]
   },
   {
@@ -1779,7 +1787,9 @@
     "set:tennis_empty",
     "set:tennis_moon",
     "set:tennis_first",
-    "prop:rule_page"
+    "prop:rule_page",
+    "prop:old_sign",
+    "prop:old_sign_free"
    ]
   },
   {
@@ -1919,7 +1929,10 @@
     "paint"
    ],
    "need": [
-    "prop:paint_bucket"
+    "prop:paint_bucket",
+    "prop:old_sign",
+    "prop:old_sign_style",
+    "prop:old_sign_free"
    ]
   },
   {

@@ -817,7 +817,7 @@ def jax_fish(k):
 
 def fish_bowl(k):
     """A round bowl of water, 6 wide (put jax_fish inside at z 2.8)."""
-    gl, wa = emit_mat("sw_glass", "#bfeaff", 0.9, alpha=0.14), emit_mat("sw_bowlw", "#38b6f5", 0.8, alpha=0.28)
+    gl, wa = emit_mat("sw_glassb", "#bfeaff", 0.9, alpha=0.06), emit_mat("sw_bowlw", "#38b6f5", 0.8, alpha=0.13)
     for (r, c, z0, z1, m) in ((3.1, 2.9, -1.35, 0.95, gl), (2.95, 2.8, -1.35, 0.42, wa)):
         n, rows = 36, 14
         V = [(r * math.cos(b) * math.cos(a), r * math.cos(b) * math.sin(a), c + r * math.sin(b)) for b in (z0 + (z1 - z0) * j / rows for j in range(rows + 1)) for a in (2 * math.pi * i / n for i in range(n))]
