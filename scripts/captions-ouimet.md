@@ -1,6 +1,6 @@
 # Caption: The Boy Who Carried the Bags (true story: Francis Ouimet and Eddie Lowery, 1913)
 
-Video: `finished_videos/the_boy_who_carried_the_bags.mp4`. The facts and where they come from: `scripts/true/ouimet-facts.md`.
+Video: `finished_videos/the_boy_who_carried_the_bags.mp4`. The facts and where they come from: `scripts/true-stories/ouimet-facts.md`.
 
 **TikTok**
 He carried the bags. Then he beat the giants, with a 10-year-old caddie ⛳🧢 (TRUE story)

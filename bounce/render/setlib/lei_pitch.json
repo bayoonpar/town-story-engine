@@ -1,0 +1,14 @@
+{
+  "use": "football: the town pitch on match day, full stand, no broken clock (true stories)",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

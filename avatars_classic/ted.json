@@ -3,7 +3,7 @@
   "role": "Ted, a champion golfer of 1913 (giant, bowler hat)",
   "height": 1.0,
   "painted": true,
-  "made_by": "tools/true_cast.py",
+  "made_by": "tools/ouimet_cast.py",
   "body_colors": {
     "head": "#EAB892",
     "torso": "#EAB892",

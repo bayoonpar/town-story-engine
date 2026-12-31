@@ -3,7 +3,7 @@
   "role": "Francis, the young amateur of 1913",
   "height": 1.0,
   "painted": true,
-  "made_by": "tools/true_cast.py",
+  "made_by": "tools/ouimet_cast.py",
   "body_colors": {
     "head": "#F5CDB0",
     "torso": "#F5CDB0",

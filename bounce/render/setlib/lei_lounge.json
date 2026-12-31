@@ -1,0 +1,14 @@
+{
+  "use": "a living room at night: sofa, rug, moon in the window, television",
+  "look": "room",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

@@ -1,6 +1,6 @@
 # Francis Ouimet and Eddie Lowery, 1913: facts and sources
 
-Script: `scripts/true/ouimet.txt`. Checked on 31 Dec 2026 through web search (the sites themselves could not be opened from the cloud computer).
+Script: `scripts/true-stories/ouimet.txt`. Checked on 31 Dec 2026 through web search (the sites themselves could not be opened from the cloud computer).
 
 | in the script | sources |
 |---|---|
