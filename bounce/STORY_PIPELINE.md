@@ -548,3 +548,16 @@ Have 10 GB free (`df -h .`) before a `final`. A full disk cuts pictures short: r
 - **Staging helpers:** `tools/hoops_stage.py` (bounce, held, stride, poof) and `tools/hoops_stage2.py`: `giant` (Stretch), `ride` (a kid on
   Dad's shoulders), `fly` (a prop along points), `ball_drop`, `roller` (a giant ball rolls), `floaters` (people drift up), `moon_up`.
 - **Examples:** `examples/travel1` to `travel5`.
+
+## Boxing parts ("Out Cold" season)
+
+- **Sets:** `box_ring` (the ring in the middle of town, open toward the camera, crowd and houses behind) and `box_kitchen` (put the freezer at about (3.4, -5.6)).
+- **Props** (`render/box_kit.py`): `ice_block`, `ice_tall`, `ice_long`, `ice_shards`, `big_bell`, `bell_loose`, `bell_frame`, `ring_lamp`, `ring_lamp_on`, `pull_rope`, `towel`,
+  `banana`, `shadow_hand` (somebody can stand on it), `shadow_finger`, `long_lace`, `tangle`, `bow`, `clock_4`, `clock_5`, `tiny_steps`, `freezer_open`, `freezer_shut`, and flat people:
+  `flat_<name>` (path pitch -90 stands them up) and `shade_<name>` (the same in black).
+- **Characters** (`tools/box_cast.py`): Milo with the yellow lace (`milo_lace`, `milo_box` with gloves), `jax_box`, and living shadows `*_shadow` of ten people.
+- **Staging helpers:** `tools/box_stage.py`: `freeze`, `crack`, `bell`, `count`, `down` (sits on the floor: the face stays visible), `flatten`, `waves`, `knock`, `flick`, `big` (the giant
+  shadow; the verbs `grow` and `shrink` change its size), and the looks `DARK`, `BLACKOUT` and `LAMP`.
+- `"look"` of a beat can be a dictionary of single settings (sun height, brightness), not only a name.
+- White dust balls near the camera look like snowballs: put the dust behind the feet and keep it at size 0.6 or less. Somebody flat on the ground needs a `high` shot.
+- **Examples:** `examples/boxing1` to `boxing5`.
