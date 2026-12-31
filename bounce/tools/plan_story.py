@@ -594,6 +594,8 @@ def build_beat(plan, i):
                 J.hop(a, t, scene=S)
             if d.get("face"):
                 a.face_keys = sorted(old + [(max(0.0, t - F), d["face"])])
+            if d.get("puff") == 0:                        # "puff": 0 = no dust under the feet (close-ups)
+                S.effects[n0:] = [e for e in S.effects[n0:] if e["kind"] != "dust"]
             for e in S.effects[n0:]:                      # small people make small puffs of dust
                 k = min(1.0, a.size_at(e["t"]))
                 if e["kind"] == "dust" and k < 1.0:

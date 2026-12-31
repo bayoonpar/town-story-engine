@@ -593,3 +593,13 @@ Plan: `examples/leicester/make_plan.py`. Kit: `render/leicester_kit.py`. People:
 - Things: `giant_leg` (giant's boot and leg), `team_shoe`, `league_low` / `league_top`, `odds_board`, `reveal_board` (both have long legs: put them at z 3 so people fit in front), `big_pizza` (pitch -70 shows its top), `xmas_tree`, `snowfall`, `trophy`, `gold_medal`, `tv_00` / `tv_20` / `tv_21` / `tv_22` / `tv_end`, `team_house` + `team_house_roof` (roof at z 7.4).
 - People: `pia` (5) and `bo` (3) join `benny`, `danny`, `tansy` in the purple team; `skate_last`, `skate_1` to `skate_4`.
 - Use `bump()` in the plan (up and down with `sink`) instead of `hop` when the camera is close: a hop's dust balls look like snow.
+
+## Golf 1913 parts (true story "The Boy Who Carried the Bags")
+
+- **Characters** (`tools/ouimet_cast.py`): `harry` and `ted` (champions: play them at size 3.4, eighteen studs high), `francis`, `eddie` (the small caddie: size 0.52). Made-up faces, no badges.
+- **Props** (`render/bag_kit.py`): `golf_bag`, `bag_back` (worn: it hangs behind somebody), `leg_harry` and `leg_ted` (giant legs with golf shoes), `rule_board`, `low_board`, `score_board`
+  (the numbers are signs at x -2.6), `gold_cup`, `silver_cup`, `calendar_june`, `calendar_sept`, `green_slab` (a piece of golf course).
+- **Staging helpers:** `tools/ouimet_stage.py`: `slam` (something heavy drops out of the sky), `pop`, `bag`, `cycle`, and `CLAP`, `STOP`, `GRAB`.
+- A normal person in front of two giants stands well back (y about -3 to -7), or the camera cuts the feet off.
+- **Facts first:** `scripts/true-stories/<name>-facts.md` lists every fact with two sources, and what was left out. **Example:** `examples/ouimet`.
+- `"puff": 0` on a `hop` or `jump` leaves out the dust balls (close-ups). The spoken words sit at 0.6 of the picture height: keep signs above that.
