@@ -1,0 +1,14 @@
+{
+  "use": "football: the biggest stadium, full stand in sky blue and white, no goal",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

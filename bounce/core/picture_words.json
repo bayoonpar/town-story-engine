@@ -462,6 +462,7 @@
     "prop:ball_house",
     "set:tiny_town",
     "set:lei_lounge",
+    "prop:flight_ticket",
     "prop:rule_screen",
     "prop:team_house"
    ]
@@ -1202,6 +1203,7 @@
     "club"
    ],
    "need": [
+    "set:trial_ground",
     "held:golf_club",
     "held:golf_putter",
     "prop:golf_club",
@@ -1779,6 +1781,8 @@
     "cup"
    ],
    "need": [
+    "prop:world_cup",
+    "set:cup_stadium",
     "held:mug"
    ]
   },

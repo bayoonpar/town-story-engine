@@ -1,0 +1,14 @@
+{
+  "use": "football: the training ground of a big club, club house behind",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

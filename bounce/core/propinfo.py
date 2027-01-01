@@ -405,6 +405,26 @@ PROPS = {
     "score_53": dict(size=(11.0, 1.2, 13.0)),
     "score_63": dict(size=(11.0, 1.2, 13.0)),
     "sets_screen": dict(size=(11.0, 1.2, 13.0)),
+    # the true football story "The Napkin" (render/napkin_kit.py)
+    "napkin_blank": dict(size=(6.0, 0.3, 6.0)),
+    "napkin_deal": dict(size=(6.0, 0.3, 6.0)),
+    "napkin_signed": dict(size=(6.0, 0.3, 6.0)),
+    "napkin_frame": dict(size=(8.4, 2.1, 11.1)),
+    "big_pen": dict(size=(0.7, 0.7, 5.0)),
+    "med_bottle": dict(size=(3.0, 3.0, 4.9)),
+    "height_chart": dict(size=(4.9, 0.6, 8.2)),
+    "stop_watch": dict(size=(4.4, 1.0, 5.3)),
+    "cafe_table": dict(size=(5.4, 5.4, 3.4)),
+    "gold_ball": dict(size=(2.6, 2.6, 3.8)),
+    "world_cup": dict(size=(4.2, 2.2, 4.8)),
+    "rule_small": dict(size=(11.0, 1.2, 13.0)),
+    "score_3_3": dict(size=(11.0, 1.2, 13.0)),
+    "score_1_0": dict(size=(11.0, 1.2, 13.0)),
+    "score_3_2": dict(size=(11.0, 1.2, 13.0)),
+    "calendar_oct": dict(size=(9.4, 0.6, 11.0)),
+    "calendar_nov": dict(size=(9.4, 0.6, 11.0)),
+    "calendar_dec": dict(size=(9.4, 0.6, 11.0)),
+    "gavel": dict(size=(5.3, 1.6, 2.2)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
@@ -436,6 +456,7 @@ SEATS = {
     "big_court": {"chair": (0.0, -11.9, 0.0, 5.9)},
     "exam_hall": {"desk": (0.0, -1.2, 0.0, 1.54), "desk_l": (5.25, -1.2, 0.0, 1.54), "desk_r": (-5.25, -1.2, 0.0, 1.54),
                   "back_l": (5.25, -8.1, 0.0, 1.54), "back_m": (0.0, -8.1, 0.0, 1.54), "back_r": (-5.25, -8.1, 0.0, 1.54)},
+    "cafe": {"chair": (0.0, -2.2, 0.0, 1.62)},
     "change_room": {"bench": (0.0, -4.7, 0.0, 1.58)},
     "lei_lounge": {"sofa%d" % (i + 1): (x, -4.9, 0.0, 1.56) for i, x in enumerate((4.0, 0.0, -4.0))}
     | {"back%d" % (i + 1): (x, -7.0, 0.0, 4.8) for i, x in enumerate((2.0, -2.0))},
