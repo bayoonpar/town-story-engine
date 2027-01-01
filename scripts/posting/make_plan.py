@@ -83,6 +83,12 @@ for n, sha_, when in ((3, BIKILA, "2027-01-12T12:00:00Z"), (4, VIREN, "2027-01-1
     title = re.match(r"## Story \d: *([^\n(]+)", text).group(1).strip()
     LATER[title] = sha_
     rows.append(("True story: " + title, when, "true_story_%d" % n, true_story(text)))
+TIGER = "8492908676e982c0a9ad6f70cdf96e4f120bcb88"
+for n, video in enumerate(("the_kid", "unbeatable", "one_leg", "the_comeback"), 1):
+    text = re.search(r"## Part %d:.*?(?=\n## Part|\Z)" % n, at(TIGER, "captions-tiger.md"), re.S).group(0)
+    title = "Tiger Woods %d, %s" % (n, re.match(r"## Part \d: *(.+)", text).group(1).strip())
+    LATER[title] = TIGER
+    rows.append(("True story: " + title, "2027-01-%dT17:00:00Z" % (13 + n), "tiger_%d_%s" % (n, video), true_story(text)))
 NEW = {"Alone in the Pool": ERIC, "One Dart": LITTLER, "The Flight Home": LATEST, "The Napkin": LATEST, **LATER}
 sha = lambda name: STEAL if name == "Steal" else NEW[name[12:]] if name[12:] in NEW else GOLF_SHA if name.startswith("Golf Town") else LEICESTER if "Shrinking" in name else MAIN
 plan = [dict(name=a, when=w, video=URL % (sha(a), v), tiktok=c[0], youtube_title=c[1], youtube_description=c[2],
