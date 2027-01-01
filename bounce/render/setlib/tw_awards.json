@@ -1,0 +1,14 @@
+{
+ "use": "a dark blue hall with spotlights for cups",
+ "look": "hall",
+ "surface": "tile",
+ "ambience": null,
+ "stage": [
+  -14,
+  -6,
+  14,
+  7
+ ],
+ "lanes": [],
+ "spots": []
+}

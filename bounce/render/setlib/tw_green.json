@@ -1,0 +1,14 @@
+{
+ "use": "golf: a big tournament green, fans on a bank, pink bushes, pines (put the prop hole_cup where you need it)",
+ "look": "day",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -14,
+  -6,
+  14,
+  7
+ ],
+ "lanes": [],
+ "spots": []
+}

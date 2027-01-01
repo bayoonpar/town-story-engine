@@ -1,0 +1,6646 @@
+{
+ "opening": "In this world",
+ "cast": {
+  "kid": "tw_kid",
+  "tig": "tw_blue",
+  "last": "tw_red",
+  "coat": "tw_coat",
+  "bob": "tv_comic",
+  "r1": "max",
+  "r2": "earl",
+  "r3": "eddie"
+ },
+ "extras": [
+  "zoe",
+  "ben"
+ ],
+ "beats": [
+  {
+   "text": "In this world, a two-year-old goes on national TV, and hits golf balls.",
+   "set": "tw_studio",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kid": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": -8,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true,
+     "face": "joy",
+     "early": true
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0.04,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0.35,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0.45,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "rarm.swing": 176,
+      "larm.swing": 176,
+      "rarm.twist": 24,
+      "larm.twist": -30,
+      "rarm.raise": -16,
+      "larm.raise": -10,
+      "torso.pitch": -2,
+      "head.nod": -4,
+      "torso.twist": 16,
+      "torso.roll": 3,
+      "head.turn": -8
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 1.48,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 2.59,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 3.03,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 3.13,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 3.33,
+     "pose": {
+      "rarm.swing": 176,
+      "larm.swing": 176,
+      "rarm.twist": 24,
+      "larm.twist": -30,
+      "rarm.raise": -16,
+      "larm.raise": -10,
+      "torso.pitch": -2,
+      "head.nod": -4,
+      "torso.twist": 16,
+      "torso.roll": 3,
+      "head.turn": -8
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 3.34,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.684,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.42,
+     "amount": 0.14
+    },
+    {
+     "at": 1.46,
+     "on": "prop:spot1",
+     "size": 0.723,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.99,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    },
+    {
+     "at": 2.67,
+     "on": "prop:spot2",
+     "size": 0.648,
+     "az": -28,
+     "height": "chest",
+     "world_az": true,
+     "kick": 3.09
+    }
+   ],
+   "no_pit": true,
+   "sizes": {
+    "kid": 0.5
+   },
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.42,
+     1.0
+    ],
+    [
+     "whoosh",
+     2.99,
+     0.7
+    ],
+    [
+     "wood_knock",
+     3.09,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     3.19,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.42,
+     0.0,
+     1.15,
+     0.4
+    ]
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0,
+      1.15,
+      0.2
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.0,
+       1.15,
+       0,
+       0.56,
+       0.0
+      ],
+      [
+       0.42,
+       0.0,
+       1.15,
+       0,
+       0.56,
+       0.0
+      ],
+      [
+       0.464,
+       -0.309,
+       2.409,
+       0,
+       1.58,
+       32.7
+      ],
+      [
+       0.507,
+       -0.618,
+       3.668,
+       0,
+       2.494,
+       353.5
+      ],
+      [
+       0.551,
+       -0.927,
+       4.927,
+       0,
+       3.302,
+       314.2
+      ],
+      [
+       0.595,
+       -1.236,
+       6.186,
+       0,
+       4.005,
+       274.9
+      ],
+      [
+       0.638,
+       -1.545,
+       7.445,
+       0,
+       4.601,
+       235.6
+      ],
+      [
+       0.682,
+       -1.855,
+       8.705,
+       0,
+       5.092,
+       196.4
+      ],
+      [
+       0.725,
+       -2.164,
+       9.964,
+       0,
+       5.477,
+       157.1
+      ],
+      [
+       0.769,
+       -2.473,
+       11.223,
+       0,
+       5.757,
+       117.8
+      ],
+      [
+       0.813,
+       -2.782,
+       12.482,
+       0,
+       5.93,
+       78.5
+      ],
+      [
+       0.856,
+       -3.091,
+       13.741,
+       0,
+       5.998,
+       39.3
+      ],
+      [
+       0.9,
+       -3.4,
+       15.0,
+       0,
+       5.96,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.9
+    },
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0,
+      1.15,
+      0.2
+     ],
+     "name": "ball2",
+     "path": [
+      [
+       1.46,
+       0.0,
+       1.15,
+       0,
+       0.56,
+       0.0
+      ],
+      [
+       3.09,
+       0.0,
+       1.15,
+       0,
+       0.56,
+       0.0
+      ],
+      [
+       3.132,
+       -0.692,
+       2.062,
+       0,
+       1.605,
+       96.9
+      ],
+      [
+       3.175,
+       -1.385,
+       2.973,
+       0,
+       2.555,
+       58.8
+      ],
+      [
+       3.217,
+       -2.077,
+       3.885,
+       0,
+       3.411,
+       20.8
+      ],
+      [
+       3.259,
+       -2.769,
+       4.796,
+       0,
+       4.172,
+       342.7
+      ],
+      [
+       3.302,
+       -3.462,
+       5.708,
+       0,
+       4.838,
+       304.6
+      ],
+      [
+       3.344,
+       -4.154,
+       6.619,
+       0,
+       5.41,
+       266.5
+      ],
+      [
+       3.386,
+       -4.846,
+       7.531,
+       0,
+       5.887,
+       228.5
+      ],
+      [
+       3.428,
+       -5.538,
+       8.442,
+       0,
+       6.269,
+       190.4
+      ],
+      [
+       3.471,
+       -6.231,
+       9.354,
+       0,
+       6.556,
+       152.3
+      ],
+      [
+       3.513,
+       -6.923,
+       10.265,
+       0,
+       6.749,
+       114.2
+      ],
+      [
+       3.555,
+       -7.615,
+       11.177,
+       0,
+       6.848,
+       76.2
+      ],
+      [
+       3.598,
+       -8.308,
+       12.088,
+       0,
+       6.851,
+       38.1
+      ],
+      [
+       3.64,
+       -9.0,
+       13.0,
+       0,
+       6.76,
+       0.0
+      ]
+     ],
+     "show": 1.46,
+     "scale": 1.0,
+     "hide": 3.64
+    },
+    {
+     "prop": "putt_mat",
+     "pos": [
+      0,
+      0.4,
+      0.0
+     ],
+     "name": "putt_mat",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "tv_cam",
+     "pos": [
+      4.6,
+      5.2,
+      0.0
+     ],
+     "name": "tv_cam",
+     "scale": 1.0,
+     "yaw": 150,
+     "show": 1.46,
+     "hide": 2.67
+    },
+    {
+     "prop": "tv_cam",
+     "pos": [
+      -4.9,
+      4.4,
+      0.0
+     ],
+     "name": "tv_cam2",
+     "scale": 1.0,
+     "yaw": -150,
+     "show": 1.46
+    },
+    {
+     "prop": "on_air",
+     "pos": [
+      0,
+      -3.0,
+      9.6
+     ],
+     "name": "on_air",
+     "scale": 1.0,
+     "yaw": 0,
+     "show": 1.46
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -0.8
+     ],
+     "size": [
+      3.6,
+      3,
+      4.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      9.6,
+      3,
+      12.4
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      0.8,
+      -0.8
+     ],
+     "size": [
+      3.8,
+      2,
+      4.4
+     ]
+    }
+   ],
+   "words_at": [
+    [
+     0,
+     0.83
+    ],
+    [
+     1.44,
+     0.62
+    ],
+    [
+     2.66,
+     0.77
+    ]
+   ]
+  },
+  {
+   "text": "It's nineteen seventy-eight.",
+   "set": "tw_studio",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kid": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kid",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "kid",
+     "do": "wave",
+     "at": 0.35,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.693,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.18,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sizes": {
+    "kid": 0.5
+   },
+   "props": [
+    {
+     "prop": "putt_mat",
+     "pos": [
+      0,
+      1.2,
+      0.0
+     ],
+     "name": "putt_mat",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "tv_cam",
+     "pos": [
+      3.9,
+      3.0,
+      0
+     ],
+     "name": "tv_cam",
+     "scale": 1.0,
+     "yaw": 150,
+     "show": 0.0,
+     "path": [
+      [
+       0,
+       3.9,
+       3.0,
+       150,
+       0,
+       0,
+       0.1
+      ],
+      [
+       0.09,
+       3.9,
+       3.0,
+       150,
+       0,
+       0,
+       1.2
+      ],
+      [
+       0.18,
+       3.9,
+       3.0,
+       150,
+       0,
+       0,
+       1.0
+      ],
+      [
+       1.85,
+       3.9,
+       3.0,
+       150,
+       0,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "1978",
+     "pos": [
+      0,
+      -2.4,
+      6.5
+     ],
+     "show": 0.18,
+     "size": 1.7,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.18,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.3
+     ],
+     "size": [
+      7.6,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "words_at": 0.64
+  },
+  {
+   "text": "And a famous comedian is watching.",
+   "set": "tw_studio",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kid": [
+     1.6,
+     1.5,
+     -12
+    ],
+    "bob": [
+     -1.5,
+     0.0,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "bob",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "kid",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "kid",
+     "do": "look",
+     "at": 0.58,
+     "turn": -26,
+     "nod": -14
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.27,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.61,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.78,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.95,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.29,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.46,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.63,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.8,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "look",
+     "at": 0.1,
+     "turn": 18,
+     "nod": 14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.634,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.58,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sizes": {
+    "kid": 0.5
+   },
+   "props": [
+    {
+     "prop": "putt_mat",
+     "pos": [
+      1.6,
+      1.6,
+      0.0
+     ],
+     "name": "putt_mat",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "tv_cam",
+     "pos": [
+      5.0,
+      -3.0,
+      0.0
+     ],
+     "name": "tv_cam",
+     "scale": 1.0,
+     "yaw": 30
+    }
+   ],
+   "sfx": [
+    [
+     "crowd_cheer",
+     0.1,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.1,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      7.6,
+      3,
+      8.6
+     ]
+    }
+   ],
+   "words_at": 0.9
+  },
+  {
+   "text": "Now it's nineteen ninety-seven.",
+   "set": "tw_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0.6,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "smug",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.23,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.33,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "rarm.swing": 176,
+      "larm.swing": 176,
+      "rarm.twist": 24,
+      "larm.twist": -30,
+      "rarm.raise": -16,
+      "larm.raise": -10,
+      "torso.pitch": -2,
+      "head.nod": -4,
+      "torso.twist": 16,
+      "torso.roll": 3,
+      "head.turn": -8
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.74,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.3,
+     "amount": 0.14
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "whoosh",
+     0.18,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.3,
+     1.0
+    ],
+    [
+     "ui_confirm",
+     0.48,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.3,
+     0.6,
+     2.3,
+     0.4
+    ]
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.6,
+      2.3,
+      0.35
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.6,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.3,
+       0.6,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.342,
+       0.008,
+       3.275,
+       0,
+       2.347,
+       52.5
+      ],
+      [
+       0.383,
+       -0.583,
+       4.25,
+       0,
+       3.818,
+       15.0
+      ],
+      [
+       0.425,
+       -1.175,
+       5.225,
+       0,
+       5.123,
+       337.5
+      ],
+      [
+       0.467,
+       -1.767,
+       6.2,
+       0,
+       6.26,
+       300.0
+      ],
+      [
+       0.508,
+       -2.358,
+       7.175,
+       0,
+       7.231,
+       262.5
+      ],
+      [
+       0.55,
+       -2.95,
+       8.15,
+       0,
+       8.035,
+       225.0
+      ],
+      [
+       0.592,
+       -3.542,
+       9.125,
+       0,
+       8.672,
+       187.5
+      ],
+      [
+       0.633,
+       -4.133,
+       10.1,
+       0,
+       9.143,
+       150.0
+      ],
+      [
+       0.675,
+       -4.725,
+       11.075,
+       0,
+       9.447,
+       112.5
+      ],
+      [
+       0.717,
+       -5.317,
+       12.05,
+       0,
+       9.585,
+       75.0
+      ],
+      [
+       0.758,
+       -5.908,
+       13.025,
+       0,
+       9.556,
+       37.5
+      ],
+      [
+       0.8,
+       -6.5,
+       14.0,
+       0,
+       9.36,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.8
+    },
+    {
+     "prop": "tall_tee",
+     "pos": [
+      0.6,
+      2.3,
+      0
+     ],
+     "name": "tee",
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1997",
+     "pos": [
+      0,
+      -5.0,
+      9.8
+     ],
+     "show": 0.48,
+     "size": 2.2,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.6,
+      3,
+      10.6
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "He's twenty-one.",
+   "set": "tw_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0,
+     0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "look",
+     "at": 0.1,
+     "turn": -12,
+     "nod": -4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.7,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.19,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "AGE 21",
+     "pos": [
+      0,
+      -2.0,
+      7.3
+     ],
+     "show": 0.14,
+     "size": 0.98,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.19,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      0.6
+     ],
+     "size": [
+      5.4,
+      3,
+      7.6
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "He's playing the Masters,",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     2.6,
+     -1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -0.4,
+      1.0
+     ],
+     "dur": 1.2399999999999989
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.7,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.55,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.5,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.7,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.9,
+     0.5
+    ],
+    [
+     "ding",
+     0.55,
+     0.8
+    ],
+    [
+     "crowd_cheer",
+     0.1,
+     0.7
+    ]
+   ],
+   "signs": [
+    {
+     "text": "THE MASTERS",
+     "pos": [
+      0,
+      -6.0,
+      9.2
+     ],
+     "show": 0.5,
+     "size": 0.98,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.2,
+      0.0,
+      -1.4
+     ],
+     "size": [
+      8.8,
+      3,
+      11.0
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "one of golf's four biggest tournaments.",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.513,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.59,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "not_shown": {
+    "golf's": "the four prizes stand for it"
+   },
+   "props": [
+    {
+     "prop": "plinth",
+     "pos": [
+      4.6,
+      0,
+      0.0
+     ],
+     "name": "pl0",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "us_cup",
+     "pos": [
+      4.6,
+      0,
+      2.85
+     ],
+     "name": "us_cup",
+     "scale": 0.72,
+     "yaw": 0,
+     "show": 0.04,
+     "path": [
+      [
+       0,
+       4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.072
+      ],
+      [
+       0.04,
+       4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.216
+      ],
+      [
+       0.13,
+       4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.864
+      ],
+      [
+       0.22,
+       4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.72
+      ],
+      [
+       2.16,
+       4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.72
+      ]
+     ]
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      1.55,
+      0,
+      0.0
+     ],
+     "name": "pl1",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "open_jug",
+     "pos": [
+      1.55,
+      0,
+      2.85
+     ],
+     "name": "open_jug",
+     "scale": 0.74,
+     "yaw": 0,
+     "show": 0.34,
+     "path": [
+      [
+       0,
+       1.55,
+       0,
+       0,
+       2.85,
+       0,
+       0.074
+      ],
+      [
+       0.34,
+       1.55,
+       0,
+       0,
+       2.85,
+       0,
+       0.222
+      ],
+      [
+       0.43,
+       1.55,
+       0,
+       0,
+       2.85,
+       0,
+       0.888
+      ],
+      [
+       0.52,
+       1.55,
+       0,
+       0,
+       2.85,
+       0,
+       0.74
+      ],
+      [
+       2.16,
+       1.55,
+       0,
+       0,
+       2.85,
+       0,
+       0.74
+      ]
+     ]
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -1.5,
+      0,
+      0.0
+     ],
+     "name": "pl2",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "pga_cup",
+     "pos": [
+      -1.5,
+      0,
+      2.85
+     ],
+     "name": "pga_cup",
+     "scale": 0.7,
+     "yaw": 0,
+     "show": 0.64,
+     "path": [
+      [
+       0,
+       -1.5,
+       0,
+       0,
+       2.85,
+       0,
+       0.06999999999999999
+      ],
+      [
+       0.64,
+       -1.5,
+       0,
+       0,
+       2.85,
+       0,
+       0.21
+      ],
+      [
+       0.73,
+       -1.5,
+       0,
+       0,
+       2.85,
+       0,
+       0.84
+      ],
+      [
+       0.82,
+       -1.5,
+       0,
+       0,
+       2.85,
+       0,
+       0.7
+      ],
+      [
+       2.16,
+       -1.5,
+       0,
+       0,
+       2.85,
+       0,
+       0.7
+      ]
+     ]
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -4.6,
+      0,
+      0.0
+     ],
+     "name": "pl3",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "green_coat",
+     "pos": [
+      -4.6,
+      0,
+      2.85
+     ],
+     "name": "green_coat",
+     "scale": 0.78,
+     "yaw": 0,
+     "show": 0.94,
+     "path": [
+      [
+       0,
+       -4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.07800000000000001
+      ],
+      [
+       0.94,
+       -4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.23399999999999999
+      ],
+      [
+       1.03,
+       -4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.9359999999999999
+      ],
+      [
+       1.12,
+       -4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.78
+      ],
+      [
+       2.16,
+       -4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.78
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.04,
+     0.8
+    ],
+    [
+     "ui_pop",
+     0.34,
+     0.8
+    ],
+    [
+     "ui_pop",
+     0.64,
+     0.8
+    ],
+    [
+     "ui_pop",
+     0.94,
+     0.8
+    ],
+    [
+     "sparkle",
+     0.59,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "4 BIGGEST",
+     "pos": [
+      0,
+      -2.0,
+      9.2
+     ],
+     "show": 0.59,
+     "size": 1.4,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.8
+     ],
+     "size": [
+      14.2,
+      3,
+      13.0
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "And it's going wrong.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     2.4,
+     -2.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_putter",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70,
+      "rarm.twist": 38,
+      "larm.twist": 12,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 4,
+      "torso.twist": 14,
+      "head.turn": 14
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.44,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.704,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.54,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "hole_cup",
+     "pos": [
+      -1.0,
+      1.9,
+      0
+     ],
+     "name": "hole_cup",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.6980924349841438,
+      1.105672652054824,
+      0.0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       -0.052,
+       0.698,
+       1.106,
+       0,
+       0.36,
+       46.1
+      ],
+      [
+       -0.02,
+       0.453,
+       1.25,
+       0,
+       0.36,
+       23.0
+      ],
+      [
+       0.013,
+       0.209,
+       1.395,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.013,
+       0.209,
+       1.395,
+       0,
+       0.36,
+       46.1
+      ],
+      [
+       0.046,
+       -0.016,
+       1.527,
+       0,
+       0.36,
+       23.0
+      ],
+      [
+       0.079,
+       -0.24,
+       1.66,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.079,
+       -0.24,
+       1.66,
+       0,
+       0.36,
+       46.1
+      ],
+      [
+       0.112,
+       -0.443,
+       1.78,
+       0,
+       0.36,
+       23.0
+      ],
+      [
+       0.145,
+       -0.646,
+       1.9,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.145,
+       -0.646,
+       1.9,
+       0,
+       0.36,
+       46.1
+      ],
+      [
+       0.178,
+       -0.826,
+       2.006,
+       0,
+       0.36,
+       23.0
+      ],
+      [
+       0.211,
+       -1.007,
+       2.113,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.244,
+       -1.163,
+       2.206,
+       0,
+       0.36,
+       23.0
+      ],
+      [
+       0.277,
+       -1.32,
+       2.298,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.31,
+       -1.452,
+       2.376,
+       0,
+       0.36,
+       23.0
+      ],
+      [
+       0.343,
+       -1.583,
+       2.454,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.375,
+       -1.687,
+       2.515,
+       0,
+       0.36,
+       23.0
+      ],
+      [
+       0.408,
+       -1.791,
+       2.576,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.408,
+       -1.791,
+       2.576,
+       0,
+       0.36,
+       46.1
+      ],
+      [
+       0.441,
+       -1.863,
+       2.619,
+       0,
+       0.36,
+       23.0
+      ],
+      [
+       0.474,
+       -1.936,
+       2.662,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.474,
+       -1.936,
+       2.662,
+       0,
+       0.36,
+       46.1
+      ],
+      [
+       0.507,
+       -1.968,
+       2.681,
+       0,
+       0.36,
+       23.0
+      ],
+      [
+       0.54,
+       -2.0,
+       2.7,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       1.24,
+       -2.0,
+       2.7,
+       0,
+       0.36,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "crowd_gasp",
+     0.24,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.2,
+      0.0,
+      -2.0
+     ],
+     "size": [
+      7.8,
+      3,
+      9.8
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "In golf, the fewest shots wins.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "tig",
+     "do": "look",
+     "at": 0.59,
+     "turn": 0,
+     "nod": -16
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.59,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.689,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.59,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tour_low",
+     "pos": [
+      0,
+      -2.5,
+      0.0
+     ],
+     "name": "tour_low",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.05,
+     0.6
+    ],
+    [
+     "ui_confirm",
+     0.59,
+     0.8
+    ],
+    [
+     "ding",
+     1.29,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      12.2,
+      3,
+      15.0
+     ]
+    }
+   ],
+   "words_at": 0.87
+  },
+  {
+   "text": "After nine holes, he's taken forty.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "tig",
+     "do": "look",
+     "at": 1.39,
+     "turn": 0,
+     "nod": 14
+    },
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 1.39,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.615,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.39,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tour_nine",
+     "pos": [
+      0,
+      -2.5,
+      0.0
+     ],
+     "name": "tour_nine",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     1.39,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      12.2,
+      3,
+      13.4
+     ]
+    }
+   ],
+   "words_at": 0.87
+  },
+  {
+   "text": "That's four too many.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.24,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.579,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.24
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tour_nine2",
+     "pos": [
+      0,
+      -2.5,
+      0.0
+     ],
+     "name": "tour_nine2",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.24,
+     0.9
+    ],
+    [
+     "crowd_gasp",
+     0.24,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.5,
+      1.6
+     ],
+     "size": [
+      12.0,
+      3,
+      12.4
+     ]
+    }
+   ],
+   "words_at": 0.87
+  },
+  {
+   "text": "But there are nine more to play today.",
+   "set": "tw_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     4.4,
+     -2.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -1.6,
+      1.6
+     ],
+     "dur": 1.7700000000000018
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.42,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.62,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.738,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.36,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.5,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.7,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.9,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.5,
+     0.5
+    ],
+    [
+     "rise",
+     0.1,
+     0.6
+    ],
+    [
+     "ui_confirm",
+     0.36,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "9 TO PLAY",
+     "pos": [
+      0,
+      -6.0,
+      9.6
+     ],
+     "show": 0.33,
+     "size": 1.05,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.3,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      8.2,
+      3,
+      10.8
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "And he needs only thirty!",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     1.8,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_putter",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70,
+      "rarm.twist": 38,
+      "larm.twist": 12,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 4,
+      "torso.twist": 14,
+      "head.turn": 14
+     },
+     "keep": true,
+     "face": "smug",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -14,
+      "larm.swing": 24,
+      "larm.twist": 20,
+      "legs.swing": [
+       0,
+       0
+      ],
+      "torso.pitch": -4,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -4,
+      "rarm.twist": 0,
+      "larm.raise": 8
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.84,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "hole_cup",
+     "pos": [
+      -1.2,
+      1.5,
+      0
+     ],
+     "name": "hole_cup",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "golf_ball",
+     "pos": [
+      1.3875020420409319,
+      0.4649991831836271,
+      0.0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       -0.022,
+       1.388,
+       0.465,
+       0,
+       0.36,
+       54.8
+      ],
+      [
+       0.017,
+       1.194,
+       0.542,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.057,
+       1.0,
+       0.62,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.096,
+       0.82,
+       0.692,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.135,
+       0.64,
+       0.764,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.174,
+       0.473,
+       0.831,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.213,
+       0.306,
+       0.898,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.213,
+       0.306,
+       0.898,
+       0,
+       0.36,
+       54.8
+      ],
+      [
+       0.252,
+       0.153,
+       0.959,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.292,
+       -0.0,
+       1.02,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.331,
+       -0.138,
+       1.075,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.37,
+       -0.277,
+       1.131,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.409,
+       -0.4,
+       1.18,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.448,
+       -0.523,
+       1.229,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.448,
+       -0.523,
+       1.229,
+       0,
+       0.36,
+       54.8
+      ],
+      [
+       0.487,
+       -0.63,
+       1.272,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.527,
+       -0.737,
+       1.315,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.566,
+       -0.826,
+       1.35,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.605,
+       -0.916,
+       1.386,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.644,
+       -0.987,
+       1.415,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.683,
+       -1.057,
+       1.443,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.683,
+       -1.057,
+       1.443,
+       0,
+       0.36,
+       54.8
+      ],
+      [
+       0.722,
+       -1.107,
+       1.463,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.762,
+       -1.156,
+       1.482,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.801,
+       -1.178,
+       1.491,
+       0,
+       0.36,
+       27.4
+      ],
+      [
+       0.84,
+       -1.2,
+       1.5,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.885,
+       -1.25,
+       1.5,
+       0,
+       -0.09,
+       31.5
+      ],
+      [
+       0.93,
+       -1.3,
+       1.5,
+       0,
+       -0.54,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.93
+    }
+   ],
+   "sfx": [
+    [
+     "plug_pop",
+     0.86,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0.89,
+     1.0
+    ],
+    [
+     "ding",
+     0.84,
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "30!",
+     "pos": [
+      0,
+      -6.0,
+      9.2
+     ],
+     "show": 0.84,
+     "size": 2.5,
+     "color": "#3ee06a"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.1,
+      0.0,
+      -2.0
+     ],
+     "size": [
+      7.8,
+      3,
+      11.6
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "Day two.",
+   "set": "tw_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0.6,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.23,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.33,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.74,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.3,
+     "amount": 0.14
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "whoosh",
+     0.18,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.3,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.0,
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.3,
+     0.6,
+     2.3,
+     0.4
+    ]
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.6,
+      2.3,
+      0.35
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.6,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.3,
+       0.6,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.342,
+       -0.033,
+       3.192,
+       0,
+       2.431,
+       52.5
+      ],
+      [
+       0.383,
+       -0.667,
+       4.083,
+       0,
+       3.985,
+       15.0
+      ],
+      [
+       0.425,
+       -1.3,
+       4.975,
+       0,
+       5.373,
+       337.5
+      ],
+      [
+       0.467,
+       -1.933,
+       5.867,
+       0,
+       6.593,
+       300.0
+      ],
+      [
+       0.508,
+       -2.567,
+       6.758,
+       0,
+       7.647,
+       262.5
+      ],
+      [
+       0.55,
+       -3.2,
+       7.65,
+       0,
+       8.535,
+       225.0
+      ],
+      [
+       0.592,
+       -3.833,
+       8.542,
+       0,
+       9.256,
+       187.5
+      ],
+      [
+       0.633,
+       -4.467,
+       9.433,
+       0,
+       9.81,
+       150.0
+      ],
+      [
+       0.675,
+       -5.1,
+       10.325,
+       0,
+       10.197,
+       112.5
+      ],
+      [
+       0.717,
+       -5.733,
+       11.217,
+       0,
+       10.418,
+       75.0
+      ],
+      [
+       0.758,
+       -6.367,
+       12.108,
+       0,
+       10.473,
+       37.5
+      ],
+      [
+       0.8,
+       -7.0,
+       13.0,
+       0,
+       10.36,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.8
+    },
+    {
+     "prop": "tall_tee",
+     "pos": [
+      0.6,
+      2.3,
+      0
+     ],
+     "name": "tee",
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "DAY 2",
+     "pos": [
+      0,
+      -5.0,
+      9.6
+     ],
+     "show": 0.02,
+     "size": 2.1,
+     "color": "#f8fafc"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.8,
+      3,
+      10.8
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "He takes the lead.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0,
+     1.6,
+     0
+    ],
+    "r1": [
+     3.4,
+     -1.6,
+     0
+    ],
+    "r2": [
+     -3.4,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "r2",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "r1",
+     "do": "look",
+     "at": 0.1,
+     "turn": -20,
+     "nod": 0
+    },
+    {
+     "who": "r2",
+     "do": "look",
+     "at": 0.1,
+     "turn": 20,
+     "nod": 0
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -14,
+      "larm.swing": 24,
+      "larm.twist": 20,
+      "legs.swing": [
+       0,
+       0
+      ],
+      "torso.pitch": -4,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -4,
+      "rarm.twist": 0,
+      "larm.raise": 8
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.643,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.48,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "1ST",
+     "pos": [
+      0,
+      -5.0,
+      9.0
+     ],
+     "show": 0.44,
+     "size": 2.2,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.48,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     0.48,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      9.4,
+      3,
+      10.8
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "Day three.",
+   "set": "tw_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0.4,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.18,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.74,
+     "az": 18,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.25,
+     "amount": 0.14
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "whoosh",
+     0.13,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.25,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.0,
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.25,
+     1.186646329649038,
+     2.1612930278075893,
+     0.4
+    ]
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "pos": [
+      1.186646329649038,
+      2.1612930278075893,
+      0.35
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       1.187,
+       2.161,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.25,
+       1.187,
+       2.161,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.295,
+       0.668,
+       3.445,
+       0,
+       2.655,
+       4.5
+      ],
+      [
+       0.34,
+       0.149,
+       4.729,
+       0,
+       4.36,
+       324.0
+      ],
+      [
+       0.385,
+       -0.369,
+       6.013,
+       0,
+       5.825,
+       283.5
+      ],
+      [
+       0.43,
+       -0.888,
+       7.297,
+       0,
+       7.05,
+       243.0
+      ],
+      [
+       0.475,
+       -1.407,
+       8.581,
+       0,
+       8.035,
+       202.5
+      ],
+      [
+       0.52,
+       -1.925,
+       9.865,
+       0,
+       8.78,
+       162.0
+      ],
+      [
+       0.565,
+       -2.444,
+       11.148,
+       0,
+       9.285,
+       121.5
+      ],
+      [
+       0.61,
+       -2.963,
+       12.432,
+       0,
+       9.55,
+       81.0
+      ],
+      [
+       0.655,
+       -3.481,
+       13.716,
+       0,
+       9.575,
+       40.5
+      ],
+      [
+       0.7,
+       -4.0,
+       15.0,
+       0,
+       9.36,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.7
+    },
+    {
+     "prop": "tall_tee",
+     "pos": [
+      1.186646329649038,
+      2.1612930278075893,
+      0
+     ],
+     "name": "tee",
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "DAY 3",
+     "pos": [
+      0.6,
+      -5.0,
+      9.6
+     ],
+     "show": 0.02,
+     "size": 1.8,
+     "color": "#f8fafc"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.8,
+      3,
+      10.8
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "He's nine shots in front.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -14,
+      "larm.swing": 24,
+      "larm.twist": 20,
+      "legs.swing": [
+       0,
+       0
+      ],
+      "torso.pitch": -4,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -4,
+      "rarm.twist": 0,
+      "larm.raise": 8
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.689,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.22,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tour_day3",
+     "pos": [
+      0,
+      -2.5,
+      0.0
+     ],
+     "name": "tour_day3",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.22,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     0.22,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      12.2,
+      3,
+      15.0
+     ]
+    }
+   ],
+   "words_at": 0.87
+  },
+  {
+   "text": "Nobody has ever led the Masters by that much, with one day left.",
+   "set": "tw_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0.6,
+     0.4,
+     0
+    ],
+    "r1": [
+     4.9,
+     -7.0,
+     -6
+    ],
+    "r2": [
+     1.9,
+     -8.0,
+     0
+    ],
+    "r3": [
+     -4.4,
+     -7.4,
+     6
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0.0,
+      5.2
+     ],
+     "dur": 2.3
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.42,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.62,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.82,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 2.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 2.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "shrug",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "r1",
+     "do": "hide",
+     "at": 2.3
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "r2",
+     "do": "hide",
+     "at": 2.3
+    },
+    {
+     "who": "r3",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "shrug",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "r3",
+     "do": "hide",
+     "at": 2.3
+    },
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 2.35,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.639,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.96,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    },
+    {
+     "at": 2.3,
+     "on": "prop:spot1",
+     "size": 0.74,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.72,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.5,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.7,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.9,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.5,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.7,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.9,
+     0.5
+    ],
+    [
+     "step_grass",
+     2.1,
+     0.5
+    ],
+    [
+     "ui_confirm",
+     1.66,
+     0.9
+    ],
+    [
+     "ui_question",
+     2.4,
+     0.7
+    ]
+   ],
+   "signs": [
+    {
+     "text": "9 AHEAD",
+     "pos": [
+      0,
+      -9.0,
+      14.2
+     ],
+     "show": 1.66,
+     "size": 1.9,
+     "color": "#facc15",
+     "hide": 2.3
+    },
+    {
+     "text": "1 DAY LEFT",
+     "pos": [
+      0,
+      -4.0,
+      8.9
+     ],
+     "show": 2.4,
+     "size": 1.0,
+     "color": "#f8fafc"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.8
+     ],
+     "size": [
+      11.4,
+      3,
+      13.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      5.2,
+      0.2
+     ],
+     "size": [
+      6.4,
+      3,
+      9.0
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "Last day.",
+   "set": "tw_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "last": [
+     0.2,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "last",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0.0,
+      1.8
+     ],
+     "dur": 0.8999999999999971
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "last",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.05,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.5,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.7,
+     0.5
+    ],
+    [
+     "thud",
+     0.0,
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "LAST DAY",
+     "pos": [
+      0,
+      -6.0,
+      11.6
+     ],
+     "show": 0.02,
+     "size": 1.55,
+     "color": "#ff2b3d"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.6,
+      3,
+      11.6
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "Can anybody catch him?",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "r1": [
+     3.6,
+     0.6,
+     -4
+    ],
+    "r2": [
+     0,
+     1.2,
+     0
+    ],
+    "r3": [
+     -3.6,
+     0.6,
+     4
+    ]
+   },
+   "do": [
+    {
+     "who": "r1",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "r1",
+     "do": "look",
+     "at": 0.1,
+     "turn": -30,
+     "nod": 0
+    },
+    {
+     "who": "r1",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "r1",
+     "do": "face",
+     "at": 0.62,
+     "face": "shock"
+    },
+    {
+     "who": "r2",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "r2",
+     "do": "look",
+     "at": 0.16,
+     "turn": -30,
+     "nod": 0
+    },
+    {
+     "who": "r2",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "r2",
+     "do": "face",
+     "at": 0.62,
+     "face": "shock"
+    },
+    {
+     "who": "r3",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "r3",
+     "do": "look",
+     "at": 0.22,
+     "turn": -30,
+     "nod": 0
+    },
+    {
+     "who": "r3",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "r3",
+     "do": "face",
+     "at": 0.62,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.55,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.62,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "ui_question",
+     0.62,
+     0.8
+    ],
+    [
+     "crowd_gasp",
+     0.62,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -2.4
+     ],
+     "size": [
+      10.8,
+      3,
+      10.6
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "No. He wins by twelve!",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "last": [
+     1.8,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "last",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_putter",
+     "arm": "down"
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70,
+      "rarm.twist": 38,
+      "larm.twist": 12,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 4,
+      "torso.twist": 14,
+      "head.turn": 14
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.43,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -14,
+      "larm.swing": 24,
+      "larm.twist": 20,
+      "legs.swing": [
+       0,
+       0
+      ],
+      "torso.pitch": -4,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -4,
+      "rarm.twist": 0,
+      "larm.raise": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "last",
+     "do": "sink",
+     "at": 0.7,
+     "to": -0.9,
+     "dur": 0.11
+    },
+    {
+     "who": "last",
+     "do": "sink",
+     "at": 0.84,
+     "to": 0,
+     "dur": 0.13
+    },
+    {
+     "who": "last",
+     "do": "face",
+     "at": 0.7,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.94,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "hole_cup",
+     "pos": [
+      -1.2,
+      1.5,
+      0
+     ],
+     "name": "hole_cup",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "golf_ball",
+     "pos": [
+      -0.2766416899913129,
+      1.130656675996525,
+      0.0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       -0.05,
+       -0.277,
+       1.131,
+       0,
+       0.36,
+       52.5
+      ],
+      [
+       -0.013,
+       -0.4,
+       1.18,
+       0,
+       0.36,
+       26.3
+      ],
+      [
+       0.025,
+       -0.523,
+       1.229,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.025,
+       -0.523,
+       1.229,
+       0,
+       0.36,
+       52.5
+      ],
+      [
+       0.062,
+       -0.63,
+       1.272,
+       0,
+       0.36,
+       26.2
+      ],
+      [
+       0.1,
+       -0.737,
+       1.315,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.137,
+       -0.826,
+       1.35,
+       0,
+       0.36,
+       26.3
+      ],
+      [
+       0.175,
+       -0.916,
+       1.386,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.212,
+       -0.987,
+       1.415,
+       0,
+       0.36,
+       26.3
+      ],
+      [
+       0.25,
+       -1.057,
+       1.443,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.287,
+       -1.107,
+       1.463,
+       0,
+       0.36,
+       26.2
+      ],
+      [
+       0.325,
+       -1.156,
+       1.482,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.362,
+       -1.178,
+       1.491,
+       0,
+       0.36,
+       26.3
+      ],
+      [
+       0.4,
+       -1.2,
+       1.5,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.445,
+       -1.25,
+       1.5,
+       0,
+       -0.09,
+       31.5
+      ],
+      [
+       0.49,
+       -1.3,
+       1.5,
+       0,
+       -0.54,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.49
+    }
+   ],
+   "sfx": [
+    [
+     "plug_pop",
+     0.42,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0.45,
+     1.0
+    ],
+    [
+     "ding",
+     0.94,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     1.14,
+     1.0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "BY 12!",
+     "pos": [
+      0,
+      -6.0,
+      9.6
+     ],
+     "show": 0.9,
+     "size": 1.7,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.1,
+      0.0,
+      -2.0
+     ],
+     "size": [
+      8.0,
+      3,
+      11.8
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "Eighteen under par.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "last": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "last",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.03,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -32,
+       -32
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -7,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -12
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.689,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.36,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tour_97",
+     "pos": [
+      0,
+      -2.5,
+      0.0
+     ],
+     "name": "tour_97",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.36,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      12.2,
+      3,
+      15.0
+     ]
+    }
+   ],
+   "words_at": 0.87
+  },
+  {
+   "text": "That's a new Masters record.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "last": [
+     0,
+     1.0,
+     0
+    ],
+    "r1": [
+     3.6,
+     -1.2,
+     -10
+    ],
+    "r2": [
+     -3.6,
+     -1.2,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -32,
+       -32
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -7,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -12
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 1.19,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.03,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.37,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.71,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 1.05,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 1.39,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "last",
+     "do": "sink",
+     "at": 0.5,
+     "to": -0.8,
+     "dur": 0.11
+    },
+    {
+     "who": "last",
+     "do": "sink",
+     "at": 0.64,
+     "to": 0,
+     "dur": 0.13
+    },
+    {
+     "who": "last",
+     "do": "face",
+     "at": 0.5,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.665,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.89,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "RECORD",
+     "pos": [
+      0,
+      -5.0,
+      9.6
+     ],
+     "show": 0.59,
+     "size": 1.6,
+     "color": "#3ee06a"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.59,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     0.1,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      9.6,
+      3,
+      11.4
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "And he's the youngest champion it has ever had.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "coat": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "coat",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "coat",
+     "do": "pose",
+     "at": 0.41,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -32,
+       -32
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -7,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -12
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "coat",
+     "do": "wave",
+     "at": 1.67,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.41,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    },
+    {
+     "at": 1.62,
+     "on": "prop:spot1",
+     "size": 0.584,
+     "az": -18,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.8699999999999999,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "AGE 21",
+     "pos": [
+      0,
+      -4.0,
+      9.4
+     ],
+     "show": 0.05,
+     "size": 1.35,
+     "color": "#facc15",
+     "hide": 1.67
+    },
+    {
+     "text": "YOUNGEST EVER",
+     "pos": [
+      0,
+      0.0,
+      8.0
+     ],
+     "show": 1.67,
+     "size": 0.74,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.05,
+     0.8
+    ],
+    [
+     "ding",
+     1.67,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0.41,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.4
+     ],
+     "size": [
+      7.4,
+      3,
+      10.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.0,
+      0.6
+     ],
+     "size": [
+      9.2,
+      3,
+      9.6
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "So who was that little boy on TV?",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kid": [
+     1.0,
+     -0.2,
+     0,
+     -1.9
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "joy",
+     "early": true
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0.67,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0.77,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0.98,
+     "pose": {
+      "rarm.swing": 176,
+      "larm.swing": 176,
+      "rarm.twist": 24,
+      "larm.twist": -30,
+      "rarm.raise": -16,
+      "larm.raise": -10,
+      "torso.pitch": -2,
+      "head.nod": -4,
+      "torso.twist": 16,
+      "torso.roll": 3,
+      "head.turn": -8
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.706,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.74,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sizes": {
+    "kid": 0.625
+   },
+   "props": [
+    {
+     "prop": "old_tv",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "name": "old_tv",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.62,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.74,
+     1.0
+    ],
+    [
+     "ui_question",
+     0.05,
+     0.9
+    ],
+    [
+     "rise",
+     0.3,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      10.0,
+      3,
+      12.6
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "His name is Tiger Woods.",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kid": [
+     3.2,
+     -2.6,
+     0,
+     -1.9
+    ],
+    "coat": [
+     -2.6,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "coat",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kid",
+     "do": "wave",
+     "at": 0.1,
+     "face": "joy"
+    },
+    {
+     "who": "coat",
+     "do": "wave",
+     "at": 0.69,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.69,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sizes": {
+    "kid": 0.625
+   },
+   "props": [
+    {
+     "prop": "old_tv",
+     "pos": [
+      2.4,
+      -2.4,
+      0.0
+     ],
+     "name": "old_tv",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "TIGER WOODS",
+     "pos": [
+      0,
+      1.0,
+      11.2
+     ],
+     "show": 0.65,
+     "size": 0.98,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.69,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     0.69,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      13.0,
+      3,
+      14.4
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "And three years later, he wins by even more.",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "last": [
+     0.4,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "last",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.23,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.33,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "rarm.swing": 176,
+      "larm.swing": 176,
+      "rarm.twist": 24,
+      "larm.twist": -30,
+      "rarm.raise": -16,
+      "larm.raise": -10,
+      "torso.pitch": -2,
+      "head.nod": -4,
+      "torso.twist": 16,
+      "torso.roll": 3,
+      "head.turn": -8
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 1.5,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -32,
+       -32
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -7,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -12
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.3,
+     "punch": 1.6,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "whoosh",
+     0.18,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.3,
+     1.0
+    ],
+    [
+     "ui_confirm",
+     0.11,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     1.6,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.3,
+     0.4,
+     2.9,
+     0.4
+    ]
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.4,
+      2.9,
+      0.35
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.4,
+       2.9,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.3,
+       0.4,
+       2.9,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.342,
+       -0.217,
+       3.908,
+       0,
+       2.431,
+       52.5
+      ],
+      [
+       0.383,
+       -0.833,
+       4.917,
+       0,
+       3.985,
+       15.0
+      ],
+      [
+       0.425,
+       -1.45,
+       5.925,
+       0,
+       5.373,
+       337.5
+      ],
+      [
+       0.467,
+       -2.067,
+       6.933,
+       0,
+       6.593,
+       300.0
+      ],
+      [
+       0.508,
+       -2.683,
+       7.942,
+       0,
+       7.647,
+       262.5
+      ],
+      [
+       0.55,
+       -3.3,
+       8.95,
+       0,
+       8.535,
+       225.0
+      ],
+      [
+       0.592,
+       -3.917,
+       9.958,
+       0,
+       9.256,
+       187.5
+      ],
+      [
+       0.633,
+       -4.533,
+       10.967,
+       0,
+       9.81,
+       150.0
+      ],
+      [
+       0.675,
+       -5.15,
+       11.975,
+       0,
+       10.197,
+       112.5
+      ],
+      [
+       0.717,
+       -5.767,
+       12.983,
+       0,
+       10.418,
+       75.0
+      ],
+      [
+       0.758,
+       -6.383,
+       13.992,
+       0,
+       10.473,
+       37.5
+      ],
+      [
+       0.8,
+       -7.0,
+       15.0,
+       0,
+       10.36,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.8
+    },
+    {
+     "prop": "tall_tee",
+     "pos": [
+      0.4,
+      2.9,
+      0
+     ],
+     "name": "tee",
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2000",
+     "pos": [
+      0,
+      -6.0,
+      10.0
+     ],
+     "show": 0.11,
+     "size": 2.0,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.8,
+      3,
+      11.0
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "So how do you win by fifteen?",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "last": [
+     0,
+     1.6,
+     0
+    ],
+    "r1": [
+     3.3,
+     -0.8,
+     -4
+    ],
+    "r2": [
+     -3.3,
+     -0.8,
+     4
+    ]
+   },
+   "do": [
+    {
+     "who": "last",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "last",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       164,
+       164
+      ],
+      "arms.raise": [
+       -12,
+       -12
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -3,
+      "torso.twist": 0,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.16,
+     "pose": "shrug",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.16,
+     "pose": "shrug",
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.81,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.91,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "us_cup",
+     "pos": [
+      0,
+      1.9,
+      5.5
+     ],
+     "name": "us_cup",
+     "scale": 0.8,
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "BY 15?",
+     "pos": [
+      0,
+      -5.0,
+      12.0
+     ],
+     "show": 0.85,
+     "size": 1.55,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.91,
+     1.0
+    ],
+    [
+     "rise",
+     0.05,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      9.4,
+      3,
+      13.6
+     ]
+    }
+   ],
+   "words_at": 0.89
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "props": {
+  "hole_cup": {
+   "size": [
+    1.7,
+    1.7,
+    0.1
+   ]
+  },
+  "long_grass": {
+   "size": [
+    6.8,
+    2.6,
+    0.28
+   ]
+  },
+  "rank_screen": {
+   "size": [
+    11.4,
+    1.0,
+    11.2
+   ]
+  },
+  "champ_block": {
+   "size": [
+    5.3,
+    4.3,
+    8.0
+   ]
+  },
+  "plinth": {
+   "size": [
+    3.2,
+    2.7,
+    3.0
+   ]
+  },
+  "us_cup": {
+   "size": [
+    3.5,
+    2.0,
+    4.4
+   ]
+  },
+  "open_jug": {
+   "size": [
+    3.2,
+    2.0,
+    4.2
+   ]
+  },
+  "pga_cup": {
+   "size": [
+    4.2,
+    2.8,
+    4.0
+   ]
+  },
+  "green_coat": {
+   "size": [
+    3.3,
+    1.2,
+    4.3
+   ]
+  },
+  "tv_cam": {
+   "size": [
+    2.6,
+    4.0,
+    6.6
+   ]
+  },
+  "on_air": {
+   "size": [
+    6.0,
+    0.7,
+    2.2
+   ]
+  },
+  "putt_mat": {
+   "size": [
+    9.6,
+    4.4,
+    0.16
+   ]
+  },
+  "old_tv": {
+   "size": [
+    9.4,
+    3.4,
+    9.6
+   ]
+  },
+  "leg_scan": {
+   "size": [
+    9.7,
+    1.4,
+    11.7
+   ]
+  },
+  "knee_scan": {
+   "size": [
+    9.7,
+    1.4,
+    11.7
+   ]
+  },
+  "spine_scan": {
+   "size": [
+    8.3,
+    1.4,
+    11.7
+   ]
+  },
+  "spine_fixed": {
+   "size": [
+    8.3,
+    1.5,
+    11.7
+   ]
+  },
+  "crutches": {
+   "size": [
+    1.8,
+    0.4,
+    4.6
+   ]
+  },
+  "news_leg": {
+   "size": [
+    11.4,
+    1.0,
+    13.2
+   ]
+  },
+  "tall_tee": {
+   "size": [
+    0.3,
+    0.3,
+    0.4
+   ]
+  },
+  "tour_nine": {
+   "size": [
+    11.4,
+    1.0,
+    10.2
+   ]
+  },
+  "tour_nine2": {
+   "size": [
+    11.4,
+    1.0,
+    12.3
+   ]
+  },
+  "tour_day3": {
+   "size": [
+    11.4,
+    1.0,
+    12.3
+   ]
+  },
+  "tour_97": {
+   "size": [
+    11.4,
+    1.0,
+    12.3
+   ]
+  },
+  "tour_us2": {
+   "size": [
+    11.4,
+    1.0,
+    12.3
+   ]
+  },
+  "tour_pga": {
+   "size": [
+    11.4,
+    1.0,
+    12.3
+   ]
+  },
+  "tour_tied": {
+   "size": [
+    11.4,
+    1.0,
+    12.3
+   ]
+  },
+  "tour_behind": {
+   "size": [
+    11.4,
+    1.0,
+    12.3
+   ]
+  },
+  "tour_us": {
+   "size": [
+    11.4,
+    1.0,
+    10.2
+   ]
+  },
+  "tour_two": {
+   "size": [
+    13.0,
+    1.0,
+    12.3
+   ]
+  },
+  "tour_level": {
+   "size": [
+    13.0,
+    1.0,
+    12.3
+   ]
+  },
+  "tour_zero": {
+   "size": [
+    13.0,
+    1.0,
+    12.3
+   ]
+  },
+  "rank_tower": {
+   "size": [
+    9.3,
+    1.2,
+    52.0
+   ]
+  },
+  "tour_low": {
+   "size": [
+    11.4,
+    1.0,
+    12.3
+   ]
+  }
+ },
+ "words": {
+  "hole": [
+   "prop:hole_cup",
+   "set:tw_green",
+   "set:tw_tee",
+   "set:tw_sea",
+   "set:tw_links",
+   "set:tw_water",
+   "set:tw_quiet"
+  ],
+  "birdie": [
+   "prop:hole_cup",
+   "prop:golf_ball"
+  ],
+  "grass": [
+   "prop:long_grass"
+  ],
+  "tv": [
+   "prop:tv_cam",
+   "prop:old_tv",
+   "prop:on_air"
+  ],
+  "falls": [
+   "prop:rank_tower"
+  ],
+  "golf": [
+   "prop:tour_low",
+   "set:tw_green",
+   "set:tw_tee",
+   "set:tw_sea",
+   "set:tw_links",
+   "set:tw_water",
+   "set:tw_quiet"
+  ],
+  "swings": [
+   "prop:tall_tee"
+  ]
+ }
+}

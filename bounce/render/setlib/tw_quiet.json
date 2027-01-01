@@ -1,0 +1,14 @@
+{
+ "use": "golf: a hole with nobody there, pines",
+ "look": "day",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -14,
+  -6,
+  14,
+  7
+ ],
+ "lanes": [],
+ "spots": []
+}

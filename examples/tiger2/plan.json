@@ -1,0 +1,8404 @@
+{
+ "opening": "In this world",
+ "cast": {
+  "tig": "tw_red",
+  "win": "tw_red",
+  "day": "tw_blue",
+  "coat": "tw_coat",
+  "bob": "bob_may",
+  "r1": "max",
+  "r2": "earl",
+  "r3": "eddie"
+ },
+ "extras": [
+  "zoe",
+  "ben"
+ ],
+ "beats": [
+  {
+   "text": "In this world, one man wins the US Open by fifteen shots.",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0.3,
+     0,
+     0
+    ],
+    "win": [
+     0,
+     0.8,
+     0
+    ],
+    "r1": [
+     3.6,
+     -1.6,
+     -12
+    ],
+    "r2": [
+     -3.6,
+     -1.6,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": -8,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.04,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.35,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.45,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "rarm.swing": 176,
+      "larm.swing": 176,
+      "rarm.twist": 24,
+      "larm.twist": -30,
+      "rarm.raise": -16,
+      "larm.raise": -10,
+      "torso.pitch": -2,
+      "head.nod": -4,
+      "torso.twist": 16,
+      "torso.roll": 3,
+      "head.turn": -8
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "hide",
+     "at": 1.11
+    },
+    {
+     "who": "win",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "win",
+     "do": "show",
+     "at": 1.11
+    },
+    {
+     "who": "r1",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "r1",
+     "do": "show",
+     "at": 1.11
+    },
+    {
+     "who": "r2",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "r2",
+     "do": "show",
+     "at": 1.11
+    },
+    {
+     "who": "win",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "arms.swing": [
+       164,
+       164
+      ],
+      "arms.raise": [
+       -12,
+       -12
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -3,
+      "torso.twist": 0,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 1.13,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 1.13,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.72,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.42,
+     "amount": 0.14
+    },
+    {
+     "at": 1.11,
+     "on": "prop:spot1",
+     "size": 0.782,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.39,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.42,
+     1.0
+    ],
+    [
+     "ding",
+     1.36,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     1.36,
+     1.0
+    ],
+    [
+     "thud",
+     2.39,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.42,
+     0.3,
+     2.3,
+     0.4
+    ],
+    [
+     "sparkle",
+     1.46,
+     0,
+     1.8,
+     7.5
+    ]
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.3,
+      2.3,
+      0.35
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.3,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.42,
+       0.3,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.465,
+       -0.136,
+       3.545,
+       0,
+       2.397,
+       49.1
+      ],
+      [
+       0.511,
+       -0.573,
+       4.791,
+       0,
+       3.886,
+       8.2
+      ],
+      [
+       0.556,
+       -1.009,
+       6.036,
+       0,
+       5.177,
+       327.3
+      ],
+      [
+       0.602,
+       -1.445,
+       7.282,
+       0,
+       6.269,
+       286.4
+      ],
+      [
+       0.647,
+       -1.882,
+       8.527,
+       0,
+       7.162,
+       245.5
+      ],
+      [
+       0.693,
+       -2.318,
+       9.773,
+       0,
+       7.858,
+       204.5
+      ],
+      [
+       0.738,
+       -2.755,
+       11.018,
+       0,
+       8.355,
+       163.6
+      ],
+      [
+       0.784,
+       -3.191,
+       12.264,
+       0,
+       8.654,
+       122.7
+      ],
+      [
+       0.829,
+       -3.627,
+       13.509,
+       0,
+       8.754,
+       81.8
+      ],
+      [
+       0.875,
+       -4.064,
+       14.755,
+       0,
+       8.656,
+       40.9
+      ],
+      [
+       0.92,
+       -4.5,
+       16.0,
+       0,
+       8.36,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.92
+    },
+    {
+     "prop": "tall_tee",
+     "pos": [
+      0.3,
+      2.3,
+      0
+     ],
+     "name": "tee",
+     "scale": 1.0,
+     "hide": 1.11
+    },
+    {
+     "prop": "us_cup",
+     "pos": [
+      0,
+      1.15,
+      3.0
+     ],
+     "name": "us_cup",
+     "scale": 0.85,
+     "path": [
+      [
+       0,
+       0,
+       1.15,
+       0,
+       3.0,
+       0,
+       0.85
+      ],
+      [
+       1.36,
+       0,
+       1.15,
+       0,
+       3.0,
+       0,
+       0.85
+      ],
+      [
+       1.49,
+       0,
+       1.15,
+       0,
+       5.95,
+       0,
+       0.901
+      ],
+      [
+       1.64,
+       0,
+       1.15,
+       0,
+       5.5,
+       0,
+       0.85
+      ],
+      [
+       3.7,
+       0,
+       1.15,
+       0,
+       5.5,
+       0,
+       0.85
+      ]
+     ],
+     "show": 1.11
+    }
+   ],
+   "signs": [
+    {
+     "text": "BY 15",
+     "pos": [
+      0,
+      -4.0,
+      11.0
+     ],
+     "show": 2.34,
+     "size": 1.5,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      6.4,
+      3,
+      8.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      9.6,
+      3,
+      13.4
+     ]
+    }
+   ],
+   "words_at": [
+    [
+     0,
+     0.77
+    ],
+    [
+     0.95,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Fifteen!",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "win": [
+     0,
+     3.4,
+     0
+    ],
+    "r1": [
+     4.4,
+     -5.0,
+     0
+    ],
+    "r2": [
+     0.2,
+     -7.4,
+     0
+    ],
+    "r3": [
+     -4.0,
+     -5.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "win",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "r3",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.78,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.05,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "15!",
+     "pos": [
+      0,
+      -4.0,
+      12.2
+     ],
+     "show": 0.02,
+     "size": 2.6,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "crowd_gasp",
+     0.02,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -0.8
+     ],
+     "size": [
+      7.6,
+      3,
+      12.0
+     ]
+    }
+   ],
+   "words_at": 0.88
+  },
+  {
+   "text": "It's the year two thousand.",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "day": [
+     3.4,
+     -1.0,
+     42
+    ]
+   },
+   "do": [
+    {
+     "who": "day",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -0.6,
+      1.8
+     ],
+     "dur": 1.5299999999999998
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug",
+     "early": true
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 1.42,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.45,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.5,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.7,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.9,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.3,
+     0.5
+    ],
+    [
+     "ui_confirm",
+     0.45,
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "2000",
+     "pos": [
+      0,
+      -6.0,
+      10.0
+     ],
+     "show": 0.45,
+     "size": 2.0,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.8,
+      3,
+      11.0
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "His name is Tiger Woods.",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "day": [
+     0,
+     0.8,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "day",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "day",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "day",
+     "do": "look",
+     "at": 0.1,
+     "turn": -10,
+     "nod": -4
+    },
+    {
+     "who": "day",
+     "do": "face",
+     "at": 0.61,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.615,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.61,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "TIGER WOODS",
+     "pos": [
+      0,
+      -3.0,
+      8.4
+     ],
+     "show": 0.57,
+     "size": 0.78,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.61,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     0.61,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      0.3
+     ],
+     "size": [
+      8.2,
+      3,
+      9.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "He's twelve under par.",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.49,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -14,
+      "larm.swing": 24,
+      "larm.twist": 20,
+      "legs.swing": [
+       0,
+       0
+      ],
+      "torso.pitch": -4,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -4,
+      "rarm.twist": 0,
+      "larm.raise": 8
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.615,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.49,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tour_us",
+     "pos": [
+      0,
+      -2.5,
+      0.0
+     ],
+     "name": "tour_us",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.49,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      12.2,
+      3,
+      13.4
+     ]
+    }
+   ],
+   "words_at": 0.87
+  },
+  {
+   "text": "Second place is three over.",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "r1": [
+     2.5,
+     1.6,
+     0
+    ],
+    "r2": [
+     -2.5,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "r1",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "r2",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.77,
+     "pose": "shrug",
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.77,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.689,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.77,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tour_us2",
+     "pos": [
+      0,
+      -2.5,
+      0.0
+     ],
+     "name": "tour_us2",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.77,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      12.2,
+      3,
+      15.0
+     ]
+    }
+   ],
+   "words_at": 0.89
+  },
+  {
+   "text": "Nobody has ever won a major by that many.",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0,
+     1.0,
+     0
+    ],
+    "r1": [
+     3.9,
+     -1.0,
+     -12
+    ],
+    "r2": [
+     -3.9,
+     -1.0,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "arms.swing": [
+       164,
+       164
+      ],
+      "arms.raise": [
+       -12,
+       -12
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -3,
+      "torso.twist": 0,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 1.19,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 1.53,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 1.7,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 1.87,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r1",
+     "do": "pose",
+     "at": 2.04,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.03,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.37,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.71,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 1.05,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 1.39,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 1.56,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 1.73,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 1.9,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "r2",
+     "do": "pose",
+     "at": 2.07,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "tig",
+     "do": "sink",
+     "at": 0.76,
+     "to": -0.7,
+     "dur": 0.11
+    },
+    {
+     "who": "tig",
+     "do": "sink",
+     "at": 0.9,
+     "to": 0,
+     "dur": 0.13
+    },
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0.76,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.769,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.76,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "us_cup",
+     "pos": [
+      0,
+      1.35,
+      3.0
+     ],
+     "name": "us_cup",
+     "scale": 0.85,
+     "path": [
+      [
+       0,
+       0,
+       1.35,
+       0,
+       3.0,
+       0,
+       0.85
+      ],
+      [
+       0.2,
+       0,
+       1.35,
+       0,
+       3.0,
+       0,
+       0.85
+      ],
+      [
+       0.33,
+       0,
+       1.35,
+       0,
+       5.95,
+       0,
+       0.901
+      ],
+      [
+       0.48,
+       0,
+       1.35,
+       0,
+       5.5,
+       0,
+       0.85
+      ],
+      [
+       2.46,
+       0,
+       1.35,
+       0,
+       5.5,
+       0,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.2,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0.2,
+     1.0
+    ],
+    [
+     "ding",
+     0.76,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.3,
+     0,
+     2.0,
+     7.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "RECORD",
+     "pos": [
+      0,
+      -5.0,
+      12.2
+     ],
+     "show": 0.71,
+     "size": 1.5,
+     "color": "#3ee06a"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      10.2,
+      3,
+      14.0
+     ]
+    }
+   ],
+   "words_at": 0.9
+  },
+  {
+   "text": "Next, he wins the Open in Britain, by eight.",
+   "set": "tw_links",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "day": [
+     0.4,
+     0,
+     0
+    ],
+    "tig": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "day",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.23,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.33,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "rarm.swing": 176,
+      "larm.swing": 176,
+      "rarm.twist": 24,
+      "larm.twist": -30,
+      "rarm.raise": -16,
+      "larm.raise": -10,
+      "torso.pitch": -2,
+      "head.nod": -4,
+      "torso.twist": 16,
+      "torso.roll": 3,
+      "head.turn": -8
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "day",
+     "do": "hide",
+     "at": 0.76
+    },
+    {
+     "who": "day",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down",
+     "until": 0.76
+    },
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "tig",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "tig",
+     "do": "show",
+     "at": 0.76
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "arms.swing": [
+       164,
+       164
+      ],
+      "arms.raise": [
+       -12,
+       -12
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -3,
+      "torso.twist": 0,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.74,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.3,
+     "amount": 0.14
+    },
+    {
+     "at": 0.76,
+     "on": "prop:spot1",
+     "size": 0.82,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.9,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "whoosh",
+     0.18,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.3,
+     1.0
+    ],
+    [
+     "ding",
+     0.96,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0.96,
+     1.0
+    ],
+    [
+     "ding",
+     1.9,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.3,
+     0.4,
+     2.3,
+     0.4
+    ],
+    [
+     "sparkle",
+     1.06,
+     0,
+     1.8,
+     7.5
+    ]
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.4,
+      2.3,
+      0.35
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.4,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.3,
+       0.4,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.342,
+       -0.133,
+       3.275,
+       0,
+       2.347,
+       52.5
+      ],
+      [
+       0.383,
+       -0.667,
+       4.25,
+       0,
+       3.818,
+       15.0
+      ],
+      [
+       0.425,
+       -1.2,
+       5.225,
+       0,
+       5.123,
+       337.5
+      ],
+      [
+       0.467,
+       -1.733,
+       6.2,
+       0,
+       6.26,
+       300.0
+      ],
+      [
+       0.508,
+       -2.267,
+       7.175,
+       0,
+       7.231,
+       262.5
+      ],
+      [
+       0.55,
+       -2.8,
+       8.15,
+       0,
+       8.035,
+       225.0
+      ],
+      [
+       0.592,
+       -3.333,
+       9.125,
+       0,
+       8.672,
+       187.5
+      ],
+      [
+       0.633,
+       -3.867,
+       10.1,
+       0,
+       9.143,
+       150.0
+      ],
+      [
+       0.675,
+       -4.4,
+       11.075,
+       0,
+       9.447,
+       112.5
+      ],
+      [
+       0.717,
+       -4.933,
+       12.05,
+       0,
+       9.585,
+       75.0
+      ],
+      [
+       0.758,
+       -5.467,
+       13.025,
+       0,
+       9.556,
+       37.5
+      ],
+      [
+       0.8,
+       -6.0,
+       14.0,
+       0,
+       9.36,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.8
+    },
+    {
+     "prop": "tall_tee",
+     "pos": [
+      0.4,
+      2.3,
+      0
+     ],
+     "name": "tee",
+     "scale": 1.0,
+     "hide": 0.76
+    },
+    {
+     "prop": "open_jug",
+     "pos": [
+      0,
+      1.15,
+      3.0
+     ],
+     "name": "open_jug",
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       0,
+       1.15,
+       0,
+       3.0,
+       0,
+       0.9
+      ],
+      [
+       0.96,
+       0,
+       1.15,
+       0,
+       3.0,
+       0,
+       0.9
+      ],
+      [
+       1.09,
+       0,
+       1.15,
+       0,
+       5.95,
+       0,
+       0.9540000000000001
+      ],
+      [
+       1.24,
+       0,
+       1.15,
+       0,
+       5.5,
+       0,
+       0.9
+      ],
+      [
+       2.68,
+       0,
+       1.15,
+       0,
+       5.5,
+       0,
+       0.9
+      ]
+     ],
+     "show": 0.76
+    }
+   ],
+   "signs": [
+    {
+     "text": "BY 8",
+     "pos": [
+      0,
+      -5.0,
+      11.8
+     ],
+     "show": 1.85,
+     "size": 1.9,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.4,
+      3,
+      10.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      9.0,
+      3,
+      13.6
+     ]
+    }
+   ],
+   "words_at": [
+    [
+     0,
+     0.77
+    ],
+    [
+     0.75,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Then, at the PGA Championship, somebody fights back.",
+   "set": "tw_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     3.0,
+     -2.0,
+     30
+    ],
+    "bob": [
+     0.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -0.2,
+      1.4
+     ],
+     "dur": 1.69
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.42,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.62,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "hide",
+     "at": 1.69
+    },
+    {
+     "who": "bob",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "bob",
+     "do": "show",
+     "at": 1.69
+    },
+    {
+     "who": "bob",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.71,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 2.16,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 2.26,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.49,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    },
+    {
+     "at": 1.69,
+     "on": "prop:spot1",
+     "size": 0.688,
+     "az": -16,
+     "height": "chest",
+     "world_az": true,
+     "kick": 2.2199999999999998,
+     "amount": 0.14
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.5,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.7,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.9,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.5,
+     0.5
+    ],
+    [
+     "wood_knock",
+     2.22,
+     1.0
+    ],
+    [
+     "whoosh",
+     2.12,
+     0.7
+    ],
+    [
+     "ui_pop",
+     0.15,
+     0.8
+    ],
+    [
+     "rise",
+     1.69,
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.5,
+      2.3,
+      0.3
+     ],
+     "name": "ball",
+     "path": [
+      [
+       1.69,
+       0.5,
+       2.3,
+       0,
+       0.66,
+       0.0
+      ],
+      [
+       2.22,
+       0.5,
+       2.3,
+       0,
+       0.66,
+       0.0
+      ],
+      [
+       2.262,
+       -0.042,
+       3.275,
+       0,
+       2.302,
+       52.5
+      ],
+      [
+       2.303,
+       -0.583,
+       4.25,
+       0,
+       3.777,
+       15.0
+      ],
+      [
+       2.345,
+       -1.125,
+       5.225,
+       0,
+       5.085,
+       337.5
+      ],
+      [
+       2.387,
+       -1.667,
+       6.2,
+       0,
+       6.227,
+       300.0
+      ],
+      [
+       2.428,
+       -2.208,
+       7.175,
+       0,
+       7.202,
+       262.5
+      ],
+      [
+       2.47,
+       -2.75,
+       8.15,
+       0,
+       8.01,
+       225.0
+      ],
+      [
+       2.512,
+       -3.292,
+       9.125,
+       0,
+       8.652,
+       187.5
+      ],
+      [
+       2.553,
+       -3.833,
+       10.1,
+       0,
+       9.127,
+       150.0
+      ],
+      [
+       2.595,
+       -4.375,
+       11.075,
+       0,
+       9.435,
+       112.5
+      ],
+      [
+       2.637,
+       -4.917,
+       12.05,
+       0,
+       9.577,
+       75.0
+      ],
+      [
+       2.678,
+       -5.458,
+       13.025,
+       0,
+       9.552,
+       37.5
+      ],
+      [
+       2.72,
+       -6.0,
+       14.0,
+       0,
+       9.36,
+       0.0
+      ]
+     ],
+     "show": 1.69,
+     "scale": 1.0,
+     "hide": 2.72
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     2.22,
+     0.5,
+     2.3,
+     0,
+     0.4
+    ]
+   ],
+   "signs": [
+    {
+     "text": "PGA 2000",
+     "pos": [
+      0,
+      -6.0,
+      9.8
+     ],
+     "show": 0.15,
+     "size": 1.25,
+     "color": "#facc15",
+     "hide": 1.69
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.8,
+      3,
+      11.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.0,
+      3,
+      8.6
+     ]
+    }
+   ],
+   "words_at": [
+    [
+     0,
+     0.84
+    ],
+    [
+     1.6,
+     0.77
+    ]
+   ]
+  },
+  {
+   "text": "Bob May.",
+   "set": "tw_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "bob": [
+     0,
+     1.0,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "bob",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "bob",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "bob",
+     "do": "look",
+     "at": 0.05,
+     "turn": -10,
+     "nod": -4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.72,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.05,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "BOB MAY",
+     "pos": [
+      0,
+      -3.0,
+      8.4
+     ],
+     "show": 0.02,
+     "size": 1.0,
+     "color": "#ff9a3c"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      0.3
+     ],
+     "size": [
+      7.0,
+      3,
+      9.0
+     ]
+    }
+   ],
+   "words_at": 0.86
+  },
+  {
+   "text": "He has never won on the PGA Tour.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "bob": [
+     0,
+     1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.24,
+     "pose": "shrug",
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.82,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.24,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "TOUR WINS",
+     "pos": [
+      0,
+      -3.0,
+      10.9
+     ],
+     "show": 0.1,
+     "size": 1.0,
+     "color": "#f8fafc"
+    },
+    {
+     "text": "0",
+     "pos": [
+      0,
+      -3.0,
+      8.0
+     ],
+     "show": 0.21,
+     "size": 1.9,
+     "color": "#ff2b3d"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.1,
+     0.7
+    ],
+    [
+     "ui_error",
+     0.24,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      8.6,
+      3,
+      13.2
+     ]
+    }
+   ],
+   "words_at": 0.88
+  },
+  {
+   "text": "But with one hole left, they're level.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     2.3,
+     1.6,
+     -30
+    ],
+    "bob": [
+     -2.3,
+     1.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "look",
+     "at": 1.19,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "bob",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "bob",
+     "do": "look",
+     "at": 1.19,
+     "turn": 0,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.689,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.19,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tour_pga",
+     "pos": [
+      0,
+      -2.5,
+      0.0
+     ],
+     "name": "tour_pga",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.1,
+     0.6
+    ],
+    [
+     "thud",
+     1.19,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      12.2,
+      3,
+      15.0
+     ]
+    }
+   ],
+   "words_at": 0.88
+  },
+  {
+   "text": "Bob's putt goes in.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "bob": [
+     1.9,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bob",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_putter",
+     "arm": "down"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70,
+      "rarm.twist": 38,
+      "larm.twist": 12,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 4,
+      "torso.twist": 14,
+      "head.turn": 14
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.94,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -14,
+      "larm.swing": 24,
+      "larm.twist": 20,
+      "legs.swing": [
+       0,
+       0
+      ],
+      "torso.pitch": -4,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -4,
+      "rarm.twist": 0,
+      "larm.raise": 8
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.704,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.9,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "hole_cup",
+     "pos": [
+      -1.1,
+      1.6,
+      0
+     ],
+     "name": "hole_cup",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "golf_ball",
+     "pos": [
+      1.100458267581788,
+      0.6464680840478918,
+      0.0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       -0.017,
+       1.1,
+       0.646,
+       0,
+       0.36,
+       64.2
+      ],
+      [
+       0.029,
+       0.92,
+       0.725,
+       0,
+       0.36,
+       32.1
+      ],
+      [
+       0.075,
+       0.74,
+       0.803,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.075,
+       0.74,
+       0.803,
+       0,
+       0.36,
+       64.2
+      ],
+      [
+       0.121,
+       0.573,
+       0.875,
+       0,
+       0.36,
+       32.1
+      ],
+      [
+       0.167,
+       0.406,
+       0.947,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.213,
+       0.253,
+       1.014,
+       0,
+       0.36,
+       32.1
+      ],
+      [
+       0.258,
+       0.1,
+       1.08,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.258,
+       0.1,
+       1.08,
+       0,
+       0.36,
+       64.2
+      ],
+      [
+       0.304,
+       -0.038,
+       1.14,
+       0,
+       0.36,
+       32.1
+      ],
+      [
+       0.35,
+       -0.177,
+       1.2,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.35,
+       -0.177,
+       1.2,
+       0,
+       0.36,
+       64.2
+      ],
+      [
+       0.396,
+       -0.3,
+       1.253,
+       0,
+       0.36,
+       32.1
+      ],
+      [
+       0.442,
+       -0.423,
+       1.307,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.488,
+       -0.53,
+       1.353,
+       0,
+       0.36,
+       32.1
+      ],
+      [
+       0.533,
+       -0.637,
+       1.399,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.533,
+       -0.637,
+       1.399,
+       0,
+       0.36,
+       64.2
+      ],
+      [
+       0.579,
+       -0.726,
+       1.438,
+       0,
+       0.36,
+       32.1
+      ],
+      [
+       0.625,
+       -0.816,
+       1.477,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.671,
+       -0.887,
+       1.508,
+       0,
+       0.36,
+       32.1
+      ],
+      [
+       0.717,
+       -0.957,
+       1.538,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.763,
+       -1.007,
+       1.56,
+       0,
+       0.36,
+       32.1
+      ],
+      [
+       0.808,
+       -1.056,
+       1.581,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.808,
+       -1.056,
+       1.581,
+       0,
+       0.36,
+       64.2
+      ],
+      [
+       0.854,
+       -1.078,
+       1.59,
+       0,
+       0.36,
+       32.1
+      ],
+      [
+       0.9,
+       -1.1,
+       1.6,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.945,
+       -1.15,
+       1.6,
+       0,
+       -0.09,
+       31.5
+      ],
+      [
+       0.99,
+       -1.2,
+       1.6,
+       0,
+       -0.54,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.99
+    }
+   ],
+   "sfx": [
+    [
+     "plug_pop",
+     0.92,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0.95,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.1,
+      0.0,
+      -2.0
+     ],
+     "size": [
+      7.8,
+      3,
+      9.8
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "Now Tiger has to make his, or he loses.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     1.2,
+     -5.4,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_putter",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.53,
+     "pose": {
+      "rarm.swing": 66,
+      "larm.swing": 66,
+      "rarm.twist": 2,
+      "larm.twist": 44,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 12,
+      "head.nod": 6,
+      "torso.twist": -12
+     },
+     "keep": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.78,
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70,
+      "rarm.twist": 38,
+      "larm.twist": 12,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 4,
+      "torso.twist": 14,
+      "head.turn": 14
+     },
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.74,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.78,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    },
+    {
+     "at": 1.35,
+     "on": "prop:spot1",
+     "size": 0.72,
+     "az": 0,
+     "height": 1.3,
+     "world_az": true,
+     "punch": 1.63,
+     "amount": 0.14
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "hole_cup",
+     "pos": [
+      0.1,
+      4.6,
+      0.0
+     ],
+     "name": "hole_cup",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.8799018677918495,
+      -3.1223834418943888,
+      0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.88,
+       -3.122,
+       0,
+       0.576,
+       0.0
+      ],
+      [
+       0.78,
+       0.88,
+       -3.122,
+       0,
+       0.576,
+       0.0
+      ],
+      [
+       0.822,
+       0.864,
+       -2.962,
+       0,
+       0.576,
+       262.8
+      ],
+      [
+       0.864,
+       0.848,
+       -2.801,
+       0,
+       0.576,
+       237.6
+      ],
+      [
+       0.906,
+       0.833,
+       -2.641,
+       0,
+       0.576,
+       212.4
+      ],
+      [
+       0.948,
+       0.817,
+       -2.48,
+       0,
+       0.576,
+       187.2
+      ],
+      [
+       0.99,
+       0.801,
+       -2.32,
+       0,
+       0.576,
+       162.0
+      ],
+      [
+       1.032,
+       0.785,
+       -2.159,
+       0,
+       0.576,
+       136.8
+      ],
+      [
+       1.074,
+       0.77,
+       -1.998,
+       0,
+       0.576,
+       111.6
+      ],
+      [
+       1.116,
+       0.754,
+       -1.838,
+       0,
+       0.576,
+       86.4
+      ],
+      [
+       1.158,
+       0.738,
+       -1.677,
+       0,
+       0.576,
+       61.2
+      ],
+      [
+       1.2,
+       0.722,
+       -1.517,
+       0,
+       0.576,
+       36.0
+      ],
+      [
+       1.242,
+       0.707,
+       -1.356,
+       0,
+       0.576,
+       10.8
+      ],
+      [
+       1.284,
+       0.691,
+       -1.196,
+       0,
+       0.576,
+       345.6
+      ],
+      [
+       1.326,
+       0.675,
+       -1.035,
+       0,
+       0.576,
+       320.4
+      ],
+      [
+       1.368,
+       0.659,
+       -0.875,
+       0,
+       0.576,
+       295.2
+      ],
+      [
+       1.41,
+       0.644,
+       -0.714,
+       0,
+       0.576,
+       270.0
+      ],
+      [
+       1.452,
+       0.628,
+       -0.553,
+       0,
+       0.576,
+       244.8
+      ],
+      [
+       1.494,
+       0.612,
+       -0.393,
+       0,
+       0.576,
+       219.6
+      ],
+      [
+       1.536,
+       0.596,
+       -0.232,
+       0,
+       0.576,
+       194.4
+      ],
+      [
+       1.578,
+       0.581,
+       -0.072,
+       0,
+       0.576,
+       169.2
+      ],
+      [
+       1.62,
+       0.565,
+       0.089,
+       0,
+       0.576,
+       144.0
+      ],
+      [
+       1.662,
+       0.549,
+       0.249,
+       0,
+       0.576,
+       118.8
+      ],
+      [
+       1.704,
+       0.533,
+       0.41,
+       0,
+       0.576,
+       93.6
+      ],
+      [
+       1.746,
+       0.518,
+       0.57,
+       0,
+       0.576,
+       68.4
+      ],
+      [
+       1.788,
+       0.502,
+       0.731,
+       0,
+       0.576,
+       43.2
+      ],
+      [
+       1.83,
+       0.486,
+       0.892,
+       0,
+       0.576,
+       18.0
+      ],
+      [
+       1.872,
+       0.47,
+       1.052,
+       0,
+       0.576,
+       352.8
+      ],
+      [
+       1.914,
+       0.455,
+       1.213,
+       0,
+       0.576,
+       327.6
+      ],
+      [
+       1.956,
+       0.439,
+       1.373,
+       0,
+       0.576,
+       302.4
+      ],
+      [
+       1.998,
+       0.423,
+       1.534,
+       0,
+       0.576,
+       277.2
+      ],
+      [
+       2.04,
+       0.407,
+       1.694,
+       0,
+       0.576,
+       252.0
+      ],
+      [
+       2.082,
+       0.392,
+       1.855,
+       0,
+       0.576,
+       226.8
+      ],
+      [
+       2.124,
+       0.376,
+       2.016,
+       0,
+       0.576,
+       201.6
+      ],
+      [
+       2.166,
+       0.36,
+       2.176,
+       0,
+       0.576,
+       176.4
+      ],
+      [
+       2.208,
+       0.344,
+       2.337,
+       0,
+       0.576,
+       151.2
+      ],
+      [
+       2.25,
+       0.329,
+       2.497,
+       0,
+       0.576,
+       126.0
+      ],
+      [
+       2.292,
+       0.313,
+       2.658,
+       0,
+       0.576,
+       100.8
+      ],
+      [
+       2.334,
+       0.297,
+       2.818,
+       0,
+       0.576,
+       75.6
+      ],
+      [
+       2.376,
+       0.281,
+       2.979,
+       0,
+       0.576,
+       50.4
+      ],
+      [
+       2.418,
+       0.266,
+       3.139,
+       0,
+       0.576,
+       25.2
+      ],
+      [
+       2.46,
+       0.25,
+       3.3,
+       0,
+       0.576,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.6
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.78,
+     0.6
+    ],
+    [
+     "rise",
+     0.78,
+     0.8
+    ],
+    [
+     "ui_question",
+     0.05,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      -4,
+      -1.6
+     ],
+     "size": [
+      7.4,
+      3,
+      10.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.3,
+      2.6,
+      -0.9
+     ],
+     "size": [
+      4.6,
+      3,
+      7.2
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "It drops!",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     1.7,
+     -2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70,
+      "rarm.twist": 38,
+      "larm.twist": 12,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 4,
+      "torso.twist": 14,
+      "head.turn": 14
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_putter",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.18,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -14,
+      "larm.swing": 24,
+      "larm.twist": 20,
+      "legs.swing": [
+       0,
+       0
+      ],
+      "torso.pitch": -4,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -4,
+      "rarm.twist": 0,
+      "larm.raise": 8
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.711,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.15,
+     "amount": 0.14
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "hole_cup",
+     "pos": [
+      -0.4,
+      2.0,
+      0.0
+     ],
+     "name": "hole_cup",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.1,
+      0.6,
+      0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.1,
+       0.6,
+       0,
+       0.36,
+       105.0
+      ],
+      [
+       0.05,
+       -0.067,
+       1.067,
+       0,
+       0.36,
+       70.0
+      ],
+      [
+       0.1,
+       -0.233,
+       1.533,
+       0,
+       0.36,
+       35.0
+      ],
+      [
+       0.15,
+       -0.4,
+       2.0,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.195,
+       -0.45,
+       2.0,
+       0,
+       -0.09,
+       31.5
+      ],
+      [
+       0.24,
+       -0.5,
+       2.0,
+       0,
+       -0.54,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.24
+    }
+   ],
+   "sfx": [
+    [
+     "plug_pop",
+     0.17,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0.2,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.2,
+      0.0,
+      -2.0
+     ],
+     "size": [
+      7.4,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "Three extra holes.",
+   "set": "tw_tee",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     2.0,
+     -1.0,
+     0
+    ],
+    "bob": [
+     -2.0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      1.9,
+      1.6
+     ],
+     "dur": 1.220000000000001
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "bob",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -1.9,
+      1.6
+     ],
+     "dur": 1.220000000000001
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "bob",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.694,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.0,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.5,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.7,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.9,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.5,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.7,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.9,
+     0.5
+    ],
+    [
+     "ui_confirm",
+     0.0,
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "3 EXTRA HOLES",
+     "pos": [
+      0,
+      -5.0,
+      10.2
+     ],
+     "show": 0.0,
+     "size": 0.82,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      9.2,
+      3,
+      11.4
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "And Tiger wins, by one shot.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0.8,
+     1.2,
+     0
+    ],
+    "bob": [
+     -3.0,
+     -0.4,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "arms.swing": [
+       164,
+       164
+      ],
+      "arms.raise": [
+       -12,
+       -12
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -3,
+      "torso.twist": 0,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.19,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "bob",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.822,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.44,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "pga_cup",
+     "pos": [
+      0.8,
+      1.5499999999999998,
+      3.0
+     ],
+     "name": "pga_cup",
+     "scale": 0.85,
+     "path": [
+      [
+       0,
+       0.8,
+       1.5499999999999998,
+       0,
+       3.0,
+       0,
+       0.85
+      ],
+      [
+       0.44,
+       0.8,
+       1.5499999999999998,
+       0,
+       3.0,
+       0,
+       0.85
+      ],
+      [
+       0.57,
+       0.8,
+       1.5499999999999998,
+       0,
+       5.95,
+       0,
+       0.901
+      ],
+      [
+       0.72,
+       0.8,
+       1.5499999999999998,
+       0,
+       5.5,
+       0,
+       0.85
+      ],
+      [
+       1.81,
+       0.8,
+       1.5499999999999998,
+       0,
+       5.5,
+       0,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.44,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0.44,
+     1.0
+    ],
+    [
+     "ding",
+     1.03,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.54,
+     0.8,
+     2.2,
+     7.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "BY 1",
+     "pos": [
+      0,
+      -5.0,
+      12.2
+     ],
+     "show": 0.99,
+     "size": 1.7,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      9.4,
+      3,
+      13.8
+     ]
+    }
+   ],
+   "words_at": 0.9
+  },
+  {
+   "text": "Three big trophies in one summer.",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.599,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.35,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "plinth",
+     "pos": [
+      3.05,
+      0.0,
+      0.0
+     ],
+     "name": "pl0",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "us_cup",
+     "pos": [
+      3.05,
+      0.0,
+      2.85
+     ],
+     "name": "us_cup",
+     "scale": 0.72,
+     "yaw": 0,
+     "show": 0.08,
+     "path": [
+      [
+       0,
+       3.05,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.072
+      ],
+      [
+       0.08,
+       3.05,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.216
+      ],
+      [
+       0.17,
+       3.05,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.864
+      ],
+      [
+       0.26,
+       3.05,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.72
+      ],
+      [
+       1.93,
+       3.05,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.72
+      ]
+     ]
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "name": "pl1",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "open_jug",
+     "pos": [
+      0.0,
+      0.0,
+      2.85
+     ],
+     "name": "open_jug",
+     "scale": 0.74,
+     "yaw": 0,
+     "show": 0.38,
+     "path": [
+      [
+       0,
+       0.0,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.074
+      ],
+      [
+       0.38,
+       0.0,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.222
+      ],
+      [
+       0.47,
+       0.0,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.888
+      ],
+      [
+       0.56,
+       0.0,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.74
+      ],
+      [
+       1.93,
+       0.0,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.74
+      ]
+     ]
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -3.05,
+      0.0,
+      0.0
+     ],
+     "name": "pl2",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "pga_cup",
+     "pos": [
+      -3.05,
+      0.0,
+      2.85
+     ],
+     "name": "pga_cup",
+     "scale": 0.7,
+     "yaw": 0,
+     "show": 0.68,
+     "path": [
+      [
+       0,
+       -3.05,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.06999999999999999
+      ],
+      [
+       0.68,
+       -3.05,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.21
+      ],
+      [
+       0.77,
+       -3.05,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.84
+      ],
+      [
+       0.86,
+       -3.05,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.7
+      ],
+      [
+       1.93,
+       -3.05,
+       0.0,
+       0,
+       2.85,
+       0,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.08,
+     0.8
+    ],
+    [
+     "ding",
+     0.38,
+     0.8
+    ],
+    [
+     "ding",
+     0.68,
+     0.8
+    ],
+    [
+     "sparkle",
+     1.35,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "SUMMER 2000",
+     "pos": [
+      0,
+      -2.0,
+      9.6
+     ],
+     "show": 1.3,
+     "size": 0.9,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.8
+     ],
+     "size": [
+      11.6,
+      3,
+      12.4
+     ]
+    }
+   ],
+   "words_at": 0.86
+  },
+  {
+   "text": "But golf has four.",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.506,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.71,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "not_shown": {
+    "golf": "the four prizes stand for it"
+   },
+   "props": [
+    {
+     "prop": "plinth",
+     "pos": [
+      4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl0",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "us_cup",
+     "pos": [
+      4.6,
+      0.0,
+      2.85
+     ],
+     "name": "us_cup",
+     "scale": 0.72,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      1.55,
+      0.0,
+      0.0
+     ],
+     "name": "pl1",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "open_jug",
+     "pos": [
+      1.55,
+      0.0,
+      2.85
+     ],
+     "name": "open_jug",
+     "scale": 0.74,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -1.5,
+      0.0,
+      0.0
+     ],
+     "name": "pl2",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "pga_cup",
+     "pos": [
+      -1.5,
+      0.0,
+      2.85
+     ],
+     "name": "pga_cup",
+     "scale": 0.7,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl3",
+     "scale": 0.95,
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      -4.6,
+      0.2,
+      4.6
+     ],
+     "show": 0.67,
+     "size": 1.7,
+     "color": "#ff2b3d"
+    },
+    {
+     "text": "3 OF 4",
+     "pos": [
+      0,
+      -2.0,
+      9.6
+     ],
+     "show": 0.05,
+     "size": 1.3,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.71,
+     1.0
+    ],
+    [
+     "thud",
+     0.71,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.8
+     ],
+     "size": [
+      14.4,
+      3,
+      13.0
+     ]
+    }
+   ],
+   "words_at": 0.86
+  },
+  {
+   "text": "April, two thousand and one.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "day": [
+     3.4,
+     -1.4,
+     42
+    ]
+   },
+   "do": [
+    {
+     "who": "day",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -0.6,
+      1.6
+     ],
+     "dur": 1.590000000000002
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug",
+     "early": true
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 1.42,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.751,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.38,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.5,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.7,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.9,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.3,
+     0.5
+    ],
+    [
+     "ui_confirm",
+     0.38,
+     0.9
+    ],
+    [
+     "whoosh",
+     0,
+     0.6
+    ]
+   ],
+   "signs": [
+    {
+     "text": "APRIL 2001",
+     "pos": [
+      0,
+      -6.0,
+      9.8
+     ],
+     "show": 0.28,
+     "size": 0.95,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      8.2,
+      3,
+      11.0
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "The Masters.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "day": [
+     0.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "day",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.23,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.33,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "rarm.swing": 176,
+      "larm.swing": 176,
+      "rarm.twist": 24,
+      "larm.twist": -30,
+      "rarm.raise": -16,
+      "larm.raise": -10,
+      "torso.pitch": -2,
+      "head.nod": -4,
+      "torso.twist": 16,
+      "torso.roll": 3,
+      "head.turn": -8
+     },
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.733,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.3,
+     "amount": 0.14
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "whoosh",
+     0.18,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.3,
+     1.0
+    ],
+    [
+     "ding",
+     0.23,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.3,
+     0.5,
+     2.3,
+     0.4
+    ]
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.5,
+      2.3,
+      0.35
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.5,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.3,
+       0.5,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.342,
+       -0.083,
+       3.275,
+       0,
+       2.347,
+       52.5
+      ],
+      [
+       0.383,
+       -0.667,
+       4.25,
+       0,
+       3.818,
+       15.0
+      ],
+      [
+       0.425,
+       -1.25,
+       5.225,
+       0,
+       5.123,
+       337.5
+      ],
+      [
+       0.467,
+       -1.833,
+       6.2,
+       0,
+       6.26,
+       300.0
+      ],
+      [
+       0.508,
+       -2.417,
+       7.175,
+       0,
+       7.231,
+       262.5
+      ],
+      [
+       0.55,
+       -3.0,
+       8.15,
+       0,
+       8.035,
+       225.0
+      ],
+      [
+       0.592,
+       -3.583,
+       9.125,
+       0,
+       8.672,
+       187.5
+      ],
+      [
+       0.633,
+       -4.167,
+       10.1,
+       0,
+       9.143,
+       150.0
+      ],
+      [
+       0.675,
+       -4.75,
+       11.075,
+       0,
+       9.447,
+       112.5
+      ],
+      [
+       0.717,
+       -5.333,
+       12.05,
+       0,
+       9.585,
+       75.0
+      ],
+      [
+       0.758,
+       -5.917,
+       13.025,
+       0,
+       9.556,
+       37.5
+      ],
+      [
+       0.8,
+       -6.5,
+       14.0,
+       0,
+       9.36,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.8
+    },
+    {
+     "prop": "tall_tee",
+     "pos": [
+      0.5,
+      2.3,
+      0
+     ],
+     "name": "tee",
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "THE MASTERS",
+     "pos": [
+      0,
+      -6.0,
+      9.8
+     ],
+     "show": 0.18,
+     "size": 0.9,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      8.4,
+      3,
+      11.0
+     ]
+    }
+   ],
+   "words_at": 0.86
+  },
+  {
+   "text": "Win this, and he'll hold all four of today's majors at once.",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "day": [
+     0.05,
+     5.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "day",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "day",
+     "do": "look",
+     "at": 0.1,
+     "turn": 24,
+     "nod": 4
+    },
+    {
+     "who": "day",
+     "do": "look",
+     "at": 0.77,
+     "turn": -28,
+     "nod": 4
+    },
+    {
+     "who": "day",
+     "do": "face",
+     "at": 0.77,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.584,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.3,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    },
+    {
+     "at": 0.77,
+     "on": "prop:spot1",
+     "size": 0.521,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.45,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "plinth",
+     "pos": [
+      4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl0",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "us_cup",
+     "pos": [
+      4.6,
+      0.0,
+      2.85
+     ],
+     "name": "us_cup",
+     "scale": 0.72,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      1.55,
+      0.0,
+      0.0
+     ],
+     "name": "pl1",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "open_jug",
+     "pos": [
+      1.55,
+      0.0,
+      2.85
+     ],
+     "name": "open_jug",
+     "scale": 0.74,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -1.5,
+      0.0,
+      0.0
+     ],
+     "name": "pl2",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "pga_cup",
+     "pos": [
+      -1.5,
+      0.0,
+      2.85
+     ],
+     "name": "pga_cup",
+     "scale": 0.7,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl3",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "green_coat",
+     "pos": [
+      -4.6,
+      0,
+      2.85
+     ],
+     "name": "green_coat",
+     "scale": 0.78,
+     "show": 2.45
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      -4.6,
+      0.2,
+      4.6
+     ],
+     "show": 0.02,
+     "size": 1.7,
+     "color": "#ff2b3d",
+     "hide": 2.45
+    },
+    {
+     "text": "ALL 4 AT ONCE",
+     "pos": [
+      0,
+      -2.0,
+      10.4
+     ],
+     "show": 2.15,
+     "size": 1.0,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.05,
+     0.8
+    ],
+    [
+     "rise",
+     0.77,
+     0.8
+    ],
+    [
+     "ding",
+     2.45,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     2.45,
+     -4.6,
+     1,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -1.9,
+      1,
+      -1.4
+     ],
+     "size": [
+      9.4,
+      3,
+      9.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.0,
+      -1.8
+     ],
+     "size": [
+      14.4,
+      3,
+      13.4
+     ]
+    }
+   ],
+   "words_at": 0.89
+  },
+  {
+   "text": "Nobody ever has.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0,
+     1.0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "look",
+     "at": 0.08,
+     "turn": -12,
+     "nod": 8
+    },
+    {
+     "who": "tig",
+     "do": "look",
+     "at": 0.4,
+     "turn": 0,
+     "nod": -4
+    },
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0.4,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.682,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.4,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "rise",
+     0.05,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      1.0
+     ],
+     "size": [
+      4.6,
+      3,
+      5.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Last round.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0.2,
+     -2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      1.4
+     ],
+     "dur": 0.6799999999999983
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -22,
+      "rarm.swing": 24,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 24,
+      "rarm.swing": -22,
+      "torso.pitch": 3
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.05,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.3,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.5,
+     0.5
+    ],
+    [
+     "thud",
+     0,
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "LAST DAY",
+     "pos": [
+      0,
+      -6.0,
+      10.6
+     ],
+     "show": 0.02,
+     "size": 1.3,
+     "color": "#ff2b3d"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.6,
+      3,
+      11.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Sixty-eight shots.",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 135,
+      "larm.swing": 135,
+      "rarm.twist": -56,
+      "larm.twist": 68,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 0,
+      "torso.twist": -46,
+      "torso.roll": -4
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.25,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 40,
+      "rarm.twist": 24,
+      "larm.twist": 34,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 13,
+      "head.nod": 2,
+      "torso.twist": 0,
+      "torso.roll": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.35,
+     "pose": {
+      "rarm.swing": 145,
+      "larm.swing": 145,
+      "rarm.twist": 70,
+      "larm.twist": -50,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 6,
+      "head.nod": 2,
+      "torso.twist": 50,
+      "torso.roll": 5
+     },
+     "keep": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "rarm.swing": 176,
+      "larm.swing": 176,
+      "rarm.twist": 24,
+      "larm.twist": -30,
+      "rarm.raise": -16,
+      "larm.raise": -10,
+      "torso.pitch": -2,
+      "head.nod": -4,
+      "torso.twist": 16,
+      "torso.roll": 3,
+      "head.turn": -8
+     },
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.32,
+     "amount": 0.14
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "whoosh",
+     0.2,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.32,
+     1.0
+    ],
+    [
+     "ui_confirm",
+     0.05,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.32,
+     0.5,
+     2.3,
+     0.4
+    ]
+   ],
+   "props": [
+    {
+     "prop": "golf_ball",
+     "pos": [
+      0.5,
+      2.3,
+      0.35
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       0.5,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.32,
+       0.5,
+       2.3,
+       0,
+       0.71,
+       0.0
+      ],
+      [
+       0.362,
+       0.0,
+       3.358,
+       0,
+       2.347,
+       52.5
+      ],
+      [
+       0.403,
+       -0.5,
+       4.417,
+       0,
+       3.818,
+       15.0
+      ],
+      [
+       0.445,
+       -1.0,
+       5.475,
+       0,
+       5.123,
+       337.5
+      ],
+      [
+       0.487,
+       -1.5,
+       6.533,
+       0,
+       6.26,
+       300.0
+      ],
+      [
+       0.528,
+       -2.0,
+       7.592,
+       0,
+       7.231,
+       262.5
+      ],
+      [
+       0.57,
+       -2.5,
+       8.65,
+       0,
+       8.035,
+       225.0
+      ],
+      [
+       0.612,
+       -3.0,
+       9.708,
+       0,
+       8.672,
+       187.5
+      ],
+      [
+       0.653,
+       -3.5,
+       10.767,
+       0,
+       9.143,
+       150.0
+      ],
+      [
+       0.695,
+       -4.0,
+       11.825,
+       0,
+       9.447,
+       112.5
+      ],
+      [
+       0.737,
+       -4.5,
+       12.883,
+       0,
+       9.585,
+       75.0
+      ],
+      [
+       0.778,
+       -5.0,
+       13.942,
+       0,
+       9.556,
+       37.5
+      ],
+      [
+       0.82,
+       -5.5,
+       15.0,
+       0,
+       9.36,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.82
+    },
+    {
+     "prop": "tall_tee",
+     "pos": [
+      0.5,
+      2.3,
+      0
+     ],
+     "name": "tee",
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "68",
+     "pos": [
+      0,
+      -6.0,
+      10.2
+     ],
+     "show": 0.05,
+     "size": 2.5,
+     "color": "#3ee06a"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      7.8,
+      3,
+      11.4
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "He wins by two!",
+   "set": "tw_green",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     1.8,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_putter",
+     "arm": "down"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70,
+      "rarm.twist": 38,
+      "larm.twist": 12,
+      "rarm.raise": 0,
+      "larm.raise": 0,
+      "torso.pitch": 10,
+      "head.nod": 4,
+      "torso.twist": 14,
+      "head.turn": 14
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -32,
+       -32
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -7,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -12
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.59,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "hole_cup",
+     "pos": [
+      -1.2,
+      1.5,
+      0
+     ],
+     "name": "hole_cup",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "golf_ball",
+     "pos": [
+      -0.9158031437793002,
+      1.38632125751172,
+      0.0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       -0.003,
+       -0.916,
+       1.386,
+       0,
+       0.36,
+       30.9
+      ],
+      [
+       0.02,
+       -0.987,
+       1.415,
+       0,
+       0.36,
+       15.5
+      ],
+      [
+       0.042,
+       -1.057,
+       1.443,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.064,
+       -1.107,
+       1.463,
+       0,
+       0.36,
+       15.5
+      ],
+      [
+       0.086,
+       -1.156,
+       1.482,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.108,
+       -1.178,
+       1.491,
+       0,
+       0.36,
+       15.5
+      ],
+      [
+       0.13,
+       -1.2,
+       1.5,
+       0,
+       0.36,
+       0.0
+      ],
+      [
+       0.175,
+       -1.25,
+       1.5,
+       0,
+       -0.09,
+       31.5
+      ],
+      [
+       0.22,
+       -1.3,
+       1.5,
+       0,
+       -0.54,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.0,
+     "hide": 0.22
+    }
+   ],
+   "sfx": [
+    [
+     "plug_pop",
+     0.15,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0.18,
+     1.0
+    ],
+    [
+     "ding",
+     0.59,
+     1.0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "BY 2!",
+     "pos": [
+      0,
+      -6.0,
+      10.0
+     ],
+     "show": 0.55,
+     "size": 2.0,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.1,
+      0.0,
+      -2.0
+     ],
+     "size": [
+      7.8,
+      3,
+      11.6
+     ]
+    }
+   ],
+   "words_at": 0.77
+  },
+  {
+   "text": "The US Open.",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.632,
+     "az": -10,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.06,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "plinth",
+     "pos": [
+      4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl0",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      1.55,
+      0.0,
+      0.0
+     ],
+     "name": "pl1",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -1.5,
+      0.0,
+      0.0
+     ],
+     "name": "pl2",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl3",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "us_cup",
+     "pos": [
+      4.6,
+      0,
+      2.85
+     ],
+     "name": "us_cup",
+     "scale": 0.72,
+     "yaw": 0,
+     "show": 0.02,
+     "path": [
+      [
+       0,
+       4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.072
+      ],
+      [
+       0.02,
+       4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.216
+      ],
+      [
+       0.11,
+       4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.864
+      ],
+      [
+       0.2,
+       4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.72
+      ],
+      [
+       1.07,
+       4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.72
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "US OPEN",
+     "pos": [
+      4.6,
+      -1.2,
+      8.3
+     ],
+     "show": 0.04,
+     "size": 0.98,
+     "color": "#facc15"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     4.6,
+     1,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      4.6,
+      0.0,
+      0.5
+     ],
+     "size": [
+      7.8,
+      3,
+      8.8
+     ]
+    }
+   ],
+   "words_at": 0.91
+  },
+  {
+   "text": "The Open.",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.632,
+     "az": 8,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.06,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "plinth",
+     "pos": [
+      4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl0",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "us_cup",
+     "pos": [
+      4.6,
+      0.0,
+      2.85
+     ],
+     "name": "us_cup",
+     "scale": 0.72,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      1.55,
+      0.0,
+      0.0
+     ],
+     "name": "pl1",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -1.5,
+      0.0,
+      0.0
+     ],
+     "name": "pl2",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl3",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "open_jug",
+     "pos": [
+      1.55,
+      0,
+      2.85
+     ],
+     "name": "open_jug",
+     "scale": 0.74,
+     "yaw": 0,
+     "show": 0.02,
+     "path": [
+      [
+       0,
+       1.55,
+       0,
+       0,
+       2.85,
+       0,
+       0.074
+      ],
+      [
+       0.02,
+       1.55,
+       0,
+       0,
+       2.85,
+       0,
+       0.222
+      ],
+      [
+       0.11,
+       1.55,
+       0,
+       0,
+       2.85,
+       0,
+       0.888
+      ],
+      [
+       0.2,
+       1.55,
+       0,
+       0,
+       2.85,
+       0,
+       0.74
+      ],
+      [
+       0.79,
+       1.55,
+       0,
+       0,
+       2.85,
+       0,
+       0.74
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "THE OPEN",
+     "pos": [
+      1.55,
+      -1.2,
+      8.3
+     ],
+     "show": 0.04,
+     "size": 0.98,
+     "color": "#facc15"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     1.55,
+     1,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.55,
+      0.0,
+      0.5
+     ],
+     "size": [
+      7.8,
+      3,
+      8.8
+     ]
+    }
+   ],
+   "words_at": 0.91
+  },
+  {
+   "text": "The PGA.",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.632,
+     "az": -8,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.06,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "plinth",
+     "pos": [
+      4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl0",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "us_cup",
+     "pos": [
+      4.6,
+      0.0,
+      2.85
+     ],
+     "name": "us_cup",
+     "scale": 0.72,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      1.55,
+      0.0,
+      0.0
+     ],
+     "name": "pl1",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "open_jug",
+     "pos": [
+      1.55,
+      0.0,
+      2.85
+     ],
+     "name": "open_jug",
+     "scale": 0.74,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -1.5,
+      0.0,
+      0.0
+     ],
+     "name": "pl2",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl3",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "pga_cup",
+     "pos": [
+      -1.5,
+      0,
+      2.85
+     ],
+     "name": "pga_cup",
+     "scale": 0.7,
+     "yaw": 0,
+     "show": 0.02,
+     "path": [
+      [
+       0,
+       -1.5,
+       0,
+       0,
+       2.85,
+       0,
+       0.06999999999999999
+      ],
+      [
+       0.02,
+       -1.5,
+       0,
+       0,
+       2.85,
+       0,
+       0.21
+      ],
+      [
+       0.11,
+       -1.5,
+       0,
+       0,
+       2.85,
+       0,
+       0.84
+      ],
+      [
+       0.2,
+       -1.5,
+       0,
+       0,
+       2.85,
+       0,
+       0.7
+      ],
+      [
+       1.0,
+       -1.5,
+       0,
+       0,
+       2.85,
+       0,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "PGA",
+     "pos": [
+      -1.5,
+      -1.2,
+      8.3
+     ],
+     "show": 0.04,
+     "size": 0.98,
+     "color": "#facc15"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     -1.5,
+     1,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -1.5,
+      0.0,
+      0.5
+     ],
+     "size": [
+      7.8,
+      3,
+      8.8
+     ]
+    }
+   ],
+   "words_at": 0.91
+  },
+  {
+   "text": "The Masters.",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.632,
+     "az": 10,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.06,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "plinth",
+     "pos": [
+      4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl0",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "us_cup",
+     "pos": [
+      4.6,
+      0.0,
+      2.85
+     ],
+     "name": "us_cup",
+     "scale": 0.72,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      1.55,
+      0.0,
+      0.0
+     ],
+     "name": "pl1",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "open_jug",
+     "pos": [
+      1.55,
+      0.0,
+      2.85
+     ],
+     "name": "open_jug",
+     "scale": 0.74,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -1.5,
+      0.0,
+      0.0
+     ],
+     "name": "pl2",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "pga_cup",
+     "pos": [
+      -1.5,
+      0.0,
+      2.85
+     ],
+     "name": "pga_cup",
+     "scale": 0.7,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl3",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "green_coat",
+     "pos": [
+      -4.6,
+      0,
+      2.85
+     ],
+     "name": "green_coat",
+     "scale": 0.78,
+     "yaw": 0,
+     "show": 0.02,
+     "path": [
+      [
+       0,
+       -4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.07800000000000001
+      ],
+      [
+       0.02,
+       -4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.23399999999999999
+      ],
+      [
+       0.11,
+       -4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.9359999999999999
+      ],
+      [
+       0.2,
+       -4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.78
+      ],
+      [
+       1.13,
+       -4.6,
+       0,
+       0,
+       2.85,
+       0,
+       0.78
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "MASTERS",
+     "pos": [
+      -4.6,
+      -1.2,
+      8.3
+     ],
+     "show": 0.04,
+     "size": 0.98,
+     "color": "#facc15"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     -4.6,
+     1,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -4.6,
+      0.0,
+      0.5
+     ],
+     "size": [
+      7.8,
+      3,
+      8.8
+     ]
+    }
+   ],
+   "words_at": 0.91
+  },
+  {
+   "text": "All four.",
+   "set": "tw_awards",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "coat": [
+     0,
+     3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "coat",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "coat",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -32,
+       -32
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": -7,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": -12
+     },
+     "keep": true,
+     "face": "joy",
+     "early": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.529,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.18,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "plinth",
+     "pos": [
+      4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl0",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "us_cup",
+     "pos": [
+      4.6,
+      0.0,
+      2.85
+     ],
+     "name": "us_cup",
+     "scale": 0.72,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      1.55,
+      0.0,
+      0.0
+     ],
+     "name": "pl1",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "open_jug",
+     "pos": [
+      1.55,
+      0.0,
+      2.85
+     ],
+     "name": "open_jug",
+     "scale": 0.74,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -1.5,
+      0.0,
+      0.0
+     ],
+     "name": "pl2",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "pga_cup",
+     "pos": [
+      -1.5,
+      0.0,
+      2.85
+     ],
+     "name": "pga_cup",
+     "scale": 0.7,
+     "yaw": 0
+    },
+    {
+     "prop": "plinth",
+     "pos": [
+      -4.6,
+      0.0,
+      0.0
+     ],
+     "name": "pl3",
+     "scale": 0.95,
+     "yaw": 0
+    },
+    {
+     "prop": "green_coat",
+     "pos": [
+      -4.6,
+      0.0,
+      2.85
+     ],
+     "name": "green_coat",
+     "scale": 0.78,
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "ALL 4!",
+     "pos": [
+      0,
+      -2.0,
+      10.4
+     ],
+     "show": 0.03,
+     "size": 1.9,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "crowd_cheer",
+     0.02,
+     1.0
+    ],
+    [
+     "ding",
+     0.18,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.8
+     ],
+     "size": [
+      14.4,
+      3,
+      13.6
+     ]
+    }
+   ],
+   "words_at": 0.86
+  },
+  {
+   "text": "But seven years later, he arrives at the US Open with two cracks in his leg.",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "day": [
+     2.6,
+     -3.0,
+     24
+    ]
+   },
+   "do": [
+    {
+     "who": "day",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0.2,
+      2.4
+     ],
+     "dur": 2.57
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -8,
+      "rleg.swing": 26,
+      "torso.roll": -2,
+      "torso.pitch": 12,
+      "larm.swing": -10,
+      "rarm.swing": 20
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "lleg.swing": 16,
+      "rleg.swing": -24,
+      "torso.roll": 9,
+      "torso.pitch": 9,
+      "larm.swing": 12,
+      "rarm.swing": -18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.29,
+     "pose": {
+      "lleg.swing": -8,
+      "rleg.swing": 26,
+      "torso.roll": -2,
+      "torso.pitch": 12,
+      "larm.swing": -10,
+      "rarm.swing": 20
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "lleg.swing": 16,
+      "rleg.swing": -24,
+      "torso.roll": 9,
+      "torso.pitch": 9,
+      "larm.swing": 12,
+      "rarm.swing": -18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 0.83,
+     "pose": {
+      "lleg.swing": -8,
+      "rleg.swing": 26,
+      "torso.roll": -2,
+      "torso.pitch": 12,
+      "larm.swing": -10,
+      "rarm.swing": 20
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 1.1,
+     "pose": {
+      "lleg.swing": 16,
+      "rleg.swing": -24,
+      "torso.roll": 9,
+      "torso.pitch": 9,
+      "larm.swing": 12,
+      "rarm.swing": -18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 1.37,
+     "pose": {
+      "lleg.swing": -8,
+      "rleg.swing": 26,
+      "torso.roll": -2,
+      "torso.pitch": 12,
+      "larm.swing": -10,
+      "rarm.swing": 20
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 1.64,
+     "pose": {
+      "lleg.swing": 16,
+      "rleg.swing": -24,
+      "torso.roll": 9,
+      "torso.pitch": 9,
+      "larm.swing": 12,
+      "rarm.swing": -18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 1.91,
+     "pose": {
+      "lleg.swing": -8,
+      "rleg.swing": 26,
+      "torso.roll": -2,
+      "torso.pitch": 12,
+      "larm.swing": -10,
+      "rarm.swing": 20
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 2.18,
+     "pose": {
+      "lleg.swing": 16,
+      "rleg.swing": -24,
+      "torso.roll": 9,
+      "torso.pitch": 9,
+      "larm.swing": 12,
+      "rarm.swing": -18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 2.45,
+     "pose": {
+      "lleg.swing": -8,
+      "rleg.swing": 26,
+      "torso.roll": -2,
+      "torso.pitch": 12,
+      "larm.swing": -10,
+      "rarm.swing": 20
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "hold",
+     "at": 0,
+     "item": "golf_club",
+     "arm": "down"
+    },
+    {
+     "who": "day",
+     "do": "glide",
+     "at": 2.57,
+     "to": [
+      -3.2,
+      3.0
+     ],
+     "dur": 0.02
+    },
+    {
+     "who": "day",
+     "do": "pose",
+     "at": 2.57,
+     "pose": {
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       6,
+       6
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "torso.pitch": 0,
+      "torso.twist": 0,
+      "torso.roll": 0,
+      "head.nod": 0,
+      "head.turn": 0
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "day",
+     "do": "look",
+     "at": 2.67,
+     "turn": -30,
+     "nod": -14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.16,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    },
+    {
+     "at": 2.57,
+     "on": "prop:spot1",
+     "size": 0.653,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 2.73,
+     "amount": 0.14
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_grass",
+     0.1,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.37,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.64,
+     0.5
+    ],
+    [
+     "step_grass",
+     0.91,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.18,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.45,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.72,
+     0.5
+    ],
+    [
+     "step_grass",
+     1.99,
+     0.5
+    ],
+    [
+     "step_grass",
+     2.26,
+     0.5
+    ],
+    [
+     "ui_confirm",
+     0.16,
+     0.9
+    ],
+    [
+     "thud",
+     2.72,
+     1.0
+    ],
+    [
+     "crowd_gasp",
+     2.77,
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "2008",
+     "pos": [
+      0,
+      -6.0,
+      10.4
+     ],
+     "show": 0.16,
+     "size": 2.0,
+     "color": "#facc15",
+     "hide": 2.57
+    }
+   ],
+   "props": [
+    {
+     "prop": "leg_scan",
+     "pos": [
+      0.8,
+      -1.2,
+      0
+     ],
+     "name": "leg_scan",
+     "show": 2.57,
+     "path": [
+      [
+       0,
+       0.8,
+       -1.2,
+       0,
+       0,
+       0,
+       0.9
+      ],
+      [
+       2.57,
+       0.8,
+       -1.2,
+       0,
+       7.0,
+       0,
+       0.9
+      ],
+      [
+       2.73,
+       0.8,
+       -1.2,
+       0,
+       0.0,
+       0,
+       0.9
+      ],
+      [
+       4.21,
+       0.8,
+       -1.2,
+       0,
+       0,
+       0,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.6,
+      0.0,
+      -1.5
+     ],
+     "size": [
+      8.0,
+      3,
+      11.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -0.2,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      12.0,
+      3,
+      14.0
+     ]
+    }
+   ],
+   "words_at": 0.9
+  },
+  {
+   "text": "So, can you win on one leg?",
+   "set": "tw_sea",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tig": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "tig",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rleg.swing": 34,
+      "rleg.raise": 6,
+      "torso.roll": -6,
+      "arms.swing": [
+       20,
+       20
+      ],
+      "arms.raise": [
+       26,
+       26
+      ],
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "tig",
+     "do": "look",
+     "at": 0.6,
+     "turn": 0,
+     "nod": -2
+    },
+    {
+     "who": "tig",
+     "do": "face",
+     "at": 0.6,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.716,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.6,
+     "amount": 0.14,
+     "punch_amount": 0.08
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "ON ONE LEG?",
+     "pos": [
+      0,
+      -5.0,
+      9.6
+     ],
+     "show": 0.55,
+     "size": 0.84,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.6,
+     1.0
+    ],
+    [
+     "rise",
+     0.05,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.0,
+      -1.6
+     ],
+     "size": [
+      8.6,
+      3,
+      11.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  }
+ ]
+}
