@@ -17,6 +17,7 @@ HEAVY = [dict(p, **{"torso.pitch": 34, "head.nod": -34, "torso.roll": p["torso.r
 # 0 the hook: one man, one gigantic pool
 b = B("In this town, a man is swimming in an Olympic race.", OLY)
 swim(b, "eric", CRAWL, (0, -27), (0, -15.5), 0.24, "furious", wash=1.3, loud=0.5)
+b.d["props"] = [p for p in b.d["props"] if p.get("name") != "sign"]                                # room for the big words
 SS.splash(b, 0.02, 3.6, -29.5, 1.1)
 SS.splash(b, 0.3, -3.6, -28.5, 1.0)
 b.sfx("crowd_cheer", 0, 0.5).shot(0, (0, -20.5, -4.8, 7.4, 9, 8.6), 0.52, 0, "chest").shot(b.w(7, -0.03), (0, -17.5, -2.4, 6.2, 5, 5.0), 0.42, 24, "ground")
@@ -28,7 +29,7 @@ b = B("His name is Eric.", OLY)
 n = b.w(3)
 swim(b, "eric", TREAD, (0, -10), None, 0.34, "happy", depth=2.5)
 b.do("eric", "face", n, face="joy")
-b.sign("ERIC", (0, -10, 6.4), n, size=1.1, color=GOLD).sfx("ding", n, 0.7).shot(0, (0, -10, -3.2, 6.0, 4, 8.4), 0.6, 0, "chest", punch=n)
+b.sign("ERIC", (0, -10, 6.4), n, size=1.1, color=GOLD).sfx("ding", n, 0.7).shot(0, (0, -10, -3.9, 6.0, 4, 8.8), 0.6, 0, "chest", punch=n)
 b = B("A year ago, he couldn't swim.", HOTEL)
 c = b.w(4)
 swim(b, "shorts", FLAP, (0, -8.6), (0, -8.0), 0.16, "terror", wash=1.3, loud=0.4, depth=2.6)
@@ -218,7 +219,7 @@ pose(b, "boss", t, {"larm.swing": 40, "larm.raise": 60, "rarm.swing": 160, "rarm
 for i, (who, xx, y) in enumerate((("kid1", 0.4, -0.4), ("kid2", -2.8, 0.4), ("kid3", -6.0, -0.4))):
     put(b, who, xx, y, 0, "happy")
     cheer(b, who, t + 0.07 * i, i)
-b.sfx("ref_whistle", c - 0.05, 0.7).sfx("crowd_cheer", t, 0.5).shot(0, (4.0, 0.4, -1.6, 6.0, 3, 9.2), 0.6, 0, "chest").shot(b.w(6, -0.03), (-0.7, 0, -1.4, 14.2, 3, 9.0), 0.54, 0, "chest")
+b.sfx("ref_whistle", c - 0.05, 0.7).sfx("crowd_cheer", t, 0.5).shot(0, (4.0, 0.4, -1.6, 6.0, 3, 9.2), 0.6, 0, "chest").shot(b.w(6, -0.03), (-0.7, 0, -3.4, 14.2, 3, 10.0), 0.54, 0, "chest")
 b = B("Eric Moussambani. Sydney, two thousand.", OLY)
 y = b.w(2)
 b.prop("eric_board", (0, -4 + 2.4, 0), name="board")

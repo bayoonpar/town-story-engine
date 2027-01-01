@@ -53,7 +53,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": -0.144,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 76,
       "head.nod": -58,
@@ -69,7 +69,8 @@
       ],
       "torso.roll": 14
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "eric",
@@ -392,16 +393,6 @@
        -0.25
       ]
      ]
-    },
-    {
-     "prop": "sydney_sign",
-     "pos": [
-      0,
-      -111.5,
-      20.0
-     ],
-     "name": "sign",
-     "scale": 0.72
     },
     {
      "prop": "oly_roof",
@@ -891,7 +882,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": -0.156,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 76,
       "head.nod": -58,
@@ -907,7 +898,8 @@
       ],
       "torso.roll": 14
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "eric",
@@ -1406,7 +1398,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": -0.204,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        58,
@@ -1422,7 +1414,8 @@
       ],
       "head.nod": -6
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "eric",
@@ -1719,12 +1712,12 @@
      "pos": [
       0,
       -10,
-      -3.2
+      -3.9
      ],
      "size": [
       6.0,
       4,
-      8.4
+      8.8
      ]
     }
    ]
@@ -1764,7 +1757,7 @@
     {
      "who": "shorts",
      "do": "pose",
-     "at": -0.096,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        150,
@@ -1777,7 +1770,8 @@
       "head.nod": -10,
       "torso.roll": 7
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "shorts",
@@ -2535,13 +2529,19 @@
     {
      "who": "eric",
      "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "eric",
+     "do": "face",
      "at": 0,
      "face": "happy"
     },
     {
      "who": "eric",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        20,
@@ -2553,7 +2553,8 @@
       ]
      },
      "keep": true,
-     "face": "happy"
+     "face": "happy",
+     "now": true
     },
     {
      "who": "eric",
@@ -3230,7 +3231,7 @@
     {
      "who": "shorts",
      "do": "pose",
-     "at": -0.18,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 50,
       "head.nod": -46,
@@ -3246,7 +3247,8 @@
       ],
       "torso.roll": 11.200000000000001
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "shorts",
@@ -3805,12 +3807,13 @@
     {
      "who": "shorts",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "lleg.swing": -28,
       "rleg.swing": 28
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "shorts",
@@ -4041,13 +4044,19 @@
     {
      "who": "shorts",
      "do": "face",
+     "at": 0.0,
+     "face": "shock"
+    },
+    {
+     "who": "shorts",
+     "do": "face",
      "at": 0,
      "face": "shock"
     },
     {
      "who": "shorts",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        40,
@@ -4059,7 +4068,8 @@
       ]
      },
      "keep": true,
-     "face": "shock"
+     "face": "shock",
+     "now": true
     },
     {
      "who": "shorts",
@@ -4452,13 +4462,19 @@
     {
      "who": "coach",
      "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "coach",
+     "do": "face",
      "at": 0,
      "face": "happy"
     },
     {
      "who": "coach",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        70,
@@ -4470,7 +4486,8 @@
       ]
      },
      "keep": true,
-     "face": "happy"
+     "face": "happy",
+     "now": true
     },
     {
      "who": "shorts",
@@ -4874,7 +4891,8 @@
       "lleg.swing": -28,
       "rleg.swing": 28
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "lred",
@@ -5215,8 +5233,26 @@
    "do": [
     {
      "who": "lred",
+     "do": "face",
+     "at": 0.0,
+     "face": "smug"
+    },
+    {
+     "who": "eric",
+     "do": "face",
+     "at": 0.0,
+     "face": "worried"
+    },
+    {
+     "who": "lblue",
+     "do": "face",
+     "at": 0.0,
+     "face": "smug"
+    },
+    {
+     "who": "lred",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        6,
@@ -5233,7 +5269,8 @@
       "torso.pitch": 0
      },
      "keep": true,
-     "face": "smug"
+     "face": "smug",
+     "now": true
     },
     {
      "who": "lred",
@@ -5254,7 +5291,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        6,
@@ -5271,7 +5308,8 @@
       "torso.pitch": 0
      },
      "keep": true,
-     "face": "worried"
+     "face": "worried",
+     "now": true
     },
     {
      "who": "eric",
@@ -5292,7 +5330,7 @@
     {
      "who": "lblue",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        6,
@@ -5309,7 +5347,8 @@
       "torso.pitch": 0
      },
      "keep": true,
-     "face": "smug"
+     "face": "smug",
+     "now": true
     },
     {
      "who": "lblue",
@@ -5481,8 +5520,26 @@
    "do": [
     {
      "who": "lred",
+     "do": "face",
+     "at": 0.0,
+     "face": "grin"
+    },
+    {
+     "who": "lblue",
+     "do": "face",
+     "at": 0.0,
+     "face": "grin"
+    },
+    {
+     "who": "eric",
+     "do": "face",
+     "at": 0.0,
+     "face": "worried"
+    },
+    {
+     "who": "lred",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 52,
       "arms.swing": [
@@ -5494,7 +5551,8 @@
       "rleg.swing": -12
      },
      "keep": true,
-     "face": "grin"
+     "face": "grin",
+     "now": true
     },
     {
      "who": "lred",
@@ -5546,7 +5604,7 @@
     {
      "who": "lblue",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 52,
       "arms.swing": [
@@ -5558,7 +5616,8 @@
       "rleg.swing": -12
      },
      "keep": true,
-     "face": "grin"
+     "face": "grin",
+     "now": true
     },
     {
      "who": "lblue",
@@ -5610,7 +5669,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 52,
       "arms.swing": [
@@ -5622,7 +5681,8 @@
       "rleg.swing": -12
      },
      "keep": true,
-     "face": "worried"
+     "face": "worried",
+     "now": true
     },
     {
      "who": "eric",
@@ -5926,7 +5986,7 @@
     {
      "who": "lred",
      "do": "pose",
-     "at": -0.204,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        58,
@@ -5942,7 +6002,8 @@
       ],
       "head.nod": -6
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "lred",
@@ -6001,7 +6062,7 @@
     {
      "who": "lblue",
      "do": "pose",
-     "at": -0.204,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        58,
@@ -6017,7 +6078,8 @@
       ],
       "head.nod": -6
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "lblue",
@@ -6375,8 +6437,14 @@
    "do": [
     {
      "who": "eric",
+     "do": "face",
+     "at": 0.0,
+     "face": "worried"
+    },
+    {
+     "who": "eric",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        6,
@@ -6393,7 +6461,8 @@
       "torso.pitch": 0
      },
      "keep": true,
-     "face": "worried"
+     "face": "worried",
+     "now": true
     },
     {
      "who": "eric",
@@ -6599,8 +6668,14 @@
    "do": [
     {
      "who": "eric",
+     "do": "face",
+     "at": 0.0,
+     "face": "furious"
+    },
+    {
+     "who": "eric",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 52,
       "arms.swing": [
@@ -6612,7 +6687,8 @@
       "rleg.swing": -12
      },
      "keep": true,
-     "face": "furious"
+     "face": "furious",
+     "now": true
     },
     {
      "who": "eric",
@@ -6865,7 +6941,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": -0.12,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 76,
       "head.nod": -58,
@@ -6881,7 +6957,8 @@
       ],
       "torso.roll": 14
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "eric",
@@ -7320,7 +7397,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": -0.192,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 50,
       "head.nod": -46,
@@ -7336,7 +7413,8 @@
       ],
       "torso.roll": 11.200000000000001
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "eric",
@@ -7854,8 +7932,14 @@
    "do": [
     {
      "who": "eric",
+     "do": "face",
+     "at": 0.0,
+     "face": "worried"
+    },
+    {
+     "who": "eric",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 20,
       "arms.swing": [
@@ -7872,7 +7956,8 @@
       ]
      },
      "keep": true,
-     "face": "worried"
+     "face": "worried",
+     "now": true
     },
     {
      "who": "eric",
@@ -8367,7 +8452,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": -0.24,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 50,
       "head.nod": -46,
@@ -8383,7 +8468,8 @@
       ],
       "torso.roll": 11.200000000000001
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "eric",
@@ -8684,7 +8770,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": -0.33,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 34,
       "head.nod": -34,
@@ -8700,7 +8786,8 @@
       ],
       "torso.roll": 14
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "eric",
@@ -9880,7 +9967,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": -0.18,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 50,
       "head.nod": -46,
@@ -9896,7 +9983,8 @@
       ],
       "torso.roll": 11.200000000000001
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "eric",
@@ -10205,6 +10293,12 @@
     {
      "who": "eric",
      "do": "face",
+     "at": 0.0,
+     "face": "dizzy"
+    },
+    {
+     "who": "eric",
+     "do": "face",
      "at": 0,
      "face": "pain"
     },
@@ -10221,7 +10315,8 @@
       "head.nod": -14
      },
      "keep": true,
-     "face": "dizzy"
+     "face": "dizzy",
+     "now": true
     },
     {
      "who": "eric",
@@ -10484,13 +10579,19 @@
     {
      "who": "eric",
      "do": "face",
+     "at": 0.0,
+     "face": "shock"
+    },
+    {
+     "who": "eric",
+     "do": "face",
      "at": 0,
      "face": "shock"
     },
     {
      "who": "eric",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "arms.swing": [
        20,
@@ -10502,7 +10603,8 @@
       ]
      },
      "keep": true,
-     "face": "shock"
+     "face": "shock",
+     "now": true
     },
     {
      "who": "eric",
@@ -10787,7 +10889,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": -0.132,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 76,
       "head.nod": -58,
@@ -10803,7 +10905,8 @@
       ],
       "torso.roll": 14
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "eric",
@@ -11236,7 +11339,7 @@
     {
      "who": "eric",
      "do": "pose",
-     "at": -0.084,
+     "at": 0.0,
      "pose": {
       "torso.pitch": 76,
       "head.nod": -58,
@@ -11252,7 +11355,8 @@
       ],
       "torso.roll": 14
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "eric",
@@ -11993,7 +12097,7 @@
     {
      "at": 1.04,
      "on": "prop:spot1",
-     "size": 0.355,
+     "size": 0.394,
      "az": 0,
      "height": "chest",
      "world_az": true
@@ -12121,12 +12225,12 @@
      "pos": [
       -0.7,
       0,
-      -1.4
+      -3.4
      ],
      "size": [
       14.2,
       3,
-      9.0
+      10.0
      ]
     }
    ]
@@ -12149,19 +12253,26 @@
     {
      "who": "eric",
      "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "eric",
+     "do": "face",
      "at": 0,
      "face": "happy"
     },
     {
      "who": "eric",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "rarm.swing": 160,
       "rarm.raise": 20
      },
      "keep": true,
-     "face": "happy"
+     "face": "happy",
+     "now": true
     },
     {
      "who": "eric",
@@ -12488,7 +12599,7 @@
     {
      "who": "runner",
      "do": "pose",
-     "at": 0,
+     "at": 0.0,
      "pose": {
       "lleg.swing": -46,
       "rleg.swing": 46,
@@ -12496,7 +12607,8 @@
       "rarm.swing": -55.199999999999996,
       "torso.pitch": 9
      },
-     "keep": true
+     "keep": true,
+     "now": true
     },
     {
      "who": "runner",

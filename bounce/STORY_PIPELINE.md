@@ -593,6 +593,7 @@ Have 10 GB free (`df -h .`) before a `final`. A full disk cuts pictures short: r
 - **Props:** `africa_map` + `map_pin`, `swim_trunks`, `swim_goggles`, `run_shoes`, `time_board`, `then_now`, `eric_board` (write a new board for a new name with `_board`).
 - **Characters** (`tools/true_cast2.py`): `eric`, `eric_shorts`, `eric_coach`, `lane_red`, `lane_blue`, `pool_coach`, `team_1` to `team_3`, `bare_runner`.
 - **Staging helpers** (`tools/true_stage2.py`): `B` adds water, roof and sign (`roof=False`, or `roof=5` = gone from word 5, for a view from high up), `swim`, `on_block`, `dive`, `cheer`, `drop_pin`.
+- A pose at the start of a scene: `finish` marks it `"now": true`, so nobody stands up first and then snaps into it. Any plan can use `"now": true` on a `pose`.
 - Dark brown skin: use #8D5A3B or lighter, or the face gets hard to read on a phone.
 - **Example:** `examples/true2`.
 

@@ -83,6 +83,13 @@ def drop_pin(b, at, t):
 
 def finish(**kw):
     for bt in SS.plan_writer.beats:
+        first = []
+        for k in bt.get("do", []):                                # already in the pose on the first frame, not standing up first
+            if k["do"] == "pose" and not isinstance(k["at"], str) and k["at"] <= 0.001:
+                k["at"], k["now"] = 0.0, True
+                if k.get("face"):
+                    first.append({"who": k["who"], "do": "face", "at": 0.0, "face": k["face"]})
+        bt["do"] = first + bt.get("do", [])
         for p in bt.get("props", []):
             if p.get("path") and p["path"][0][0] < 0:
                 p["path"] = [k for k in p["path"] if k[0] >= 0]
