@@ -20,19 +20,23 @@ FALL = ({"arms.swing": [170, 130], "arms.raise": [-20, 30], "legs.swing": [40, -
 cycle(b, "tig", FALL, 0.56, q + 0.1, 0.15, "scream")
 b.do("tig", "glide", 0.48, to=[0, 1.9], dur=0.16)
 CUT = 0.98
-Z = [(0.62, 48), (CUT, 39.0), (n - 0.02, 21.5), (q + 0.1, 0.0)]
-for (a0, z0), (a1, z1) in zip(Z, Z[1:]):
-    b.do("tig", "sink", a0, to=-z1, dur=a1 - a0)
-pose(b, "tig", q + 0.1, {"legs.swing": [84, 84], "legs.raise": [8, 8], "torso.pitch": 14, "arms.swing": [-10, -10], "arms.raise": [20, 20], "head.nod": 20, "torso.roll": 0}, "sad")
-b.do("tig", "sink", q + 0.14, to=1.75, dur=0.1)
+CUT2 = round((CUT + n) / 2, 3)
+Z = [(0.62, 48), (CUT, 38.5), (CUT2, 23.5), (n, 13.5), (q + 0.1, 0.0)]
+for (a0, z0), (a1, z1) in zip(Z, Z[1:]):                                     # small steps: an even fall, no slowing down
+    m = max(1, round((a1 - a0) / 0.1))
+    for i in range(m):
+        b.do("tig", "sink", round(a0 + (a1 - a0) * i / m, 3), to=round(-(z0 + (z1 - z0) * (i + 1) / m), 2), dur=round((a1 - a0) / m, 3))
+pose(b, "tig", q + 0.1, {"legs.swing": [84, 84], "legs.raise": [8, 8], "torso.pitch": 14, "arms.swing": [-10, -10], "arms.raise": [20, 20], "head.nod": -6, "torso.roll": 0}, "sad")
+b.do("tig", "sink", q + 0.14, to=0.55, dur=0.1)
 b.do("tig", "glide", n, to=[0, 3.0], dur=q + 0.1 - n)
 P = [[0, 0, -0.5, 0, 53.4, 0, 0.8], [0.5, 0, -0.5, 0, 53.4, 0, 0.8], [0.66, 2.2, 1.8, 0, 52.6, 30, 0.8]] + [[round(a, 3), 2.9, 1.9, 0, z + 3, 60 + 220 * i, 0.8] for i, (a, z) in enumerate(Z[1:])]
 b.prop("us_cup", (0, -0.5, 53.4), name="us_cup", scale=0.8, path=P, hide=round(q + 0.1, 3))
 b.sign("WORLD RANKING", (0, 0.6, 9.5), n, None, 0.72, GOLD)
 b.sfx("crowd_cheer", 0.0, 0.5).sfx("whoosh", 0.45, 1.0).sfx("crowd_gasp", 0.6, 0.9).sfx("whoosh", f, 0.8).sfx("whoosh", n - 0.1, 0.9).sfx("thud", q + 0.1, 1.0).sfx("ui_error", e, 0.9)
 see(b, 0, 0, 9.0, 13.6, z=43.3, size=0.82, kick=0.55)
-see(b, CUT, 0, 9.6, 15.0, z=21.0, size=0.92, height=31.0)
-see(b, n, 0, 10.4, 16.0, z=-4.6, size=0.9, height=5.5, kick=q + 0.1, punch=e)
+see(b, CUT, 0, 9.6, 15.0, z=22.5, size=0.92, height=31.0)
+see(b, CUT2, 0, 9.6, 15.0, z=9.5, size=0.92, height=18.0)
+see(b, n, 0, 10.4, 16.0, z=-6.6, size=0.9, height=5.5, kick=q + 0.1, punch=e)
 b = B("It's twenty seventeen.", CLINIC)
 t = T(b, "twenty")
 still(b, "exam_bed", 3.6, -4.2, yaw=90)
@@ -285,5 +289,5 @@ t = T(b, "this")
 b.sign("3. AGE 43", (-1.6, -1.5, 11.0), t - 0.1, None, 1.0, LIME).sfx("ding", t, 1.0).sfx("crowd_cheer", t, 0.7)
 see(b, 0, 0, 13.6, 14.4, z=-1.8, size=0.84, punch=t)
 
-words_at(0.77, {0: [[0, 0.77], [0.95, 0.43], [2.3, 0.76]], 2: 0.91, 4: 0.91, 7: 0.9, 10: 0.89, 12: 0.89, 13: 0.89, 14: 0.89, 18: 0.89, 23: [[0, 0.79], [1.9, 0.9]], 26: 0.84})
+words_at(0.77, {0: [[0, 0.77], [0.95, 0.43], [2.3, 0.91]], 2: 0.91, 4: 0.91, 7: 0.9, 10: 0.89, 12: 0.89, 13: 0.89, 14: 0.89, 18: 0.89, 23: [[0, 0.79], [1.9, 0.9]], 26: 0.84})
 done(CAST)
