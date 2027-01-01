@@ -1,0 +1,19 @@
+{
+  "name": "dart_vet",
+  "role": "a five time darts champion (blue shirt, silver moustache)",
+  "height": 1.12,
+  "painted": true,
+  "made_by": "tools/littler_cast.py",
+  "body_colors": {
+    "head": "#F2C6A8",
+    "torso": "#F2C6A8",
+    "left_arm": "#F2C6A8",
+    "right_arm": "#F2C6A8",
+    "left_leg": "#F2C6A8",
+    "right_leg": "#F2C6A8"
+  },
+  "accessories": [
+    15280099803,
+    86095903432829
+  ]
+}

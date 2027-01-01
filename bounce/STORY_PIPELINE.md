@@ -605,6 +605,18 @@ Plan: `examples/leicester/make_plan.py`. Kit: `render/leicester_kit.py`. People:
 - People: `pia` (5) and `bo` (3) join `benny`, `danny`, `tansy` in the purple team; `skate_last`, `skate_1` to `skate_4`.
 - Use `bump()` in the plan (up and down with `sink`) instead of `hop` when the camera is close: a hop's dust balls look like snow.
 
+## One Dart parts (true story of the youngest darts world champion)
+
+Plan: `examples/littler/make_plan.py`. Kit: `render/littler_kit.py`. People: `tools/littler_cast.py`.
+- Set: `dart_hall` (thousands of fans, use it with its own look). Home scenes use `lei_lounge`, the shops `town_lot`, the tease `tennis_court`.
+- Boards: `dart_wall` (the big stage), `home_board`, `toy_stand` (at home), `toy_board` (from the shop). In the plan: `spot(20, "treble")` gives a place on a board, `throw(b, WALL, t, spot(...))` makes a dart hit it at time t, `stuck(...)` leaves one in, `close(...)` films it straight on. `stop=0.9` is slow motion: the dart never arrives.
+- Things: `dart`, `dart_held` (hand), `score_00` to `score_73`, `dart_arch` (the walk-on), `flames`, `fans_180`, `school_banner`, `pound_shop`, `kebab_shop`, `kebab` (hand), `luke_board` (the reveal, z 3.4), `home_suitcase`, `home_ticket`.
+- People: `luke` (16 and 17), `luke_six`, `luke_baby` (make them small with `size`), `dart_rival`, `dart_vet`, `dart_pro`, `racket_girl`.
+- A frame that starts below the floor (negative z) must not be filmed from `"ground"` in a room: the camera then jumps to the side.
+- The last colour step (`tools/grade.py`) turns warm brown hair ginger: give brown hair a muted tint (like `#5f4a3b`) and check it on a graded picture.
+- The spoken word sits at about 60% of the height: keep faces above 52% or below 64%.
+- Repainted somebody? Finished scenes are only redrawn when their staging changes: put `TSE_REDO=1` in front of the final.
+
 ## Golf 1913 parts (true story "The Boy Who Carried the Bags")
 
 - **Characters** (`tools/ouimet_cast.py`): `harry` and `ted` (champions: play them at size 3.4, eighteen studs high), `francis`, `eddie` (the small caddie: size 0.52). Made-up faces, no badges.

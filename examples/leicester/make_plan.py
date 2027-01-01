@@ -406,10 +406,10 @@ b.shot(0, (0, -5, -2.6, 14.8, 5, 16.6), 0.72, 0, "ground", amount=0.05).shot(y -
 b = B("But how do you win Olympic gold from last place?", RINK)
 g, l = b.w(6), b.w(8)
 b.prop("gold_medal", (-9.0, -5.6, 0), name="medal", yaw=0, path=[[0, -9.0, -5.6, 0, 3.4, 0, 1.0], [g, -9.0, -5.6, 0, 3.4, 0, 1.0], [g + 0.1, -9.0, -5.6, 0, 3.6, 0, 1.4], [g + 0.22, -9.0, -5.6, 0, 3.4, 0, 1.2], [b.end + 0.1, -9.0, -5.6, 20, 3.4, 0, 1.2]])
-for i, (n, x, yy) in enumerate((("skate_1", 3.0, -1.0), ("skate_2", 6.4, 1.6), ("skate_3", -0.6, 1.8), ("skate_4", 9.6, -1.2))):
-    b.at(**{n: (x, yy, -78)}).do(n, "glide", 0, to=[x - 16, yy], dur=max(1.6, g + 0.4)).do(n, "face", 0, face="grin")
+for i, (n, x, yy) in enumerate((("skate_1", 3.0, -1.0), ("skate_2", 6.8, 2.4), ("skate_3", -0.6, 1.8), ("skate_4", 9.6, -1.2))):
+    b.at(**{n: (x, yy, 78)}).do(n, "glide", 0, to=[x - 16, yy], dur=max(1.6, g + 0.4)).do(n, "face", 0, face="grin")
     cycle(b, n, SKATE if i % 2 else SKATE[::-1], 0.05 * i, g + 0.4, 0.26, "grin")
-b.at(skate_last=(22.0, 1.0, -30)).do("skate_last", "glide", 0, to=[12.0, 1.0], dur=b.end)
+b.at(skate_last=(22.0, 1.0, 30)).do("skate_last", "glide", 0, to=[12.0, 1.0], dur=b.end)
 cycle(b, "skate_last", WOBBLE, 0, None, 0.3, "worried")
 b.sfx("ice_knock", 0.05, 0.5).sfx("whoosh", 0.05, 0.8).sfx("whoosh", 0.5, 0.6).sfx("sparkle", g, 1.0).sfx("squeak", l, 0.7).sfx("ui_question", l + 0.3, 0.8)
 b.shot(0, (0, 0, 0, 12.4, 6, 8.0), 0.62, 0, "ground").shot(g - 0.05, (-9.0, -5.4, 2.4, 7.4, 2, 9.6), 0.6, 0, punch=g).shot(l - 0.05, "skate_last", 0.5, 0, "chest", amount=0.2, follow=True)

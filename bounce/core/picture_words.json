@@ -464,7 +464,8 @@
     "set:lei_lounge",
     "prop:flight_ticket",
     "prop:rule_screen",
-    "prop:team_house"
+    "prop:team_house",
+    "prop:home_ticket"
    ]
   },
   {
@@ -746,7 +747,8 @@
     "set:foot_gate",
     "set:tennis_court",
     "set:tennis_white",
-    "set:true_olympic"
+    "set:true_olympic",
+    "set:dart_hall"
    ]
   },
   {
@@ -1484,7 +1486,8 @@
     "prop:school_mini",
     "set:school_front",
     "set:school_hall",
-    "set:cafeteria"
+    "set:cafeteria",
+    "prop:school_banner"
    ]
   },
   {

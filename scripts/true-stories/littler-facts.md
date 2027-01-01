@@ -1,0 +1,18 @@
+# One Dart: what is true, and where it comes from
+
+Everything in this story happened to Luke Littler. Nothing is magic. The people are made-up blocky characters: no real face, no sponsor, no nickname, and the players he beat are not named.
+Checked in web search summaries, not the full articles.
+
+| The line | The fact | Sources |
+|---|---|---|
+| "He's one and a half. He gets a toy dartboard from a pound shop." | Magnetic board from a pound shop at 18 months | [Euronews](https://www.euronews.com/2024/01/03/who-is-luke-littler-5-things-you-didnt-know-about-the-16-year-old-darts-prodigy), [Darts News](https://dartsnews.com/pdc/luke-littler-reveals-he-threw-his-first-darts-at-the-age-of-one-and-a-half-in-a-nappy) |
+| "At six, he hits one hundred and eighty." | First 180 at about six | [Wikipedia](https://en.wikipedia.org/wiki/Luke_Littler), his own words in an interview |
+| "The biggest darts show on earth. His first time ever." | His first World Championship, December 2023, aged 16 | [Sky Sports](https://www.skysports.com/darts/story-telling/12288/13041979/luke-littler-how-teenage-sensation-took-2024-world-darts-championship-by-storm-at-alexandra-palace), [Sportsmole](https://www.sportsmole.co.uk/darts/news/littler-thrashes-kist-in-remarkable-world-championship-debut_531838.html), [Wikipedia](https://en.wikipedia.org/wiki/Luke_Littler) |
+| "You've got school in the morning!" | The crowd sang it after his first win | [GB News](https://gbnews.com/sport/other-sport/world-darts-championship-crowd-luke-littler-chant-ally-pally), [Darts News](https://dartsnews.com/pdc/its-just-all-darts-darts-darts-for-me-luke-littler-denies-he-has-school-in-the-morning-after-viral-ally-pally-chant) |
+| "So he has a kebab." | He celebrated with a kebab | [Yahoo Sport](https://uk.sports.yahoo.com/news/luke-littler-kebab-loving-teenager-151635969.html), [ITV](https://itv.com/news/granada/2023-12-22/luke-littler-on-his-record-breaking-win-playing-darts-as-a-toddler-and-kebabs) |
+| "He even beats a five time champion." | 4-1 in the last 16 | [Flashscore](https://www.flashscore.com/news/darts-pdc-world-championship-teenager-littler-stuns-van-barneveld-to-reach-world-championship-quarters/O6tK972c), [NOS](https://nos.nl/artikel/2503308-van-barneveld-op-wk-hard-onderuit-tegen-wonderkind-littler-4-1) |
+| "One dart to go five two up. He misses. And he loses. Seven four." | Leading 4-2, he missed double 2 for 5-2 and lost the 2024 final 7-4 | [Sky Sports](https://www.skysports.com/darts/news/12288/13041260/world-darts-championship-luke-littlers-dreams-ended-by-luke-humphries-in-sensational-final), [Eurosport](https://www.eurosport.com/darts/luke-humphries-comes-from-behind-to-beat-teenage-sensation-luke-littler-to-win-first-pdc-world-darts_sto9942610/story.shtml) |
+| "Four nil! He wins. At seventeen. The youngest darts world champion ever." | Led the 2025 final 4-0 and won it 7-3 on 3 January 2025 | [Sky Sports](https://www.skysports.com/darts/news/12288/13283242/littler-crushes-mvg-to-become-youngest-world-darts-champion), [RTE](https://www.rte.ie/sport/darts/2025/0103/1489035-teen-littler-beats-van-gerwen-to-become-world-champion) |
+| "a tennis trophy with your flight home already booked?" | Emma Raducanu's flight was booked for the end of qualifying at the 2021 US Open (the next story?) | [Eurosport](https://www.eurosport.co.uk/tennis/us-open/2021/us-open-2021-emma-raducanu-says-her-flights-were-booked-at-the-end-of-qualifying-after-reaching-semi_sto8533024/story.shtml), [Sky Sports](https://skysports.com/tennis/news/32833/12402514/us-open-emma-raducanu-enjoying-the-experience-in-unexpected-run-to-semi-finals) |
+
+Left out on purpose: the toddler bullseye (only one source), how close the miss was in millimetres, prize money.
