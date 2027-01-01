@@ -1,0 +1,322 @@
+"""Writes plan.json for the true story of Francis Ouimet and Eddie Lowery, 1913:  python examples/ouimet/make_plan.py bounce/clips/ouimet"""
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "bounce", "tools"))
+from ouimet_stage import *  # noqa: E402,F401,F403
+
+open_clip(sys.argv[1])
+
+# 0 the hook: giant shoes come down round the smallest kid in town, then the rule falls out of the sky
+b = B("In this town, if you carry the bags, you never get to play. Ever.", LOT, not_shown={"carry": "the big bag hangs on his back the whole time"})
+r, e = b.w(5) + 0.06, b.w(13)
+put(b, "eddie", 0, 1.6, 0, "scream")
+bag(b)
+slam(b, "leg_harry", 3.5, 0.4, 0.05, h=20, out=r - 0.12)
+slam(b, "leg_ted", -3.5, 0.4, 0.42, out=r - 0.12)
+b.do("eddie", "hop", 0.05, face="scream").do("eddie", "hop", 0.44, face="terror")
+pose(b, "eddie", 0.0, "hands_on_head", "scream")
+pose(b, "eddie", r + 0.3, STRAP, "shock").do("eddie", "look", r + 0.35, turn=0, nod=-20).do("eddie", "look", b.w(8, 0.15), turn=0, nod=0).do("eddie", "face", b.w(8), face="worried").do("eddie", "hop", b.w(10), face="cry").do("eddie", "face", e, face="sad")
+slam(b, "rule_board", 0, -2.6, r + 0.2, T=0.3, h=20)
+b.sign("EVER!", (0, -1.2, 12.9), e, size=1.35, color=RED).sfx("ui_error", e, 0.8)
+b.shot(0, (0, 0.6, 0, 6.0, 5, 6.4), 0.66, 0, "ground", kick=0.05).shot(r, (0, -1.6, -5.4, 9.8, 4, 18.4), 0.74, 0, "chest", kick=r + 0.2).shot(b.w(8, 0.1), (0, 1.2, 0, 5.4, 3, 5.6), 0.56, 0, "chest").shot(e - 0.03, (0, -1.6, -5.4, 9.8, 4, 19.4), 0.78, 0, "chest", kick=e)
+
+# 1 two giants
+b = B("Then two giants came to town.", LOT)
+g = b.w(2)
+put(b, "harry", 7.4, -24, 0, "smug"); put(b, "ted", -7.4, -26, 0, "grin")
+stride(b, "harry", (7.4, -15), 0.0, 1.2, 0.3, 26, True, "thud")
+stride(b, "ted", (-7.4, -16), 0.1, 1.3, 0.3, 26, True, "thud")
+for n, x, y, d in (("gus", 5.0, 0.6, 0), ("dot", -5.0, 0.9, 0.1), ("kit", 0.0, 0.2, 0.2)):
+    put(b, n, x, y, 14 if x > 0 else -14, "shock")
+    pose(b, n, g - 0.2 + d, "hands_on_head", "scream").do(n, "hop", 0.3 + d, face="scream").do(n, "hop", 0.95 + d, face="scream")
+b.sfx("crowd_gasp", g, 0.9).shot(0, (0, -10, 0, 23, 8, 24), 0.72, 0, "ground", kick=g).shot(b.w(4), (0, -14, 9, 24, 5, 11), 0.6, 0, "ground")
+
+# 2 five cups, one cup
+b = B("Harry had won the British Open five times.", LOT)
+f = b.w(6)
+put(b, "harry", 0, -12, 0, "smug")
+pose(b, "harry", 0.05, {"arms.swing": [40, 40], "arms.raise": [58, 58]}, "smug").do("harry", "face", f, face="grin")
+for i, x in enumerate((0, 3.7, -3.7, 7.0, -7.0)):
+    pop(b, "gold_cup", x, -8.2, 0, max(0.12, b.w(2)) + (f - b.w(2)) * i / 4.0, 1.15, name="cup%d" % i, sound="ding", loud=0.5 + 0.1 * i)
+b.sign("5", (0, -7.6, 20.6), f, size=3.0, color=GOLD).sfx("crowd_cheer", f, 0.7)
+b.shot(0, (0, -8, 0, 17, 7, 20), 0.66, 0, "ground", punch=f).shot(b.w(4, -0.02), (0, -8, 0, 15, 7, 24), 0.66, 0, "ground", punch=f)
+b = B("Ted won it the year before.", LOT)
+t = b.w(1)
+put(b, "ted", 0, -12, 0, "grin")
+pose(b, "ted", 0.05, {"arms.swing": [150, 150], "arms.raise": [-24, -24]}, "grin")
+pop(b, "gold_cup", 0, -10.2, 20.6, t, 1.9, sound="ding")
+b.sign("LAST YEAR", (0, -5.4, 4.4), b.w(4), size=1.5, color=GOLD)
+b.shot(0, (0, -11, 0, 16, 7, 28), 0.7, 0, "ground", punch=t)
+
+# 4 the town moves its championship: June becomes September
+b = B("The town moved its whole championship, just so they could play.", LOT)
+c = b.w(6)
+P = [[0, 5.5, -3.2, 0, 0, 0, 0.92], [round(c, 3), -1.2, -3.2, 0, 0, 0, 0.92], [round(b.end + 0.1, 3), -1.6, -3.2, 0, 0, 0, 0.92]]
+b.prop("green_slab", (5.5, -3.2, 0), name="championship", scale=0.92, path=P)
+for n, x, y, d in (("gus", 1.6, 1.4, 0), ("kit", 5.4, 1.7, 0.12), ("max", 9.0, 1.3, 0.05)):
+    put(b, n, x, y, 90, "furious")
+    pose(b, n, 0, {"arms.swing": [92, 92], "torso.pitch": 26}, "furious")
+    stride(b, n, (x - 6.6, y), 0.0, c, 0.2, 30, False, "step_grass")
+    pose(b, n, 0.02, {"arms.swing": [92, 92], "torso.pitch": 26})
+b.prop("calendar_june", (0, -9, 0), name="june", scale=1.15, hide=round(c, 3))
+pop(b, "calendar_sept", 0, -9, 0, c, 1.15, sound="ui_maximize")
+put(b, "harry", 9.0, -22, 20, "smug"); put(b, "ted", -9.0, -22, -20, "smug")
+b.do("harry", "face", c + 0.1, face="joy").do("ted", "face", c + 0.1, face="joy")
+pose(b, "harry", c + 0.1, UPS, "joy"); pose(b, "ted", c + 0.2, UPS, "joy")
+b.sfx("ui_scratch", 0.1, 0.7).sfx("ui_scratch", 0.6, 0.7).sfx("thud", c, 0.8).fx("dust", c, 2, -1, 0.3, 0.6)
+b.shot(0, (0, -4, 0, 13, 7, 13), 0.62, 0, "ground").shot(c - 0.04, (0, -13, 0, 21, 8, 25), 0.66, 0, "ground", punch=c + 0.1)
+
+# 5 twist one: the bag boy walks out
+b = B("And then the boy from across the street walked out to face them.", LOT, not_shown={"street": "the houses across the path are the other side of the street"})
+s = b.w(8)
+b.prop("house_mini", (3.0, -16.0, 0), name="house_mini", scale=0.8, hide=round(s - 0.03, 3))
+put(b, "francis", 3.0, -7.6, 0, "happy")
+b.do("francis", "walk", 0.05, to=[0.6, -2.0])
+b.sfx("door_open", 0.0, 0.8).sfx("rise", b.w(2), 0.6)
+put(b, "harry", 7.4, -13, 25, "shock"); put(b, "ted", -7.4, -13, -25, "shock")
+for n in ("harry", "ted"):
+    b.do(n, "hide", 0).do(n, "show", s - 0.03).do(n, "look", s, turn=0, nod=26)
+b.shot(0, (2.0, -6.5, 0, 9.0, 8, 9.6), 0.62, 0, "chest").shot(s - 0.03, (0.4, -7, 0, 17, 9, 22), 0.68, 0, "ground", kick=b.w(11))
+b = B("Francis.", LOT)
+put(b, "francis", 0, 0, 0, "happy")
+pose(b, "francis", 0.02, HIPS, "smug").do("francis", "face", 0.05, face="smug")
+b.sign("FRANCIS", (0, -0.8, 7.2), 0.03, size=0.72, color=GOLD).sfx("ui_confirm", 0.03, 0.9).shot(0, (0, 0, 1.6, 5.0, 3, 6.0), 0.62, 0, "chest", punch=0.08)
+b = B("He used to carry the bags.", CLUB)
+put(b, "francis", 4.6, 0.6, 70, "worried")
+b.d["sizes"] = {"francis": 0.72}
+stride(b, "francis", (0.4, 0.9), 0.0, b.end, 0.17, 26, False, "step_concrete")
+pose(b, "francis", 0.0, {"torso.pitch": 20, "arms.swing": [40, 40]}, "worried")
+bag(b, "francis", 1.05)
+b.d["props"].append(dict(b.d["props"][-1], name="bag_two", yaw=0, scale=0.92, z=0.5))
+put(b, "boss1", -3.4, -1.4, -30, "smug")
+pose(b, "boss1", 0.1, {"rarm.swing": 88, "larm.swing": 0}, "smug")
+b.sfx("ui_question", b.w(3), 0.5).shot(0, (0.8, 0, 0, 9.4, 4, 7.6), 0.62, 0, "ground")
+
+# 8 who carries his bag?
+b = B("But who would carry his? His caddie dropped out.")
+q, d = b.w(4), b.w(7)
+b.prop("golf_bag", (-0.2, 0.2, 0), name="bag", scale=0.8, path=[[0, -0.2, 0.2, 0, 0, 0, 0.8], [round(d, 3), -0.2, 0.2, 0, 0, 0, 0.8], [round(d + 0.18, 3), -0.2, 0.8, 0, 0.6, 78, 0.8], [round(b.end + 0.2, 3), -0.2, 0.8, 0, 0.6, 80, 0.8]])
+put(b, "francis", 2.6, 0, 20, "worried").do("francis", "look", 0.1, turn=20, nod=0).do("francis", "face", d, face="shock")
+pose(b, "francis", q, "shrug", "worried"); pose(b, "francis", d + 0.1, "hands_on_head", "shock")
+put(b, "lad", -2.8, -0.4, -20, "blank")
+pose(b, "lad", 0.1, "arms_crossed", "blank")
+b.do("lad", "turn", q - 0.05, yaw=75)
+stride(b, "lad", (-9.5, 0.4), q + 0.1, b.end + 0.1, 0.17, 30, True, "step_grass")
+b.sign("?", (1.0, -1.0, 8.2), b.w(1), q + 0.25, 2.0, GOLD).sfx("ui_question", b.w(1), 0.8).sfx("bodyfall", d + 0.18, 0.9).sfx("ui_drop", d, 0.8)
+b.shot(0, (0, 0, 0, 9.0, 4, 8.4), 0.62, 0, "ground").shot(q, (0, 0, 0, 9.4, 4, 7.0), 0.6, 0, "chest", punch=d + 0.12)
+
+# 9 the little brother
+b = B("So his caddie's little brother skipped school,", SCHOOL, life=(2, 1))
+put(b, "eddie", 3.6, 1.4, 62, "joy")
+stride(b, "eddie", (-3.4, 1.6), 0.0, b.end, 0.13, 46, True, "step_concrete")
+put(b, "teacher", 6.6, -1.8, 62, "scream")
+stride(b, "teacher", (1.4, -1.6), 0.0, b.end, 0.17, 36, False, "step_concrete")
+pose(b, "teacher", 0.02, {"arms.swing": [150, 120]}, "scream")
+b.prop("homework", (5, 1.6, 2), name="homework", scale=1.5, path=[[0, 4.6, 1.0, 0, 2.6, 0, 1.5], [0.4, 3.6, 0.6, 90, 5.4, 200, 1.5], [0.95, 2.4, 0.8, 200, 0.2, 360, 1.5], [round(b.end + 0.2, 3), 2.4, 0.8, 200, 0.2, 360, 1.5]])
+b.sfx("bell_ring", 0.0, 0.8).sfx("whoosh", 0.05, 0.6).shot(0, (1.0, 0, 0, 10.5, 5, 8.6), 0.64, 0, "ground").shot(b.w(5), (-1.4, 0.6, 0, 7.0, 4, 6.0), 0.62, 0, "ground")
+b = B("and took the job.")
+t = b.w(3)
+put(b, "eddie", 4.4, 0.6, 60, "joy")
+b.do("eddie", "glide", 0, to=[0.6, 0.6], dur=0.3).do("eddie", "turn", 0.3, yaw=0)
+pose(b, "eddie", 0, {"arms.swing": [120, 60], "legs.swing": [30, -30]}, "joy")
+pose(b, "eddie", 0.32, STRAP, "joy").do("eddie", "hop", t, face="joy")
+b.d["props"] = [dict(prop="bag_back", name="bag", pos=[0.6, 0.6, 0], wear="eddie", z=0.0, scale=1.35, show=0.3)]
+put(b, "francis", -2.6, -0.4, -30, "shock").do("francis", "look", 0.1, turn=-20, nod=20).do("francis", "face", t, face="happy")
+b.sfx("whoosh", 0, 0.8).sfx("hit_soft", 0.3, 0.8).sfx("ding", t, 0.7).shot(0, (-0.8, 0, 0, 7.6, 3, 7.4), 0.62, 0, "ground", punch=t)
+
+# 11 Eddie
+b = B("Eddie. Ten years old.")
+n = b.w(1)
+put(b, "eddie", 0, 0.6, 0, "grin")
+bag(b)
+pose(b, "eddie", 0.02, STRAP, "grin").do("eddie", "face", n, face="joy").do("eddie", "hop", n, face="joy")
+b.sign("EDDIE", (0, -0.4, 5.2), 0.03, n - 0.02, 0.8, GOLD).sign("AGE 10", (0, -0.4, 5.2), n, None, 0.8, WHITE).sfx("ui_confirm", 0.03, 0.8)
+b.shot(0, (0, 0.4, 0.2, 4.0, 2, 5.2), 0.66, 0, "chest", punch=n)
+b = B("The smallest caddie in town.")
+m = b.w(1)
+for w, x in (("lad", 4.6), ("expert", 0.4)):
+    put(b, w, x, -0.4, 8 if x > 0 else -8, "blank")
+    b.do(w, "look", m, turn=-30, nod=18).do(w, "face", m, face="shock")
+    bag(b, w, 0.8)
+put(b, "eddie", -3.7, 0.4, 0, "joy")
+bag(b, "eddie", 1.2)
+b.do("eddie", "hop", m, face="joy").do("eddie", "hop", b.w(4), face="joy")
+b.sign("!", (-3.7, -0.4, 5.6), m, size=1.0, color=GOLD).sfx("boing", m, 0.7).shot(0, (0.1, 0, 0, 11.0, 3, 7.6), 0.64, 0, "ground").shot(b.w(3), (-2.6, 0, 0, 6.4, 3, 6.0), 0.6, 0, "ground", punch=b.w(4))
+
+# 13 all square
+b = B("Four rounds later, Harry, Ted and Francis all had the same score.", CLUB)
+h, t, f, c = b.w(3), b.w(4), b.w(6), b.w(7)
+b.prop("score_board", (0, -2.2, 0), name="scores", hide=round(c - 0.03, 3))
+for z, k in ((9.7, h), (7.55, t), (5.4, f)):
+    b.sign("304", (-2.5, -1.4, z), k, c - 0.03, 1.05, GOLD).sfx("wood_knock", k, 0.8)
+b.sfx("rise", 0.1, 0.7).sfx("ui_error", c + 0.05, 0.6)
+for x, y, z, s in ((6.4, -14, 21.5, 2.0), (-6.4, -14, 21.5, 2.0), (1.6, -0.6, 7.4, 1.1)):
+    b.sign("304", (x, y, z), c, None, s, GOLD)
+put(b, "harry", 7.6, -16, 25, "shock"); put(b, "ted", -7.6, -16, -25, "shock")
+put(b, "francis", 1.6, 0.4, 0, "worried"); put(b, "eddie", -1.8, 0.8, 0, "happy")
+bag(b)
+for i, k in enumerate((h, t, f)):
+    b.do("eddie", "hop", k, face="joy").do("francis", "face", k, face=("worried", "shock", "joy")[i])
+for n in ("harry", "ted"):
+    b.do(n, "hide", 0).do(n, "show", c - 0.03)
+pose(b, "harry", c, "hands_on_head", "scream"); pose(b, "ted", c + 0.08, "hands_on_head", "scream")
+pose(b, "francis", c, "hands_on_head", "shock").do("eddie", "hop", c + 0.3, face="joy").do("eddie", "hop", c + 0.8, face="joy")
+b.shot(0, (0, -1, -5.6, 10.6, 3, 19.6), 0.76, 0, "chest").shot(c - 0.03, (0, -7, 0, 23, 12, 25), 0.72, 0, "ground", kick=c + 0.05)
+b = B("One last round to settle it.")
+t = b.w(5)
+put(b, "harry", 7.4, -12, 25, "evil"); put(b, "ted", -7.4, -12, -25, "evil")
+for n in ("harry", "ted"):
+    pose(b, n, 0.1, {"torso.pitch": 24, "head.nod": 14, "arms.swing": [10, 10]}, "evil")
+put(b, "francis", 1.5, -3.0, 0, "worried"); put(b, "eddie", -1.5, -2.6, 0, "worried")
+bag(b)
+b.do("francis", "look", 0.1, turn=0, nod=-26).do("eddie", "look", 0.1, turn=0, nod=-26)
+b.sign("1 ROUND LEFT", (0, -9.0, 20.4), b.w(1), size=1.9, color=RED).sfx("thud", b.w(1), 0.9).shot(0, (0, -7, 0, 19, 8, 23), 0.7, 0, "ground", kick=b.w(1))
+
+# 15 twist two: they come for Eddie
+b = B("And that's when they came for Eddie.")
+t = b.w(6)
+put(b, "eddie", 0, 1.8, 0, "worried").do("eddie", "look", 0.2, turn=30, nod=-16).do("eddie", "look", 0.6, turn=-30, nod=-16).do("eddie", "face", b.w(4), face="terror")
+bag(b)
+pose(b, "eddie", t, "hands_on_head", "scream")
+for n, x, y, x1, y1 in (("boss1", 7.4, -1.0, 3.7, -0.2), ("boss2", -7.4, -1.0, -3.7, -0.2), ("boss3", 0, -10.0, 0, -4.6)):
+    put(b, n, x, y, 0, "furious")
+    b.d["place"][n][2] = 35 if x > 0 else -35 if x < 0 else 0
+    stride(b, n, (x1, y1), 0.0, t, 0.22, 26, False, "step_grass")
+    b.do(n, "look", t, turn=0, nod=26)
+    pose(b, n, t, GRAB, "evil")
+b.sfx("rise", 0.0, 0.9).sfx("crowd_gasp", t, 0.8).sfx("thud", t, 0.8).shot(0, (0, 0, 0, 8.8, 5, 8.0), 0.64, 0, "ground").shot(b.w(5), (0, 0.6, 0, 7.6, 4, 8.6), 0.62, 0, "ground", kick=t)
+b = B("They wanted somebody with experience on that bag.")
+x, y = b.w(4), b.w(7)
+put(b, "expert", 6.0, -0.4, 40, "smug")
+b.do("expert", "glide", x - 0.35, to=[2.4, -0.2], dur=0.4)
+pose(b, "expert", x + 0.1, HIPS, "smug").do("expert", "turn", x + 0.05, yaw=10)
+put(b, "boss1", -3.9, -1.6, -20, "happy")
+pose(b, "boss1", 0.05, {"rarm.swing": 88, "larm.swing": 0}, "happy")
+put(b, "eddie", -0.9, 1.0, 0, "sad").do("eddie", "look", x, turn=-28, nod=-20).do("eddie", "face", x, face="shock")
+bag(b)
+pose(b, "eddie", y, {"arms.swing": [30, 30], "head.nod": 16}, "sad")
+b.sign("EXPERT", (2.0, -1.0, 7.6), x, size=0.75, color=GOLD).fx("sparkle", x, 2.4, 1.0, 5.6).sfx("whoosh", x - 0.35, 0.7).sfx("ui_confirm", x, 0.8).sfx("ui_drop", y, 0.8)
+b.shot(0, (-0.6, 0, 0, 9.4, 4, 8.6), 0.62, 0, "ground", punch=x).shot(b.w(6), (0.9, 0.2, 0, 7.6, 3, 7.4), 0.6, 0, "ground", punch=y)
+b = B("It was the biggest day of his life.")
+t = b.w(3)
+put(b, "francis", 0, 0.8, 0, "worried").do("francis", "look", 0.1, turn=34, nod=6).do("francis", "look", t, turn=-34, nod=16).do("francis", "look", b.w(7), turn=0, nod=0).do("francis", "face", b.w(7), face="furious")
+pose(b, "francis", 0.05, {"arms.swing": [16, 16]}, "worried")
+put(b, "expert", 3.3, -1.4, 20, "smug"); put(b, "eddie", -2.6, 0.4, -20, "sad")
+bag(b)
+pose(b, "expert", 0.05, HIPS, "smug")
+b.sign("?", (0, -0.6, 7.6), t, b.w(7), 1.4, GOLD).sfx("ui_question", t, 0.7).sfx("rise", 0.05, 0.6).shot(0, (0.2, 0, 0, 8.4, 4, 7.8), 0.62, 0, "ground").shot(b.w(4), (0, 0.6, 1.8, 4.6, 3, 5.0), 0.6, 0, "chest", punch=b.w(7))
+b = B("And Francis said no.")
+n = b.w(3)
+put(b, "francis", 0, 0.6, 0, "furious")
+pose(b, "francis", n - 0.05, STOP, "scream")
+put(b, "eddie", 0.2, 2.6, 0, "shock").do("eddie", "face", n + 0.1, face="joy")
+bag(b, "eddie", 0.9)
+for w, x, y, x1 in (("boss1", 4.6, -1.8, 10), ("boss2", -4.6, -1.8, -10), ("expert", 0.0, -6.6, 0.1)):
+    put(b, w, x, y, 25 if x > 0 else -25, "evil")
+    pose(b, w, 0, GRAB, "evil"); pose(b, w, n, UPS, "scream")
+    b.do(w, "glide", n, to=[x1, y - 3], dur=0.45)
+b.sign("NO!", (0, -0.8, 8.0), n, size=2.0, color=RED).fx("impact", n, 0, 1.8, 3.0)
+b.sfx("punch", n, 1.0).sfx("whoosh", n, 0.9).sfx("thud", n, 0.9).shot(0, (0, 0, 0, 9.0, 4, 9.6), 0.64, 0, "ground", kick=n)
+b = B("Eddie stayed.")
+put(b, "eddie", 0.9, 0.6, 14, "joy"); put(b, "francis", -1.6, 0, -14, "happy")
+bag(b)
+b.do("eddie", "hop", 0.05, face="joy").do("eddie", "hop", b.w(1), face="joy").do("francis", "look", 0.05, turn=-20, nod=20)
+pose(b, "eddie", 0.05, UPS, "joy")
+b.fx("confetti", 0.05, 0, 0, 6).sfx("ding", 0.05, 0.9).shot(0, (-0.2, 0, 0, 5.8, 3, 6.6), 0.62, 0, "ground", punch=b.w(1))
+
+# 21 the last round
+b = B("So out they went.", LOT)
+put(b, "harry", 7.8, -14, 20, "evil"); put(b, "ted", -7.8, -14, -20, "evil")
+for n in ("harry", "ted"):
+    b.do(n, "face", 0, face="evil").do(n, "look", 0, turn=0, nod=24)
+put(b, "francis", 1.6, -6.4, 0, "furious"); put(b, "eddie", -1.4, -6.0, 0, "furious")
+stride(b, "francis", (1.6, -2.4), 0.0, b.end, 0.2, 30, True, "step_concrete"); stride(b, "eddie", (-1.4, -2.0), 0.0, b.end, 0.14, 30, False, "step_concrete")
+bag(b)
+b.sfx("rise", 0, 0.7).shot(0, (0, -7, 0, 18, 9, 21), 0.7, 0, "ground")
+b = B("Lowest score wins.", CLUB)
+slam(b, "low_board", 0, -1.6, 0.16, h=16, T=0.2)
+put(b, "eddie", 0, 0.6, 0, "happy")
+bag(b)
+pose(b, "eddie", 0.2, {"rarm.swing": 168, "rarm.raise": -10}, "happy")
+b.shot(0, (0, -1, 0, 10.0, 3, 9.0), 0.6, 0, "ground", kick=0.16)
+for who, txt, col, line in (("ted", "78", "#ffffff", "Ted, seventy-eight."), ("harry", "77", "#ffffff", "Harry, seventy-seven.")):
+    b = B(line, TEE)
+    k = b.w(1)
+    put(b, who, 0, -9, 0, "evil")
+    pose(b, who, 0, HIPS, "evil")
+    pose(b, who, k, "hands_on_head", "scream")
+    b.do(who, "shrink", k + 0.08, to=1.0, dur=0.3).do(who, "face", k + 0.42, face="cry")
+    cut = k + 0.42 if who == "harry" else None
+    b.sign(txt, (0, -8.0, 21.6), k, cut, 3.4, RED).sfx("thud", k, 1.0).sfx("ui_drop", k + 0.1, 1.0)
+    b.shot(0, (0, -8, 0, 15, 7, 25), 0.7, 0, "ground", kick=k)
+    if cut:
+        b.sign(txt, (0, -9.4, 7.4), cut, size=1.3, color=RED).shot(cut, (0, -9, 0, 6.4, 3, 8.0), 0.64, 0, "ground")
+
+b = B("And the boy who carried the bags? Seventy-two.", GREEN, not_shown={"carried": "Eddie stands there with the bag on his back; Francis is the boy who used to carry them"})
+s = b.w(7)
+hit = s - 0.72
+put(b, "francis", 7.2, -3.2, 0, "worried").do("francis", "golf_swing", hit, putt=True).do("francis", "face", s, face="joy")
+b.ball((0.0, hit, (7.2, -0.9, 0), (7.2, -0.9, 0), 0), (hit, s - 0.02, (7.2, -0.9, 0), (4.0, -1.0, 0), 0), (s - 0.02, s + 0.1, (4.0, -1.0, 0), (4.0, -1.0, -1.2), 0))
+put(b, "eddie", 1.4, -0.6, 0, "worried")
+bag(b)
+b.do("eddie", "look", 0.1, turn=-34, nod=14).do("eddie", "face", s, face="joy").do("eddie", "hop", s + 0.05, face="joy").do("eddie", "hop", s + 0.4, face="joy")
+pose(b, "eddie", s, UPS, "joy"); pose(b, "francis", s + 0.12, UPS, "joy")
+b.sign("72", (4.2, -4.6, 9.4), s, size=3.2, color=GOLD).fx("confetti", s, 4, -1, 7).fx("sparkle", s, 4, 0, 1).sfx("rise", 0.2, 0.8).sfx("ding", s, 1.0).sfx("crowd_cheer", s, 1.0)
+b.shot(0, (4.2, -1.6, 0, 9.4, 4, 8.0), 0.62, 0, "ground").shot(hit - 0.05, (5.2, -0.8, 0, 5.4, 2, 3.0), 0.56, 0, "high").shot(s - 0.04, (4.2, -2, 0, 9.6, 4, 11.4), 0.64, 0, "ground", kick=s)
+
+# 26 it really happened
+CROWD = (("gus", 6.6, -4.4), ("dot", 2.3, -6.0), ("kit", -2.3, -6.0), ("jo", -6.6, -4.4))
+
+
+def cheer(b, step=0.34):
+    for i, (n, x, y) in enumerate(CROWD):
+        put(b, n, x, y, 0, "joy")
+        cycle(b, n, (UPS, "rest") if i % 2 else ("rest", UPS), 0.0, None, step, "joy")
+
+
+b = B("And this really happened.", CLUB)
+r = b.w(2)
+cheer(b)
+put(b, "francis", 1.5, 0, 0, "joy"); put(b, "eddie", -1.5, 0.6, 0, "joy")
+bag(b)
+pose(b, "francis", 0.05, UPS, "joy").do("eddie", "hop", r, face="joy")
+b.sign("TRUE STORY", (0, -1.0, 8.8), r, size=1.25, color=RED).sfx("thud", r, 1.0).sfx("crowd_cheer", 0, 0.8).shot(0, (0, -1.4, 0, 9.6, 5, 10.0), 0.64, 0, "ground", kick=r)
+b = B("Francis Ouimet. Nineteen thirteen.", CLUB)
+o, y = b.w(1), b.w(2)
+cheer(b)
+put(b, "francis", 0, 0.8, 0, "happy")
+pose(b, "francis", 0.05, HIPS, "happy").do("francis", "face", y, face="joy")
+b.sign("FRANCIS", (0, -0.6, 12.9), 0.02, size=1.15, color=GOLD).sign("OUIMET", (0, -0.6, 11.1), o, size=1.15, color=GOLD).sign("1913", (0, -0.6, 9.0), y, size=1.4, color=WHITE)
+b.fx("confetti", 0.05, 0, 0, 8).sfx("ui_confirm", o, 0.8).sfx("ding", y, 1.0).shot(0, (0, -0.4, -1.6, 8.6, 4, 15.6), 0.76, 0, "chest", punch=y)
+b = B("The first amateur ever to win the US Open.", CLUB)
+f, u = b.w(1), b.w(7)
+put(b, "francis", 0, 0, 0, "joy"); put(b, "eddie", -2.0, 1.2, 0, "joy"); put(b, "harry", 4.0, -2.0, 15, "happy"); put(b, "ted", -4.2, -2.0, -15, "happy")
+b.d["sizes"] = {"harry": 1.05, "ted": 1.05}
+bag(b)
+pose(b, "francis", 0.02, {"arms.swing": [160, 160], "arms.raise": [-16, -16]}, "joy")
+b.prop("silver_cup", (0, 0.2, 6.0), name="cup", scale=0.78, path=[[0, 0, 0.2, 0, 5.6, 0, 0.78], [round(u, 3), 0, 0.2, 0, 5.7, 0, 0.78], [round(u + 0.12, 3), 0, 0.2, 0, 6.3, 0, 0.86], [round(u + 0.3, 3), 0, 0.2, 0, 5.7, 0, 0.8], [round(b.end + 0.2, 3), 0, 0.2, 0, 5.7, 0, 0.8]])
+cycle(b, "harry", CLAP, 0.0, None, 0.16, "happy"); cycle(b, "ted", CLAP, 0.08, None, 0.16, "happy")
+b.do("eddie", "hop", f, face="joy").do("eddie", "hop", u, face="joy")
+b.sign("FIRST AMATEUR", (0, -1.0, 11.0), f, u, 0.88, GOLD).sign("US OPEN WINNER", (0, -1.0, 11.0), u, None, 0.85, GOLD)
+b.fx("confetti", f, 0, 0, 9).fx("sparkle", u, 0, 1.6, 7.4).sfx("crowd_cheer", 0.1, 0.9).sfx("sparkle", u, 0.8)
+b.shot(0, (0, 0, 0, 9.6, 4, 11.4), 0.66, 0, "ground", punch=f).shot(b.w(4), (0, 0, 0, 7.4, 4, 11.8), 0.66, 0, "ground", punch=u)
+
+# 29 the question
+b = B("So, the biggest day of your life.")
+t = b.w(3)
+put(b, "expert", 2.4, 0, 14, "smug"); put(b, "eddie", -2.0, 0.8, 0, "worried")
+bag(b); bag(b, "expert", 0.85)
+pose(b, "expert", 0.05, HIPS, "smug").do("eddie", "look", 0.1, turn=30, nod=-16).do("eddie", "look", t + 0.3, turn=0, nod=-6)
+b.sfx("ui_question", 0.1, 0.6).sfx("rise", 0.2, 0.5).shot(0, (0.2, 0, 0, 8.6, 3, 8.8), 0.62, 0, "ground", punch=t)
+b = B("Would you have kept Eddie?")
+k, e = b.w(3), b.w(4)
+end = e + 0.95
+put(b, "eddie", 0, 0.6, 0, "worried").do("eddie", "look", 0.1, turn=0, nod=-10).do("eddie", "face", e, face="happy")
+bag(b, "eddie", 1.15)
+pose(b, "eddie", 0.05, STRAP, "worried")
+b.do("eddie", "hop", e, face="happy").do("eddie", "wave", end + 0.15, face="grin").do("eddie", "hop", end + 1.2, face="joy")
+b.sfx("ding", e, 0.7).sfx("boing", end + 1.2, 0.5).fx("sparkle", end, 0, 1.6, 3.2)
+b.shot(0, (0, 0.4, 0, 4.4, 2, 4.8), 0.6, 0, "chest", punch=k).shot(end, (0, 0.4, 0, 5.6, 2, 7.4), 0.64, 0, "ground")
+
+finish(extras=("buddy", "wren"))

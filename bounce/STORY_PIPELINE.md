@@ -604,3 +604,14 @@ Plan: `examples/littler/make_plan.py`. Kit: `render/littler_kit.py`. People: `to
 - A frame that starts below the floor (negative z) must not be filmed from `"ground"` in a room: the camera then jumps to the side.
 - The last colour step (`tools/grade.py`) turns warm brown hair ginger: give brown hair a muted tint (like `#5f4a3b`) and check it on a graded picture.
 - The spoken word sits at about 60% of the height: keep faces above 52% or below 64%.
+- Repainted somebody? Finished scenes are only redrawn when their staging changes: put `TSE_REDO=1` in front of the final.
+
+## Golf 1913 parts (true story "The Boy Who Carried the Bags")
+
+- **Characters** (`tools/ouimet_cast.py`): `harry` and `ted` (champions: play them at size 3.4, eighteen studs high), `francis`, `eddie` (the small caddie: size 0.52). Made-up faces, no badges.
+- **Props** (`render/bag_kit.py`): `golf_bag`, `bag_back` (worn: it hangs behind somebody), `leg_harry` and `leg_ted` (giant legs with golf shoes), `rule_board`, `low_board`, `score_board`
+  (the numbers are signs at x -2.6), `gold_cup`, `silver_cup`, `calendar_june`, `calendar_sept`, `green_slab` (a piece of golf course).
+- **Staging helpers:** `tools/ouimet_stage.py`: `slam` (something heavy drops out of the sky), `pop`, `bag`, `cycle`, and `CLAP`, `STOP`, `GRAB`.
+- A normal person in front of two giants stands well back (y about -3 to -7), or the camera cuts the feet off.
+- **Facts first:** `scripts/true-stories/<name>-facts.md` lists every fact with two sources, and what was left out. **Example:** `examples/ouimet`.
+- `"puff": 0` on a `hop` or `jump` leaves out the dust balls (close-ups). The spoken words sit at 0.6 of the picture height: keep signs above that.
