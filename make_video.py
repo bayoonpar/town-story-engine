@@ -141,6 +141,21 @@ def _hook_action(S, secs=1.0, fps=24):
     return ok, "people move max %.1f studs, props %.1f, size change %.2f" % (people, props, size)
 
 
+OPENINGS = ("In this town", "In this world")
+
+
+def opening_problem(timings, plan):
+    """None when the first second says the words this video chose, else what is wrong. Without a choice that is "In this town";
+    a series that opens another way says so in its plan.json: "opening": "In this world" (the owner's wish for Tiger Woods, 1 Jan 2027)."""
+    want = plan.get("opening", OPENINGS[0])
+    if want not in OPENINGS:
+        return "plan.json asks for %r. Choose one of: %s" % (want, ", ".join(OPENINGS))
+    said = [w.strip('".,!?;:').lower() for w in timings["words"][:3]]
+    if said != want.lower().split() or timings["times"][2][1] > 1.0:
+        return "the first second must say \"%s\". It says: %s" % (want, " ".join(timings["words"][:3]))
+    return None
+
+
 def cmd_check(a):
     """Build every beat without rendering. Problems: collisions, a hook with no motion in its first second,
     shots longer than 3 s, unknown sets."""
@@ -151,13 +166,13 @@ def cmd_check(a):
     bad = 0
     sys.path.insert(0, os.path.join(B, "tools"))
     tp = os.path.join(d, "timings.json")
-    if os.path.exists(tp):                  # owner's rule 30 Dec 2026: every episode opens on the words "In this town"
-        tw = json.load(open(tp, encoding="utf8"))
-        said = [w.strip('".,!?;:').lower() for w in tw["words"][:3]]
-        if said not in (["in", "this", "town"], ["in", "this", "world"]) or tw["times"][2][1] > 1.0:
-            bad += 1
-            print("OPENING: the first second must say \"In this town\". It says: %s" % " ".join(tw["words"][:3]))
     pp = os.path.join(d, "plan.json")
+    if os.path.exists(tp):                  # owner's rule 30 Dec 2026: every episode opens on the words "In this town"
+        plan = json.load(open(pp, encoding="utf8")) if os.path.exists(pp) else {}
+        wrong = opening_problem(json.load(open(tp, encoding="utf8")), plan)
+        if wrong:
+            bad += 1
+            print("OPENING: " + wrong)
     if os.path.exists(pp):                  # the picture shows what the line says (user rule 2026-11-19)
         sys.path.insert(0, os.path.join(B, "tools"))
         import picture_check
