@@ -4,7 +4,7 @@
 
 MAIN, GOLF_SHA and LEICESTER are the commits that hold the videos: a link to a commit never changes, even when a video is replaced later.
 """
-import json, os, re
+import json, os, re, subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -66,7 +66,15 @@ hungry = re.search(r"## Story 1:.*?(?=\n## Story|\Z)", read("captions-true-stori
 rows.append(("True story: The Hungry Bed", "2027-01-10T19:00:00Z", "true_story_1", true_story(hungry)))
 rows.append(("True story: The Shrinking Team", "2027-01-12T19:00:00Z", "leicester_true_story", true_story(read("captions-leicester.md"))))
 rows.append(("True story: The Boy Who Carried the Bags", "2027-01-13T19:00:00Z", "the_boy_who_carried_the_bags", true_story(read("captions-ouimet.md"))))
-sha = lambda name: GOLF_SHA if name.startswith("Golf Town") else LEICESTER if "Shrinking" in name else MAIN
+ERIC, LITTLER, LATEST = "6916c2e4983aaee351ce87e7525ba17dade3e08e", "4476fce4e63543d1d4207c66199b2866d975cdb4", "02ad9a564baf5507397952801e02b8bd3c204104"
+at = lambda sha, n: subprocess.run(["git", "show", "%s:scripts/%s" % (sha, n)], cwd=ROOT, capture_output=True, check=True, encoding="utf-8").stdout      # captions of a video whose branch is not in main yet
+eric = re.search(r"## Story 2:.*?(?=\n## Story|\Z)", at(ERIC, "captions-true-stories.md"), re.S).group(0)
+rows.append(("True story: Alone in the Pool", "2027-01-11T19:00:00Z", "true_story_2", true_story(eric)))
+rows.append(("True story: One Dart", "2027-01-14T19:00:00Z", "littler_true_story", true_story(at(LITTLER, "captions-littler.md"))))
+rows.append(("True story: The Flight Home", "2027-01-15T19:00:00Z", "the_flight_home", true_story(at(LATEST, "captions-raducanu.md"))))
+rows.append(("True story: The Napkin", "2027-01-16T19:00:00Z", "the_napkin", true_story(at(LATEST, "captions-messi.md"))))
+NEW = {"Alone in the Pool": ERIC, "One Dart": LITTLER, "The Flight Home": LATEST, "The Napkin": LATEST}
+sha = lambda name: NEW[name[12:]] if name[12:] in NEW else GOLF_SHA if name.startswith("Golf Town") else LEICESTER if "Shrinking" in name else MAIN
 plan = [dict(name=a, when=w, video=URL % (sha(a), v), tiktok=c[0], youtube_title=c[1], youtube_description=c[2],
              instagram=c[3], pinned=c[4]) for a, w, v, c in sorted(rows, key=lambda r: r[1])]
 for p in plan:
