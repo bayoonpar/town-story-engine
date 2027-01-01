@@ -1,0 +1,10445 @@
+{
+ "cast": {
+  "guard2b": "palace_guard",
+  "abebe": "abebe",
+  "red": "abebe_red",
+  "abebe64": "abebe_64",
+  "guard": "abebe_guard",
+  "ill": "abebe_ill",
+  "guard2": "palace_guard",
+  "rival": "rome_rival",
+  "run1": "rome_run1",
+  "run2": "rome_run2",
+  "sol1": "torch_soldier",
+  "sol2": "torch_soldier",
+  "blond": "fall_runner",
+  "doc": "doc_coat"
+ },
+ "extras": [
+  "buddy",
+  "jo"
+ ],
+ "beats": [
+  {
+   "text": "In this town, a man is running the Olympic marathon.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     -13.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      -4.5
+     ],
+     "dur": 2.4
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.44,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.76,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.92,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 2.08,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 2.24,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 1.29,
+     "on": "prop:spot1",
+     "size": 0.62,
+     "az": 32,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "sfx": [
+    [
+     "step_concrete",
+     0.08,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.24,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.4,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.56,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.72,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.88,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.04,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.2,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.36,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.52,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.68,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.84,
+     0.45
+    ],
+    [
+     "step_concrete",
+     2.0,
+     0.45
+    ],
+    [
+     "step_concrete",
+     2.16,
+     0.45
+    ],
+    [
+     "step_concrete",
+     2.32,
+     0.45
+    ],
+    [
+     "crowd_cheer",
+     0,
+     0.5
+    ],
+    [
+     "whoosh",
+     0.02,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -9.4,
+      -1.6
+     ],
+     "size": [
+      6.0,
+      5,
+      9.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -6.2,
+      -1.2
+     ],
+     "size": [
+      6.4,
+      5,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "With no shoes on.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     -5.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      -2.2
+     ],
+     "dur": 1.01
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.29
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "sfx": [
+    [
+     "step_concrete",
+     0.08,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.24,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.4,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.56,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.72,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.88,
+     0.45
+    ],
+    [
+     "ui_scratch",
+     0.29,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -3.4,
+      -0.9
+     ],
+     "size": [
+      3.6,
+      4,
+      5.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That's twenty-six miles.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     -18,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      -9
+     ],
+     "dur": 1.2
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "high",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "sfx": [
+    [
+     "step_concrete",
+     0.085,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.255,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.425,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.595,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.765,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.935,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.105,
+     0.45
+    ],
+    [
+     "thud",
+     0.2,
+     0.8
+    ],
+    [
+     "ding",
+     0.2,
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "26 MILES",
+     "pos": [
+      0,
+      -18,
+      12.0
+     ],
+     "show": 0.2,
+     "size": 1.9,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -22,
+      -2
+     ],
+     "size": [
+      16,
+      24,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "text": "On bare feet!",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     -5.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      -2.4
+     ],
+     "dur": 0.72
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.15,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.45,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 38,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.13
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "sfx": [
+    [
+     "step_concrete",
+     0.075,
+     0.8
+    ],
+    [
+     "step_concrete",
+     0.225,
+     0.8
+    ],
+    [
+     "step_concrete",
+     0.375,
+     0.8
+    ],
+    [
+     "step_concrete",
+     0.525,
+     0.8
+    ],
+    [
+     "step_concrete",
+     0.675,
+     0.8
+    ],
+    [
+     "ui_pop",
+     0.13,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -3.2,
+      -0.5
+     ],
+     "size": [
+      2.9,
+      3,
+      4.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "His name is Abebe.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "wave",
+     "at": 0.05
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0.52,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.52
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "signs": [
+    {
+     "text": "ABEBE",
+     "pos": [
+      0,
+      0.4,
+      7.6
+     ],
+     "show": 0.52,
+     "size": 1.1,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.52,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "size": [
+      6.0,
+      3,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And this is a true story.",
+   "set": "rome_arch",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       20,
+       20
+      ],
+      "arms.raise": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "happy",
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0.55,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.55
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "signs": [
+    {
+     "text": "TRUE STORY",
+     "pos": [
+      0,
+      0.4,
+      7.4
+     ],
+     "show": 0.55,
+     "size": 0.68,
+     "color": "#ff2d3d"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.55,
+     0.9
+    ],
+    [
+     "ding",
+     0.55,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "size": [
+      6.6,
+      3,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Back home in Ethiopia, he was one of the emperor's guards.",
+   "set": "emperor_palace",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "guard2": [
+     5.0,
+     0,
+     0
+    ],
+    "guard": [
+     0,
+     0,
+     0
+    ],
+    "guard2b": [
+     -5.0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "guard2",
+     "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "guard",
+     "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "guard2b",
+     "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "guard2",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "guard2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       4,
+       4
+      ]
+     },
+     "keep": true,
+     "face": "happy",
+     "now": true
+    },
+    {
+     "who": "guard2",
+     "do": "pose",
+     "at": 1.64,
+     "pose": {
+      "rarm.swing": 142,
+      "rarm.raise": 40,
+      "larm.swing": 0,
+      "larm.raise": 4,
+      "torso.pitch": -3
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "guard",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "guard",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       4,
+       4
+      ]
+     },
+     "keep": true,
+     "face": "happy",
+     "now": true
+    },
+    {
+     "who": "guard",
+     "do": "pose",
+     "at": 1.64,
+     "pose": {
+      "rarm.swing": 142,
+      "rarm.raise": 40,
+      "larm.swing": 0,
+      "larm.raise": 4,
+      "torso.pitch": -3
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "guard2b",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "guard2b",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       4,
+       4
+      ]
+     },
+     "keep": true,
+     "face": "happy",
+     "now": true
+    },
+    {
+     "who": "guard2b",
+     "do": "pose",
+     "at": 1.64,
+     "pose": {
+      "rarm.swing": 142,
+      "rarm.raise": 40,
+      "larm.swing": 0,
+      "larm.raise": 4,
+      "torso.pitch": -3
+     },
+     "keep": true,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.4,
+     "on": "prop:spot1",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.69
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "signs": [
+    {
+     "text": "ETHIOPIA",
+     "pos": [
+      0,
+      0.4,
+      9.2
+     ],
+     "show": 0.55,
+     "size": 1.0,
+     "color": "#facc15",
+     "hide": 1.39
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.55,
+     0.7
+    ],
+    [
+     "thud",
+     1.69,
+     0.8
+    ],
+    [
+     "ding",
+     1.69,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -3,
+      -1.6
+     ],
+     "size": [
+      15.0,
+      6,
+      15.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "size": [
+      6.4,
+      3,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "When he got to Rome, he bought new running shoes.",
+   "set": "rome_street",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     5.5,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0,
+     "to": [
+      0,
+      0.6
+     ],
+     "dur": 0.87
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -28,
+      "rleg.swing": 28
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.26,
+     "pose": {
+      "lleg.swing": 28,
+      "rleg.swing": -28
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.52,
+     "pose": {
+      "lleg.swing": -28,
+      "rleg.swing": 28
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.78,
+     "pose": {
+      "lleg.swing": 28,
+      "rleg.swing": -28
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.87,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.92,
+     "pose": {
+      "arms.swing": [
+       72,
+       72
+      ],
+      "arms.raise": [
+       -4,
+       -4
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.659,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.88,
+     "on": "prop:spot1",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.56
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "sfx": [
+    [
+     "step_concrete",
+     0.156,
+     0.55
+    ],
+    [
+     "step_concrete",
+     0.416,
+     0.55
+    ],
+    [
+     "step_concrete",
+     0.676,
+     0.55
+    ],
+    [
+     "step_concrete",
+     0.936,
+     0.55
+    ],
+    [
+     "ui_pop",
+     0.5,
+     0.7
+    ],
+    [
+     "sparkle",
+     0.92,
+     0.8
+    ]
+   ],
+   "props": [
+    {
+     "prop": "run_shoes",
+     "pos": [
+      0,
+      2.6,
+      2.7
+     ],
+     "name": "shoes",
+     "show": 0.92,
+     "scale": 0.85,
+     "path": [
+      [
+       0.92,
+       0,
+       2.5,
+       0,
+       2.5,
+       0,
+       0.3
+      ],
+      [
+       1.04,
+       0,
+       2.5,
+       0,
+       2.9,
+       0,
+       1.0
+      ],
+      [
+       1.16,
+       0,
+       2.5,
+       0,
+       2.7,
+       0,
+       0.85
+      ],
+      [
+       2.08,
+       0,
+       2.5,
+       0,
+       2.7,
+       0,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "ROME",
+     "pos": [
+      0,
+      -3.0,
+      13.4
+     ],
+     "show": 0.5,
+     "size": 1.4,
+     "color": "#facc15",
+     "hide": 0.88
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.92,
+     0,
+     2.6,
+     3.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.6,
+      -2,
+      -1.0
+     ],
+     "size": [
+      12.4,
+      5,
+      14.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.8,
+      -1.2
+     ],
+     "size": [
+      6.0,
+      3,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But they didn't fit.",
+   "set": "rome_street",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0.0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": 30,
+      "arms.swing": [
+       52,
+       52
+      ],
+      "head.nod": 10,
+      "rleg.swing": 30
+     },
+     "keep": true,
+     "face": "worried",
+     "now": true
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0.43,
+     "pose": {
+      "torso.pitch": 6,
+      "arms.swing": [
+       60,
+       60
+      ],
+      "arms.raise": [
+       44,
+       44
+      ],
+      "rleg.swing": 46,
+      "head.nod": -6
+     },
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.43
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "signs": [
+    {
+     "text": "TOO TIGHT!",
+     "pos": [
+      0,
+      0.8,
+      7.5
+     ],
+     "show": 0.43,
+     "size": 0.68,
+     "color": "#ff2d3d"
+    }
+   ],
+   "sfx": [
+    [
+     "squeak",
+     0.1,
+     0.8
+    ],
+    [
+     "ui_error",
+     0.43,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.6,
+      -1.4
+     ],
+     "size": [
+      6.2,
+      3,
+      9.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "They gave him blisters!",
+   "set": "rome_street",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "abebe",
+     "do": "sit",
+     "at": -0.6,
+     "on": "floor",
+     "face": "pain"
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0.46,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.46
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "props": [
+    {
+     "prop": "sore_spots",
+     "pos": [
+      1.2,
+      1.72,
+      0.85
+     ],
+     "name": "blisters0",
+     "show": 0.44,
+     "scale": 1.0,
+     "path": [
+      [
+       0.44,
+       1.2,
+       1.72,
+       0,
+       0.55,
+       0,
+       0.2
+      ],
+      [
+       0.56,
+       1.2,
+       1.72,
+       0,
+       0.55,
+       0,
+       1.35
+      ],
+      [
+       0.68,
+       1.2,
+       1.72,
+       0,
+       0.55,
+       0,
+       1.05
+      ],
+      [
+       1.03,
+       1.2,
+       1.72,
+       0,
+       0.55,
+       0,
+       1.15
+      ]
+     ]
+    },
+    {
+     "prop": "sore_spots",
+     "pos": [
+      -1.2,
+      1.72,
+      0.85
+     ],
+     "name": "blisters1",
+     "show": 0.44,
+     "scale": 1.0,
+     "path": [
+      [
+       0.44,
+       -1.2,
+       1.72,
+       0,
+       0.55,
+       0,
+       0.2
+      ],
+      [
+       0.56,
+       -1.2,
+       1.72,
+       0,
+       0.55,
+       0,
+       1.35
+      ],
+      [
+       0.68,
+       -1.2,
+       1.72,
+       0,
+       0.55,
+       0,
+       1.05
+      ],
+      [
+       1.03,
+       -1.2,
+       1.72,
+       0,
+       0.55,
+       0,
+       1.15
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.46,
+     0.9
+    ],
+    [
+     "peep",
+     0.54,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.4,
+      -1.4
+     ],
+     "size": [
+      5.0,
+      3,
+      6.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So he took them off.",
+   "set": "rome_street",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     0,
+     0.6,
+     0
+    ],
+    "abebe": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0.0,
+     "face": "furious"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": 26,
+      "arms.swing": [
+       50,
+       50
+      ],
+      "rleg.swing": 34
+     },
+     "keep": true,
+     "face": "furious",
+     "now": true
+    },
+    {
+     "who": "red",
+     "do": "hide",
+     "at": 0.35
+    },
+    {
+     "who": "abebe",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "abebe",
+     "do": "show",
+     "at": 0.35
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.35,
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "arms.raise": [
+       60,
+       60
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.37
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "props": [
+    {
+     "prop": "run_shoes",
+     "pos": [
+      0,
+      1.4,
+      1.0
+     ],
+     "name": "shoes",
+     "show": 0.35,
+     "scale": 0.9,
+     "path": [
+      [
+       0.35,
+       0.0,
+       1.6,
+       0,
+       1.0,
+       0,
+       0.9
+      ],
+      [
+       0.41,
+       0.62,
+       1.7,
+       0,
+       2.73,
+       -70,
+       0.9
+      ],
+      [
+       0.47,
+       1.24,
+       1.8,
+       0,
+       4.12,
+       -140,
+       0.9
+      ],
+      [
+       0.53,
+       1.86,
+       1.9,
+       0,
+       5.17,
+       -210,
+       0.9
+      ],
+      [
+       0.59,
+       2.48,
+       2.0,
+       0,
+       5.88,
+       -280,
+       0.9
+      ],
+      [
+       0.65,
+       3.1,
+       2.1,
+       0,
+       6.25,
+       -350,
+       0.9
+      ],
+      [
+       0.71,
+       3.72,
+       2.2,
+       0,
+       6.28,
+       -420,
+       0.9
+      ],
+      [
+       0.77,
+       4.34,
+       2.3,
+       0,
+       5.97,
+       -490,
+       0.9
+      ],
+      [
+       0.83,
+       4.96,
+       2.4,
+       0,
+       5.32,
+       -560,
+       0.9
+      ],
+      [
+       0.89,
+       5.58,
+       2.5,
+       0,
+       4.33,
+       -630,
+       0.9
+      ],
+      [
+       0.95,
+       6.2,
+       2.6,
+       0,
+       3.0,
+       -700,
+       0.9
+      ],
+      [
+       1.01,
+       6.82,
+       2.7,
+       0,
+       1.33,
+       -770,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.35,
+     0.9
+    ],
+    [
+     "boing",
+     0.35,
+     0.5
+    ],
+    [
+     "ding",
+     0.59,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.4,
+      0.8,
+      -1.4
+     ],
+     "size": [
+      7.0,
+      3,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Race day.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0,
+     "to": [
+      0,
+      0.4
+     ],
+     "dur": 0.77
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -28,
+      "rleg.swing": 28
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.26,
+     "pose": {
+      "lleg.swing": 28,
+      "rleg.swing": -28
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.52,
+     "pose": {
+      "lleg.swing": -28,
+      "rleg.swing": 28
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.77,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.659,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "props": [
+    {
+     "prop": "race_start",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "name": "start"
+    }
+   ],
+   "sfx": [
+    [
+     "step_concrete",
+     0.156,
+     0.55
+    ],
+    [
+     "step_concrete",
+     0.416,
+     0.55
+    ],
+    [
+     "step_concrete",
+     0.676,
+     0.55
+    ],
+    [
+     "crowd_cheer",
+     0,
+     1.0
+    ],
+    [
+     "thud",
+     0.03,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "RACE DAY",
+     "pos": [
+      0,
+      -5.0,
+      15.0
+     ],
+     "show": 0.03,
+     "size": 1.3,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -3,
+      -1.4
+     ],
+     "size": [
+      13.6,
+      6,
+      16.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Abebe lined up, with nothing on his feet.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "run1": [
+     6.3,
+     0,
+     0
+    ],
+    "abebe": [
+     2.1,
+     0,
+     0
+    ],
+    "rival": [
+     -2.1,
+     0,
+     0
+    ],
+    "run2": [
+     -6.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "run1",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "torso.pitch": 16,
+      "lleg.swing": 26,
+      "rleg.swing": -20,
+      "larm.swing": -24,
+      "rarm.swing": 40,
+      "head.nod": -12
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.39,
+     "pose": {
+      "torso.pitch": 16,
+      "lleg.swing": 26,
+      "rleg.swing": -20,
+      "larm.swing": -24,
+      "rarm.swing": 40,
+      "head.nod": -12
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "torso.pitch": 16,
+      "lleg.swing": 26,
+      "rleg.swing": -20,
+      "larm.swing": -24,
+      "rarm.swing": 40,
+      "head.nod": -12
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.49,
+     "pose": {
+      "torso.pitch": 16,
+      "lleg.swing": 26,
+      "rleg.swing": -20,
+      "larm.swing": -24,
+      "rarm.swing": 40,
+      "head.nod": -12
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0.97,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.385,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.93,
+     "on": "prop:spot1",
+     "size": 0.324,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 1.58
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "props": [
+    {
+     "prop": "race_start",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "name": "start"
+    }
+   ],
+   "sfx": [
+    [
+     "ref_whistle",
+     0.34,
+     0.5
+    ],
+    [
+     "ui_question",
+     0.97,
+     0.6
+    ],
+    [
+     "ding",
+     1.58,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "size": [
+      16.0,
+      3,
+      11.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.9,
+      0.2,
+      -0.9
+     ],
+     "size": [
+      7.6,
+      2,
+      4.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Mile after mile, he stayed with the leaders.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "run1": [
+     4.8,
+     -16.0,
+     0
+    ],
+    "abebe": [
+     1.7,
+     -13.8,
+     0
+    ],
+    "rival": [
+     -1.7,
+     -14.0,
+     0
+    ],
+    "run2": [
+     -4.8,
+     -16.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "run1",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "run1",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      4.8,
+      -5.0
+     ],
+     "dur": 1.96
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.165,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.33,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.495,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.825,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.99,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.155,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.32,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.485,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.65,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.815,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      1.7,
+      -2.8
+     ],
+     "dur": 1.96
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.171,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.342,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.513,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.684,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.855,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.026,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.197,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.368,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.539,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.71,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.881,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "rival",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -1.7,
+      -3.0
+     ],
+     "dur": 1.96
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.177,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.354,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.531,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.708,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.885,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.062,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.239,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.416,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.593,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.77,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "run2",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -4.8,
+      -5.4
+     ],
+     "dur": 1.96
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.183,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.366,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.549,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.732,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.915,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.098,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.281,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.464,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.647,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.83,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.504,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.2,
+     "on": "prop:spot1",
+     "size": 0.58,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "step_concrete",
+     0.083,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.247,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.413,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.578,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.743,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.908,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.073,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.238,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.403,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.568,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.733,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.898,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.086,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.257,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.428,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.599,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.77,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.941,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.111,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.282,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.454,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.625,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.796,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.089,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.266,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.443,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.62,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.797,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.974,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.151,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.328,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.505,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.682,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.859,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.091,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.274,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.458,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.64,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.824,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.006,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.19,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.373,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.556,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.739,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.922,
+     0.3
+    ],
+    [
+     "ui_pop",
+     0.03,
+     0.7
+    ],
+    [
+     "ui_pop",
+     0.5,
+     0.7
+    ],
+    [
+     "ui_pop",
+     0.92,
+     0.7
+    ],
+    [
+     "whoosh",
+     0.05,
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "MILE 5",
+     "pos": [
+      0,
+      -8,
+      10.0
+     ],
+     "show": 0.03,
+     "size": 1.0,
+     "color": "#facc15",
+     "hide": 0.5
+    },
+    {
+     "text": "MILE 10",
+     "pos": [
+      0,
+      -8,
+      10.0
+     ],
+     "show": 0.5,
+     "size": 1.0,
+     "color": "#facc15",
+     "hide": 0.92
+    },
+    {
+     "text": "MILE 15",
+     "pos": [
+      0,
+      -8,
+      10.0
+     ],
+     "show": 0.92,
+     "size": 1.0,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -9,
+      -1.8
+     ],
+     "size": [
+      14.0,
+      12,
+      12.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.3,
+      -5.4,
+      -2.0
+     ],
+     "size": [
+      7.4,
+      6,
+      9.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then it got dark.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     -16,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      -11
+     ],
+     "dur": 0.89
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.42
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "sfx": [
+    [
+     "step_concrete",
+     0.085,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.255,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.425,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.595,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.765,
+     0.45
+    ],
+    [
+     "ui_drop",
+     0.42,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -24,
+      -2
+     ],
+     "size": [
+      20,
+      24,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Soldiers held up torches to light the road.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "sol1": [
+     5.0,
+     -1.0,
+     28
+    ],
+    "sol2": [
+     -5.0,
+     -1.0,
+     -28
+    ],
+    "abebe": [
+     0,
+     -24,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sol1",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "sol1",
+     "do": "hold",
+     "at": 0,
+     "item": "rome_torch",
+     "arm": "down"
+    },
+    {
+     "who": "sol1",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "rarm.swing": 96,
+      "rarm.raise": 4,
+      "larm.swing": 0,
+      "larm.raise": 5
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "sol2",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "sol2",
+     "do": "hold",
+     "at": 0,
+     "item": "rome_torch",
+     "arm": "down"
+    },
+    {
+     "who": "sol2",
+     "do": "pose",
+     "at": 0.52,
+     "pose": {
+      "rarm.swing": 96,
+      "rarm.raise": 4,
+      "larm.swing": 0,
+      "larm.raise": 5
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      -4.0
+     ],
+     "dur": 2.31
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.19,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.53,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.7,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.87,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 2.04,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 2.21,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.52
+    },
+    {
+     "at": 0.83,
+     "on": "prop:spot1",
+     "size": 0.485,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "sfx": [
+    [
+     "step_concrete",
+     0.085,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.255,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.425,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.595,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.765,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.935,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.105,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.275,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.445,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.615,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.785,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.955,
+     0.45
+    ],
+    [
+     "step_concrete",
+     2.125,
+     0.45
+    ],
+    [
+     "whoosh",
+     0.52,
+     0.8
+    ],
+    [
+     "whoosh",
+     0.64,
+     0.6
+    ],
+    [
+     "crowd_cheer",
+     1.7,
+     0.5
+    ],
+    [
+     "cloth",
+     0.0,
+     0.25
+    ],
+    [
+     "cloth",
+     0.9,
+     0.25
+    ],
+    [
+     "cloth",
+     1.8,
+     0.25
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      4.2,
+      -1,
+      -1.2
+     ],
+     "size": [
+      6.0,
+      3,
+      9.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -7,
+      -1.8
+     ],
+     "size": [
+      13.4,
+      10,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Now only two runners were left in front.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "run1": [
+     4.6,
+     -17,
+     0
+    ],
+    "run2": [
+     -4.6,
+     -16,
+     0
+    ],
+    "abebe": [
+     1.9,
+     -13,
+     0
+    ],
+    "rival": [
+     -1.9,
+     -13,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "run1",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "run1",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      4.6,
+      -19
+     ],
+     "dur": 1.72
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 36.0,
+      "rarm.swing": -36.0,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -36.0,
+      "rarm.swing": 36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 36.0,
+      "rarm.swing": -36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -36.0,
+      "rarm.swing": 36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 36.0,
+      "rarm.swing": -36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.1,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -36.0,
+      "rarm.swing": 36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.32,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 36.0,
+      "rarm.swing": -36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.54,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -36.0,
+      "rarm.swing": 36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "run2",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -4.6,
+      -19
+     ],
+     "dur": 1.72
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 36.0,
+      "rarm.swing": -36.0,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.24,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -36.0,
+      "rarm.swing": 36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 36.0,
+      "rarm.swing": -36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.72,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -36.0,
+      "rarm.swing": 36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 36.0,
+      "rarm.swing": -36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -36.0,
+      "rarm.swing": 36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.44,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30,
+      "larm.swing": 36.0,
+      "rarm.swing": -36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.68,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30,
+      "larm.swing": -36.0,
+      "rarm.swing": 36.0,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      1.9,
+      -4
+     ],
+     "dur": 1.72
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.19,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.53,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "rival",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -1.9,
+      -4
+     ],
+     "dur": 1.72
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.175,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.35,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.525,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.875,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.05,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.225,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.575,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.52,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.41
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "sfx": [
+    [
+     "step_concrete",
+     0.11,
+     0.15
+    ],
+    [
+     "step_concrete",
+     0.33,
+     0.15
+    ],
+    [
+     "step_concrete",
+     0.55,
+     0.15
+    ],
+    [
+     "step_concrete",
+     0.77,
+     0.15
+    ],
+    [
+     "step_concrete",
+     0.99,
+     0.15
+    ],
+    [
+     "step_concrete",
+     1.21,
+     0.15
+    ],
+    [
+     "step_concrete",
+     1.43,
+     0.15
+    ],
+    [
+     "step_concrete",
+     1.65,
+     0.15
+    ],
+    [
+     "step_concrete",
+     0.12,
+     0.15
+    ],
+    [
+     "step_concrete",
+     0.36,
+     0.15
+    ],
+    [
+     "step_concrete",
+     0.6,
+     0.15
+    ],
+    [
+     "step_concrete",
+     0.84,
+     0.15
+    ],
+    [
+     "step_concrete",
+     1.08,
+     0.15
+    ],
+    [
+     "step_concrete",
+     1.32,
+     0.15
+    ],
+    [
+     "step_concrete",
+     1.56,
+     0.15
+    ],
+    [
+     "step_concrete",
+     0.085,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.255,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.425,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.595,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.765,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.935,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.105,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.275,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.445,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.615,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.087,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.262,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.438,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.612,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.787,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.963,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.137,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.312,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.488,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.663,
+     0.45
+    ],
+    [
+     "thud",
+     0.41,
+     0.8
+    ],
+    [
+     "whoosh",
+     0.97,
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "2 LEFT",
+     "pos": [
+      0,
+      -7,
+      9.8
+     ],
+     "show": 0.41,
+     "size": 1.1,
+     "color": "#ff2d3d"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -11,
+      -2
+     ],
+     "size": [
+      14.0,
+      12,
+      13.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Side by side.",
+   "set": "rome_road",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     1.8,
+     -7,
+     0
+    ],
+    "rival": [
+     -1.8,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      1.8,
+      -2.4
+     ],
+     "dur": 0.99
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.15,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.45,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.75,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.9,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "rival",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -1.8,
+      -2.5
+     ],
+     "dur": 0.99
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.155,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.31,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.465,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.775,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.93,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "look",
+     "at": 0.12,
+     "turn": 32
+    },
+    {
+     "who": "rival",
+     "do": "look",
+     "at": 0.3,
+     "turn": -32
+    },
+    {
+     "who": "abebe",
+     "do": "look",
+     "at": 0.58,
+     "turn": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "sfx": [
+    [
+     "step_concrete",
+     0.075,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.225,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.375,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.525,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.675,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.825,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.077,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.232,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.388,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.542,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.698,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.853,
+     0.6
+    ],
+    [
+     "gulp",
+     0.3,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -3.6,
+      -1.6
+     ],
+     "size": [
+      6.8,
+      4,
+      9.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And close to the finish, Abebe sprinted.",
+   "set": "rome_arch",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     1.5,
+     -40,
+     0
+    ],
+    "rival": [
+     -1.7,
+     -40.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0,
+     "to": [
+      0.6,
+      -14
+     ],
+     "dur": 1.22
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.14,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.84,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.98,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "rival",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -2.4,
+      -19
+     ],
+     "dur": 1.76
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.44,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 1.22,
+     "to": [
+      0,
+      -6.4
+     ],
+     "dur": 0.49
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 1.22,
+     "face": "scream"
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "lleg.swing": -58,
+      "rleg.swing": 58,
+      "larm.swing": 70,
+      "rarm.swing": -70,
+      "torso.pitch": 20,
+      "head.nod": -14
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.32,
+     "pose": {
+      "lleg.swing": 58,
+      "rleg.swing": -58,
+      "larm.swing": -70,
+      "rarm.swing": 70,
+      "torso.pitch": 20,
+      "head.nod": -14
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.42,
+     "pose": {
+      "lleg.swing": -58,
+      "rleg.swing": 58,
+      "larm.swing": 70,
+      "rarm.swing": -70,
+      "torso.pitch": 20,
+      "head.nod": -14
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.52,
+     "pose": {
+      "lleg.swing": 58,
+      "rleg.swing": -58,
+      "larm.swing": -70,
+      "rarm.swing": 70,
+      "torso.pitch": 20,
+      "head.nod": -14
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.62,
+     "pose": {
+      "lleg.swing": -58,
+      "rleg.swing": 58,
+      "larm.swing": 70,
+      "rarm.swing": -70,
+      "torso.pitch": 20,
+      "head.nod": -14
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "face",
+     "at": 1.32,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.72,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.89,
+     "on": "prop:spot1",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 1.22
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "props": [
+    {
+     "prop": "tape",
+     "pos": [
+      0,
+      -3.4,
+      2.5
+     ],
+     "name": "tape",
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    [
+     "step_concrete",
+     0.07,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.21,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.35,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.49,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.63,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.77,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.91,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.05,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.19,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.08,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.24,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.4,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.56,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.72,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.88,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.04,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.2,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.36,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.52,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.68,
+     0.45
+    ],
+    [
+     "crowd_cheer",
+     0,
+     0.8
+    ],
+    [
+     "whoosh",
+     1.22,
+     1.0
+    ],
+    [
+     "rise",
+     0.1,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -24,
+      -2
+     ],
+     "size": [
+      20,
+      10,
+      28
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -0.6,
+      -11,
+      -1.8
+     ],
+     "size": [
+      9.0,
+      12,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He won!",
+   "set": "rome_arch",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     -6.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "abebe",
+     "do": "glide",
+     "at": 0,
+     "to": [
+      0,
+      0.2
+     ],
+     "dur": 0.15
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.13,
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ],
+      "torso.pitch": -5
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.13
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "sfx": [
+    [
+     "step_concrete",
+     0.06,
+     0.45
+    ],
+    [
+     "crowd_cheer",
+     0,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     0.13,
+     1.0
+    ],
+    [
+     "ding",
+     0.13,
+     0.9
+    ]
+   ],
+   "props": [
+    {
+     "prop": "tape",
+     "pos": [
+      0,
+      -1.0,
+      3.1
+     ],
+     "name": "tape",
+     "scale": 0.62,
+     "hide": 0.11
+    },
+    {
+     "prop": "tape",
+     "pos": [
+      0,
+      0.9,
+      3.2
+     ],
+     "name": "ribbon",
+     "scale": 0.24,
+     "show": 0.11
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.13,
+     2.6,
+     2.0,
+     8.0
+    ],
+    [
+     "confetti",
+     0.25,
+     -2.6,
+     2.0,
+     8.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.4,
+      -1.4
+     ],
+     "size": [
+      7.4,
+      4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It was the fastest marathon anyone had ever run.",
+   "set": "rome_arch",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     3.0,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       170,
+       170
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ],
+      "torso.roll": -5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "sink",
+     "at": 0.1,
+     "to": 0.0,
+     "dur": 0.234
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.36,
+     "pose": {
+      "arms.swing": [
+       170,
+       170
+      ],
+      "arms.raise": [
+       -28,
+       -28
+      ],
+      "torso.roll": 5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "sink",
+     "at": 0.36,
+     "to": -0.7,
+     "dur": 0.234
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "arms.swing": [
+       170,
+       170
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ],
+      "torso.roll": -5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "sink",
+     "at": 0.62,
+     "to": 0.0,
+     "dur": 0.234
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "arms.swing": [
+       170,
+       170
+      ],
+      "arms.raise": [
+       -28,
+       -28
+      ],
+      "torso.roll": 5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "sink",
+     "at": 0.88,
+     "to": -0.7,
+     "dur": 0.234
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.14,
+     "pose": {
+      "arms.swing": [
+       170,
+       170
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ],
+      "torso.roll": -5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "sink",
+     "at": 1.14,
+     "to": 0.0,
+     "dur": 0.234
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "arms.swing": [
+       170,
+       170
+      ],
+      "arms.raise": [
+       -28,
+       -28
+      ],
+      "torso.roll": 5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "sink",
+     "at": 1.4,
+     "to": -0.7,
+     "dur": 0.234
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.66,
+     "pose": {
+      "arms.swing": [
+       170,
+       170
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ],
+      "torso.roll": -5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "sink",
+     "at": 1.66,
+     "to": 0.0,
+     "dur": 0.234
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.92,
+     "pose": {
+      "arms.swing": [
+       170,
+       170
+      ],
+      "arms.raise": [
+       -28,
+       -28
+      ],
+      "torso.roll": 5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "sink",
+     "at": 1.92,
+     "to": -0.7,
+     "dur": 0.234
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 2.18,
+     "pose": {
+      "arms.swing": [
+       170,
+       170
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ],
+      "torso.roll": -5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "sink",
+     "at": 2.18,
+     "to": 0.0,
+     "dur": 0.234
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 2.44,
+     "pose": {
+      "arms.swing": [
+       170,
+       170
+      ],
+      "arms.raise": [
+       -28,
+       -28
+      ],
+      "torso.roll": 5
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe",
+     "do": "sink",
+     "at": 2.44,
+     "to": -0.7,
+     "dur": 0.234
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.552,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.31
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "props": [
+    {
+     "prop": "record_board",
+     "pos": [
+      0,
+      -2.4,
+      0
+     ],
+     "name": "board"
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.31,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     0.43,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     0.61,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     0.73,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     0.91,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     1.03,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     1.21,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     1.33,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     1.51,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     1.63,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     1.81,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     1.93,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     2.11,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     2.23,
+     -2.6,
+     -1,
+     14.8
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.1,
+     0.6
+    ],
+    [
+     "ding",
+     0.31,
+     0.8
+    ],
+    [
+     "crowd_cheer",
+     0.31,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      -0.8
+     ],
+     "size": [
+      14.0,
+      4,
+      13.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And Ethiopia's first Olympic gold.",
+   "set": "rome_arch",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       24,
+       24
+      ],
+      "arms.raise": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "happy",
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 1.46,
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ],
+      "torso.pitch": -5
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.46
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "props": [
+    {
+     "prop": "gold_medal",
+     "pos": [
+      0,
+      0.6,
+      1.95
+     ],
+     "name": "medal",
+     "show": 0.82,
+     "scale": 0.23
+    }
+   ],
+   "signs": [
+    {
+     "text": "FIRST GOLD!",
+     "pos": [
+      0,
+      0.4,
+      7.9
+     ],
+     "show": 0.82,
+     "size": 0.68,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.82,
+     0.9
+    ],
+    [
+     "ding",
+     1.46,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.82,
+     0,
+     1.6,
+     3.6
+    ],
+    [
+     "confetti",
+     1.46,
+     2.6,
+     2.0,
+     8.0
+    ],
+    [
+     "confetti",
+     1.58,
+     -2.6,
+     2.0,
+     8.8
+    ],
+    [
+     "confetti",
+     1.76,
+     2.6,
+     2.0,
+     8.0
+    ],
+    [
+     "confetti",
+     1.88,
+     -2.6,
+     2.0,
+     8.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "size": [
+      6.6,
+      3,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Four years later, he wanted to win it again.",
+   "set": "emperor_palace",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "guard": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "guard",
+     "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "guard",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "guard",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       72,
+       72
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ],
+      "head.nod": 14
+     },
+     "keep": true,
+     "face": "happy",
+     "now": true
+    },
+    {
+     "who": "guard",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": -10,
+      "larm.swing": 70,
+      "larm.raise": -6,
+      "head.nod": -6
+     },
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.32
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "props": [
+    {
+     "prop": "gold_medal",
+     "pos": [
+      0,
+      1.9,
+      1.35
+     ],
+     "name": "medal",
+     "scale": 0.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "4 YEARS LATER",
+     "pos": [
+      0,
+      0.4,
+      7.9
+     ],
+     "show": 0.03,
+     "size": 0.58,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.03,
+     0.7
+    ],
+    [
+     "sparkle",
+     1.32,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.4,
+      -1.4
+     ],
+     "size": [
+      7.0,
+      3,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobody had ever done that.",
+   "set": "emperor_palace",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "guard": [
+     0,
+     -1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "guard",
+     "do": "face",
+     "at": 0.0,
+     "face": "worried"
+    },
+    {
+     "who": "guard",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "guard",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       52,
+       52
+      ],
+      "arms.raise": [
+       40,
+       40
+      ],
+      "larm.twist": -30,
+      "rarm.twist": 30,
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "worried",
+     "now": true
+    },
+    {
+     "who": "guard",
+     "do": "face",
+     "at": 0.7,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.7
+    }
+   ],
+   "no_pit": true,
+   "look": "day",
+   "props": [
+    {
+     "prop": "gold_medal",
+     "pos": [
+      2.2,
+      1.0,
+      5.3
+     ],
+     "name": "medal",
+     "scale": 0.5
+    }
+   ],
+   "signs": [
+    {
+     "text": "x2 ?",
+     "pos": [
+      -1.7,
+      1.0,
+      6.5
+     ],
+     "show": 0.1,
+     "size": 0.85,
+     "color": "#ff2d3d"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.1,
+     0.8
+    ],
+    [
+     "gulp",
+     0.7,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "size": [
+      7.6,
+      3,
+      10.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But just weeks before the race, he needed an operation.",
+   "set": "doctor_office",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ill": [
+     0,
+     -1.2,
+     0,
+     -0.75
+    ],
+    "doc": [
+     8.6,
+     1.4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "ill",
+     "do": "face",
+     "at": 0.0,
+     "face": "pain"
+    },
+    {
+     "who": "ill",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       38,
+       38
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ],
+      "torso.pitch": -4,
+      "head.nod": 6
+     },
+     "keep": true,
+     "face": "pain",
+     "now": true
+    },
+    {
+     "who": "ill",
+     "do": "look",
+     "at": 0.0,
+     "turn": -9,
+     "nod": 4
+    },
+    {
+     "who": "ill",
+     "do": "look",
+     "at": 0.42,
+     "turn": 9,
+     "nod": 4
+    },
+    {
+     "who": "ill",
+     "do": "look",
+     "at": 0.84,
+     "turn": -9,
+     "nod": 4
+    },
+    {
+     "who": "ill",
+     "do": "look",
+     "at": 1.26,
+     "turn": 9,
+     "nod": 4
+    },
+    {
+     "who": "ill",
+     "do": "look",
+     "at": 1.68,
+     "turn": -9,
+     "nod": 4
+    },
+    {
+     "who": "ill",
+     "do": "look",
+     "at": 2.1,
+     "turn": 9,
+     "nod": 4
+    },
+    {
+     "who": "doc",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "doc",
+     "do": "glide",
+     "at": 0.1,
+     "to": [
+      4.9,
+      1.4
+     ],
+     "dur": 0.91
+    },
+    {
+     "who": "doc",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "lleg.swing": -28,
+      "rleg.swing": 28
+     },
+     "keep": true
+    },
+    {
+     "who": "doc",
+     "do": "pose",
+     "at": 0.36,
+     "pose": {
+      "lleg.swing": 28,
+      "rleg.swing": -28
+     },
+     "keep": true
+    },
+    {
+     "who": "doc",
+     "do": "pose",
+     "at": 0.62,
+     "pose": {
+      "lleg.swing": -28,
+      "rleg.swing": 28
+     },
+     "keep": true
+    },
+    {
+     "who": "doc",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "lleg.swing": 28,
+      "rleg.swing": -28
+     },
+     "keep": true
+    },
+    {
+     "who": "doc",
+     "do": "pose",
+     "at": 1.01,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "doc",
+     "do": "pose",
+     "at": 1.77,
+     "pose": {
+      "rarm.swing": 20,
+      "larm.swing": 96,
+      "larm.raise": -14
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ill",
+     "do": "face",
+     "at": 1.87,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.63,
+     "on": "prop:spot1",
+     "size": 0.528,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.87
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "hospital_bed",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "name": "bed",
+     "scale": 0.92
+    }
+   ],
+   "sfx": [
+    [
+     "step_tile",
+     0.256,
+     0.55
+    ],
+    [
+     "step_tile",
+     0.516,
+     0.55
+    ],
+    [
+     "step_tile",
+     0.776,
+     0.55
+    ],
+    [
+     "step_tile",
+     1.036,
+     0.55
+    ],
+    [
+     "ui_drop",
+     0.05,
+     0.8
+    ],
+    [
+     "thud",
+     1.87,
+     1.0
+    ],
+    [
+     "crowd_gasp",
+     1.87,
+     0.6
+    ]
+   ],
+   "signs": [
+    {
+     "text": "OPERATION",
+     "pos": [
+      1.5,
+      0.4,
+      8.0
+     ],
+     "show": 1.87,
+     "size": 0.8,
+     "color": "#ff2d3d"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.6,
+      -1.2
+     ],
+     "size": [
+      6.8,
+      5,
+      8.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      1.5,
+      0.6,
+      -1.4
+     ],
+     "size": [
+      10.6,
+      5,
+      10.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He ran anyway.",
+   "set": "tokyo_track",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe64": [
+     0,
+     -22,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe64",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "abebe64",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      -9
+     ],
+     "dur": 1.18
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.15,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.45,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.75,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.9,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 1.05,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.4
+    }
+   ],
+   "no_pit": true,
+   "look": {
+    "haze": null
+   },
+   "props": [
+    {
+     "prop": "tokyo_sign",
+     "pos": [
+      0,
+      -103.5,
+      24.0
+     ],
+     "name": "sign_tokyo",
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "step_concrete",
+     0.075,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.225,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.375,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.525,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.675,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.825,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.975,
+     0.45
+    ],
+    [
+     "step_concrete",
+     1.125,
+     0.45
+    ],
+    [
+     "crowd_cheer",
+     0,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.12,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -14,
+      -2.2
+     ],
+     "size": [
+      9.0,
+      12,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "This time, with shoes on.",
+   "set": "tokyo_track",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe64": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe64",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe64",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0,
+      -2.0
+     ],
+     "dur": 1.44
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.67
+    }
+   ],
+   "no_pit": true,
+   "look": {
+    "haze": null
+   },
+   "props": [
+    {
+     "prop": "tokyo_sign",
+     "pos": [
+      0,
+      -103.5,
+      24.0
+     ],
+     "name": "sign_tokyo",
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "step_concrete",
+     0.08,
+     0.7
+    ],
+    [
+     "step_concrete",
+     0.24,
+     0.7
+    ],
+    [
+     "step_concrete",
+     0.4,
+     0.7
+    ],
+    [
+     "step_concrete",
+     0.56,
+     0.7
+    ],
+    [
+     "step_concrete",
+     0.72,
+     0.7
+    ],
+    [
+     "step_concrete",
+     0.88,
+     0.7
+    ],
+    [
+     "step_concrete",
+     1.04,
+     0.7
+    ],
+    [
+     "step_concrete",
+     1.2,
+     0.7
+    ],
+    [
+     "step_concrete",
+     1.36,
+     0.7
+    ],
+    [
+     "ding",
+     0.67,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -3.8,
+      -0.9
+     ],
+     "size": [
+      3.6,
+      4,
+      5.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And he won by four minutes!",
+   "set": "tokyo_track",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe64": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe64",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "abebe64",
+     "do": "glide",
+     "at": 0,
+     "to": [
+      0,
+      0.4
+     ],
+     "dur": 0.29
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.14,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ],
+      "torso.pitch": -5
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.67
+    }
+   ],
+   "no_pit": true,
+   "look": {
+    "haze": null
+   },
+   "props": [
+    {
+     "prop": "tokyo_sign",
+     "pos": [
+      0,
+      -103.5,
+      24.0
+     ],
+     "name": "sign_tokyo",
+     "scale": 0.9
+    },
+    {
+     "prop": "tape",
+     "pos": [
+      0,
+      -1.0,
+      3.1
+     ],
+     "name": "tape",
+     "scale": 0.62,
+     "hide": 0.26
+    },
+    {
+     "prop": "tape",
+     "pos": [
+      0,
+      1.1,
+      3.2
+     ],
+     "name": "ribbon",
+     "scale": 0.24,
+     "show": 0.26
+    }
+   ],
+   "sfx": [
+    [
+     "step_concrete",
+     0.07,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.21,
+     0.45
+    ],
+    [
+     "crowd_cheer",
+     0.26,
+     1.0
+    ],
+    [
+     "ding",
+     0.67,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.26,
+     2.6,
+     2.0,
+     8.0
+    ],
+    [
+     "confetti",
+     0.38,
+     -2.6,
+     2.0,
+     8.8
+    ],
+    [
+     "confetti",
+     0.56,
+     2.6,
+     2.0,
+     8.0
+    ],
+    [
+     "confetti",
+     0.68,
+     -2.6,
+     2.0,
+     8.8
+    ],
+    [
+     "confetti",
+     0.86,
+     2.6,
+     2.0,
+     8.0
+    ],
+    [
+     "confetti",
+     0.98,
+     -2.6,
+     2.0,
+     8.8
+    ],
+    [
+     "confetti",
+     1.16,
+     2.6,
+     2.0,
+     8.0
+    ],
+    [
+     "confetti",
+     1.28,
+     -2.6,
+     2.0,
+     8.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "4 MINUTES AHEAD",
+     "pos": [
+      0,
+      0.4,
+      7.9
+     ],
+     "show": 0.67,
+     "size": 0.5,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.4,
+      -1.4
+     ],
+     "size": [
+      7.0,
+      4,
+      9.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then he did exercises on the grass, while the others were still running.",
+   "set": "tokyo_track",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe64": [
+     -11.4,
+     0,
+     0
+    ],
+    "run1": [
+     -3.0,
+     -30,
+     0
+    ],
+    "rival": [
+     -6.2,
+     -32.5,
+     0
+    ],
+    "run2": [
+     0.2,
+     -34,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe64",
+     "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe64",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": 52,
+      "arms.swing": [
+       70,
+       70
+      ],
+      "arms.raise": [
+       0,
+       0
+      ],
+      "head.nod": -44,
+      "legs.raise": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "face": "happy",
+     "now": true
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "torso.pitch": -6,
+      "arms.swing": [
+       174,
+       174
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "head.nod": -4,
+      "legs.raise": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "torso.pitch": 0,
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       92,
+       92
+      ],
+      "head.nod": 0,
+      "legs.raise": [
+       16,
+       16
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "torso.pitch": 0,
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       168,
+       168
+      ],
+      "head.nod": 0,
+      "legs.raise": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "torso.pitch": 52,
+      "arms.swing": [
+       70,
+       70
+      ],
+      "arms.raise": [
+       0,
+       0
+      ],
+      "head.nod": -44,
+      "legs.raise": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 1.7,
+     "pose": {
+      "torso.pitch": -6,
+      "arms.swing": [
+       174,
+       174
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "head.nod": -4,
+      "legs.raise": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 2.04,
+     "pose": {
+      "torso.pitch": 0,
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       92,
+       92
+      ],
+      "head.nod": 0,
+      "legs.raise": [
+       16,
+       16
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 2.38,
+     "pose": {
+      "torso.pitch": 0,
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       168,
+       168
+      ],
+      "head.nod": 0,
+      "legs.raise": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 2.72,
+     "pose": {
+      "torso.pitch": 52,
+      "arms.swing": [
+       70,
+       70
+      ],
+      "arms.raise": [
+       0,
+       0
+      ],
+      "head.nod": -44,
+      "legs.raise": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 3.06,
+     "pose": {
+      "torso.pitch": -6,
+      "arms.swing": [
+       174,
+       174
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "head.nod": -4,
+      "legs.raise": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "abebe64",
+     "do": "pose",
+     "at": 3.4,
+     "pose": {
+      "torso.pitch": 0,
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       92,
+       92
+      ],
+      "head.nod": 0,
+      "legs.raise": [
+       16,
+       16
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "run1",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "run1",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -3.0,
+      -4
+     ],
+     "dur": 3.73
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.8,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 2.0,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 2.2,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 2.4,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 2.6,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 2.8,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 3.0,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 3.2,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 3.4,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 3.6,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "rival",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -6.2,
+      -6.5
+     ],
+     "dur": 3.73
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.21,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.63,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.84,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.05,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.26,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.47,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.68,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 1.89,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 2.1,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 2.31,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 2.52,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 2.73,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 2.94,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 3.15,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 3.36,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 3.57,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "run2",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0.2,
+      -8
+     ],
+     "dur": 3.73
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.1,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.32,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.54,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.76,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.98,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 2.2,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 2.42,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 2.64,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 2.86,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 3.08,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 3.3,
+     "pose": {
+      "lleg.swing": 34,
+      "rleg.swing": -34,
+      "larm.swing": -40.8,
+      "rarm.swing": 40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 3.52,
+     "pose": {
+      "lleg.swing": -34,
+      "rleg.swing": 34,
+      "larm.swing": 40.8,
+      "rarm.swing": -40.8,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.83,
+     "on": "prop:spot1",
+     "size": 0.445,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 2.81
+    }
+   ],
+   "no_pit": true,
+   "look": {
+    "haze": null
+   },
+   "props": [
+    {
+     "prop": "tokyo_sign",
+     "pos": [
+      0,
+      -103.5,
+      24.0
+     ],
+     "name": "sign_tokyo",
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "cloth",
+     0.0,
+     0.4
+    ],
+    [
+     "cloth",
+     0.34,
+     0.4
+    ],
+    [
+     "cloth",
+     0.68,
+     0.4
+    ],
+    [
+     "cloth",
+     1.02,
+     0.4
+    ],
+    [
+     "cloth",
+     1.36,
+     0.4
+    ],
+    [
+     "cloth",
+     1.7,
+     0.4
+    ],
+    [
+     "cloth",
+     2.04,
+     0.4
+    ],
+    [
+     "cloth",
+     2.38,
+     0.4
+    ],
+    [
+     "cloth",
+     2.72,
+     0.4
+    ],
+    [
+     "cloth",
+     3.06,
+     0.4
+    ],
+    [
+     "cloth",
+     3.4,
+     0.4
+    ],
+    [
+     "step_concrete",
+     0.1,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.3,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.5,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.7,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.9,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.1,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.3,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.5,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.7,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.9,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.1,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.3,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.5,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.7,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.9,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.1,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.3,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.5,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.7,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.105,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.315,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.525,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.735,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.945,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.155,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.365,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.575,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.785,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.995,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.205,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.415,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.625,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.835,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.045,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.255,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.465,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.675,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.11,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.33,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.55,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.77,
+     0.25
+    ],
+    [
+     "step_concrete",
+     0.99,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.21,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.43,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.65,
+     0.25
+    ],
+    [
+     "step_concrete",
+     1.87,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.09,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.31,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.53,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.75,
+     0.25
+    ],
+    [
+     "step_concrete",
+     2.97,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.19,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.41,
+     0.25
+    ],
+    [
+     "step_concrete",
+     3.63,
+     0.25
+    ],
+    [
+     "crowd_cheer",
+     0,
+     0.6
+    ],
+    [
+     "ui_question",
+     2.12,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -11.6,
+      0,
+      -1.4
+     ],
+     "size": [
+      7.4,
+      3,
+      9.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -7.4,
+      -3,
+      -2.2
+     ],
+     "size": [
+      14.6,
+      10,
+      11.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Abebe Bikila. Rome, nineteen sixty.",
+   "set": "rome_arch",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "abebe": [
+     3.3,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "abebe",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": 20
+     },
+     "keep": true,
+     "face": "happy",
+     "now": true
+    },
+    {
+     "who": "abebe",
+     "do": "wave",
+     "at": 0.3
+    },
+    {
+     "who": "abebe",
+     "do": "face",
+     "at": 1.13,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.568,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "look": "poolnight",
+   "props": [
+    {
+     "prop": "abebe_board",
+     "pos": [
+      0,
+      -2.4,
+      0
+     ],
+     "name": "board"
+    },
+    {
+     "prop": "gold_medal",
+     "pos": [
+      3.3,
+      2.0,
+      1.95
+     ],
+     "name": "medal",
+     "scale": 0.23
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.05,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     0.17,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     0.35,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     0.47,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     0.65,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     0.77,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     0.95,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     1.07,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     1.25,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     1.37,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     1.55,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     1.67,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     1.85,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     1.97,
+     -2.6,
+     -1,
+     14.8
+    ],
+    [
+     "confetti",
+     2.15,
+     2.6,
+     -1,
+     14.0
+    ],
+    [
+     "confetti",
+     2.27,
+     -2.6,
+     -1,
+     14.8
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.8
+    ],
+    [
+     "ding",
+     1.13,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      -0.8
+     ],
+     "size": [
+      14.0,
+      4,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But how do you fall over in an Olympic race, and still win gold?",
+   "set": "tokyo_track",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "blond": [
+     0,
+     -14,
+     0
+    ],
+    "run1": [
+     4.2,
+     -17,
+     0
+    ],
+    "run2": [
+     -4.2,
+     -19,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "blond",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "blond",
+     "do": "glide",
+     "at": 0,
+     "to": [
+      0,
+      -4.0
+     ],
+     "dur": 0.55
+    },
+    {
+     "who": "blond",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true,
+     "now": true
+    },
+    {
+     "who": "blond",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "blond",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "blond",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "blond",
+     "do": "fall",
+     "at": 0.8,
+     "face": "scream",
+     "direction": 1
+    },
+    {
+     "who": "run1",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "run1",
+     "do": "glide",
+     "at": 0.1,
+     "to": [
+      4.2,
+      9
+     ],
+     "dur": 2.05
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.27,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.61,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.78,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 0.95,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.29,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.46,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.63,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.8,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run1",
+     "do": "pose",
+     "at": 1.97,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "run2",
+     "do": "glide",
+     "at": 0.1,
+     "to": [
+      -4.2,
+      9
+     ],
+     "dur": 2.25
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.46,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.18,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.54,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.72,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 1.9,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 2.08,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -55.199999999999996,
+      "rarm.swing": 55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "run2",
+     "do": "pose",
+     "at": 2.26,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 55.199999999999996,
+      "rarm.swing": -55.199999999999996,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "blond",
+     "do": "get_up",
+     "at": 1.68
+    },
+    {
+     "who": "blond",
+     "do": "face",
+     "at": 1.93,
+     "face": "furious"
+    },
+    {
+     "who": "blond",
+     "do": "glide",
+     "at": 2.63,
+     "to": [
+      0,
+      -0.6
+     ],
+     "dur": 0.857
+    },
+    {
+     "who": "blond",
+     "do": "pose",
+     "at": 2.63,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 54,
+      "rarm.swing": -54,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "blond",
+     "do": "pose",
+     "at": 2.79,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -54,
+      "rarm.swing": 54,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "blond",
+     "do": "pose",
+     "at": 2.95,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 54,
+      "rarm.swing": -54,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "blond",
+     "do": "pose",
+     "at": 3.11,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -54,
+      "rarm.swing": 54,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "blond",
+     "do": "pose",
+     "at": 3.27,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 54,
+      "rarm.swing": -54,
+      "torso.pitch": 9
+     },
+     "keep": true
+    },
+    {
+     "who": "blond",
+     "do": "pose",
+     "at": 3.43,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -54,
+      "rarm.swing": 54,
+      "torso.pitch": 9
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.605,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.8
+    },
+    {
+     "at": 1.22,
+     "on": "prop:spot1",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.59
+    }
+   ],
+   "no_pit": true,
+   "look": {
+    "haze": null
+   },
+   "props": [
+    {
+     "prop": "gold_medal",
+     "pos": [
+      0,
+      -1.4,
+      6.3
+     ],
+     "name": "medal",
+     "show": 2.59,
+     "scale": 0.42
+    }
+   ],
+   "sfx": [
+    [
+     "step_concrete",
+     0.08,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.24,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.4,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.56,
+     0.45
+    ],
+    [
+     "step_concrete",
+     0.185,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.355,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.525,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.695,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.865,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.035,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.205,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.375,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.545,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.715,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.885,
+     0.3
+    ],
+    [
+     "step_concrete",
+     2.055,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.19,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.37,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.55,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.73,
+     0.3
+    ],
+    [
+     "step_concrete",
+     0.91,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.09,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.27,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.45,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.63,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.81,
+     0.3
+    ],
+    [
+     "step_concrete",
+     1.99,
+     0.3
+    ],
+    [
+     "step_concrete",
+     2.17,
+     0.3
+    ],
+    [
+     "step_concrete",
+     2.35,
+     0.3
+    ],
+    [
+     "step_concrete",
+     2.63,
+     0.4
+    ],
+    [
+     "step_concrete",
+     2.79,
+     0.4
+    ],
+    [
+     "step_concrete",
+     2.95,
+     0.4
+    ],
+    [
+     "step_concrete",
+     3.11,
+     0.4
+    ],
+    [
+     "step_concrete",
+     3.27,
+     0.4
+    ],
+    [
+     "step_concrete",
+     3.43,
+     0.4
+    ],
+    [
+     "sparkle",
+     2.59,
+     0.9
+    ],
+    [
+     "ui_question",
+     2.59,
+     0.7
+    ],
+    [
+     "whoosh",
+     0.55,
+     0.9
+    ],
+    [
+     "bodyfall",
+     0.8,
+     1.0
+    ],
+    [
+     "crowd_gasp",
+     0.8,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -6,
+      -1.8
+     ],
+     "size": [
+      10.0,
+      9,
+      10.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -2,
+      -1.6
+     ],
+     "size": [
+      6.8,
+      4,
+      9.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sizes": {
+  "zeke": 0.78,
+  "dad": 1.12,
+  "grandma": 0.95,
+  "teacher": 1.05,
+  "mailman": 1.05,
+  "gary": 0.95,
+  "mia": 0.85,
+  "kai": 0.8,
+  "jax": 0.85,
+  "zoe": 0.85,
+  "ben": 0.85,
+  "mayor": 1.1,
+  "stretch": 3.4,
+  "kidstretch": 0.86,
+  "dad2": 1.12,
+  "mayor2": 1.1,
+  "baker": 1.05,
+  "champ": 0.95,
+  "farmer": 1.0,
+  "r1": 0.95,
+  "r2": 0.95,
+  "r3": 0.95,
+  "swimmer": 0.9,
+  "eric": 0.95,
+  "shorts": 0.95,
+  "boss": 1.05,
+  "coach": 1.1,
+  "lred": 0.95,
+  "lblue": 0.95,
+  "kid1": 0.82,
+  "kid2": 0.78,
+  "kid3": 0.82,
+  "runner": 0.95,
+  "guard2b": 0.95,
+  "abebe": 0.95,
+  "red": 0.95,
+  "abebe64": 0.95,
+  "guard": 0.95,
+  "ill": 0.95,
+  "guard2": 0.95,
+  "rival": 0.95,
+  "run1": 0.95,
+  "run2": 0.95,
+  "sol1": 1.0,
+  "sol2": 1.0,
+  "sol3": 1.0,
+  "sol4": 1.0,
+  "blond": 0.95,
+  "doc": 1.05
+ },
+ "belly": false
+}

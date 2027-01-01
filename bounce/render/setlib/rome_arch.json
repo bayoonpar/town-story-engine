@@ -1,0 +1,14 @@
+{
+ "use": "the finish under a huge old Roman arch (the middle opening is 10 wide, y -24), people on both sides; torches with a night look",
+ "look": "day",
+ "surface": "concrete",
+ "ambience": null,
+ "stage": [
+  -14,
+  -40,
+  14,
+  12
+ ],
+ "lanes": [],
+ "spots": []
+}
