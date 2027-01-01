@@ -1,0 +1,11 @@
+{
+ "props": {
+  "clock_0100": {"size": [22.0, 1.8, 27.2]},
+  "peel_ball": {"size": [1.5, 1.5, 1.5]},
+  "peel_ball2": {"size": [1.5, 1.5, 1.5]}
+ },
+ "words": {
+  "court": ["set:hoop_town"],
+  "ball": ["prop:peel_ball", "prop:peel_ball2"]
+ }
+}
