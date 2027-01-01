@@ -1,0 +1,14 @@
+{
+ "use": "the stadium of Munich: red running track along y (x -9..9), grass, full stands, tent roof",
+ "surface": "grass",
+ "stage": [
+  -14,
+  -40,
+  14,
+  12
+ ],
+ "ambience": null,
+ "lanes": [],
+ "spots": [],
+ "look": "day"
+}
