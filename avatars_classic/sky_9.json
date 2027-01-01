@@ -1,0 +1,18 @@
+{
+  "name": "sky_9",
+  "role": "a team mate in sky blue and white, number 9",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/napkin_cast.py",
+  "body_colors": {
+    "head": "#EAB892",
+    "torso": "#EAB892",
+    "left_arm": "#EAB892",
+    "right_arm": "#EAB892",
+    "left_leg": "#EAB892",
+    "right_leg": "#EAB892"
+  },
+  "accessories": [
+    14603381296
+  ]
+}

@@ -614,3 +614,13 @@ Everybody is normal size here and there is no magic. The camera sees the court f
 - **Already in a pose in the first picture:** `do(who, "pose", -0.6, pose=..., keep=True, early=True)`. Poses with bent legs lower the body by themselves: do not add `sink`.
 - **Spoken words off the faces:** `words_at` in a beat moves them (0 top, 1 bottom; `[[0, 0.75], [1.2, 0.86]]` = from that second). Without it they stay at 0.61. Changing it needs only `story_render.py <clip> ... --only-post`, no new drawing.
 - **Example:** `examples/raducanu`. Test pictures: `bounce/scenes/flighttest.py`.
+
+## Football parts for a big final (true story "The Napkin")
+
+Normal sizes and no magic. The boy is an ordinary character at `"sizes": {"kid": 0.66}`.
+
+- **Characters** (`tools/napkin_cast.py`): `tiny_kid` (blue 7), `tiny_day` (everyday clothes), `ten_club` (blue and red stripes), `ten_sky`, `sky_9`, `sky_11` (sky blue and white stripes), `final_yel`, `final_wht`, `final_red`, `final_navy`, `kid_orange`, `boss_nap` (navy blazer), `doc_coat` (white coat).
+- **Sets** (`render/napkin_kit.py`): `cup_stadium` (big stadium without goals: add `goal_net`), `trial_ground` (the club house), `cafe` (seat `chair`, put `cafe_table` at (0, 0.5)), `ocean` (for `big_plane`), `auction_room`.
+- **Props:** `napkin_blank`, `napkin_deal`, `napkin_signed`, `napkin_frame`, `big_pen`, `med_bottle`, `height_chart`, `stop_watch`, `cafe_table`, `gold_ball`, `world_cup`, `rule_small`, `score_3_3`, `score_1_0`, `score_3_2`, `calendar_oct`, `calendar_nov`, `calendar_dec`, `gavel`.
+- **Staging helpers** for true stories (`tools/real_stage.py`): `put`, `early` (already in a pose), `cycle`, `cheer`, `bounce`, `pop`, `still`, `only` (swap people), `soccer`, `dribble`, `tackle`, `kick`, `words_at`.
+- **Example:** `examples/napkin` (`side` = a shot at goal from the side, `spot` = seen from inside the goal). Test pictures: `PART=cup bounce/scenes/napkintest.py`.

@@ -1,0 +1,14 @@
+{
+  "use": "an auction room: red curtains, a stage",
+  "look": "room",
+  "surface": "carpet",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

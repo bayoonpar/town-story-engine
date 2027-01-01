@@ -1,0 +1,14 @@
+{
+  "use": "a restaurant: sit on chair, table prop cafe_table at (0, 0.4)",
+  "look": "room",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}
