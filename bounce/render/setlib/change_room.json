@@ -1,0 +1,14 @@
+{
+  "use": "a sports changing room: blue lockers and a bench",
+  "look": "room",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

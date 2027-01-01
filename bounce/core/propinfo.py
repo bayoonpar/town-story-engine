@@ -399,8 +399,25 @@ PROPS = {
     "kebab": dict(size=(1.2, 1.2, 1.9), hand=True),
     "kebab_big": dict(size=(2.9, 2.9, 4.3)),
     "luke_board": dict(size=(14.0, 1.2, 13.2)),
-    "suitcase": dict(size=(2.6, 1.2, 5.0)),
+    "home_suitcase": dict(size=(2.6, 1.2, 5.0)),
     "home_ticket": dict(size=(9.0, 0.4, 4.4)),
+    # the true tennis story "The Flight Home" (render/flight_kit.py)
+    "exam_desk": dict(size=(3.4, 4.1, 3.4)),
+    "court_bench": dict(size=(5.0, 2.0, 3.4)),
+    "suitcase": dict(size=(3.0, 1.3, 6.4)),
+    "flight_ticket": dict(size=(7.4, 0.4, 3.6)),
+    "big_plane": dict(size=(24.0, 16.0, 7.0)),
+    "entry_gate": dict(size=(14.0, 1.8, 12.4)),
+    "gate_door": dict(size=(4.9, 0.6, 8.7)),
+    "tick": dict(size=(2.4, 0.4, 2.0)),
+    "earphones": dict(size=(2.6, 1.1, 2.3)),
+    "ear_case": dict(size=(2.4, 1.4, 2.6)),
+    "kit_bag": dict(size=(5.5, 2.0, 2.1)),
+    "towel": dict(size=(2.2, 1.3, 0.4)),
+    "rule_screen": dict(size=(11.0, 1.2, 13.0)),
+    "score_53": dict(size=(11.0, 1.2, 13.0)),
+    "score_63": dict(size=(11.0, 1.2, 13.0)),
+    "sets_screen": dict(size=(11.0, 1.2, 13.0)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
@@ -429,6 +446,10 @@ SEATS = {
     "tennis_empty": {"chair": (9.2, -13.5, 0.0, 5.9), "bench1": (-10.2, -10.5, 0.0, 1.58), "bench2": (-7.2, -10.5, 0.0, 1.58)},
     "tennis_moon": {"chair": (9.2, -13.5, 0.0, 5.9), "bench1": (-10.2, -10.5, 0.0, 1.58), "bench2": (-7.2, -10.5, 0.0, 1.58)},
     "tennis_first": {"chair": (9.2, -13.5, 0.0, 5.9), "bench1": (-10.2, -10.5, 0.0, 1.58), "bench2": (-7.2, -10.5, 0.0, 1.58)},
+    "big_court": {"chair": (0.0, -11.9, 0.0, 5.9)},
+    "exam_hall": {"desk": (0.0, -1.2, 0.0, 1.54), "desk_l": (5.25, -1.2, 0.0, 1.54), "desk_r": (-5.25, -1.2, 0.0, 1.54),
+                  "back_l": (5.25, -8.1, 0.0, 1.54), "back_m": (0.0, -8.1, 0.0, 1.54), "back_r": (-5.25, -8.1, 0.0, 1.54)},
+    "change_room": {"bench": (0.0, -4.7, 0.0, 1.58)},
     "lei_lounge": {"sofa%d" % (i + 1): (x, -4.9, 0.0, 1.56) for i, x in enumerate((4.0, 0.0, -4.0))}
     | {"back%d" % (i + 1): (x, -7.0, 0.0, 4.8) for i, x in enumerate((2.0, -2.0))},
     "foot_pitch": {"bench%d" % (i + 1): (x, -23.7, 0.0, 1.47) for i, x in enumerate((15.0, 18.0, 21.0))},

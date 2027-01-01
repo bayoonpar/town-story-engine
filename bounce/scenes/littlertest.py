@@ -27,7 +27,7 @@ def build():
         q = row(S, ["luke", "dart_rival", "dart_vet", "dart_pro", "racket_girl"], gap=3)
         shots = ((box(0, -6, 0, 34, 2, 12), 0.6, "chest", 0), (q[:3], "medium", "chest", 0), (q[2:], "medium", "chest", 0), (box(12, -6, 0, 10, 2, 12), 0.6, "ground", 0))
     elif PART == "home":
-        lib(S, "toy_stand", (-3.4, 0, 0), -50); lib(S, "home_board", (-9, 2, 0), -55); lib(S, "toy_board", (6, 2, 0.6)); lib(S, "kebab_big", (2, 5, 0)); lib(S, "suitcase", (9.5, 1, 0))
+        lib(S, "toy_stand", (-3.4, 0, 0), -50); lib(S, "home_board", (-9, 2, 0), -55); lib(S, "toy_board", (6, 2, 0.6)); lib(S, "kebab_big", (2, 5, 0)); lib(S, "home_suitcase", (9.5, 1, 0))
         q = [S.actor("luke_baby", avatar="luke_baby", x=2, y=0.5, yaw=40), S.actor("luke_six", avatar="luke_six", x=-5, y=5, yaw=0)]
         shots = ((box(-0.5, 0, 0, 10, 4, 7), 0.62, "chest", 0), (box(-9, 2, 1, 6, 3, 7), 0.6, "chest", -55), (box(6, 2, 0, 9, 3, 6), 0.6, "chest", 0), (box(2, 5, 0, 3, 3, 4.4), 0.6, "chest", 0))
     else:

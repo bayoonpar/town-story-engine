@@ -5,7 +5,7 @@ Set (actors round the origin, camera on +y):
 Props: dart_wall (the big board on its stage wall; the bull is at BULL, radius R), dart (a flying dart: the tip is at its origin and points to -y),
 dart_held (hand), toy_board (hand, magnetic board with a £1 sticker), toy_stand / home_board (the small board / a real one at home),
 score_00 score_42 score_47 score_10 score_20 score_30 score_40 score_73 (sets in the final), dart_arch (the walk-on), flames, fans_180, school_banner, pound_shop, kebab_shop,
-kebab (hand), kebab_big, luke_board (the reveal), suitcase (hand), home_ticket.
+kebab (hand), kebab_big, luke_board (the reveal), home_suitcase (hand), home_ticket.
 spot(score, ring) gives a place on a board: spot(20, "treble") -> (x, z) from the bull, for a board of radius 1.
 """
 import math
@@ -311,7 +311,7 @@ def luke_board(k):
             k.sphere(0.15, (x, 0.55, z), "#fff3b0", emit=2.0)
 
 
-def suitcase(k):
+def home_suitcase(k):
     """Stands on the ground: 2.6 wide, 3.4 high, handle up to 4.9."""
     k.box((2.6, 1.1, 3.2), (0, 0, 1.9), "#ff8a1f", bevel=0.25, rough=0.45)
     for i in range(4):
@@ -338,7 +338,7 @@ def home_ticket(k):
 
 
 PROPS = {f.__name__: f for f in (dart_wall, dart, dart_held, toy_board, toy_stand, home_board, dart_arch, flames, fans_180, school_banner, pound_shop, kebab_shop, kebab, kebab_big, luke_board,
-                                 suitcase, home_ticket, *SCORES)}
+                                 home_suitcase, home_ticket, *SCORES)}
 
 
 # ------------------------------------------------------------------ the hall

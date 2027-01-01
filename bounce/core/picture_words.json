@@ -462,6 +462,7 @@
     "prop:ball_house",
     "set:tiny_town",
     "set:lei_lounge",
+    "prop:rule_screen",
     "prop:team_house",
     "prop:home_ticket"
    ]
@@ -1475,6 +1476,7 @@
     "school"
    ],
    "need": [
+    "set:exam_hall",
     "prop:school_mini",
     "set:school_front",
     "set:school_hall",

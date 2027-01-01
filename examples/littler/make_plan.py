@@ -445,7 +445,7 @@ w, t, f, h = b.w(4), b.w(7), b.w(10), b.w(13)
 b.at(racket_girl=(0, 0, 0)).do("racket_girl", "hold", 0, item="racket", arm="down").do("racket_girl", "face", 0, face="happy")
 pose(b, "racket_girl", 0, {"rarm.swing": 150, "rarm.raise": 6}, "happy")
 b.prop("trophy", (3.6, -1.6, 0), name="trophy", scale=1.0, path=[[0, 4.0, -1.6, 0, 0, 0, 1.0], [round(t, 3), 4.0, -1.6, 0, 0, 0, 1.0], [round(t + 0.1, 3), 4.0, -1.6, 0, 0.5, 0, 1.15], [round(t + 0.2, 3), 4.0, -1.6, 0, 0, 0, 1.0], [round(b.end + 0.1, 3), 4.0, -1.6, 0, 0, 0, 1.0]])
-b.prop("suitcase", (-3.0, 0.2, 0), name="suitcase", scale=0.95, yaw=-14)
+b.prop("home_suitcase", (-3.0, 0.2, 0), name="suitcase", scale=0.95, yaw=-14)
 TK = lambda q, z, k: [round(q, 3), 0, -2.6, 0, z, 0, k]  # noqa: E731
 b.prop("home_ticket", (0, -2.6, 9.4), name="ticket", scale=0.95, show=round(f - 0.05, 3), path=[TK(f - 0.05, 14.0, 0.95), TK(f + 0.12, 8.6, 0.95), TK(f + 0.22, 9.2, 0.95), TK(b.end + 0.1, 9.4, 0.95)])
 b.do("racket_girl", "look", f, turn=0, nod=-14).do("racket_girl", "face", f, face="shock").do("racket_girl", "face", h, face="worried")

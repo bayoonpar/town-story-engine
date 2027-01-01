@@ -599,7 +599,7 @@ Plan: `examples/leicester/make_plan.py`. Kit: `render/leicester_kit.py`. People:
 Plan: `examples/littler/make_plan.py`. Kit: `render/littler_kit.py`. People: `tools/littler_cast.py`.
 - Set: `dart_hall` (thousands of fans, use it with its own look). Home scenes use `lei_lounge`, the shops `town_lot`, the tease `tennis_court`.
 - Boards: `dart_wall` (the big stage), `home_board`, `toy_stand` (at home), `toy_board` (from the shop). In the plan: `spot(20, "treble")` gives a place on a board, `throw(b, WALL, t, spot(...))` makes a dart hit it at time t, `stuck(...)` leaves one in, `close(...)` films it straight on. `stop=0.9` is slow motion: the dart never arrives.
-- Things: `dart`, `dart_held` (hand), `score_00` to `score_73`, `dart_arch` (the walk-on), `flames`, `fans_180`, `school_banner`, `pound_shop`, `kebab_shop`, `kebab` (hand), `luke_board` (the reveal, z 3.4), `suitcase`, `home_ticket`.
+- Things: `dart`, `dart_held` (hand), `score_00` to `score_73`, `dart_arch` (the walk-on), `flames`, `fans_180`, `school_banner`, `pound_shop`, `kebab_shop`, `kebab` (hand), `luke_board` (the reveal, z 3.4), `home_suitcase`, `home_ticket`.
 - People: `luke` (16 and 17), `luke_six`, `luke_baby` (make them small with `size`), `dart_rival`, `dart_vet`, `dart_pro`, `racket_girl`.
 - A frame that starts below the floor (negative z) must not be filmed from `"ground"` in a room: the camera then jumps to the side.
 - The last colour step (`tools/grade.py`) turns warm brown hair ginger: give brown hair a muted tint (like `#5f4a3b`) and check it on a graded picture.
@@ -615,3 +615,14 @@ Plan: `examples/littler/make_plan.py`. Kit: `render/littler_kit.py`. People: `to
 - A normal person in front of two giants stands well back (y about -3 to -7), or the camera cuts the feet off.
 - **Facts first:** `scripts/true-stories/<name>-facts.md` lists every fact with two sources, and what was left out. **Example:** `examples/ouimet`.
 - `"puff": 0` on a `hop` or `jump` leaves out the dust balls (close-ups). The spoken words sit at 0.6 of the picture height: keep signs above that.
+
+## Tennis parts seen from the side (true story "The Flight Home")
+
+Everybody is normal size here and there is no magic. The camera sees the court from the side (net at x 0, players at x 4 and x -4), so both faces show.
+
+- **Characters** (`tools/flight_cast.py`): `emma` (red shirt, white visor), `emma_cut` (small scraped knee), `emma_band` (bandaged knee), `emma_exam` (school blazer), `medal_ace` (Olympic gold medal), `rival` (navy and orange).
+- **Sets** (`render/flight_kit.py`): `big_court` (full stadium, umpire's seat `chair`), `outer_court` (small court, trees, city), `city_square` (pavement and city), `exam_hall` (seats `desk`, `desk_l`, `desk_r`, `back_l`, `back_m`, `back_r`; put `exam_desk` at (0, 0.9)), `change_room` (lockers, seat `bench`).
+- **Props:** `suitcase`, `flight_ticket`, `big_plane`, `entry_gate` + `gate_door` + `tick`, `earphones`, `ear_case`, `kit_bag`, `towel`, `court_bench`, `rule_screen`, `score_53`, `score_63`, `sets_screen` (its numbers are signs at x -3.3).
+- **Already in a pose in the first picture:** `do(who, "pose", -0.6, pose=..., keep=True, early=True)`. Poses with bent legs lower the body by themselves: do not add `sink`.
+- **Spoken words off the faces:** `words_at` in a beat moves them (0 top, 1 bottom; `[[0, 0.75], [1.2, 0.86]]` = from that second). Without it they stay at 0.61. Changing it needs only `story_render.py <clip> ... --only-post`, no new drawing.
+- **Example:** `examples/raducanu`. Test pictures: `bounce/scenes/flighttest.py`.
