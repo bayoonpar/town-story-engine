@@ -8,7 +8,7 @@ from tiger_stage import *  # noqa: E402,F401,F403
 from tiger_stage import open_clip  # noqa: E402
 
 open_clip(sys.argv[1])
-CAST = dict(tig="tw_red", day="tw_blue", coat="tw_coat", bob="bob_may", r1="max", r2="earl", r3="eddie")
+CAST = dict(tig="tw_red", win="tw_red", day="tw_blue", coat="tw_coat", bob="bob_may", r1="max", r2="earl", r3="eddie")
 CUPS = (("us_cup", 4.6, 0.72), ("open_jug", 1.55, 0.74), ("pga_cup", -1.5, 0.7), ("green_coat", -4.6, 0.78))
 
 
@@ -30,18 +30,18 @@ w, f = T(b, "wins") - 0.05, T(b, "fifteen")
 put(b, "tig", 0.3, 0, 0)
 drive(b, "tig", 0.42, (-4.5, 16, 8), face="furious", fly=0.5, ready=True)
 b.do("tig", "hide", w)
-b.at(day=(0, 0.8, 0), r1=(3.6, -1.6, -12), r2=(-3.6, -1.6, 12))
-only(b, w, [], ["day", "r1", "r2"])
+b.at(win=(0, 0.8, 0), r1=(3.6, -1.6, -12), r2=(-3.6, -1.6, 12))
+only(b, w, [], ["win", "r1", "r2"])
 b.d["props"][1]["hide"] = round(w, 3)
-prize(b, "us_cup", "day", w + 0.25, 0.85, show=w)
+prize(b, "us_cup", "win", w + 0.25, 0.85, show=w)
 for q in ("r1", "r2"):
     pose(b, q, w + 0.02, "hands_on_head", "shock")
 b.sign("BY 15", (0, -4.0, 11.0), f - 0.05, None, 1.5, GOLD).sfx("thud", f, 0.9)
 see(b, 0, 0, 6.4, 8.4, z=-1.5, size=0.72, kick=0.42)
 see(b, w, 0, 9.6, 13.4, z=-1.6, size=0.82, punch=f)
 b = B("Fifteen!", SEA)
-b.at(day=(0, 3.4, 0), r1=(4.4, -5.0, 0), r2=(0.2, -7.4, 0), r3=(-4.0, -5.0, 0))
-pose(b, "day", 0.02, "arms_crossed", "smug")
+b.at(win=(0, 3.4, 0), r1=(4.4, -5.0, 0), r2=(0.2, -7.4, 0), r3=(-4.0, -5.0, 0))
+pose(b, "win", 0.02, "arms_crossed", "smug")
 for q in ("r1", "r2", "r3"):
     pose(b, q, 0.05, "hands_on_head", "shock")
 b.sign("15!", (0, -4.0, 12.2), 0.02, None, 2.6, GOLD).sfx("crowd_gasp", 0.02, 0.9)

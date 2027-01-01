@@ -2,6 +2,7 @@
  "opening": "In this world",
  "cast": {
   "tig": "tw_red",
+  "win": "tw_red",
   "day": "tw_blue",
   "coat": "tw_coat",
   "bob": "bob_may",
@@ -27,7 +28,7 @@
      0,
      0
     ],
-    "day": [
+    "win": [
      0,
      0.8,
      0
@@ -152,12 +153,12 @@
      "at": 1.11
     },
     {
-     "who": "day",
+     "who": "win",
      "do": "hide",
      "at": 0
     },
     {
-     "who": "day",
+     "who": "win",
      "do": "show",
      "at": 1.11
     },
@@ -182,7 +183,7 @@
      "at": 1.11
     },
     {
-     "who": "day",
+     "who": "win",
      "do": "pose",
      "at": 1.36,
      "pose": {
@@ -538,7 +539,7 @@
     0
    ],
    "place": {
-    "day": [
+    "win": [
      0,
      3.4,
      0
@@ -561,7 +562,7 @@
    },
    "do": [
     {
-     "who": "day",
+     "who": "win",
      "do": "pose",
      "at": 0.02,
      "pose": "arms_crossed",
