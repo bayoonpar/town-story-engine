@@ -112,42 +112,6 @@
     },
     {
      "who": "shade",
-     "do": "pose",
-     "at": 0.34,
-     "pose": {
-      "torso.pitch": -2
-     },
-     "keep": true
-    },
-    {
-     "who": "zeke2",
-     "do": "pose",
-     "at": 0.34,
-     "pose": {
-      "torso.pitch": -18
-     },
-     "keep": true
-    },
-    {
-     "who": "shade",
-     "do": "pose",
-     "at": 0.51,
-     "pose": {
-      "torso.pitch": -18
-     },
-     "keep": true
-    },
-    {
-     "who": "zeke2",
-     "do": "pose",
-     "at": 0.51,
-     "pose": {
-      "torso.pitch": -2
-     },
-     "keep": true
-    },
-    {
-     "who": "shade",
      "do": "glide",
      "at": 0,
      "to": [
@@ -171,7 +135,7 @@
     {
      "who": "zeke2",
      "do": "pose",
-     "at": 0.91,
+     "at": 0.55,
      "pose": {
       "arms.swing": [
        84,
@@ -189,7 +153,7 @@
     {
      "who": "shade",
      "do": "pose",
-     "at": 0.91,
+     "at": 0.55,
      "pose": {
       "arms.swing": [
        66,
@@ -233,7 +197,7 @@
     {
      "who": "shade",
      "do": "hide",
-     "at": 1.76
+     "at": 0.72
     },
     {
      "who": "zeke",
@@ -243,27 +207,40 @@
     {
      "who": "zeke",
      "do": "show",
-     "at": 1.76
+     "at": 0.72
     },
     {
      "who": "zeke",
      "do": "turn",
-     "at": 1.86,
+     "at": 0.82,
      "yaw": 12
     },
     {
      "who": "zeke2",
      "do": "face",
-     "at": 1.86,
+     "at": 0.82,
      "face": "terror"
     },
     {
      "who": "zeke2",
      "do": "pose",
-     "at": 1.9,
+     "at": 0.86,
      "pose": "hands_on_head",
      "keep": true,
      "face": "terror"
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 1.76,
+     "face": "smug"
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 1.76,
+     "turn": 30,
+     "nod": 0
     }
    ],
    "shots": [
@@ -277,13 +254,13 @@
      "kick": 0.1
     },
     {
-     "at": 1.7,
+     "at": 0.66,
      "on": "prop:spot1",
      "size": 0.498,
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "punch": 1.81
+     "punch": 1.76
     }
    ],
    "no_pit": true,
@@ -298,7 +275,7 @@
     ],
     [
      "dust",
-     1.76,
+     0.72,
      1.75,
      0.2,
      2.5,
@@ -306,7 +283,7 @@
     ],
     [
      "dust",
-     1.76,
+     0.72,
      1.75,
      1.0,
      3.8,
@@ -314,7 +291,7 @@
     ],
     [
      "sparkle",
-     1.76,
+     0.72,
      1.75,
      1.2,
      5.5
@@ -328,12 +305,12 @@
     ],
     [
      "ui_pop",
-     1.76,
+     0.72,
      1.0
     ],
     [
      "whoosh",
-     1.76,
+     0.72,
      0.7
     ],
     [
@@ -343,13 +320,18 @@
     ],
     [
      "punch",
-     0.86,
+     0.5,
      0.9
     ],
     [
      "ui_glitch",
-     1.76,
+     0.72,
      0.9
+    ],
+    [
+     "thud",
+     1.76,
+     0.7
     ]
    ],
    "props": [
@@ -390,25 +372,7 @@
        1.0
       ],
       [
-       0.56,
-       -0.34,
-       0.95,
-       0,
-       2.45,
-       -3.4000000000000004,
-       1.0
-      ],
-      [
-       0.73,
-       0.34,
-       0.95,
-       0,
-       2.45,
-       3.4000000000000004,
-       1.0
-      ],
-      [
-       0.98,
+       0.62,
        1.15,
        1.2,
        0,

@@ -78,7 +78,7 @@ def hug(b, x, y, t=0.0, who="zeke2", look=True):
 
 # ------------------------------------------------------------------ 1 the rule
 b = B("In this town, if they steal your ball, they become you.", look=None)
-s, c = T(b, "steal"), T(b, "become")
+s, c, m = 0.5, 0.72, T(b, "become")                       # the ball and the face are both gone in the first second
 P = [[0, -0.9, 0.95, 0, 2.45, 0, 1.0]] + [[round(0.22 + p[0], 3)] + p[1:] for p in tug(b, 0.22, s - 0.22, a="shade", c="zeke2") if 0.22 + p[0] < s]
 b.d["place"]["shade"] = [4.3, 0, 48]                      # he rushes in and grabs it
 b.do("shade", "glide", 0, to=[1.75, 0], dur=0.22).do("shade", "face", 0, face="evil").fx("dust", 0.05, 3.8, 0.4, 0.3, 0.6).sfx("punch", 0.22, 0.9)
@@ -90,9 +90,10 @@ pose(b, "shade", s + 0.05, dict(H.HUG_BALL, **{"torso.pitch": 0}), "evil"); earl
 swap(b, c, "shade", "zeke")
 b.do("zeke", "turn", c + 0.1, yaw=12).do("zeke2", "face", c + 0.1, face="terror")
 pose(b, "zeke2", c + 0.14, HEAD, "terror")
+b.do("zeke", "face", m, face="smug").do("zeke", "look", m, turn=-30, nod=0)
 poof(b, c, 1.75, 0.2)
-b.sfx("whoosh", 0.0, 0.9).sfx("punch", s, 0.9).sfx("ui_glitch", c, 0.9)
-b.shot(0, (0, 0, -0.6, 7.6, 3, 6.6), 0.62, 0, "chest", kick=0.1).shot(c - 0.06, (0.2, 0, -0.6, 7.2, 3, 6.4), 0.62, 0, "chest", punch=c + 0.05)
+b.sfx("whoosh", 0.0, 0.9).sfx("punch", s, 0.9).sfx("ui_glitch", c, 0.9).sfx("thud", m, 0.7)
+b.shot(0, (0, 0, -0.6, 7.6, 3, 6.6), 0.62, 0, "chest", kick=0.1).shot(c - 0.06, (0.2, 0, -0.6, 7.2, 3, 6.4), 0.62, 0, "chest", punch=m)
 
 b = B("And you disappear. Forever.", look=None)
 d, f = T(b, "disappear"), T(b, "forever")
