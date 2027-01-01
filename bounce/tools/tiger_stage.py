@@ -46,12 +46,16 @@ def spot(who_x, who_y, yaw=0.0, s=1.0):
     return (who_x - math.sin(a) * 2.3 * s, who_y + math.cos(a) * 2.3 * s)
 
 
-def swing(b, who, t, face="smug", putter=False, s=1.0, loud=1.0, start=True, fx=True):
-    """A golf swing with the hit at t, also right at the start of a scene (the verb golf_swing needs a second before the hit)."""
+def swing(b, who, t, face="smug", putter=False, s=1.0, loud=1.0, start=True, fx=True, ready=False):
+    """A golf swing with the hit at t, also right at the start of a scene (the verb golf_swing needs a second before the hit).
+    ready: the first picture shows them over the ball, face to us (for the opening)."""
     b.do(who, "hold", 0, item="golf_putter" if putter else "golf_club", arm="down")
     back, thru = (BACK_P, THRU_P) if putter else (TOP_, THRU_)
     if start:
-        if t < 0.75:
+        if ready:
+            early(b, who, dict(ADDR, **{"head.nod": -8}), face)
+            pose(b, who, 0.04, back, face)
+        elif t < 0.75:
             early(b, who, back, face)
         else:
             early(b, who, ADDR, face)
@@ -72,9 +76,9 @@ def _ball_at(b, who, s=1.0):
     return spot(x, y, yaw, s)
 
 
-def drive(b, who, t, end, fly=0.55, h=3.0, face="smug", s=1.0, scale=1.0, name="ball"):
+def drive(b, who, t, end, fly=0.55, h=3.0, face="smug", s=1.0, scale=1.0, name="ball", ready=False):
     """Full swing: the ball waits on a tee, then flies to end (x, y, z) and is gone."""
-    swing(b, who, t, face, s=s)
+    swing(b, who, t, face, s=s, ready=ready)
     x, y = _ball_at(b, who, s)
     legs = [(0.0, t, (x, y, 0.35 * s), (x, y, 0.35 * s), 0)] if t > 0.04 else []
     ball(b, *legs, (t, t + fly, (x, y, 0.35 * s), end, h), lib="golf_ball", r=0.36, scale=scale, hide=t + fly, name=name, spin=900)
