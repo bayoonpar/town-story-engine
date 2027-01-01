@@ -53,6 +53,7 @@ def scene_key(bake, args, draw):
     """Changes when anything that shows in the pictures changes: the scene, the size, or the drawing code."""
     h = hashlib.sha1(("%s %s %s %s %s %s %s" % (args.res, args.samples, args.quality, args.look, args.blur, args.dof, draw)).encode())
     code = sorted(glob.glob(os.path.join(HERE, "render", "**", "*.py"), recursive=True))
+    code += sorted(glob.glob(os.path.join(HERE, "parts", "*.json")))
     for p in [bake] + code + [os.path.join(HERE, "core", "propinfo.py"), os.path.join(HERE, "tools", "post.py")]:
         with open(p, "rb") as f:
             h.update(f.read())

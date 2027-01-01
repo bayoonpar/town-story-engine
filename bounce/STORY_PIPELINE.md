@@ -174,7 +174,7 @@ bevelled, Roblox-style) and `core/propinfo.py` (sizes, which can be held, furnit
 - Have: controller, mug, knife, soda, toothbrush, ticket, remote, cookie, pizza_slice, homework, tray (hand);
   lamp, lamp_broken, mud, cookie_jar, plates_broken, plate_stack, pizza_box, nest, night_light, homework_desk,
   console (TV + game), skateboard, bike, swing_set, bleachers, stairs (placed).
-- Add one: a builder in proplib.py + a size line in propinfo.py, then check it with
+- Add one: a builder in your story's own `render/<story>_kit.py` + a size in `bounce/parts/<story>.json` (see `bounce/parts/README.md`), then check it with
   `HANDS=1 python bounce/run.py bounce/scenes/proptest.py --fps 24 --sheet-only` (hand items) or without HANDS (all).
 - Keep props off walls by ~0.8 studs (the wall is thick) and above rugs (z 0.1).
 

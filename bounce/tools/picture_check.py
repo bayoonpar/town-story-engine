@@ -1,6 +1,6 @@
 """Picture check: does each beat STAGE what its line names? (user rule 2026-11-19)
 
-The vocabulary is bounce/core/picture_words.json. For every word of a beat's text that is in it, the beat must carry
+The vocabulary is bounce/core/picture_words.json plus the "words" of bounce/parts/<story>.json. For every word of a beat's text that is in it, the beat must carry
 one of the listed kinds of evidence (a set, a named prop, a held item, a verb, a face, a creature, a bus, a crowd).
 Waivers: "not_shown": {"word": "why"} in the beat; every waiver is printed so the user sees it.
 
@@ -15,6 +15,12 @@ VOCAB = json.load(open(os.path.join(HERE, "..", "core", "picture_words.json"), e
 import sys  # noqa: E402
 sys.path.insert(0, os.path.join(HERE, "..", "core"))
 import propinfo  # noqa: E402
+for _word, _need in propinfo.WORDS.items():     # the words of each story (bounce/parts/<story>.json)
+    _known = [e for e in VOCAB if _word in e["words"]]
+    for _e in _known:
+        _e["need"] = _e["need"] + [n for n in _need if n not in _e["need"]]
+    if not _known:
+        VOCAB.append({"words": [_word], "need": list(_need)})
 RENDERABLE_HELD = set(propinfo.HAND)            # hand items the renderer builds (proplib + phone/camera)
 
 

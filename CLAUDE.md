@@ -68,7 +68,8 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
   Every ending screen says SEARCH "in this town sport" (`bounce/tools/end_search.py`), not an @ handle.
 - **No stills and no draft for the user** (their wish): script approved -> finished video. Check the stills yourself, in as few
   looks as possible (they see every picture you open). Mini Golf episodes 2-5: no script approval either, send finished videos.
-- **Two sessions at once:** each series has its own session and branch. Put new parts in new files (`bounce/render/<series>_kit.py`),
+- **Two sessions at once:** each series has its own session and branch. Put new parts in new files (`bounce/render/<series>_kit.py`, and `bounce/parts/<series>.json` + `.md` for
+  their sizes, words and notes: see `bounce/parts/README.md`). Never add them to `proplib.py`, `propinfo.py`, `picture_words.json` or the end of `STORY_PIPELINE.md`: that blocks merges. Also
   keep changes to shared files small, commit often, and tell the user when a branch must be merged into `main`.
 - You cannot hear the audio. Say so, and ask the user to listen to the voice and music.
 

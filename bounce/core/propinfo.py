@@ -513,3 +513,36 @@ def place_on(set_name, on, x=None, y=None):
     x = (x0 + x1) / 2 if x is None else min(max(x, x0 + 0.5), x1 - 0.5)
     y = (y0 + y1) / 2 if y is None else min(max(y, y0 + 0.5), y1 - 0.5)
     return x, y, z
+
+
+# ------------------------------------------------------------------ the parts of each story: bounce/parts/<story>.json
+# NEVER add a new story's things to the lists above: two stories made at the same time would change the same lines and
+# block each other's merge. Each story has its own file (what goes in it: bounce/parts/README.md).
+WORDS = {}              # word of the script -> what may show it, added to core/picture_words.json by tools/picture_check.py
+SAME_NAME = []          # (thing, file): the name was taken already, so this one is not used. `check` reports it
+
+
+def _load_parts():
+    import glob
+    import json
+    import os
+    here = os.path.dirname(os.path.abspath(__file__))
+    for path in sorted(glob.glob(os.path.join(here, "..", "parts", "*.json"))):
+        with open(path, encoding="utf8") as f:
+            d = json.load(f)
+        for name, info in d.get("props", {}).items():
+            if name in PROPS:
+                SAME_NAME.append((name, os.path.basename(path)))
+                continue
+            PROPS[name] = {k: tuple(v) if isinstance(v, list) else v for k, v in info.items()}
+            if info.get("hand"):
+                HAND.add(name)
+        for mine, all_ in ((d.get("seats", {}), SEATS), (d.get("surfaces", {}), SURFACES)):
+            for set_name, spots in mine.items():
+                for spot, v in spots.items():
+                    all_.setdefault(set_name, {}).setdefault(spot, tuple(v))
+        for word, need in d.get("words", {}).items():
+            WORDS.setdefault(word.lower(), []).extend(need)
+
+
+_load_parts()
