@@ -54,7 +54,7 @@ r, o, s = b.w(4), b.w(6), b.w(9)
 SS.walk(put(b, "abebe", 5.5, 0.4, 0, "happy"), "abebe", (0, 0.6), 0, o - 0.05, sound="step_concrete")
 pose(b, "abebe", o, {"arms.swing": [72, 72], "arms.raise": [-4, -4]}, "joy")
 b.prop("run_shoes", (0, 2.6, 2.7), name="shoes", show=round(o, 3), scale=0.85, path=[[round(o, 3), 0, 2.5, 0, 2.5, 0, 0.3], [round(o + 0.12, 3), 0, 2.5, 0, 2.9, 0, 1.0], [round(o + 0.24, 3), 0, 2.5, 0, 2.7, 0, 0.85], [round(b.end + 0.1, 3), 0, 2.5, 0, 2.7, 0, 0.85]])
-b.sign("ROME", (0, -3.0, 13.4), r, hide=o - 0.04, size=1.4, color=GOLD).sfx("ui_pop", r, 0.7).sfx("sparkle", o, 0.8).fx("sparkle", o, 0, 2.6, 3.8)
+b.sign("ROME", (0, -3.0, 13.4), r, hide=o - 0.04, size=1.4, color=GOLD).sfx("ui_pop", r, 0.7).sfx("sparkle", o, 0.8).fx("sparkle", o, 2.6, 2.6, 4.2)
 b.shot(0, (1.6, -2, -1.0, 12.4, 5, 14.6), 0.66, 0, "chest").shot(o - 0.04, (0, 0.8, -1.2, 6.0, 3, 8.8), 0.62, 0, "chest", punch=s)
 b = B("But they didn't fit.", STREET)
 f = b.w(3)
@@ -138,7 +138,9 @@ while t < b.end - 0.02:
     b.do("abebe", "pose", t, pose={"lleg.swing": 58 * q, "rleg.swing": -58 * q, "larm.swing": -70 * q, "rarm.swing": 70 * q, "torso.pitch": 20, "head.nod": -14}, keep=True)
     k, t = k + 1, t + 0.1
 b.do("rival", "face", s + 0.1, face="shock")
+shot2 = b.w(5, -0.03)
 b.sfx("crowd_cheer", 0, 0.8).sfx("whoosh", s, 1.0).sfx("rise", 0.1, 0.5).shot(0, (0, -24, -2, 20, 10, 28), 0.72, 0, "chest").shot(b.w(5, -0.03), (-0.6, -11, -1.8, 9.0, 12, 10.6), 0.6, 0, "chest", kick=s)
+b.d["words_at"] = [[0, 0.6], [round(shot2, 3), 0.76]]
 b = B("He won!", ARCH, NIGHT)
 w = b.w(1)
 run(b, "abebe", (0, -6.0), (0, 0.2), 0, w + 0.02, face="scream", step=0.12)
@@ -171,13 +173,13 @@ put(b, "guard", 0, 0, 0, "happy")
 pose(b, "guard", 0, {"arms.swing": [72, 72], "arms.raise": [-6, -6], "head.nod": 14}, "happy")
 b.prop("gold_medal", (0, 1.9, 1.35), name="medal", scale=0.3)
 pose(b, "guard", w - 0.1, {"rarm.swing": 168, "rarm.raise": -10, "larm.swing": 70, "larm.raise": -6, "head.nod": -6}, "furious")
-b.sign("4 YEARS LATER", (0, 0.4, 7.9), 0.03, size=0.58, color=GOLD).sfx("ui_pop", 0.03, 0.7).sfx("sparkle", w, 0.7).shot(0, (0, 0.4, -1.4, 7.0, 3, 9.6), 0.62, 0, "chest", punch=w)
+b.sign("4 YEARS LATER", (0, 0.4, 7.9), 0.03, size=0.58, color=GOLD).sfx("ui_pop", 0.03, 0.7).sfx("sparkle", w, 0.7).shot(0, (0, 0.4, -2.6, 7.0, 3, 10.6), 0.62, 0, "chest", punch=w)
 b = B("Nobody had ever done that.", PALACE)
 n, d = b.w(0), b.w(3)
 put(b, "guard", 0, -1.2, 0, "worried")
 pose(b, "guard", 0, SHRUG, "worried")
 b.prop("gold_medal", (2.2, 1.0, 5.3), name="medal", scale=0.5).sign("x2 ?", (-1.7, 1.0, 6.5), 0.1, size=0.85, color=RED)
-b.do("guard", "face", d, face="shock").sfx("ui_question", 0.1, 0.8).sfx("gulp", d, 0.6).shot(0, (0, 0, -1.2, 7.6, 3, 10.4), 0.62, 0, "chest", punch=d)
+b.do("guard", "face", d, face="shock").sfx("ui_question", 0.1, 0.8).sfx("gulp", d, 0.6).shot(0, (0, 0, -3.0, 7.6, 3, 11.6), 0.62, 0, "chest", punch=d)
 
 # 24 the second twist
 b = B("But just weeks before the race, he needed an operation.", WARD, None)
@@ -219,6 +221,7 @@ while t < b.end:
 for j, (who, xx, y0) in enumerate((("run1", -3.0, -30), ("rival", -6.2, -32.5), ("run2", 0.2, -34))):
     run(b, who, (xx, y0), (xx, y0 + 26), face=("dizzy", "pain", "dizzy")[j], step=0.2 + 0.01 * j, lift=34, loud=0.25)
 b.sfx("crowd_cheer", 0, 0.6).sfx("ui_question", o, 0.6).shot(0, (-11.6, 0, -1.4, 7.4, 3, 9.6), 0.6, 0, "chest").shot(b.w(7, -0.03), (-7.4, -3, -2.2, 14.6, 10, 11.6), 0.62, 0, "chest", kick=r)
+b.d["words_at"] = [[0, 0.84], [b.w(7, -0.03), 0.72]]
 b = B("Abebe Bikila. Rome, nineteen sixty.", ARCH, NIGHT)
 y = b.w(2)
 b.prop("abebe_board", (0, -2.4, 0), name="board")
@@ -245,7 +248,7 @@ while t < b.end:
     pose(b, "blond", t, {"lleg.swing": 46 * q, "rleg.swing": -46 * q, "larm.swing": -54 * q, "rarm.swing": 54 * q, "torso.pitch": 9})
     b.sfx("step_concrete", t, 0.4)
     t, k = t + 0.16, k + 1
-b.prop("gold_medal", (0, -1.4, 6.3), name="medal", show=round(g, 3), scale=0.42).sfx("sparkle", g, 0.9).sfx("ui_question", g, 0.7)
+b.prop("gold_medal", (0, -1.4, 5.35), name="medal", show=round(g, 3), scale=0.28).sfx("sparkle", g, 0.9).sfx("ui_question", g, 0.7)
 b.sfx("whoosh", f, 0.9).sfx("bodyfall", f + 0.25, 1.0).sfx("crowd_gasp", f + 0.25, 1.0)
 b.shot(0, (0, -6, -1.8, 10.0, 9, 10.8), 0.62, 0, "chest", kick=f + 0.25).shot(b.w(8, -0.03), (0, -2, -1.6, 6.8, 4, 9.0), 0.56, 0, "chest", punch=g)
 
