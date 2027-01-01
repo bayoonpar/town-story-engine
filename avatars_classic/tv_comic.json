@@ -1,0 +1,18 @@
+{
+  "name": "tv_comic",
+  "role": "a famous comedian on a TV show of 1978",
+  "height": 1.08,
+  "painted": true,
+  "made_by": "tools/tiger_cast.py",
+  "body_colors": {
+    "head": "#F0C6A0",
+    "torso": "#F0C6A0",
+    "left_arm": "#F0C6A0",
+    "right_arm": "#F0C6A0",
+    "left_leg": "#F0C6A0",
+    "right_leg": "#F0C6A0"
+  },
+  "accessories": [
+    15280099803
+  ]
+}

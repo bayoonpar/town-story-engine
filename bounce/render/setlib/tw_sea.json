@@ -1,0 +1,14 @@
+{
+ "use": "golf: a green on a cliff by the ocean, fans left and right",
+ "look": "day",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -14,
+  -6,
+  14,
+  7
+ ],
+ "lanes": [],
+ "spots": []
+}

@@ -1,0 +1,14 @@
+{
+ "use": "a TV studio of 1978, orange curtain",
+ "look": "hall",
+ "surface": "wood",
+ "ambience": null,
+ "stage": [
+  -14,
+  -6,
+  14,
+  7
+ ],
+ "lanes": [],
+ "spots": []
+}

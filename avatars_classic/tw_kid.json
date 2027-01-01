@@ -1,0 +1,18 @@
+{
+  "name": "tw_kid",
+  "role": "Tiger Woods at two (big red cap)",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/tiger_cast.py",
+  "body_colors": {
+    "head": "#B9855A",
+    "torso": "#B9855A",
+    "left_arm": "#B9855A",
+    "right_arm": "#B9855A",
+    "left_leg": "#B9855A",
+    "right_leg": "#B9855A"
+  },
+  "accessories": [
+    78195816190825
+  ]
+}

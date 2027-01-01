@@ -1,0 +1,14 @@
+{
+ "use": "golf: the short hole over water; tee at the origin, stream and green on screen right (x -30 to -12)",
+ "look": "day",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -32,
+  -6,
+  14,
+  7
+ ],
+ "lanes": [],
+ "spots": []
+}
