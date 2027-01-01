@@ -125,6 +125,15 @@ for k, w in enumerate(words):
     text = w.strip('".,!?;:¿¡').lower()
     if text:
         caps.append([t0, t1, text, "word"])
+# "words_at" in plan.json moves the spoken words off a face: 0.75 for the whole video, or per beat 0.66 or [[0, 0.68], [1.2, 0.84]]
+pp = os.path.join(clip, "plan.json")
+plan = json.load(open(pp, encoding="utf8")) if os.path.exists(pp) else {}
+if plan.get("words_at") or any("words_at" in b for b in plan.get("beats", [])):
+    for c in caps:
+        if c[3] == "word":
+            i = max([k for k, s in enumerate(story.SEGMENTS) if s[1] <= c[0] + 0.06] or [0])
+            y = plan["beats"][i].get("words_at", plan.get("words_at", post.STYLES["word"]["base"]))
+            c.append(y if isinstance(y, (int, float)) else [v for t, v in y if t <= c[0] + 0.06 - story.SEGMENTS[i][1]][-1])
 data = dict(fps=FPS, captions=caps, effects=[])
 post.captions(fdir, data)
 

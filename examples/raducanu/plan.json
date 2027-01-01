@@ -1,0 +1,8829 @@
+{
+ "cast": {
+  "emma": "emma",
+  "emma2": "emma",
+  "cut": "emma_cut",
+  "band": "emma_band",
+  "pupil": "emma_exam",
+  "ace": "medal_ace",
+  "rival": "rival",
+  "umpire": "principal",
+  "medic": "doctor",
+  "teacher": "teacher",
+  "one": "wren",
+  "two": "mia",
+  "three": "jo",
+  "kit": "kit",
+  "gus": "gus",
+  "dot": "dot",
+  "earl": "earl",
+  "max": "max",
+  "nora": "tess",
+  "theo": "theo",
+  "kai": "kai",
+  "ivy": "ivy",
+  "ben": "ben"
+ },
+ "extras": [
+  "buddy",
+  "zoe"
+ ],
+ "beats": [
+  {
+   "text": "In this town, if you lose, you fly home.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     8.6,
+     0.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -82,
+      "rleg.swing": 78,
+      "torso.pitch": 10,
+      "rarm.swing": 58,
+      "rarm.raise": 26,
+      "larm.swing": -40,
+      "larm.raise": 34,
+      "head.nod": -14
+     },
+     "keep": true,
+     "face": "scream",
+     "early": true
+    },
+    {
+     "who": "emma",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      5.9,
+      0.6
+     ],
+     "dur": 0.85,
+     "ease": "out"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.86,
+     "pose": {
+      "lleg.swing": -82,
+      "rleg.swing": 78,
+      "torso.pitch": 6,
+      "arms.swing": [
+       26,
+       26
+      ],
+      "head.nod": -10
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "look",
+     "at": 0.96,
+     "turn": 0,
+     "nod": -14
+    },
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 1.45,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.542,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.42
+    },
+    {
+     "at": 0.86,
+     "on": "prop:spot1",
+     "size": 0.8,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.45
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -4.0,
+      0.4,
+      5.0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       -4.0,
+       0.4,
+       0,
+       5.72,
+       336.0
+      ],
+      [
+       0.042,
+       -3.17,
+       0.6,
+       0,
+       5.596,
+       302.4
+      ],
+      [
+       0.084,
+       -2.34,
+       0.8,
+       0,
+       5.424,
+       268.8
+      ],
+      [
+       0.126,
+       -1.51,
+       1.0,
+       0,
+       5.204,
+       235.2
+      ],
+      [
+       0.168,
+       -0.68,
+       1.2,
+       0,
+       4.936,
+       201.6
+      ],
+      [
+       0.21,
+       0.15,
+       1.4,
+       0,
+       4.62,
+       168.0
+      ],
+      [
+       0.252,
+       0.98,
+       1.6,
+       0,
+       4.256,
+       134.4
+      ],
+      [
+       0.294,
+       1.81,
+       1.8,
+       0,
+       3.844,
+       100.8
+      ],
+      [
+       0.336,
+       2.64,
+       2.0,
+       0,
+       3.384,
+       67.2
+      ],
+      [
+       0.378,
+       3.47,
+       2.2,
+       0,
+       2.876,
+       33.6
+      ],
+      [
+       0.42,
+       4.3,
+       2.4,
+       0,
+       2.32,
+       360.0
+      ],
+      [
+       0.464,
+       2.97,
+       2.16,
+       0,
+       3.22,
+       316.8
+      ],
+      [
+       0.508,
+       1.64,
+       1.92,
+       0,
+       4.04,
+       281.6
+      ],
+      [
+       0.552,
+       0.31,
+       1.68,
+       0,
+       4.78,
+       246.4
+      ],
+      [
+       0.596,
+       -1.02,
+       1.44,
+       0,
+       5.44,
+       211.2
+      ],
+      [
+       0.64,
+       -2.35,
+       1.2,
+       0,
+       6.02,
+       176.0
+      ],
+      [
+       0.684,
+       -3.68,
+       0.96,
+       0,
+       6.52,
+       140.8
+      ],
+      [
+       0.728,
+       -5.01,
+       0.72,
+       0,
+       6.94,
+       105.6
+      ],
+      [
+       0.772,
+       -6.34,
+       0.48,
+       0,
+       7.28,
+       70.4
+      ],
+      [
+       0.816,
+       -7.67,
+       0.24,
+       0,
+       7.54,
+       35.2
+      ],
+      [
+       0.86,
+       -9.0,
+       0.0,
+       0,
+       7.72,
+       360.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.6,
+     "hide": 0.86
+    },
+    {
+     "prop": "rule_screen",
+     "pos": [
+      6.6,
+      -9.0,
+      0.0
+     ],
+     "name": "rule_screen",
+     "scale": 1.0,
+     "yaw": 0,
+     "show": 0.86
+    }
+   ],
+   "sfx": [
+    [
+     "squeak",
+     0.02,
+     0.9
+    ],
+    [
+     "whoosh",
+     0.0,
+     0.8
+    ],
+    [
+     "racket_hit",
+     0.42,
+     1.0
+    ],
+    [
+     "crowd_gasp",
+     0.1,
+     0.9
+    ],
+    [
+     "thud",
+     0.86,
+     0.8
+    ],
+    [
+     "ui_error",
+     1.45,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      6.2,
+      0.8,
+      -1.4
+     ],
+     "size": [
+      6.4,
+      3,
+      6.2
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      6.6,
+      -5,
+      -3.6
+     ],
+     "size": [
+      11.4,
+      6,
+      18.0
+     ]
+    }
+   ],
+   "words_at": [
+    [
+     0,
+     0.78
+    ],
+    [
+     0.86,
+     0.68
+    ]
+   ]
+  },
+  {
+   "text": "And this girl has already booked her flight.",
+   "set": "city_square",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     1.4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 30,
+      "rarm.raise": 24
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 1.1,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.656,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.07,
+     "on": "prop:spot1",
+     "size": 0.72,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.1
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "suitcase",
+     "pos": [
+      -1.8,
+      0.4,
+      0.0
+     ],
+     "name": "suitcase",
+     "scale": 0.9,
+     "yaw": 0
+    },
+    {
+     "prop": "flight_ticket",
+     "pos": [
+      0,
+      -0.8,
+      7.0
+     ],
+     "name": "ticket",
+     "scale": 1.0,
+     "show": 1.1,
+     "path": [
+      [
+       0,
+       0,
+       -0.8,
+       0,
+       7,
+       0,
+       0.2
+      ],
+      [
+       1.1,
+       0,
+       -0.8,
+       -20,
+       7.0,
+       0,
+       0.3
+      ],
+      [
+       1.22,
+       0,
+       -0.8,
+       8,
+       7.0,
+       0,
+       1.15
+      ],
+      [
+       1.34,
+       0,
+       -0.8,
+       0,
+       7.0,
+       0,
+       1.0
+      ],
+      [
+       2.23,
+       0,
+       -0.8,
+       0,
+       7.0,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     1.1,
+     0.8
+    ],
+    [
+     "whoosh",
+     1.32,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "size": [
+      7.0,
+      3,
+      8.2
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      -2.0
+     ],
+     "size": [
+      8.0,
+      3,
+      13.0
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "She's eighteen.",
+   "set": "outer_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     5.0,
+     0,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.03,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.3
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "18",
+     "pos": [
+      5.0,
+      -0.6,
+      7.0
+     ],
+     "show": 0.3,
+     "size": 1.6,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.3,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      5.0,
+      0,
+      0.6
+     ],
+     "size": [
+      5.0,
+      3,
+      8.4
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "Four months ago, she was sitting her school exams.",
+   "set": "exam_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "pupil": [
+     0,
+     -1.2,
+     0
+    ],
+    "nora": [
+     5.25,
+     -1.2,
+     0
+    ],
+    "kai": [
+     -5.25,
+     -1.2,
+     0
+    ],
+    "theo": [
+     5.25,
+     -8.1,
+     0
+    ],
+    "ivy": [
+     0,
+     -8.1,
+     0
+    ],
+    "ben": [
+     -5.25,
+     -8.1,
+     0
+    ],
+    "teacher": [
+     9.0,
+     -3.6,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "pupil",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "sit",
+     "at": -0.9,
+     "on": "desk"
+    },
+    {
+     "who": "pupil",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 20
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 1.44,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 1.76,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 1.92,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 2.08,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "pupil",
+     "do": "pose",
+     "at": 2.24,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "sit",
+     "at": -0.9,
+     "on": "desk_l"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 20
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0.21,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0.37,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0.53,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0.69,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 1.01,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 1.17,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 1.33,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 1.49,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 1.65,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 1.81,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 1.97,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 2.13,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 2.29,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "sit",
+     "at": -0.9,
+     "on": "desk_r"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 20
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 1.44,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 1.76,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 1.92,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 2.08,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 2.24,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "sit",
+     "at": -0.9,
+     "on": "back_l"
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 20
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.21,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.37,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.53,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.69,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 1.01,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 1.17,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 1.33,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 1.49,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 1.65,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 1.81,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 1.97,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 2.13,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 2.29,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "sit",
+     "at": -0.9,
+     "on": "back_m"
+    },
+    {
+     "who": "ivy",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 20
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 1.44,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 1.76,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 1.92,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 2.08,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 2.24,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "sit",
+     "at": -0.9,
+     "on": "back_r"
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 20
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 1.44,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 1.76,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 1.92,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 2.08,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 2.24,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -14,
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "teacher",
+     "do": "walk",
+     "at": 0.0,
+     "to": [
+      3.2,
+      -4.4
+     ]
+    },
+    {
+     "who": "pupil",
+     "do": "look",
+     "at": 1.0,
+     "turn": 0,
+     "nod": -4
+    },
+    {
+     "who": "pupil",
+     "do": "face",
+     "at": 1.0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.724,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.96,
+     "on": "prop:spot1",
+     "size": 0.68,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.0
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "exam_desk",
+     "pos": [
+      0,
+      0.9,
+      0.0
+     ],
+     "name": "desk0",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "4 MONTHS AGO",
+     "pos": [
+      0,
+      -4.0,
+      13.4
+     ],
+     "show": 0.05,
+     "size": 1.1,
+     "color": "#facc15",
+     "hide": 0.95
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.05,
+     0.5
+    ],
+    [
+     "ui_scratch",
+     0.4,
+     0.6
+    ],
+    [
+     "ui_scratch",
+     1.2,
+     0.6
+    ],
+    [
+     "ui_drop",
+     1.0,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -2,
+      -2.4
+     ],
+     "size": [
+      13.0,
+      6,
+      16.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -0.4,
+      -0.8
+     ],
+     "size": [
+      6.4,
+      4,
+      8.2
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "She's number one hundred and fifty in the world.",
+   "set": "city_square",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "three": [
+     4.3,
+     -0.6,
+     0
+    ],
+    "one": [
+     0,
+     0.2,
+     0
+    ],
+    "two": [
+     -4.3,
+     -0.6,
+     0
+    ],
+    "dot": [
+     3.8,
+     -0.8,
+     0
+    ],
+    "emma": [
+     0,
+     0.4,
+     0
+    ],
+    "gus": [
+     -3.8,
+     -0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "three",
+     "do": "hide",
+     "at": 0.8
+    },
+    {
+     "who": "one",
+     "do": "hide",
+     "at": 0.8
+    },
+    {
+     "who": "two",
+     "do": "hide",
+     "at": 0.8
+    },
+    {
+     "who": "dot",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "dot",
+     "do": "show",
+     "at": 0.8
+    },
+    {
+     "who": "emma",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "emma",
+     "do": "show",
+     "at": 0.8
+    },
+    {
+     "who": "gus",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "show",
+     "at": 0.8
+    },
+    {
+     "who": "three",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "three",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "one",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "one",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "two",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "two",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "emma",
+     "do": "wave",
+     "at": 1.21,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.57,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.8,
+     "on": "prop:spot1",
+     "size": 0.612,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.21
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "2",
+     "pos": [
+      4.3,
+      -1.0,
+      7.0
+     ],
+     "show": 0.02,
+     "size": 1.1,
+     "color": "#facc15",
+     "hide": 0.8
+    },
+    {
+     "text": "1",
+     "pos": [
+      0,
+      -1.0,
+      7.0
+     ],
+     "show": 0.02,
+     "size": 1.5,
+     "color": "#facc15",
+     "hide": 0.8
+    },
+    {
+     "text": "3",
+     "pos": [
+      -4.3,
+      -1.0,
+      7.0
+     ],
+     "show": 0.02,
+     "size": 1.1,
+     "color": "#facc15",
+     "hide": 0.8
+    },
+    {
+     "text": "149",
+     "pos": [
+      3.8,
+      -1.2,
+      7.0
+     ],
+     "show": 0.8,
+     "size": 0.8,
+     "color": "#ffffff"
+    },
+    {
+     "text": "150",
+     "pos": [
+      0,
+      -1.2,
+      7.6
+     ],
+     "show": 1.21,
+     "size": 1.35,
+     "color": "#facc15"
+    },
+    {
+     "text": "151",
+     "pos": [
+      -3.8,
+      -1.2,
+      7.0
+     ],
+     "show": 0.8,
+     "size": 0.8,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.05,
+     0.6
+    ],
+    [
+     "ding",
+     1.21,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "size": [
+      11.6,
+      3,
+      11.8
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "size": [
+      10.8,
+      3,
+      11.8
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "She has to win three matches, just to get in.",
+   "set": "city_square",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     1.6,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "look",
+     "at": 0.2,
+     "turn": 20,
+     "nod": -16
+    },
+    {
+     "who": "emma",
+     "do": "look",
+     "at": 1.8,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 1.8,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 1.8,
+     "pose": "shrug",
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.657,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.61,
+     "on": "prop:spot1",
+     "size": 0.8,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.65
+    },
+    {
+     "at": 1.77,
+     "on": "prop:spot2",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "entry_gate",
+     "pos": [
+      0,
+      -8.0,
+      0.0
+     ],
+     "name": "entry_gate",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "gate_door",
+     "pos": [
+      4.95,
+      -8.0,
+      0.0
+     ],
+     "name": "door1",
+     "scale": 1.0,
+     "yaw": 180
+    },
+    {
+     "prop": "gate_door",
+     "pos": [
+      -4.95,
+      -8.0,
+      0.0
+     ],
+     "name": "door-1",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "WIN 3 TO GET IN",
+     "pos": [
+      0,
+      -6.6,
+      14.0
+     ],
+     "show": 0.65,
+     "size": 1.35,
+     "color": "#ff2b3d",
+     "hide": 1.76
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.65,
+     0.9
+    ],
+    [
+     "metal",
+     0.1,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -5,
+      -1.4
+     ],
+     "size": [
+      15.0,
+      6,
+      17.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -5,
+      -3.0
+     ],
+     "size": [
+      14.0,
+      6,
+      20.0
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      1.6,
+      -1,
+      -0.8
+     ],
+     "size": [
+      5.4,
+      3,
+      7.4
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Minutes before the first one, she loses her earphones.",
+   "set": "change_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     0,
+     -0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       70,
+       70
+      ],
+      "torso.pitch": 18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "arms.swing": [
+       84,
+       60
+      ],
+      "torso.pitch": 18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "arms.swing": [
+       60,
+       84
+      ],
+      "torso.pitch": 18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "arms.swing": [
+       84,
+       60
+      ],
+      "torso.pitch": 18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "arms.swing": [
+       60,
+       84
+      ],
+      "torso.pitch": 18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "arms.swing": [
+       84,
+       60
+      ],
+      "torso.pitch": 18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 1.1,
+     "pose": {
+      "arms.swing": [
+       60,
+       84
+      ],
+      "torso.pitch": 18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 1.24,
+     "pose": {
+      "arms.swing": [
+       84,
+       60
+      ],
+      "torso.pitch": 18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 1.38,
+     "pose": {
+      "arms.swing": [
+       60,
+       84
+      ],
+      "torso.pitch": 18
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 1.41,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.693,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 1.38,
+     "on": "prop:spot1",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 1.41
+    },
+    {
+     "at": 1.9,
+     "on": "prop:spot2",
+     "size": 0.68,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.94
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "kit_bag",
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "name": "bag",
+     "path": [
+      [
+       0,
+       0,
+       1.4,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0.3,
+       0,
+       1.4,
+       0,
+       0.5,
+       0,
+       1
+      ],
+      [
+       0.5,
+       0,
+       1.4,
+       6,
+       1.4,
+       -70,
+       1
+      ],
+      [
+       0.8,
+       0,
+       1.4,
+       -6,
+       1.7,
+       -84,
+       1
+      ],
+      [
+       1.1,
+       0,
+       1.4,
+       6,
+       1.5,
+       -80,
+       1
+      ],
+      [
+       1.89,
+       0,
+       1.4,
+       0,
+       1.5,
+       -80,
+       1
+      ]
+     ],
+     "hide": 1.9
+    },
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      0,
+      2,
+      1.5
+     ],
+     "name": "fell0",
+     "show": 0.55,
+     "path": [
+      [
+       0.55,
+       0.72,
+       2.0,
+       0,
+       1.6,
+       0,
+       1
+      ],
+      [
+       0.7100000000000001,
+       1.7999999999999998,
+       2.4,
+       30,
+       2.2,
+       90,
+       1
+      ],
+      [
+       0.8900000000000001,
+       2.4,
+       2.8,
+       60,
+       0.45,
+       0,
+       1
+      ],
+      [
+       3.3,
+       2.64,
+       2.8,
+       60,
+       0.45,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "prop": "towel",
+     "pos": [
+      0,
+      2,
+      1.5
+     ],
+     "name": "fell1",
+     "show": 0.7200000000000001,
+     "path": [
+      [
+       0.7200000000000001,
+       -0.78,
+       2.0,
+       0,
+       1.6,
+       0,
+       1
+      ],
+      [
+       0.8800000000000001,
+       -1.9500000000000002,
+       2.4,
+       30,
+       2.2,
+       90,
+       1
+      ],
+      [
+       1.06,
+       -2.6,
+       2.8,
+       60,
+       0,
+       0,
+       1
+      ],
+      [
+       3.3,
+       -2.8600000000000003,
+       2.8,
+       60,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      0,
+      2,
+      1.5
+     ],
+     "name": "fell2",
+     "show": 0.8900000000000001,
+     "path": [
+      [
+       0.8900000000000001,
+       -0.3,
+       2.0,
+       0,
+       1.6,
+       0,
+       1
+      ],
+      [
+       1.05,
+       -0.75,
+       2.4,
+       30,
+       2.2,
+       90,
+       1
+      ],
+      [
+       1.2300000000000002,
+       -1.0,
+       2.8,
+       60,
+       0.45,
+       0,
+       1
+      ],
+      [
+       3.3,
+       -1.1,
+       2.8,
+       60,
+       0.45,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      0,
+      2,
+      1.5
+     ],
+     "name": "fell3",
+     "show": 1.06,
+     "path": [
+      [
+       1.06,
+       1.08,
+       2.0,
+       0,
+       1.6,
+       0,
+       1
+      ],
+      [
+       1.22,
+       2.7,
+       2.4,
+       30,
+       2.2,
+       90,
+       1
+      ],
+      [
+       1.4000000000000001,
+       3.6,
+       2.8,
+       60,
+       0.45,
+       0,
+       1
+      ],
+      [
+       3.3,
+       3.9600000000000004,
+       2.8,
+       60,
+       0.45,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "prop": "ear_case",
+     "pos": [
+      0,
+      1.9,
+      0.5
+     ],
+     "name": "ear_case",
+     "scale": 0.95,
+     "yaw": 0,
+     "show": 1.94,
+     "path": [
+      [
+       0,
+       0,
+       1.9,
+       0,
+       0.5,
+       0,
+       0.095
+      ],
+      [
+       1.94,
+       0,
+       1.9,
+       0,
+       0.5,
+       0,
+       0.285
+      ],
+      [
+       2.03,
+       0,
+       1.9,
+       0,
+       0.5,
+       0,
+       1.14
+      ],
+      [
+       2.12,
+       0,
+       1.9,
+       0,
+       0.5,
+       0,
+       0.95
+      ],
+      [
+       3.3,
+       0,
+       1.9,
+       0,
+       0.5,
+       0,
+       0.95
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.85,
+     0.6
+    ],
+    [
+     "hit_soft",
+     1.02,
+     0.6
+    ],
+    [
+     "hit_soft",
+     1.19,
+     0.6
+    ],
+    [
+     "hit_soft",
+     1.36,
+     0.6
+    ],
+    [
+     "ui_drop",
+     1.94,
+     0.8
+    ],
+    [
+     "ui_question",
+     0.05,
+     0.6
+    ]
+   ],
+   "signs": [
+    {
+     "text": "EMPTY!",
+     "pos": [
+      0,
+      -1.6,
+      7.0
+     ],
+     "show": 2.06,
+     "size": 1.2,
+     "color": "#ff2b3d"
+    },
+    {
+     "text": "MINUTES TO GO",
+     "pos": [
+      0,
+      -2.0,
+      7.4
+     ],
+     "show": 0.05,
+     "size": 0.95,
+     "color": "#facc15",
+     "hide": 1.41
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "size": [
+      8.4,
+      4,
+      10.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": [
+      6.6,
+      4,
+      8.0
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "size": [
+      6.0,
+      4,
+      8.8
+     ]
+    }
+   ],
+   "words_at": [
+    [
+     0,
+     0.75
+    ],
+    [
+     1.9,
+     0.86
+    ]
+   ]
+  },
+  {
+   "text": "So she tells herself, win this, and you can buy new ones.",
+   "set": "change_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     0,
+     -4.7,
+     0
+    ],
+    "emma2": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "emma",
+     "do": "sit",
+     "at": -0.9,
+     "on": "bench"
+    },
+    {
+     "who": "emma",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 14
+    },
+    {
+     "who": "emma",
+     "do": "look",
+     "at": 0.5,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0.55,
+     "face": "worried"
+    },
+    {
+     "who": "emma2",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "emma",
+     "do": "hide",
+     "at": 0.87
+    },
+    {
+     "who": "emma2",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "emma2",
+     "do": "show",
+     "at": 0.87
+    },
+    {
+     "who": "emma2",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "emma2",
+     "do": "pose",
+     "at": 0.9,
+     "pose": {
+      "rarm.swing": 128,
+      "rarm.raise": -18,
+      "larm.swing": 20
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "emma2",
+     "do": "face",
+     "at": 1.86,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.87,
+     "on": "prop:spot1",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.9
+    },
+    {
+     "at": 1.83,
+     "on": "prop:spot2",
+     "size": 0.74,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.09
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "WIN = NEW ONES",
+     "pos": [
+      0,
+      -1.4,
+      10.6
+     ],
+     "show": 1.86,
+     "size": 1.0,
+     "color": "#facc15"
+    }
+   ],
+   "props": [
+    {
+     "prop": "earphones",
+     "pos": [
+      0,
+      -1.0,
+      6.6
+     ],
+     "name": "earphones",
+     "scale": 1.3,
+     "yaw": 0,
+     "show": 1.86,
+     "path": [
+      [
+       0,
+       0,
+       -1.0,
+       0,
+       6.6,
+       0,
+       0.13
+      ],
+      [
+       1.86,
+       0,
+       -1.0,
+       0,
+       6.6,
+       0,
+       0.39
+      ],
+      [
+       1.95,
+       0,
+       -1.0,
+       0,
+       6.6,
+       0,
+       1.56
+      ],
+      [
+       2.04,
+       0,
+       -1.0,
+       0,
+       6.6,
+       0,
+       1.3
+      ],
+      [
+       3.02,
+       0,
+       -1.0,
+       0,
+       6.6,
+       0,
+       1.3
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     1.86,
+     0.8
+    ],
+    [
+     "ui_drop",
+     0.05,
+     0.6
+    ],
+    [
+     "punch_light",
+     0.9,
+     0.8
+    ],
+    [
+     "sparkle",
+     2.09,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -4.4,
+      -0.6
+     ],
+     "size": [
+      6.0,
+      3,
+      7.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": [
+      5.4,
+      3,
+      7.4
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      0,
+      -2.0
+     ],
+     "size": [
+      7.4,
+      3,
+      14.0
+     ]
+    }
+   ],
+   "words_at": 0.8
+  },
+  {
+   "text": "She wins.",
+   "set": "outer_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     4.0,
+     0.2,
+     40
+    ],
+    "one": [
+     -4.0,
+     -0.4,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "one",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "one",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.11,
+     "pose": {
+      "larm.swing": 40,
+      "rarm.swing": 170,
+      "torso.pitch": 0
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.25,
+     "pose": {
+      "larm.swing": -20,
+      "rarm.swing": 58,
+      "torso.pitch": -16
+     },
+     "keep": true
+    },
+    {
+     "who": "one",
+     "do": "pose",
+     "at": 0.368,
+     "pose": {
+      "rarm.swing": 100,
+      "rarm.raise": 30,
+      "torso.pitch": 16,
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.668,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.2
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "racket_hit",
+     0.2,
+     0.9
+    ],
+    [
+     "whoosh",
+     0.1,
+     0.5
+    ],
+    [
+     "ding",
+     0.36,
+     0.8
+    ]
+   ],
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -4.0,
+      1.0,
+      4.0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       -4.0,
+       1.0,
+       0,
+       4.585,
+       160.0
+      ],
+      [
+       0.05,
+       -2.325,
+       1.15,
+       0,
+       5.885,
+       120.0
+      ],
+      [
+       0.1,
+       -0.65,
+       1.3,
+       0,
+       6.585,
+       80.0
+      ],
+      [
+       0.15,
+       1.025,
+       1.45,
+       0,
+       6.685,
+       40.0
+      ],
+      [
+       0.2,
+       2.7,
+       1.6,
+       0,
+       6.185,
+       0.0
+      ],
+      [
+       0.248,
+       1.72,
+       1.6,
+       0,
+       5.297,
+       153.6
+      ],
+      [
+       0.296,
+       0.74,
+       1.6,
+       0,
+       4.313,
+       115.2
+      ],
+      [
+       0.344,
+       -0.24,
+       1.6,
+       0,
+       3.233,
+       76.8
+      ],
+      [
+       0.392,
+       -1.22,
+       1.6,
+       0,
+       2.057,
+       38.4
+      ],
+      [
+       0.44,
+       -2.2,
+       1.6,
+       0,
+       0.785,
+       0.0
+      ],
+      [
+       0.488,
+       -3.96,
+       1.52,
+       0,
+       1.921,
+       153.6
+      ],
+      [
+       0.536,
+       -5.72,
+       1.44,
+       0,
+       2.929,
+       115.2
+      ],
+      [
+       0.584,
+       -7.48,
+       1.36,
+       0,
+       3.809,
+       76.8
+      ],
+      [
+       0.632,
+       -9.24,
+       1.28,
+       0,
+       4.561,
+       38.4
+      ],
+      [
+       0.68,
+       -11.0,
+       1.2,
+       0,
+       5.185,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "pos": [
+      0,
+      -4.0,
+      10.0
+     ],
+     "show": 0.02,
+     "size": 2.8,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.2,
+      -1.4
+     ],
+     "size": [
+      11.4,
+      4,
+      13.6
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "And again.",
+   "set": "outer_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     4.0,
+     0.2,
+     40
+    ],
+    "two": [
+     -4.0,
+     -0.4,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "two",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "two",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.11,
+     "pose": {
+      "larm.swing": 40,
+      "rarm.swing": 170,
+      "torso.pitch": 0
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.25,
+     "pose": {
+      "larm.swing": -20,
+      "rarm.swing": 58,
+      "torso.pitch": -16
+     },
+     "keep": true
+    },
+    {
+     "who": "two",
+     "do": "pose",
+     "at": 0.368,
+     "pose": {
+      "rarm.swing": 100,
+      "rarm.raise": 30,
+      "torso.pitch": 16,
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.72,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.2
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "racket_hit",
+     0.2,
+     0.9
+    ],
+    [
+     "whoosh",
+     0.1,
+     0.5
+    ],
+    [
+     "ding",
+     0.36,
+     0.8
+    ]
+   ],
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -4.0,
+      1.0,
+      4.0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       -4.0,
+       1.0,
+       0,
+       4.585,
+       160.0
+      ],
+      [
+       0.05,
+       -2.325,
+       1.15,
+       0,
+       5.885,
+       120.0
+      ],
+      [
+       0.1,
+       -0.65,
+       1.3,
+       0,
+       6.585,
+       80.0
+      ],
+      [
+       0.15,
+       1.025,
+       1.45,
+       0,
+       6.685,
+       40.0
+      ],
+      [
+       0.2,
+       2.7,
+       1.6,
+       0,
+       6.185,
+       0.0
+      ],
+      [
+       0.248,
+       1.72,
+       1.6,
+       0,
+       5.297,
+       153.6
+      ],
+      [
+       0.296,
+       0.74,
+       1.6,
+       0,
+       4.313,
+       115.2
+      ],
+      [
+       0.344,
+       -0.24,
+       1.6,
+       0,
+       3.233,
+       76.8
+      ],
+      [
+       0.392,
+       -1.22,
+       1.6,
+       0,
+       2.057,
+       38.4
+      ],
+      [
+       0.44,
+       -2.2,
+       1.6,
+       0,
+       0.785,
+       0.0
+      ],
+      [
+       0.488,
+       -3.96,
+       1.52,
+       0,
+       1.921,
+       153.6
+      ],
+      [
+       0.536,
+       -5.72,
+       1.44,
+       0,
+       2.929,
+       115.2
+      ],
+      [
+       0.584,
+       -7.48,
+       1.36,
+       0,
+       3.809,
+       76.8
+      ],
+      [
+       0.632,
+       -9.24,
+       1.28,
+       0,
+       4.561,
+       38.4
+      ],
+      [
+       0.68,
+       -11.0,
+       1.2,
+       0,
+       5.185,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "2",
+     "pos": [
+      3.6,
+      -4.0,
+      10.0
+     ],
+     "show": 0.02,
+     "size": 2.8,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      3.6,
+      0,
+      -1.2
+     ],
+     "size": [
+      6.8,
+      4,
+      13.6
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "And again.",
+   "set": "outer_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     4.0,
+     0.2,
+     40
+    ],
+    "three": [
+     -4.0,
+     -0.4,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "three",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "three",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.11,
+     "pose": {
+      "larm.swing": 40,
+      "rarm.swing": 170,
+      "torso.pitch": 0
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.25,
+     "pose": {
+      "larm.swing": -20,
+      "rarm.swing": 58,
+      "torso.pitch": -16
+     },
+     "keep": true
+    },
+    {
+     "who": "three",
+     "do": "pose",
+     "at": 0.368,
+     "pose": {
+      "rarm.swing": 100,
+      "rarm.raise": 30,
+      "torso.pitch": 16,
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.668,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.2
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "racket_hit",
+     0.2,
+     0.9
+    ],
+    [
+     "whoosh",
+     0.1,
+     0.5
+    ],
+    [
+     "ding",
+     0.36,
+     0.8
+    ]
+   ],
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -4.0,
+      1.0,
+      4.0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       -4.0,
+       1.0,
+       0,
+       4.585,
+       160.0
+      ],
+      [
+       0.05,
+       -2.325,
+       1.15,
+       0,
+       5.885,
+       120.0
+      ],
+      [
+       0.1,
+       -0.65,
+       1.3,
+       0,
+       6.585,
+       80.0
+      ],
+      [
+       0.15,
+       1.025,
+       1.45,
+       0,
+       6.685,
+       40.0
+      ],
+      [
+       0.2,
+       2.7,
+       1.6,
+       0,
+       6.185,
+       0.0
+      ],
+      [
+       0.248,
+       1.72,
+       1.6,
+       0,
+       5.297,
+       153.6
+      ],
+      [
+       0.296,
+       0.74,
+       1.6,
+       0,
+       4.313,
+       115.2
+      ],
+      [
+       0.344,
+       -0.24,
+       1.6,
+       0,
+       3.233,
+       76.8
+      ],
+      [
+       0.392,
+       -1.22,
+       1.6,
+       0,
+       2.057,
+       38.4
+      ],
+      [
+       0.44,
+       -2.2,
+       1.6,
+       0,
+       0.785,
+       0.0
+      ],
+      [
+       0.488,
+       -3.96,
+       1.52,
+       0,
+       1.921,
+       153.6
+      ],
+      [
+       0.536,
+       -5.72,
+       1.44,
+       0,
+       2.929,
+       115.2
+      ],
+      [
+       0.584,
+       -7.48,
+       1.36,
+       0,
+       3.809,
+       76.8
+      ],
+      [
+       0.632,
+       -9.24,
+       1.28,
+       0,
+       4.561,
+       38.4
+      ],
+      [
+       0.68,
+       -11.0,
+       1.2,
+       0,
+       5.185,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "pos": [
+      0,
+      -4.0,
+      10.0
+     ],
+     "show": 0.02,
+     "size": 2.8,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.2,
+      -1.4
+     ],
+     "size": [
+      11.4,
+      4,
+      13.6
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "She's in!",
+   "set": "city_square",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     0,
+     -9.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "emma",
+     "do": "glide",
+     "at": 0.06,
+     "to": [
+      0,
+      -3.4
+     ],
+     "dur": 0.42
+    },
+    {
+     "who": "emma",
+     "do": "sink",
+     "at": 0.27,
+     "to": -1.0,
+     "dur": 0.11
+    },
+    {
+     "who": "emma",
+     "do": "sink",
+     "at": 0.41,
+     "to": 0,
+     "dur": 0.13
+    },
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0.27,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.736,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.27
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "entry_gate",
+     "pos": [
+      0,
+      -8.0,
+      0.0
+     ],
+     "name": "entry_gate",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "gate_door",
+     "pos": [
+      4.95,
+      -8.0,
+      0.0
+     ],
+     "name": "door1",
+     "scale": 1.0,
+     "yaw": 180,
+     "path": [
+      [
+       0,
+       4.95,
+       -8.0,
+       180,
+       0,
+       0,
+       1
+      ],
+      [
+       0.04,
+       4.95,
+       -8.0,
+       180,
+       0,
+       0,
+       1
+      ],
+      [
+       0.26,
+       4.95,
+       -8.0,
+       275,
+       0,
+       0,
+       1
+      ],
+      [
+       1.24,
+       4.95,
+       -8.0,
+       275,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "prop": "gate_door",
+     "pos": [
+      -4.95,
+      -8.0,
+      0.0
+     ],
+     "name": "door-1",
+     "scale": 1.0,
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -4.95,
+       -8.0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0.04,
+       -4.95,
+       -8.0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0.26,
+       -4.95,
+       -8.0,
+       -95,
+       0,
+       0,
+       1
+      ],
+      [
+       1.24,
+       -4.95,
+       -8.0,
+       -95,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "prop": "tick",
+     "pos": [
+      3.6,
+      -6.8,
+      9.6
+     ],
+     "name": "tick0",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "tick",
+     "pos": [
+      0.0,
+      -6.8,
+      9.6
+     ],
+     "name": "tick1",
+     "scale": 1.0,
+     "yaw": 0
+    },
+    {
+     "prop": "tick",
+     "pos": [
+      -3.6,
+      -6.8,
+      9.6
+     ],
+     "name": "tick2",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHE'S IN!",
+     "pos": [
+      0,
+      -6.6,
+      14.0
+     ],
+     "show": 0.27,
+     "size": 1.6,
+     "color": "#3ee06a"
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0.03,
+     0.8
+    ],
+    [
+     "crowd_cheer",
+     0.05,
+     0.9
+    ],
+    [
+     "ding",
+     0.27,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -6,
+      -1.4
+     ],
+     "size": [
+      14.0,
+      6,
+      18.4
+     ]
+    }
+   ],
+   "words_at": 0.61
+  },
+  {
+   "text": "So much for that flight.",
+   "set": "city_square",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     1.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "emma",
+     "do": "look",
+     "at": 0.1,
+     "turn": 0,
+     "nod": -22
+    },
+    {
+     "who": "emma",
+     "do": "wave",
+     "at": 0.15,
+     "face": "joy"
+    },
+    {
+     "who": "emma",
+     "do": "look",
+     "at": 0.78,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.83,
+     "pose": "shrug",
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "big_plane",
+     "pos": [
+      16,
+      -26,
+      16
+     ],
+     "name": "plane",
+     "scale": 0.95,
+     "path": [
+      [
+       0,
+       13,
+       -26,
+       0,
+       14.5,
+       0,
+       0.95
+      ],
+      [
+       1.37,
+       -13,
+       -26,
+       0,
+       21.0,
+       0,
+       0.95
+      ]
+     ]
+    },
+    {
+     "prop": "suitcase",
+     "pos": [
+      -1.8,
+      0.4,
+      0.0
+     ],
+     "name": "suitcase",
+     "scale": 0.9,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.0,
+     1.0
+    ],
+    [
+     "rise",
+     0.1,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -2,
+      -2.4
+     ],
+     "size": [
+      9.0,
+      5,
+      15.0
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "Then she beats the Olympic champion.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     4.0,
+     0.2,
+     40
+    ],
+    "ace": [
+     -4.0,
+     -0.4,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "ace",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "ace",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down",
+     "until": 0.82
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "larm.swing": 150,
+      "rarm.swing": -70,
+      "torso.pitch": 10
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.29,
+     "pose": {
+      "larm.swing": 40,
+      "rarm.swing": 170,
+      "torso.pitch": 0
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.43,
+     "pose": {
+      "larm.swing": -20,
+      "rarm.swing": 58,
+      "torso.pitch": -16
+     },
+     "keep": true
+    },
+    {
+     "who": "ace",
+     "do": "pose",
+     "at": 0.548,
+     "pose": {
+      "rarm.swing": 100,
+      "rarm.raise": 30,
+      "torso.pitch": 16,
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "ace",
+     "do": "turn",
+     "at": 0.83,
+     "yaw": -8
+    },
+    {
+     "who": "ace",
+     "do": "pose",
+     "at": 0.87,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.668,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.38
+    },
+    {
+     "at": 0.83,
+     "on": "prop:spot1",
+     "size": 0.68,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.87
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "racket_hit",
+     0.38,
+     0.9
+    ],
+    [
+     "whoosh",
+     0.28,
+     0.5
+    ],
+    [
+     "crowd_cheer",
+     0.58,
+     0.9
+    ],
+    [
+     "ui_drop",
+     0.87,
+     0.7
+    ]
+   ],
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -4.0,
+      1.0,
+      4.0
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.08,
+       -4.0,
+       1.0,
+       0,
+       4.585,
+       240.0
+      ],
+      [
+       0.123,
+       -3.043,
+       1.086,
+       0,
+       5.401,
+       205.7
+      ],
+      [
+       0.166,
+       -2.086,
+       1.171,
+       0,
+       6.022,
+       171.4
+      ],
+      [
+       0.209,
+       -1.129,
+       1.257,
+       0,
+       6.446,
+       137.1
+      ],
+      [
+       0.251,
+       -0.171,
+       1.343,
+       0,
+       6.675,
+       102.9
+      ],
+      [
+       0.294,
+       0.786,
+       1.429,
+       0,
+       6.707,
+       68.6
+      ],
+      [
+       0.337,
+       1.743,
+       1.514,
+       0,
+       6.544,
+       34.3
+      ],
+      [
+       0.38,
+       2.7,
+       1.6,
+       0,
+       6.185,
+       0.0
+      ],
+      [
+       0.428,
+       1.72,
+       1.6,
+       0,
+       5.297,
+       153.6
+      ],
+      [
+       0.476,
+       0.74,
+       1.6,
+       0,
+       4.313,
+       115.2
+      ],
+      [
+       0.524,
+       -0.24,
+       1.6,
+       0,
+       3.233,
+       76.8
+      ],
+      [
+       0.572,
+       -1.22,
+       1.6,
+       0,
+       2.057,
+       38.4
+      ],
+      [
+       0.62,
+       -2.2,
+       1.6,
+       0,
+       0.785,
+       0.0
+      ],
+      [
+       0.668,
+       -3.96,
+       1.52,
+       0,
+       1.921,
+       153.6
+      ],
+      [
+       0.716,
+       -5.72,
+       1.44,
+       0,
+       2.929,
+       115.2
+      ],
+      [
+       0.764,
+       -7.48,
+       1.36,
+       0,
+       3.809,
+       76.8
+      ],
+      [
+       0.812,
+       -9.24,
+       1.28,
+       0,
+       4.561,
+       38.4
+      ],
+      [
+       0.86,
+       -11.0,
+       1.2,
+       0,
+       5.185,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "OLYMPIC CHAMPION",
+     "pos": [
+      -4.0,
+      -1.4,
+      7.6
+     ],
+     "show": 0.87,
+     "size": 0.72,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.2,
+      -1.4
+     ],
+     "size": [
+      11.4,
+      4,
+      13.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -4.0,
+      0,
+      -0.8
+     ],
+     "size": [
+      7.6,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "words_at": [
+    [
+     0,
+     0.75
+    ],
+    [
+     0.83,
+     0.86
+    ]
+   ]
+  },
+  {
+   "text": "Nobody can take a single set off her.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     6.4,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 1.12,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.78,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.82,
+     "on": "prop:spot1",
+     "size": 0.717,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.0699999999999998
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "sets_screen",
+     "pos": [
+      6.4,
+      -8.0,
+      0.0
+     ],
+     "name": "sets_screen",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "pos": [
+      3.2,
+      -7.0,
+      8.7
+     ],
+     "show": 0.02,
+     "size": 1.5,
+     "color": "#ffffff"
+    },
+    {
+     "text": "6",
+     "pos": [
+      3.2,
+      -7.0,
+      11.4
+     ],
+     "show": 0.05,
+     "size": 1.5,
+     "color": "#facc15",
+     "hide": 0.56
+    },
+    {
+     "text": "12",
+     "pos": [
+      3.2,
+      -7.0,
+      11.4
+     ],
+     "show": 0.56,
+     "size": 1.5,
+     "color": "#facc15",
+     "hide": 1.07
+    },
+    {
+     "text": "18",
+     "pos": [
+      3.2,
+      -7.0,
+      11.4
+     ],
+     "show": 1.07,
+     "size": 1.5,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.05,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.56,
+     0.7
+    ],
+    [
+     "wood_knock",
+     1.07,
+     0.7
+    ],
+    [
+     "ding",
+     1.07,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      6.4,
+      -5,
+      -2.0
+     ],
+     "size": [
+      11.6,
+      6,
+      16.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      6.4,
+      -5,
+      -1.0
+     ],
+     "size": [
+      11.4,
+      6,
+      14.6
+     ]
+    }
+   ],
+   "words_at": 0.66
+  },
+  {
+   "text": "Now it's the final.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     3.8,
+     -2.6,
+     0
+    ],
+    "rival": [
+     -3.8,
+     -2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "rival",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "rival",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "emma",
+     "do": "walk",
+     "at": 0.0,
+     "to": [
+      3.4,
+      0.6
+     ]
+    },
+    {
+     "who": "rival",
+     "do": "walk",
+     "at": 0.0,
+     "to": [
+      -3.4,
+      0.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.65,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.48
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "THE FINAL",
+     "pos": [
+      0,
+      -5.0,
+      11.0
+     ],
+     "show": 0.48,
+     "size": 1.5,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.48,
+     0.9
+    ],
+    [
+     "crowd_cheer",
+     0.0,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -1,
+      -1.4
+     ],
+     "size": [
+      12.4,
+      4,
+      14.4
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "She's one game from winning.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     6.4,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": 0.24,
+     "pose": {
+      "rarm.swing": 128,
+      "rarm.raise": -18,
+      "larm.swing": 20
+     },
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.8,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.24
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "score_53",
+     "pos": [
+      6.4,
+      -8.0,
+      0.0
+     ],
+     "name": "score_53",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 GAME TO GO",
+     "pos": [
+      6.4,
+      -6.6,
+      14.4
+     ],
+     "show": 0.24,
+     "size": 1.25,
+     "color": "#ff2b3d"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.05,
+     0.9
+    ],
+    [
+     "thud",
+     0.24,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      6.4,
+      -5,
+      -2.0
+     ],
+     "size": [
+      11.6,
+      6,
+      18.0
+     ]
+    }
+   ],
+   "words_at": 0.72
+  },
+  {
+   "text": "And she slides.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "emma": [
+     8.8,
+     0.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "emma",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "emma",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "lleg.swing": -82,
+      "rleg.swing": 78,
+      "torso.pitch": 10,
+      "rarm.swing": 58,
+      "rarm.raise": 26,
+      "larm.swing": -40,
+      "larm.raise": 34,
+      "head.nod": -14
+     },
+     "keep": true,
+     "face": "scream",
+     "early": true
+    },
+    {
+     "who": "emma",
+     "do": "glide",
+     "at": 0.05,
+     "to": [
+      5.6,
+      0.6
+     ],
+     "dur": 0.75,
+     "ease": "out"
+    },
+    {
+     "who": "emma",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.526,
+     "az": 14,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.24
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      -3.0,
+      0.4,
+      5.4
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       -3.0,
+       0.4,
+       0,
+       5.985,
+       40.0
+      ],
+      [
+       0.042,
+       -2.45,
+       0.567,
+       0,
+       5.788,
+       6.7
+      ],
+      [
+       0.083,
+       -1.9,
+       0.733,
+       0,
+       5.563,
+       333.3
+      ],
+      [
+       0.125,
+       -1.35,
+       0.9,
+       0,
+       5.31,
+       300.0
+      ],
+      [
+       0.167,
+       -0.8,
+       1.067,
+       0,
+       5.029,
+       266.7
+      ],
+      [
+       0.208,
+       -0.25,
+       1.233,
+       0,
+       4.721,
+       233.3
+      ],
+      [
+       0.25,
+       0.3,
+       1.4,
+       0,
+       4.385,
+       200.0
+      ],
+      [
+       0.292,
+       0.85,
+       1.567,
+       0,
+       4.021,
+       166.7
+      ],
+      [
+       0.333,
+       1.4,
+       1.733,
+       0,
+       3.629,
+       133.3
+      ],
+      [
+       0.375,
+       1.95,
+       1.9,
+       0,
+       3.21,
+       100.0
+      ],
+      [
+       0.417,
+       2.5,
+       2.067,
+       0,
+       2.763,
+       66.7
+      ],
+      [
+       0.458,
+       3.05,
+       2.233,
+       0,
+       2.288,
+       33.3
+      ],
+      [
+       0.5,
+       3.6,
+       2.4,
+       0,
+       1.785,
+       0.0
+      ],
+      [
+       0.543,
+       2.943,
+       2.486,
+       0,
+       1.726,
+       205.7
+      ],
+      [
+       0.586,
+       2.286,
+       2.571,
+       0,
+       1.634,
+       171.4
+      ],
+      [
+       0.629,
+       1.629,
+       2.657,
+       0,
+       1.509,
+       137.1
+      ],
+      [
+       0.671,
+       0.971,
+       2.743,
+       0,
+       1.352,
+       102.9
+      ],
+      [
+       0.714,
+       0.314,
+       2.829,
+       0,
+       1.163,
+       68.6
+      ],
+      [
+       0.757,
+       -0.343,
+       2.914,
+       0,
+       0.94,
+       34.3
+      ],
+      [
+       0.8,
+       -1.0,
+       3.0,
+       0,
+       0.685,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.3
+    }
+   ],
+   "sfx": [
+    [
+     "squeak",
+     0.08,
+     1.0
+    ],
+    [
+     "crowd_gasp",
+     0.24,
+     1.0
+    ],
+    [
+     "bodyfall",
+     0.39,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      6.2,
+      0.8,
+      -1.4
+     ],
+     "size": [
+      6.6,
+      3,
+      6.2
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "Her knee is bleeding.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "cut": [
+     5.4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "cut",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "cut",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "torso.pitch": 26,
+      "arms.swing": [
+       30,
+       30
+      ],
+      "arms.raise": [
+       16,
+       16
+      ],
+      "head.nod": -20,
+      "legs.raise": [
+       8,
+       8
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "cut",
+     "do": "face",
+     "at": 0.54,
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.19
+    },
+    {
+     "at": 0.51,
+     "on": "prop:spot1",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.54
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "ui_error",
+     0.19,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      5.4,
+      0.2,
+      -0.6
+     ],
+     "size": [
+      5.0,
+      3,
+      6.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      5.4,
+      0.2,
+      -0.1
+     ],
+     "size": [
+      3.0,
+      2,
+      3.0
+     ]
+    }
+   ],
+   "words_at": 0.66
+  },
+  {
+   "text": "The match stops.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "umpire": [
+     0,
+     -11.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "umpire",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "umpire",
+     "do": "sit",
+     "at": -0.9,
+     "on": "chair"
+    },
+    {
+     "who": "umpire",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "umpire",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.72,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.36
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "STOP",
+     "pos": [
+      0,
+      -12.6,
+      13.4
+     ],
+     "show": 0.36,
+     "size": 1.5,
+     "color": "#ff2b3d"
+    }
+   ],
+   "sfx": [
+    [
+     "ref_whistle",
+     0.31,
+     0.7
+    ],
+    [
+     "thud",
+     0.36,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -11.9,
+      2.0
+     ],
+     "size": [
+      5.4,
+      3,
+      12.6
+     ]
+    }
+   ],
+   "words_at": 0.72
+  },
+  {
+   "text": "Everybody waits.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "earl": [
+     9.9,
+     -0.6,
+     0
+    ],
+    "dot": [
+     6.4,
+     0.0,
+     0
+    ],
+    "gus": [
+     2.9,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "earl",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "earl",
+     "do": "pose",
+     "at": 0.04,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "earl",
+     "do": "look",
+     "at": 0.36,
+     "turn": 16,
+     "nod": 0
+    },
+    {
+     "who": "earl",
+     "do": "look",
+     "at": 0.71,
+     "turn": -16,
+     "nod": 0
+    },
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.04,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "dot",
+     "do": "look",
+     "at": 0.36,
+     "turn": 16,
+     "nod": 0
+    },
+    {
+     "who": "dot",
+     "do": "look",
+     "at": 0.71,
+     "turn": -16,
+     "nod": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.04,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "gus",
+     "do": "look",
+     "at": 0.36,
+     "turn": 16,
+     "nod": 0
+    },
+    {
+     "who": "gus",
+     "do": "look",
+     "at": 0.71,
+     "turn": -16,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.618,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "...",
+     "pos": [
+      6.4,
+      -1.0,
+      7.6
+     ],
+     "show": 0.36,
+     "size": 1.3,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.36,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      6.4,
+      0,
+      -1.2
+     ],
+     "size": [
+      9.6,
+      3,
+      10.6
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "They patch it up.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "cut": [
+     7.0,
+     -0.2,
+     38
+    ],
+    "band": [
+     7.0,
+     -0.2,
+     38
+    ],
+    "medic": [
+     3.0,
+     1.0,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "cut",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "cut",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "legs.swing": [
+       84,
+       84
+      ],
+      "legs.raise": [
+       6,
+       6
+      ],
+      "torso.pitch": -4,
+      "arms.swing": [
+       -14,
+       -14
+      ],
+      "arms.raise": [
+       14,
+       14
+      ]
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "legs.swing": [
+       84,
+       84
+      ],
+      "legs.raise": [
+       6,
+       6
+      ],
+      "torso.pitch": -4,
+      "arms.swing": [
+       -14,
+       -14
+      ],
+      "arms.raise": [
+       14,
+       14
+      ]
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "cut",
+     "do": "hide",
+     "at": 0.23
+    },
+    {
+     "who": "band",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "band",
+     "do": "show",
+     "at": 0.23
+    },
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0.23,
+     "face": "happy"
+    },
+    {
+     "who": "medic",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "medic",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "legs.swing": [
+       -80,
+       64
+      ],
+      "arms.swing": [
+       60,
+       60
+      ],
+      "torso.pitch": 20
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "medic",
+     "do": "pose",
+     "at": 0.06,
+     "pose": {
+      "legs.swing": [
+       -80,
+       64
+      ],
+      "arms.swing": [
+       66,
+       50
+      ],
+      "torso.pitch": 22
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "medic",
+     "do": "pose",
+     "at": 0.18,
+     "pose": {
+      "legs.swing": [
+       -80,
+       64
+      ],
+      "arms.swing": [
+       50,
+       66
+      ],
+      "torso.pitch": 22
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "medic",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "legs.swing": [
+       -80,
+       64
+      ],
+      "arms.swing": [
+       66,
+       50
+      ],
+      "torso.pitch": 22
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "medic",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "legs.swing": [
+       -80,
+       64
+      ],
+      "arms.swing": [
+       50,
+       66
+      ],
+      "torso.pitch": 22
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "medic",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "legs.swing": [
+       -80,
+       64
+      ],
+      "arms.swing": [
+       66,
+       50
+      ],
+      "torso.pitch": 22
+     },
+     "keep": true,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.544,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.22999999999999998
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "court_bench",
+     "pos": [
+      7.0,
+      -0.6,
+      0.0
+     ],
+     "name": "court_bench",
+     "scale": 1.0,
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "cloth",
+     0.05,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.23,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      5.0,
+      0.6,
+      -0.8
+     ],
+     "size": [
+      7.0,
+      3,
+      6.8
+     ]
+    }
+   ],
+   "words_at": 0.86
+  },
+  {
+   "text": "She walks back.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "band": [
+     9.4,
+     -2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "band",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "band",
+     "do": "walk",
+     "at": 0.0,
+     "to": [
+      7.4,
+      1.6
+     ],
+     "stop": false
+    },
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0.02,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "crowd_cheer",
+     0.05,
+     0.8
+    ],
+    [
+     "rise",
+     0.0,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      8.0,
+      0,
+      -0.8
+     ],
+     "size": [
+      5.6,
+      4,
+      8.0
+     ]
+    }
+   ],
+   "words_at": 0.66
+  },
+  {
+   "text": "She serves. Ace!",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "band": [
+     4.4,
+     0.2,
+     40
+    ],
+    "rival": [
+     -4.0,
+     -0.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "band",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 0.09,
+     "pose": {
+      "larm.swing": 150,
+      "rarm.swing": -70,
+      "torso.pitch": 10
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 0.38,
+     "pose": {
+      "larm.swing": 40,
+      "rarm.swing": 170,
+      "torso.pitch": 0
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 0.52,
+     "pose": {
+      "larm.swing": -20,
+      "rarm.swing": 58,
+      "torso.pitch": -16
+     },
+     "keep": true
+    },
+    {
+     "who": "rival",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "rival",
+     "do": "hold",
+     "at": 0,
+     "item": "racket",
+     "arm": "down"
+    },
+    {
+     "who": "rival",
+     "do": "pose",
+     "at": 0.59,
+     "pose": {
+      "rarm.swing": 100,
+      "rarm.raise": 30,
+      "torso.pitch": 16,
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.68,
+     "az": 0,
+     "height": "ground",
+     "world_az": true
+    },
+    {
+     "at": 0.45,
+     "on": "prop:spot1",
+     "size": 0.598,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.57
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "racket_hit",
+     0.47,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.37,
+     0.5
+    ],
+    [
+     "crowd_cheer",
+     0.57,
+     1.0
+    ],
+    [
+     "thud",
+     0.57,
+     1.0
+    ]
+   ],
+   "props": [
+    {
+     "prop": "tennis_ball",
+     "pos": [
+      3.0,
+      1.4,
+      3.6
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       3.0,
+       1.4,
+       0,
+       4.185,
+       16.0
+      ],
+      [
+       0.043,
+       3.009,
+       1.418,
+       0,
+       5.215,
+       341.8
+      ],
+      [
+       0.085,
+       3.018,
+       1.436,
+       0,
+       6.086,
+       307.6
+      ],
+      [
+       0.128,
+       3.027,
+       1.455,
+       0,
+       6.798,
+       273.5
+      ],
+      [
+       0.171,
+       3.036,
+       1.473,
+       0,
+       7.352,
+       239.3
+      ],
+      [
+       0.214,
+       3.045,
+       1.491,
+       0,
+       7.747,
+       205.1
+      ],
+      [
+       0.256,
+       3.055,
+       1.509,
+       0,
+       7.983,
+       170.9
+      ],
+      [
+       0.299,
+       3.064,
+       1.527,
+       0,
+       8.061,
+       136.7
+      ],
+      [
+       0.342,
+       3.073,
+       1.545,
+       0,
+       7.98,
+       102.5
+      ],
+      [
+       0.385,
+       3.082,
+       1.564,
+       0,
+       7.74,
+       68.4
+      ],
+      [
+       0.427,
+       3.091,
+       1.582,
+       0,
+       7.342,
+       34.2
+      ],
+      [
+       0.47,
+       3.1,
+       1.6,
+       0,
+       6.785,
+       0.0
+      ],
+      [
+       0.518,
+       2.0,
+       1.64,
+       0,
+       5.629,
+       153.6
+      ],
+      [
+       0.566,
+       0.9,
+       1.68,
+       0,
+       4.441,
+       115.2
+      ],
+      [
+       0.614,
+       -0.2,
+       1.72,
+       0,
+       3.221,
+       76.8
+      ],
+      [
+       0.662,
+       -1.3,
+       1.76,
+       0,
+       1.969,
+       38.4
+      ],
+      [
+       0.71,
+       -2.4,
+       1.8,
+       0,
+       0.685,
+       0.0
+      ],
+      [
+       0.754,
+       -4.52,
+       1.76,
+       0,
+       1.657,
+       140.8
+      ],
+      [
+       0.798,
+       -6.64,
+       1.72,
+       0,
+       2.533,
+       105.6
+      ],
+      [
+       0.842,
+       -8.76,
+       1.68,
+       0,
+       3.313,
+       70.4
+      ],
+      [
+       0.886,
+       -10.88,
+       1.64,
+       0,
+       3.997,
+       35.2
+      ],
+      [
+       0.93,
+       -13.0,
+       1.6,
+       0,
+       4.585,
+       0.0
+      ]
+     ],
+     "show": 0.0,
+     "scale": 1.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "ACE!",
+     "pos": [
+      0,
+      -4.4,
+      10.4
+     ],
+     "show": 0.57,
+     "size": 2.6,
+     "color": "#facc15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      4.0,
+      0.4,
+      -0.8
+     ],
+     "size": [
+      5.6,
+      4,
+      9.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.2,
+      -0.4
+     ],
+     "size": [
+      11.8,
+      4,
+      12.6
+     ]
+    }
+   ],
+   "words_at": 0.72
+  },
+  {
+   "text": "Ten matches. Twenty sets. She won every single one.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "band": [
+     6.4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0.77,
+     "face": "joy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 0.77,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 1.07,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 1.37,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 1.67,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 1.97,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 2.27,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 2.57,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 2.87,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.7,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.02
+    },
+    {
+     "at": 0.75,
+     "on": "prop:spot1",
+     "size": 0.7,
+     "az": -18,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.77
+    },
+    {
+     "at": 1.8,
+     "on": "prop:spot2",
+     "size": 0.78,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 2.23
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "10 MATCHES",
+     "pos": [
+      6.4,
+      -1.4,
+      8.6
+     ],
+     "show": 0.02,
+     "size": 0.98,
+     "color": "#ffffff",
+     "hide": 0.75
+    },
+    {
+     "text": "20 SETS",
+     "pos": [
+      6.4,
+      -1.4,
+      8.6
+     ],
+     "show": 0.77,
+     "size": 1.4,
+     "color": "#ffffff",
+     "hide": 1.8
+    },
+    {
+     "text": "20",
+     "pos": [
+      3.2,
+      -7.0,
+      11.4
+     ],
+     "show": 1.82,
+     "size": 1.5,
+     "color": "#facc15"
+    },
+    {
+     "text": "0",
+     "pos": [
+      3.2,
+      -7.0,
+      8.7
+     ],
+     "show": 2.23,
+     "size": 1.5,
+     "color": "#ffffff"
+    }
+   ],
+   "props": [
+    {
+     "prop": "sets_screen",
+     "pos": [
+      6.4,
+      -8.0,
+      0.0
+     ],
+     "name": "sets_screen",
+     "scale": 1.0,
+     "yaw": 0,
+     "show": 1.8
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.8
+    ],
+    [
+     "ding",
+     0.77,
+     0.9
+    ],
+    [
+     "thud",
+     1.82,
+     0.8
+    ],
+    [
+     "ding",
+     2.23,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     0.0,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      6.4,
+      0,
+      -1.2
+     ],
+     "size": [
+      7.6,
+      3,
+      11.2
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      6.4,
+      0,
+      -1.6
+     ],
+     "size": [
+      8.4,
+      3,
+      12.0
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      6.4,
+      -5,
+      -2.0
+     ],
+     "size": [
+      11.6,
+      6,
+      16.4
+     ]
+    }
+   ],
+   "words_at": [
+    [
+     0,
+     0.75
+    ],
+    [
+     1.8,
+     0.67
+    ]
+   ]
+  },
+  {
+   "text": "And this really happened.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "band": [
+     6.4,
+     0,
+     0
+    ],
+    "gus": [
+     12.4,
+     -3.4,
+     0
+    ],
+    "dot": [
+     8.9,
+     -5.6,
+     0
+    ],
+    "max": [
+     3.9,
+     -5.6,
+     0
+    ],
+    "kit": [
+     0.9,
+     -3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       160,
+       160
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.26,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.52,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.78,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.04,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.04,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.56,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.08,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.08,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.86,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.12,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.38,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.64,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.9,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.16,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.32
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "silver_cup",
+     "pos": [
+      6.4,
+      0.3,
+      5.4
+     ],
+     "name": "cup",
+     "scale": 0.74,
+     "path": [
+      [
+       0,
+       6.4,
+       0.3,
+       0,
+       5.4,
+       0,
+       0.74
+      ],
+      [
+       0.32,
+       6.4,
+       0.3,
+       0,
+       5.4,
+       0,
+       0.74
+      ],
+      [
+       0.44,
+       6.4,
+       0.3,
+       0,
+       6.1000000000000005,
+       0,
+       0.7992
+      ],
+      [
+       0.62,
+       6.4,
+       0.3,
+       0,
+       5.4,
+       0,
+       0.74
+      ],
+      [
+       1.47,
+       6.4,
+       0.3,
+       0,
+       5.4,
+       0,
+       0.74
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "TRUE STORY",
+     "pos": [
+      6.4,
+      -3.0,
+      12.0
+     ],
+     "show": 0.32,
+     "size": 1.25,
+     "color": "#ff2b3d"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.32,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     0.0,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.1,
+     6.4,
+     0,
+     9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      6.4,
+      -1,
+      -2.0
+     ],
+     "size": [
+      10.4,
+      5,
+      15.2
+     ]
+    }
+   ],
+   "words_at": 0.76
+  },
+  {
+   "text": "Emma Raducanu. Twenty twenty-one.",
+   "set": "big_court",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "band": [
+     6.4,
+     0.6,
+     0
+    ],
+    "gus": [
+     12.4,
+     -3.4,
+     0
+    ],
+    "dot": [
+     8.9,
+     -5.6,
+     0
+    ],
+    "max": [
+     3.9,
+     -5.6,
+     0
+    ],
+    "kit": [
+     0.9,
+     -3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "hips",
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "band",
+     "do": "face",
+     "at": 1.02,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kit",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.64,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 0.96,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.44,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.76,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 1.92,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "gus",
+     "do": "pose",
+     "at": 2.08,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.04,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.36,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.52,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 0.84,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.16,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.32,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.48,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.64,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.8,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "dot",
+     "do": "pose",
+     "at": 1.96,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.08,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.24,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.72,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.04,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.2,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.36,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.52,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.68,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 1.84,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "at": 2.0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.12,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.76,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 0.92,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.08,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.24,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.56,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.72,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 1.88,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kit",
+     "do": "pose",
+     "at": 2.04,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.76,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.02
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "EMMA",
+     "pos": [
+      6.4,
+      -0.8,
+      12.9
+     ],
+     "show": 0.03,
+     "size": 1.2,
+     "color": "#facc15"
+    },
+    {
+     "text": "RADUCANU",
+     "pos": [
+      6.4,
+      -0.8,
+      11.0
+     ],
+     "show": 0.2,
+     "size": 1.2,
+     "color": "#facc15"
+    },
+    {
+     "text": "US OPEN 2021",
+     "pos": [
+      6.4,
+      -0.8,
+      9.0
+     ],
+     "show": 1.02,
+     "size": 1.0,
+     "color": "#ffffff"
+    }
+   ],
+   "fx": [
+    [
+     "confetti",
+     0.05,
+     6.4,
+     0,
+     9
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.2,
+     0.9
+    ],
+    [
+     "ding",
+     1.02,
+     1.0
+    ],
+    [
+     "crowd_cheer",
+     0.05,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      6.4,
+      -0.4,
+      -2.0
+     ],
+     "size": [
+      9.4,
+      4,
+      16.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "So, would you have booked that flight?",
+   "set": "city_square",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "band": [
+     0.4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 0.03,
+     "pose": {
+      "larm.swing": 84,
+      "larm.raise": 30,
+      "rarm.swing": 10
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "band",
+     "do": "look",
+     "at": 0.46,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "band",
+     "do": "face",
+     "at": 0.8,
+     "face": "smug"
+    },
+    {
+     "who": "band",
+     "do": "pose",
+     "at": 0.8,
+     "pose": {
+      "larm.swing": 84,
+      "larm.raise": 30,
+      "rarm.swing": 60,
+      "rarm.raise": 50
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "band",
+     "do": "face",
+     "at": 1.45,
+     "face": "happy"
+    },
+    {
+     "who": "band",
+     "do": "sink",
+     "at": 2.25,
+     "to": -0.6,
+     "dur": 0.11
+    },
+    {
+     "who": "band",
+     "do": "sink",
+     "at": 2.39,
+     "to": 0,
+     "dur": 0.13
+    },
+    {
+     "who": "band",
+     "do": "face",
+     "at": 2.25,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.597,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.46
+    },
+    {
+     "at": 1.35,
+     "on": "prop:spot1",
+     "size": 0.7,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "suitcase",
+     "pos": [
+      -2.8,
+      0.2,
+      0.0
+     ],
+     "name": "suitcase",
+     "scale": 0.9,
+     "yaw": 0
+    },
+    {
+     "prop": "flight_ticket",
+     "pos": [
+      2.5,
+      1.1,
+      3.0
+     ],
+     "name": "ticket",
+     "scale": 0.42,
+     "yaw": 0,
+     "show": 0
+    },
+    {
+     "prop": "big_plane",
+     "pos": [
+      16,
+      -40,
+      14
+     ],
+     "name": "plane",
+     "scale": 0.8,
+     "show": 1.35,
+     "path": [
+      [
+       0,
+       24,
+       -44,
+       0,
+       13,
+       0,
+       0.8
+      ],
+      [
+       1.35,
+       24,
+       -44,
+       0,
+       13,
+       0,
+       0.8
+      ],
+      [
+       3.981,
+       -24,
+       -44,
+       0,
+       17.0,
+       0,
+       0.8
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.1,
+     0.7
+    ],
+    [
+     "ding",
+     0.8,
+     0.7
+    ],
+    [
+     "whoosh",
+     1.55,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "size": [
+      9.0,
+      3,
+      9.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      -2.0
+     ],
+     "size": [
+      9.4,
+      3,
+      12.6
+     ]
+    }
+   ],
+   "words_at": 0.76
+  }
+ ]
+}

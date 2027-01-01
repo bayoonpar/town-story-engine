@@ -1,0 +1,14 @@
+{
+  "use": "a school exam hall: desks, clock, EXAM IN PROGRESS",
+  "look": "room",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}
