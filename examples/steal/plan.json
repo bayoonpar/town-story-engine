@@ -1,0 +1,8006 @@
+{
+ "cast": {
+  "zeke": "zeke_new",
+  "dad": "zeke_dad",
+  "mayor": "mayor",
+  "zeke2": "zeke_moon",
+  "shade": "thief_zeke"
+ },
+ "extras": [
+  "buddy",
+  "earl"
+ ],
+ "beats": [
+  {
+   "text": "In this town, if they steal your ball, they become you.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "shade": [
+     4.3,
+     0,
+     48
+    ],
+    "zeke2": [
+     -1.75,
+     0.0,
+     -48
+    ],
+    "zeke": [
+     1.75,
+     0,
+     48
+    ]
+   },
+   "do": [
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": -10
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": -10
+     },
+     "keep": true,
+     "face": "scream",
+     "early": true
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "shade",
+     "do": "glide",
+     "at": 0,
+     "to": [
+      1.75,
+      0
+     ],
+     "dur": 0.22
+    },
+    {
+     "who": "shade",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.55,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       20,
+       20
+      ],
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": 0.55,
+     "pose": {
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ],
+      "arms.twist": [
+       24,
+       24
+      ],
+      "torso.pitch": 0
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ],
+      "arms.twist": [
+       24,
+       24
+      ]
+     },
+     "keep": true,
+     "face": "evil",
+     "early": true
+    },
+    {
+     "who": "shade",
+     "do": "hide",
+     "at": 0.72
+    },
+    {
+     "who": "zeke",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "zeke",
+     "do": "show",
+     "at": 0.72
+    },
+    {
+     "who": "zeke",
+     "do": "turn",
+     "at": 0.82,
+     "yaw": 12
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0.82,
+     "face": "terror"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.86,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 1.76,
+     "face": "smug"
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 1.76,
+     "turn": 30,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.486,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.1
+    },
+    {
+     "at": 0.66,
+     "on": "prop:spot1",
+     "size": 0.498,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.76
+    }
+   ],
+   "no_pit": true,
+   "fx": [
+    [
+     "dust",
+     0.05,
+     3.8,
+     0.4,
+     0.3,
+     0.6
+    ],
+    [
+     "dust",
+     0.72,
+     1.75,
+     0.2,
+     2.5,
+     1.0
+    ],
+    [
+     "dust",
+     0.72,
+     1.75,
+     1.0,
+     3.8,
+     0.7
+    ],
+    [
+     "sparkle",
+     0.72,
+     1.75,
+     1.2,
+     5.5
+    ]
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.22,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.72,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.72,
+     0.7
+    ],
+    [
+     "whoosh",
+     0.0,
+     0.9
+    ],
+    [
+     "punch",
+     0.5,
+     0.9
+    ],
+    [
+     "ui_glitch",
+     0.72,
+     0.9
+    ],
+    [
+     "thud",
+     1.76,
+     0.7
+    ]
+   ],
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      -0.9,
+      0.95,
+      2.45
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0,
+       -0.9,
+       0.95,
+       0,
+       2.45,
+       0,
+       1.0
+      ],
+      [
+       0.22,
+       -0.34,
+       0.95,
+       0,
+       2.45,
+       -3.4000000000000004,
+       1.0
+      ],
+      [
+       0.39,
+       0.34,
+       0.95,
+       0,
+       2.45,
+       3.4000000000000004,
+       1.0
+      ],
+      [
+       0.62,
+       1.15,
+       1.2,
+       0,
+       2.7,
+       0,
+       1.0
+      ],
+      [
+       2.47,
+       1.15,
+       1.25,
+       0,
+       2.4,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": [
+      7.6,
+      3,
+      6.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.2,
+      0,
+      -0.6
+     ],
+     "size": [
+      7.2,
+      3,
+      6.4
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "And you disappear. Forever.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     1.75,
+     0,
+     8
+    ],
+    "zeke2": [
+     -1.75,
+     0,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ],
+      "arms.twist": [
+       24,
+       24
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       70,
+       70
+      ],
+      "arms.raise": [
+       24,
+       24
+      ],
+      "head.nod": 16
+     },
+     "keep": true,
+     "face": "terror",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "hide",
+     "at": 0.25
+    },
+    {
+     "who": "zeke2",
+     "do": "show",
+     "at": 0.33
+    },
+    {
+     "who": "zeke2",
+     "do": "hide",
+     "at": 0.43
+    },
+    {
+     "who": "zeke2",
+     "do": "show",
+     "at": 0.49
+    },
+    {
+     "who": "zeke2",
+     "do": "hide",
+     "at": 0.57
+    },
+    {
+     "who": "zeke2",
+     "do": "show",
+     "at": 0.62
+    },
+    {
+     "who": "zeke2",
+     "do": "hide",
+     "at": 0.67
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 1.12,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.472,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.25
+    },
+    {
+     "at": 1.06,
+     "on": "prop:spot1",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.12
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      1.593,
+      1.12,
+      2.145
+     ],
+     "name": "zeke_ball_held",
+     "path": [
+      [
+       0.0,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.083,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.167,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.25,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.333,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.417,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.5,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.583,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.667,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.75,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.833,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.917,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.083,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.167,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.25,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.333,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.417,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.5,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.583,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.667,
+       1.593,
+       1.12,
+       8,
+       2.145,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.67,
+     -1.75,
+     0.6,
+     2.6
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     0.25,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.67,
+     0.9
+    ],
+    [
+     "thud",
+     1.12,
+     1.0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "pos": [
+      1.75,
+      -0.6,
+      6.0
+     ],
+     "show": 1.08,
+     "size": 0.6,
+     "color": "#ef4444"
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": [
+      7.6,
+      3,
+      6.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      1.75,
+      0,
+      0.6
+     ],
+     "size": [
+      4.4,
+      3,
+      6.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Last night, somebody stole mine.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke2": [
+     -8.6,
+     -3.6,
+     0
+    ],
+    "shade": [
+     -3.3,
+     -0.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "zeke2",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    },
+    {
+     "who": "shade",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "torso.pitch": 26,
+      "head.nod": -14
+     },
+     "keep": true,
+     "face": "evil",
+     "early": true
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": 0.92,
+     "pose": {
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ],
+      "arms.twist": [
+       24,
+       24
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": 0.94,
+     "pose": {
+      "torso.pitch": 0,
+      "head.nod": 0
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "shade",
+     "do": "look",
+     "at": 1.17,
+     "turn": -26,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.533,
+     "az": 0,
+     "height": "high",
+     "world_az": true,
+     "punch": 0.92
+    }
+   ],
+   "no_pit": true,
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      -3.6,
+      1.3,
+      0.75
+     ],
+     "name": "ball floor",
+     "hide": 0.92
+    },
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      -3.496,
+      0.714,
+      2.145
+     ],
+     "name": "zeke_ball_held",
+     "path": [
+      [
+       0.92,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.003,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.087,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.17,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.253,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.337,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.42,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.503,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.587,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.67,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.753,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.837,
+       -3.496,
+       0.714,
+       10,
+       2.145,
+       0,
+       1.0
+      ]
+     ],
+     "show": 0.92
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z Z Z",
+     "pos": [
+      -7.6,
+      -4.0,
+      7.0
+     ],
+     "show": 0.05,
+     "size": 0.7,
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "snore",
+     0.05,
+     0.7
+    ],
+    [
+     "whoosh",
+     0.92,
+     0.9
+    ],
+    [
+     "ui_glitch",
+     1.02,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -5.6,
+      -1.8,
+      -0.6
+     ],
+     "size": [
+      8.2,
+      4,
+      7.8
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Now there's another me.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     1.75,
+     0,
+     10
+    ],
+    "zeke2": [
+     -1.75,
+     0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 0.05,
+     "turn": 40,
+     "nod": 0
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.4,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.4,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.575,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.4
+    }
+   ],
+   "no_pit": true,
+   "signs": [
+    {
+     "text": "ME",
+     "pos": [
+      1.75,
+      -0.4,
+      5.6
+     ],
+     "show": 0.03,
+     "size": 0.6,
+     "color": "#facc15"
+    },
+    {
+     "text": "ME?",
+     "pos": [
+      -1.75,
+      -0.4,
+      5.6
+     ],
+     "show": 0.4,
+     "size": 0.6,
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.4,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "size": [
+      7.4,
+      3,
+      7.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "He's eating my breakfast.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke2": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "sit",
+     "at": -0.9,
+     "on": "chair2"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 124,
+      "rarm.raise": -30,
+      "head.nod": 14,
+      "larm.swing": 40
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.18,
+     "pose": {
+      "rarm.swing": 64,
+      "rarm.raise": -10,
+      "head.nod": 2,
+      "larm.swing": 40
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "rarm.swing": 124,
+      "rarm.raise": -30,
+      "head.nod": 14,
+      "larm.swing": 40
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.5,
+     "pose": {
+      "rarm.swing": 64,
+      "rarm.raise": -10,
+      "head.nod": 2,
+      "larm.swing": 40
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "rarm.swing": 124,
+      "rarm.raise": -30,
+      "head.nod": 14,
+      "larm.swing": 40
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "rarm.swing": 64,
+      "rarm.raise": -10,
+      "head.nod": 2,
+      "larm.swing": 40
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.98,
+     "pose": {
+      "rarm.swing": 124,
+      "rarm.raise": -30,
+      "head.nod": 14,
+      "larm.swing": 40
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.613,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.56
+    }
+   ],
+   "no_pit": true,
+   "not_shown": {
+    "eating": "he spoons up the cereal"
+   },
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "pos": [
+      -3.2,
+      -7.2,
+      3.09
+     ],
+     "name": "bowl",
+     "scale": 0.85
+    }
+   ],
+   "signs": [
+    {
+     "text": "MY BREAKFAST",
+     "pos": [
+      -4,
+      -10.6,
+      7.9
+     ],
+     "show": 0.56,
+     "size": 0.5,
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "glass_tink",
+     0.1,
+     0.8
+    ],
+    [
+     "glass_tink",
+     0.45,
+     0.8
+    ],
+    [
+     "ui_error",
+     0.56,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -4,
+      -9.4,
+      1.6
+     ],
+     "size": [
+      6.4,
+      3,
+      7.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "With my dad.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke2": [
+     -4,
+     -10,
+     0
+    ],
+    "dad": [
+     -8,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "sit",
+     "at": -0.9,
+     "on": "chair2"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": -0.9,
+     "on": "chair1"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "torso.pitch": -8,
+      "head.nod": -12,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "torso.pitch": 6,
+      "head.nod": 4,
+      "arms.swing": [
+       60,
+       60
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "torso.pitch": -8,
+      "head.nod": -12,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "torso.pitch": 6,
+      "head.nod": 4,
+      "arms.swing": [
+       60,
+       60
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.58,
+     "pose": {
+      "torso.pitch": -8,
+      "head.nod": -12,
+      "arms.swing": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.06,
+     "pose": {
+      "torso.pitch": -8,
+      "head.nod": -12
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "torso.pitch": 6,
+      "head.nod": 4
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "torso.pitch": -8,
+      "head.nod": -12
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "torso.pitch": 6,
+      "head.nod": 4
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.482,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.29
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "pos": [
+      -3.2,
+      -7.2,
+      3.09
+     ],
+     "name": "bowl",
+     "scale": 0.85
+    }
+   ],
+   "contacts": [
+    [
+     "zeke2",
+     "dad",
+     -1,
+     "end"
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.29,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -6.0,
+      -9.4,
+      1.4
+     ],
+     "size": [
+      8.6,
+      3,
+      7.4
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "And when the buzzer goes, I'm gone.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       72,
+       72
+      ],
+      "arms.raise": [
+       26,
+       26
+      ],
+      "head.nod": 14
+     },
+     "keep": true,
+     "face": "terror",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "hide",
+     "at": 1.02
+    },
+    {
+     "who": "zeke",
+     "do": "show",
+     "at": 1.09
+    },
+    {
+     "who": "zeke",
+     "do": "hide",
+     "at": 1.19
+    },
+    {
+     "who": "zeke",
+     "do": "show",
+     "at": 1.25
+    },
+    {
+     "who": "zeke",
+     "do": "hide",
+     "at": 1.32
+    },
+    {
+     "who": "zeke",
+     "do": "show",
+     "at": 1.36
+    },
+    {
+     "who": "zeke",
+     "do": "hide",
+     "at": 1.44
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.317,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.33
+    },
+    {
+     "at": 0.92,
+     "on": "prop:spot1",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.16
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "clock_0001",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "name": "clock_0001",
+     "hide": 0.33
+    },
+    {
+     "prop": "shot_clock_zero",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "name": "shot_clock_zero",
+     "show": 0.33
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     1.44,
+     0,
+     1.2,
+     2.6
+    ]
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     0.33,
+     0.8
+    ],
+    [
+     "ui_glitch",
+     1.06,
+     0.9
+    ],
+    [
+     "ui_pop",
+     1.44,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -30,
+      15.6
+     ],
+     "size": [
+      23,
+      2,
+      13
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0.4,
+      -0.4
+     ],
+     "size": [
+      5.0,
+      3,
+      5.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "I had one minute.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.317,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.05
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "clock_0100",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "name": "clock_0100"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.05,
+     1.0
+    ],
+    [
+     "wood_knock",
+     0.5,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -30,
+      15.6
+     ],
+     "size": [
+      23,
+      2,
+      13
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "So I chased him to the court.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke2": [
+     2.4,
+     -1.4,
+     54
+    ],
+    "zeke": [
+     6.6,
+     0.8,
+     54
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "zeke2",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -5.0,
+      -1.4
+     ],
+     "dur": 1.59
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.14,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.84,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.98,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 1.26,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 1.54,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 1.59,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ],
+      "arms.twist": [
+       24,
+       24
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -0.6,
+      0.8
+     ],
+     "dur": 1.59
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.14,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.28,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.42,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.56,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.84,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.98,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 1.12,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 1.26,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 1.4,
+     "pose": {
+      "lleg.swing": -46,
+      "rleg.swing": 46,
+      "larm.swing": 46,
+      "rarm.swing": -46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 1.54,
+     "pose": {
+      "lleg.swing": 46,
+      "rleg.swing": -46,
+      "larm.swing": -46,
+      "rarm.swing": 46
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 1.59,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.408,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.3
+    },
+    {
+     "at": 0.82,
+     "on": "prop:spot1",
+     "size": 0.408,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "step_concrete",
+     0.084,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.224,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.364,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.504,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.644,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.784,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.924,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.064,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.204,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.344,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.484,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.624,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.084,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.224,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.364,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.504,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.644,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.784,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.924,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.064,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.204,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.344,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.484,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.624,
+     0.6
+    ],
+    [
+     "whoosh",
+     0.05,
+     0.8
+    ],
+    [
+     "rise",
+     0.1,
+     0.5
+    ]
+   ],
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      1.485,
+      -0.735,
+      2.145
+     ],
+     "name": "zeke_ball_held",
+     "path": [
+      [
+       0.0,
+       1.485,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.083,
+       1.097,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.167,
+       0.709,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.25,
+       0.321,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.333,
+       -0.066,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.417,
+       -0.454,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.5,
+       -0.842,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.583,
+       -1.23,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.667,
+       -1.618,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.75,
+       -2.006,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.833,
+       -2.393,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.917,
+       -2.781,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       -3.169,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.083,
+       -3.557,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.167,
+       -3.945,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.25,
+       -4.333,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.333,
+       -4.72,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.417,
+       -5.108,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.5,
+       -5.496,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.583,
+       -5.884,
+       -0.735,
+       54,
+       2.145,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.4,
+      -0.4,
+      -0.8
+     ],
+     "size": [
+      9.6,
+      4,
+      7.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -2.4,
+      -0.4,
+      -0.8
+     ],
+     "size": [
+      9.6,
+      4,
+      7.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "I grabbed the ball.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     1.75,
+     0.0,
+     48
+    ],
+    "zeke2": [
+     -1.75,
+     0.0,
+     -48
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": -10
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": -10
+     },
+     "keep": true,
+     "face": "scream",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.68,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.85,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 1.02,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.467,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.1
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      -0.34,
+      0.95,
+      2.45
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       -0.34,
+       0.95,
+       0,
+       2.45,
+       -3.4000000000000004,
+       1.0
+      ],
+      [
+       0.17,
+       0.34,
+       0.95,
+       0,
+       2.45,
+       3.4000000000000004,
+       1.0
+      ],
+      [
+       0.34,
+       -0.34,
+       0.95,
+       0,
+       2.45,
+       -3.4000000000000004,
+       1.0
+      ],
+      [
+       0.51,
+       0.34,
+       0.95,
+       0,
+       2.45,
+       3.4000000000000004,
+       1.0
+      ],
+      [
+       0.68,
+       -0.34,
+       0.95,
+       0,
+       2.45,
+       -3.4000000000000004,
+       1.0
+      ],
+      [
+       0.85,
+       0.34,
+       0.95,
+       0,
+       2.45,
+       3.4000000000000004,
+       1.0
+      ],
+      [
+       1.02,
+       -0.34,
+       0.95,
+       0,
+       2.45,
+       -3.4000000000000004,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.1,
+     1.0
+    ],
+    [
+     "squeak",
+     0.3,
+     0.6
+    ],
+    [
+     "squeak",
+     0.55,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": [
+      7.2,
+      3,
+      6.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "And he screamed, \"Give me back my face!\"",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     1.75,
+     0.0,
+     48
+    ],
+    "zeke2": [
+     -1.75,
+     0.0,
+     -48
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": -10
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       -8,
+       -8
+      ],
+      "torso.pitch": -10
+     },
+     "keep": true,
+     "face": "scream",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.17,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.34,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "torso.pitch": -18
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.51,
+     "pose": {
+      "torso.pitch": -2
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "turn",
+     "at": 0.71,
+     "yaw": -16
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.76,
+     "pose": {
+      "arms.swing": [
+       96,
+       96
+      ],
+      "arms.raise": [
+       44,
+       44
+      ],
+      "head.nod": -6,
+      "torso.pitch": 6
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 1.43,
+     "pose": {
+      "rarm.swing": 96,
+      "rarm.raise": 62,
+      "larm.swing": 12,
+      "larm.raise": 10
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0.2,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.467,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.2
+    },
+    {
+     "at": 0.71,
+     "on": "prop:spot1",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.76
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "not_shown": {
+    "give": "he points at the face he wants back"
+   },
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      -0.34,
+      0.95,
+      2.45
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0.0,
+       -0.34,
+       0.95,
+       0,
+       2.45,
+       -3.4000000000000004,
+       1.0
+      ],
+      [
+       0.17,
+       0.34,
+       0.95,
+       0,
+       2.45,
+       3.4000000000000004,
+       1.0
+      ],
+      [
+       0.34,
+       -0.34,
+       0.95,
+       0,
+       2.45,
+       -3.4000000000000004,
+       1.0
+      ],
+      [
+       0.51,
+       0.34,
+       0.95,
+       0,
+       2.45,
+       3.4000000000000004,
+       1.0
+      ]
+     ],
+     "hide": 0.71
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.1,
+     0.6
+    ],
+    [
+     "thud",
+     0.76,
+     0.9
+    ],
+    [
+     "ui_error",
+     1.43,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": [
+      7.2,
+      3,
+      6.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -1.75,
+      0,
+      0.9
+     ],
+     "size": [
+      4.0,
+      3,
+      4.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Wait. He thinks I'm the thief?",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     1.75,
+     0.3,
+     0
+    ],
+    "zeke2": [
+     -1.75,
+     0,
+     -26
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       30,
+       30
+      ],
+      "arms.raise": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "shock",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 92,
+      "rarm.raise": 50
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 0.74,
+     "turn": 36,
+     "nod": 0
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 1.12,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 1.22,
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -46,
+      "larm.swing": 20,
+      "larm.raise": 30
+     },
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.05
+    },
+    {
+     "at": 0.68,
+     "on": "prop:spot1",
+     "size": 0.545,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.22
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "THE THIEF?",
+     "pos": [
+      0.9,
+      -0.4,
+      6.0
+     ],
+     "show": 1.22,
+     "size": 0.44,
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.0,
+     1.0
+    ],
+    [
+     "ui_question",
+     0.74,
+     0.5
+    ],
+    [
+     "thud",
+     1.22,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      1.75,
+      0.3,
+      1.2
+     ],
+     "size": [
+      3.6,
+      3,
+      4.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": [
+      7.6,
+      3,
+      7.4
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "My dad couldn't tell us apart.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dad": [
+     0,
+     -1.7,
+     0
+    ],
+    "zeke": [
+     2.55,
+     0.3,
+     8
+    ],
+    "zeke2": [
+     -2.55,
+     0.3,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": "hips",
+     "keep": true,
+     "face": "happy",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": "hips",
+     "keep": true,
+     "face": "happy",
+     "early": true
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": 0.06,
+     "turn": -34,
+     "nod": 18
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": 0.59,
+     "turn": 34,
+     "nod": 18
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": 0.82,
+     "turn": -34,
+     "nod": 18
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.96,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.631,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.96
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      0,
+      -2.2,
+      8.9
+     ],
+     "show": 0.91,
+     "size": 1.1,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.45,
+     0.7
+    ],
+    [
+     "boing",
+     0.96,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.6,
+      -1.0
+     ],
+     "size": [
+      9.4,
+      4,
+      10.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "So he asked us a question.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dad": [
+     0,
+     -1.7,
+     0
+    ],
+    "zeke": [
+     2.55,
+     0.3,
+     8
+    ],
+    "zeke2": [
+     -2.55,
+     0.3,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       6,
+       6
+      ]
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       6,
+       6
+      ]
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 0.05,
+     "turn": 20,
+     "nod": -16
+    },
+    {
+     "who": "zeke2",
+     "do": "look",
+     "at": 0.05,
+     "turn": -20,
+     "nod": -16
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": 4,
+      "larm.swing": 0,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.597,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.71
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "ui_question",
+     0.71,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.6,
+      -1.0
+     ],
+     "size": [
+      9.0,
+      4,
+      9.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "\"What did I say before the big shot?\"",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dad": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": -0.6,
+     "pose": "hips",
+     "keep": true,
+     "face": "sus",
+     "early": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -14,
+       -14
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 1.01,
+     "pose": {
+      "arms.swing": [
+       104,
+       104
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.56,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.61,
+     "on": "prop:spot1",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.01
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      0,
+      1.5,
+      7.6
+     ],
+     "name": "ball",
+     "show": 0.66,
+     "path": [
+      [
+       0,
+       0,
+       1.0,
+       0,
+       7.4,
+       0,
+       1
+      ],
+      [
+       1.01,
+       0,
+       1.0,
+       0,
+       7.4,
+       0,
+       1
+      ],
+      [
+       1.31,
+       0.4,
+       4.4,
+       0,
+       9.6,
+       200,
+       1
+      ],
+      [
+       1.51,
+       0.6,
+       7.0,
+       0,
+       12.0,
+       300,
+       1
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     1.01,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "size": [
+      5.0,
+      3,
+      5.0
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "size": [
+      6.0,
+      3,
+      9.8
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "We both said, \"Just let it go.\"",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     1.75,
+     0,
+     6
+    ],
+    "zeke2": [
+     -1.75,
+     0,
+     -6
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 0.05,
+     "turn": 14,
+     "nod": 0
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.69,
+     "pose": {
+      "arms.swing": [
+       136,
+       136
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 1.17,
+     "turn": 46,
+     "nod": 0
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 1.17,
+     "face": "shock"
+    },
+    {
+     "who": "zeke2",
+     "do": "look",
+     "at": 0.05,
+     "turn": -14,
+     "nod": 0
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.69,
+     "pose": {
+      "arms.swing": [
+       136,
+       136
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zeke2",
+     "do": "look",
+     "at": 1.17,
+     "turn": -46,
+     "nod": 0
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 1.17,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.529,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.69
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "ding",
+     0.69,
+     0.8
+    ],
+    [
+     "ui_glitch",
+     1.17,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": [
+      7.2,
+      3,
+      6.8
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "So we got one shot each.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     1.75,
+     0,
+     0
+    ],
+    "zeke2": [
+     -1.75,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       6,
+       6
+      ]
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": 4,
+      "larm.swing": 0,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       6,
+       6
+      ]
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.48,
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": 4,
+      "larm.swing": 0,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.636,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.48
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "1 SHOT EACH",
+     "pos": [
+      0,
+      -1.0,
+      6.9
+     ],
+     "show": 0.48,
+     "size": 0.54,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.48,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "size": [
+      7.4,
+      3,
+      8.4
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Miss it, and you're the fake.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.66
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "MISS = FAKE",
+     "pos": [
+      0,
+      -14.0,
+      15.6
+     ],
+     "show": 0.46,
+     "size": 0.72,
+     "color": "#ef4444"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     0,
+     -13,
+     11
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.05,
+     0.6
+    ],
+    [
+     "thud",
+     0.66,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -15.1,
+      6.6
+     ],
+     "size": [
+      9.0,
+      3,
+      11.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "The other me missed.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke2": [
+     0.0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -14,
+       -14
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "arms.swing": [
+       104,
+       104
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.32,
+     "on": "prop:spot1",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.5599999999999999
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      0.0,
+      0.75,
+      5.1
+     ],
+     "name": "ball",
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       0.0,
+       0.75,
+       0,
+       5.1,
+       0,
+       1.0
+      ],
+      [
+       0.14,
+       0.0,
+       0.75,
+       0,
+       5.1,
+       56.0,
+       1.0
+      ],
+      [
+       0.28,
+       0.0,
+       2.4,
+       0,
+       6.6,
+       112.0,
+       1.0
+      ],
+      [
+       0.42,
+       0.0,
+       4.6,
+       0,
+       7.4,
+       168.0,
+       1.0
+      ],
+      [
+       0.56,
+       0.0,
+       7.0,
+       0,
+       7.6,
+       224.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       7.0,
+       0,
+       7.6,
+       224.0,
+       1.0
+      ]
+     ],
+     "hide": 0.56
+    },
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      -3.4,
+      -10.7,
+      15.4
+     ],
+     "name": "ball2",
+     "scale": 1.0,
+     "path": [
+      [
+       0.32,
+       -3.4,
+       -10.7,
+       0,
+       15.4,
+       0.0,
+       1.0
+      ],
+      [
+       0.56,
+       -1.25,
+       -14.6,
+       0,
+       10.85,
+       96.0,
+       1.0
+      ],
+      [
+       0.68,
+       -2.4,
+       -13.5,
+       0,
+       12.4,
+       144.0,
+       1.0
+      ],
+      [
+       0.86,
+       -4.4,
+       -11.7,
+       0,
+       11.6,
+       216.0,
+       1.0
+      ],
+      [
+       1.06,
+       -6.4,
+       -9.7,
+       0,
+       7.6,
+       296.0,
+       1.0
+      ]
+     ],
+     "show": 0.32
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.16,
+     0.9
+    ],
+    [
+     "metal",
+     0.56,
+     1.0
+    ],
+    [
+     "crowd_gasp",
+     0.58,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.56,
+     -1.2,
+     -13.7,
+     10.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "size": [
+      5.2,
+      3,
+      7.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      -0.6,
+      -15.1,
+      6.4
+     ],
+     "size": [
+      9.0,
+      4,
+      9.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "He hit the Mayor.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mayor": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": -0.6,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug",
+     "early": true
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0.23,
+     "pose": {
+      "torso.pitch": -24,
+      "head.nod": -24,
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.23
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      -5,
+      3,
+      7
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0,
+       -3.4,
+       3.4,
+       0,
+       7.7,
+       0,
+       1
+      ],
+      [
+       0.23,
+       -0.15,
+       1.35,
+       0,
+       4.8,
+       200,
+       1
+      ],
+      [
+       0.37,
+       0.9,
+       2.4,
+       0,
+       6.6,
+       300,
+       1
+      ],
+      [
+       0.57,
+       2.2,
+       3.6,
+       0,
+       6.300000000000001,
+       420,
+       1
+      ],
+      [
+       0.83,
+       3.8,
+       4.8,
+       0,
+       0.75,
+       500,
+       1
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     0.23,
+     0.0,
+     1.3,
+     4.8
+    ]
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.23,
+     1.0
+    ],
+    [
+     "boing",
+     0.23,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "size": [
+      5.6,
+      3,
+      9.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Then I missed.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     0.0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -14,
+       -14
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "furious",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       104,
+       104
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": 0.16,
+     "on": "prop:spot1",
+     "size": 0.56,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "kick": 0.32
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      0.0,
+      0.75,
+      5.1
+     ],
+     "name": "ball",
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       0.0,
+       0.75,
+       0,
+       5.1,
+       0,
+       1.0
+      ],
+      [
+       0.08,
+       0.0,
+       0.75,
+       0,
+       5.1,
+       32.0,
+       1.0
+      ],
+      [
+       0.22,
+       0.0,
+       2.4,
+       0,
+       6.6,
+       88.0,
+       1.0
+      ],
+      [
+       0.36,
+       0.0,
+       4.6,
+       0,
+       7.4,
+       144.0,
+       1.0
+      ],
+      [
+       0.5,
+       0.0,
+       7.0,
+       0,
+       7.6,
+       200.0,
+       1.0
+      ],
+      [
+       0.78,
+       0.0,
+       7.0,
+       0,
+       7.6,
+       200.0,
+       1.0
+      ]
+     ],
+     "hide": 0.5
+    },
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      3.4,
+      -10.7,
+      15.4
+     ],
+     "name": "ball2",
+     "scale": 1.0,
+     "path": [
+      [
+       0.08,
+       3.4,
+       -10.7,
+       0,
+       15.4,
+       0.0,
+       1.0
+      ],
+      [
+       0.32,
+       1.25,
+       -14.6,
+       0,
+       10.85,
+       96.0,
+       1.0
+      ],
+      [
+       0.44,
+       2.4,
+       -13.5,
+       0,
+       12.4,
+       144.0,
+       1.0
+      ],
+      [
+       0.62,
+       4.4,
+       -11.7,
+       0,
+       11.6,
+       216.0,
+       1.0
+      ],
+      [
+       0.82,
+       6.4,
+       -9.7,
+       0,
+       7.6,
+       296.0,
+       1.0
+      ]
+     ],
+     "show": 0.16
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.9
+    ],
+    [
+     "metal",
+     0.32,
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "impact",
+     0.32,
+     1.2,
+     -13.7,
+     10.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "size": [
+      5.2,
+      3,
+      7.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.6,
+      -15.1,
+      6.4
+     ],
+     "size": [
+      9.0,
+      4,
+      9.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "I hit me.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke2": [
+     -1.75,
+     0.3,
+     -6
+    ],
+    "zeke": [
+     1.75,
+     0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.14,
+     "pose": {
+      "torso.pitch": -24,
+      "head.nod": -24,
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.498,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.14
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      5,
+      3,
+      7
+     ],
+     "name": "ball",
+     "path": [
+      [
+       0,
+       1.65,
+       3.6999999999999997,
+       0,
+       6.2,
+       0,
+       1
+      ],
+      [
+       0.14,
+       -1.6,
+       1.6500000000000001,
+       0,
+       3.3000000000000003,
+       200,
+       1
+      ],
+      [
+       0.28,
+       -2.65,
+       2.6999999999999997,
+       0,
+       5.1,
+       300,
+       1
+      ],
+      [
+       0.48,
+       -3.95,
+       3.9,
+       0,
+       4.800000000000001,
+       420,
+       1
+      ],
+      [
+       0.74,
+       -5.55,
+       5.1,
+       0,
+       0.75,
+       500,
+       1
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "impact",
+     0.14,
+     -1.75,
+     1.6,
+     3.3000000000000003
+    ]
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.14,
+     1.0
+    ],
+    [
+     "boing",
+     0.14,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": [
+      7.2,
+      3,
+      6.4
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Twenty-four seconds.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.317,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.05
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "clock_0024",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "name": "clock_0024"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.05,
+     1.0
+    ],
+    [
+     "wood_knock",
+     0.5,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -30,
+      15.6
+     ],
+     "size": [
+      23,
+      2,
+      13
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Then Dad looked at our shoes.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dad": [
+     0,
+     -1.7,
+     0
+    ],
+    "zeke": [
+     2.55,
+     0.3,
+     8
+    ],
+    "zeke2": [
+     -2.55,
+     0.3,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       6,
+       6
+      ],
+      "arms.raise": [
+       6,
+       6
+      ]
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       6,
+       6
+      ],
+      "arms.raise": [
+       6,
+       6
+      ]
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": 0.45,
+     "turn": -26,
+     "nod": 12
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": 0.88,
+     "turn": 26,
+     "nod": 12
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0.45,
+     "face": "sus"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 1.13,
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.45,
+     "pose": {
+      "torso.pitch": 10,
+      "arms.swing": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 0.88,
+     "turn": 0,
+     "nod": 32
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 1.18,
+     "face": "shock"
+    },
+    {
+     "who": "zeke2",
+     "do": "look",
+     "at": 0.88,
+     "turn": 0,
+     "nod": 32
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 1.18,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.597,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.45
+    },
+    {
+     "at": 0.84,
+     "on": "prop:spot1",
+     "size": 0.434,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.18
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "ui_question",
+     0.45,
+     0.7
+    ],
+    [
+     "rise",
+     0.88,
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -0.6,
+      -1.0
+     ],
+     "size": [
+      9.0,
+      4,
+      9.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "size": [
+      8.0,
+      4,
+      6.2
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "His were covered in moon dust.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke2": [
+     0.0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       4,
+       4
+      ],
+      "arms.raise": [
+       24,
+       24
+      ]
+     },
+     "keep": true,
+     "face": "shock",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.16,
+     "pose": {
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.26,
+     "pose": {
+      "rleg.swing": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.5,
+     "pose": {
+      "lleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.6,
+     "pose": {
+      "lleg.swing": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.72,
+     "pose": {
+      "rleg.swing": 26
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": 0.82,
+     "pose": {
+      "rleg.swing": 0
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.607,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.05
+    },
+    {
+     "at": 0.72,
+     "on": "prop:spot1",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.77
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.0,
+      0,
+      -1.9
+     ],
+     "size": [
+      2.4,
+      2,
+      2.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.0,
+      0,
+      -0.5
+     ],
+     "size": [
+      4.4,
+      2,
+      6.6
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.26,
+     0.5,
+     0.9,
+     0.05,
+     0.22
+    ],
+    [
+     "dust",
+     0.6,
+     -0.5,
+     0.9,
+     0.05,
+     0.22
+    ],
+    [
+     "dust",
+     0.82,
+     0.5,
+     0.9,
+     0.05,
+     0.22
+    ]
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.26,
+     0.8
+    ],
+    [
+     "hit_soft",
+     0.6,
+     0.8
+    ],
+    [
+     "hit_soft",
+     0.82,
+     0.8
+    ],
+    [
+     "sparkle",
+     0.72,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "MOON DUST",
+     "pos": [
+      0,
+      -0.6,
+      5.7
+     ],
+     "show": 0.72,
+     "size": 0.5,
+     "color": "#ffffff"
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Mine were brand new.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     0.0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       4,
+       4
+      ],
+      "arms.raise": [
+       24,
+       24
+      ]
+     },
+     "keep": true,
+     "face": "shock",
+     "early": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.607,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.05
+    },
+    {
+     "at": 0.74,
+     "on": "prop:spot1",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.79
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.0,
+      0,
+      -1.9
+     ],
+     "size": [
+      2.4,
+      2,
+      2.6
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0.0,
+      0,
+      -0.5
+     ],
+     "size": [
+      4.4,
+      2,
+      6.6
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.41,
+     1.0,
+     0.0,
+     1.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "BRAND NEW",
+     "pos": [
+      0,
+      -0.6,
+      5.7
+     ],
+     "show": 0.74,
+     "size": 0.5,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.41,
+     1.0
+    ]
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "But I went to the moon.",
+   "set": "moon",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ],
+      "arms.twist": [
+       24,
+       24
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "sink",
+     "at": 0.05,
+     "to": -1.6,
+     "dur": 0.34
+    },
+    {
+     "who": "zeke",
+     "do": "sink",
+     "at": 0.45,
+     "to": 0,
+     "dur": 0.36
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.64,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.52
+    }
+   ],
+   "no_pit": true,
+   "props": [
+    {
+     "prop": "dad_ball",
+     "pos": [
+      0.0,
+      1.131,
+      2.145
+     ],
+     "name": "dad_ball_held",
+     "path": [
+      [
+       0.0,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.083,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.167,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.25,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.333,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.417,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.5,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.583,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.667,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.75,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.833,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.917,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.52,
+     0,
+     0,
+     6
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.6
+    ],
+    [
+     "rise",
+     0.05,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -1.2,
+      -1,
+      -0.6
+     ],
+     "size": [
+      7.0,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "I remember it.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.11,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.11
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "ui_glitch",
+     0.11,
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "size": [
+      3.8,
+      3,
+      4.4
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "I saved my dad.",
+   "set": "moon",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dad": [
+     3.2,
+     -2.8,
+     34
+    ],
+    "zeke": [
+     3.7871525486442845,
+     -3.6704894511827937,
+     34,
+     -4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      -0.4,
+      0.8
+     ],
+     "dur": 1.09
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.22,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.66,
+     "pose": {
+      "lleg.swing": 30,
+      "rleg.swing": -30
+     },
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "lleg.swing": -30,
+      "rleg.swing": 30
+     },
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 1.09,
+     "pose": {
+      "legs.swing": [
+       0,
+       0
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "larm.swing": 70,
+      "larm.raise": 6
+     },
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.44,
+     "pose": {
+      "larm.swing": 44
+     },
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.669,
+     "pose": {
+      "larm.swing": 74
+     },
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.88,
+     "pose": {
+      "larm.swing": 44
+     },
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 1.109,
+     "pose": {
+      "larm.swing": 74
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "legs.swing": [
+       52,
+       52
+      ],
+      "legs.raise": [
+       40,
+       40
+      ],
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -45,
+       -45
+      ]
+     },
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "glide",
+     "at": 0.0,
+     "to": [
+      0.1871525486442842,
+      -0.0704894511827937
+     ],
+     "dur": 1.09
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.68,
+     "az": 0,
+     "height": "ground",
+     "world_az": true,
+     "punch": 0.63
+    }
+   ],
+   "no_pit": true,
+   "sfx": [
+    [
+     "step_concrete",
+     0.132,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.352,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.572,
+     0.6
+    ],
+    [
+     "step_concrete",
+     0.792,
+     0.6
+    ],
+    [
+     "step_concrete",
+     1.012,
+     0.6
+    ],
+    [
+     "hit_soft",
+     0.22,
+     0.6
+    ],
+    [
+     "hit_soft",
+     0.66,
+     0.6
+    ],
+    [
+     "ui_confirm",
+     0.09,
+     0.8
+    ]
+   ],
+   "props": [
+    {
+     "prop": "dad_ball",
+     "pos": [
+      1.378,
+      -2.002,
+      2.424
+     ],
+     "name": "dad_ball_dad2",
+     "path": [
+      [
+       0.0,
+       1.378,
+       -2.002,
+       34,
+       2.424,
+       -0.0,
+       1.0
+      ],
+      [
+       0.037,
+       1.257,
+       -1.881,
+       34,
+       2.367,
+       -11.0,
+       1.0
+      ],
+      [
+       0.073,
+       1.136,
+       -1.76,
+       34,
+       2.2,
+       -22.0,
+       1.0
+      ],
+      [
+       0.11,
+       1.015,
+       -1.639,
+       34,
+       1.934,
+       -33.0,
+       1.0
+      ],
+      [
+       0.147,
+       0.894,
+       -1.518,
+       34,
+       1.587,
+       -44.0,
+       1.0
+      ],
+      [
+       0.183,
+       0.773,
+       -1.397,
+       34,
+       1.183,
+       -55.0,
+       1.0
+      ],
+      [
+       0.22,
+       0.652,
+       -1.276,
+       34,
+       0.75,
+       -66.0,
+       1.0
+      ],
+      [
+       0.257,
+       0.531,
+       -1.154,
+       34,
+       1.183,
+       -77.0,
+       1.0
+      ],
+      [
+       0.293,
+       0.41,
+       -1.033,
+       34,
+       1.587,
+       -88.0,
+       1.0
+      ],
+      [
+       0.33,
+       0.289,
+       -0.912,
+       34,
+       1.934,
+       -99.0,
+       1.0
+      ],
+      [
+       0.367,
+       0.167,
+       -0.791,
+       34,
+       2.2,
+       -110.0,
+       1.0
+      ],
+      [
+       0.403,
+       0.046,
+       -0.67,
+       34,
+       2.367,
+       -121.0,
+       1.0
+      ],
+      [
+       0.44,
+       -0.075,
+       -0.549,
+       34,
+       2.424,
+       -132.0,
+       1.0
+      ],
+      [
+       0.477,
+       -0.196,
+       -0.428,
+       34,
+       2.367,
+       -143.0,
+       1.0
+      ],
+      [
+       0.513,
+       -0.317,
+       -0.307,
+       34,
+       2.2,
+       -154.0,
+       1.0
+      ],
+      [
+       0.55,
+       -0.438,
+       -0.186,
+       34,
+       1.934,
+       -165.0,
+       1.0
+      ],
+      [
+       0.587,
+       -0.559,
+       -0.065,
+       34,
+       1.587,
+       -176.0,
+       1.0
+      ],
+      [
+       0.623,
+       -0.68,
+       0.057,
+       34,
+       1.183,
+       -187.0,
+       1.0
+      ],
+      [
+       0.66,
+       -0.801,
+       0.178,
+       34,
+       0.75,
+       -198.0,
+       1.0
+      ],
+      [
+       0.697,
+       -0.922,
+       0.299,
+       34,
+       1.183,
+       -209.0,
+       1.0
+      ],
+      [
+       0.733,
+       -1.044,
+       0.42,
+       34,
+       1.587,
+       -220.0,
+       1.0
+      ],
+      [
+       0.77,
+       -1.165,
+       0.541,
+       34,
+       1.934,
+       -231.0,
+       1.0
+      ],
+      [
+       0.807,
+       -1.286,
+       0.662,
+       34,
+       2.2,
+       -242.0,
+       1.0
+      ],
+      [
+       0.843,
+       -1.407,
+       0.783,
+       34,
+       2.367,
+       -253.0,
+       1.0
+      ],
+      [
+       0.88,
+       -1.528,
+       0.904,
+       34,
+       2.424,
+       -264.0,
+       1.0
+      ],
+      [
+       0.917,
+       -1.649,
+       1.025,
+       34,
+       2.367,
+       -275.0,
+       1.0
+      ],
+      [
+       0.953,
+       -1.77,
+       1.146,
+       34,
+       2.2,
+       -286.0,
+       1.0
+      ],
+      [
+       0.99,
+       -1.891,
+       1.268,
+       34,
+       1.934,
+       -297.0,
+       1.0
+      ],
+      [
+       1.027,
+       -2.012,
+       1.389,
+       34,
+       1.587,
+       -308.0,
+       1.0
+      ],
+      [
+       1.063,
+       -2.133,
+       1.51,
+       34,
+       1.183,
+       -319.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "contacts": [
+    [
+     "zeke",
+     "dad",
+     -1,
+     "end"
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0.8,
+      -1,
+      -0.8
+     ],
+     "size": [
+      7.6,
+      4,
+      11.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Didn't I?",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       10,
+       10
+      ],
+      "head.nod": 6
+     },
+     "keep": true,
+     "face": "cry",
+     "early": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.58,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.1
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "ui_question",
+     0.1,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      1.3
+     ],
+     "size": [
+      3.2,
+      3,
+      3.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Dad let go of my hand.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     1.9,
+     0.2,
+     0
+    ],
+    "dad": [
+     -1.75,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "larm.swing": 0,
+      "larm.raise": 46,
+      "rarm.swing": 6
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "rarm.swing": 0,
+      "rarm.raise": 24,
+      "larm.swing": 4
+     },
+     "keep": true,
+     "face": "sad",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 0.05,
+     "turn": 26,
+     "nod": -10
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": 0.32,
+     "turn": -30,
+     "nod": 10
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.32,
+     "pose": {
+      "rarm.raise": 2
+     },
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "dad",
+     "do": "glide",
+     "at": 0.32,
+     "to": [
+      -2.7,
+      -0.6
+     ],
+     "dur": 0.5
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0.37,
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.646,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.32
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "contacts": [
+    [
+     "zeke",
+     "dad",
+     -1,
+     0.82
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.32,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.2,
+      0,
+      -0.8
+     ],
+     "size": [
+      7.8,
+      3,
+      9.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Ten seconds.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.317,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.05
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "clock_0010",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "name": "clock_0010"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.05,
+     1.0
+    ],
+    [
+     "wood_knock",
+     0.5,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -30,
+      15.6
+     ],
+     "size": [
+      23,
+      2,
+      13
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "I looked at the ball.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ],
+      "arms.twist": [
+       24,
+       24
+      ]
+     },
+     "keep": true
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 0.07,
+     "turn": 0,
+     "nod": 26
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0.07,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.62,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.07
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      0.0,
+      1.131,
+      2.145
+     ],
+     "name": "zeke_ball_held",
+     "path": [
+      [
+       0.0,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.083,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.167,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.25,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.333,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.417,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.5,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.583,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.667,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.75,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.833,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       0.917,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ],
+      [
+       1.083,
+       0.0,
+       1.131,
+       0,
+       2.145,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.07,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0.4,
+      -0.4
+     ],
+     "size": [
+      4.8,
+      3,
+      5.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "My name was peeling off.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     0,
+     -0.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ],
+      "arms.twist": [
+       24,
+       24
+      ],
+      "head.nod": 14
+     },
+     "keep": true,
+     "face": "worried",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0.56,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.51
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "zeke_ball",
+     "pos": [
+      0,
+      1.9,
+      2.0
+     ],
+     "name": "ball a",
+     "scale": 1.25,
+     "hide": 0.51
+    },
+    {
+     "prop": "peel_ball",
+     "pos": [
+      0,
+      1.9,
+      2.0
+     ],
+     "name": "ball b",
+     "scale": 1.25,
+     "show": 0.51
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.46,
+     1.0
+    ],
+    [
+     "cloth",
+     0.51,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      1.0,
+      0.2
+     ],
+     "size": [
+      3.9,
+      3,
+      4.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "And there was another name under it.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     0,
+     -0.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       66,
+       66
+      ],
+      "arms.raise": [
+       -16,
+       -16
+      ],
+      "arms.twist": [
+       24,
+       24
+      ],
+      "head.nod": 14
+     },
+     "keep": true,
+     "face": "shock",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0.41,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.66,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.36
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "peel_ball",
+     "pos": [
+      0,
+      1.9,
+      2.0
+     ],
+     "name": "ball a",
+     "scale": 1.25,
+     "hide": 0.36
+    },
+    {
+     "prop": "peel_ball2",
+     "pos": [
+      0,
+      1.9,
+      2.0
+     ],
+     "name": "ball b",
+     "scale": 1.25,
+     "show": 0.36
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.31,
+     1.0
+    ],
+    [
+     "cloth",
+     0.36,
+     1.0
+    ],
+    [
+     "rise",
+     0.05,
+     0.9
+    ],
+    [
+     "thud",
+     0.36,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      1.0,
+      0.2
+     ],
+     "size": [
+      3.9,
+      3,
+      4.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Three. Two. One.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.317,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.05
+    },
+    {
+     "at": 0.33,
+     "on": "prop:spot1",
+     "size": 0.305,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.34
+    },
+    {
+     "at": 0.66,
+     "on": "prop:spot2",
+     "size": 0.293,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": 0.67
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "clock_0003",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "name": "clock_0003",
+     "hide": 0.34
+    },
+    {
+     "prop": "clock_0002",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "name": "clock_0002",
+     "show": 0.34,
+     "hide": 0.67
+    },
+    {
+     "prop": "clock_0001",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "name": "clock_0001",
+     "show": 0.67
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.02,
+     1.0
+    ],
+    [
+     "wood_knock",
+     0.34,
+     1.0
+    ],
+    [
+     "wood_knock",
+     0.67,
+     1.0
+    ],
+    [
+     "rise",
+     0.05,
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      -30,
+      15.6
+     ],
+     "size": [
+      23,
+      2,
+      13
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      0,
+      -30,
+      16.0
+     ],
+     "size": [
+      22,
+      2,
+      12
+     ]
+    },
+    {
+     "name": "spot2",
+     "pos": [
+      0,
+      -30,
+      16.4
+     ],
+     "size": [
+      21,
+      2,
+      11
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "My dad hugged him.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dad": [
+     0,
+     -0.85,
+     0
+    ],
+    "zeke2": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       58,
+       58
+      ],
+      "arms.raise": [
+       -24,
+       -24
+      ],
+      "torso.pitch": 0,
+      "head.nod": 2
+     },
+     "keep": true,
+     "face": "happy",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       30,
+       30
+      ],
+      "arms.raise": [
+       10,
+       10
+      ],
+      "head.nod": -8
+     },
+     "keep": true,
+     "face": "joy",
+     "early": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.64,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.45
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "not_shown": {
+    "hugged": "Dad has both arms round him"
+   },
+   "contacts": [
+    [
+     "zeke2",
+     "dad",
+     -1,
+     "end"
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.45,
+     0,
+     1.4,
+     6.4
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.45,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "size": [
+      5.8,
+      3,
+      8.4
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "Not me.",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zeke": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       8,
+       8
+      ],
+      "head.nod": 8
+     },
+     "keep": true,
+     "face": "cry",
+     "early": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.6,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.21
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "sfx": [
+    [
+     "ui_drop",
+     0.21,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "size": [
+      4.0,
+      3,
+      4.6
+     ]
+    }
+   ],
+   "words_at": 0.84
+  },
+  {
+   "text": "So if he's the real Zeke, who am I?",
+   "set": "hoop_town",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dad": [
+     -3.6,
+     -5.8500000000000005,
+     0
+    ],
+    "zeke2": [
+     -3.6,
+     -4.4,
+     0
+    ],
+    "zeke": [
+     1.3,
+     0.8,
+     0
+    ],
+    "shade": [
+     1.3,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "zeke2",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       58,
+       58
+      ],
+      "arms.raise": [
+       -24,
+       -24
+      ],
+      "torso.pitch": 0,
+      "head.nod": 2
+     },
+     "keep": true,
+     "face": "happy",
+     "early": true
+    },
+    {
+     "who": "zeke2",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       30,
+       30
+      ],
+      "arms.raise": [
+       10,
+       10
+      ],
+      "head.nod": -8
+     },
+     "keep": true,
+     "face": "joy",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "shade",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zeke",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       64,
+       64
+      ],
+      "arms.raise": [
+       10,
+       10
+      ],
+      "head.nod": 18
+     },
+     "keep": true,
+     "face": "cry",
+     "early": true
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": -0.6,
+     "pose": {
+      "arms.swing": [
+       64,
+       64
+      ],
+      "arms.raise": [
+       10,
+       10
+      ]
+     },
+     "keep": true,
+     "face": "shock",
+     "early": true
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 0.05,
+     "turn": 24,
+     "nod": 0
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 1.07,
+     "turn": 0,
+     "nod": 16
+    },
+    {
+     "who": "zeke",
+     "do": "look",
+     "at": 1.662,
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "zeke",
+     "do": "face",
+     "at": 1.17,
+     "face": "terror"
+    },
+    {
+     "who": "shade",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "hide",
+     "at": 1.12
+    },
+    {
+     "who": "zeke2",
+     "do": "hide",
+     "at": 1.12
+    },
+    {
+     "who": "zeke",
+     "do": "hide",
+     "at": 2.112
+    },
+    {
+     "who": "shade",
+     "do": "show",
+     "at": 2.112
+    },
+    {
+     "who": "zeke",
+     "do": "show",
+     "at": 2.192
+    },
+    {
+     "who": "shade",
+     "do": "hide",
+     "at": 2.192
+    },
+    {
+     "who": "zeke",
+     "do": "hide",
+     "at": 2.382
+    },
+    {
+     "who": "shade",
+     "do": "show",
+     "at": 2.382
+    },
+    {
+     "who": "zeke",
+     "do": "show",
+     "at": 2.482
+    },
+    {
+     "who": "shade",
+     "do": "hide",
+     "at": 2.482
+    },
+    {
+     "who": "zeke",
+     "do": "hide",
+     "at": 2.642
+    },
+    {
+     "who": "shade",
+     "do": "show",
+     "at": 2.642
+    },
+    {
+     "who": "zeke",
+     "do": "show",
+     "at": 2.782
+    },
+    {
+     "who": "shade",
+     "do": "hide",
+     "at": 2.782
+    },
+    {
+     "who": "zeke",
+     "do": "hide",
+     "at": 2.902
+    },
+    {
+     "who": "shade",
+     "do": "show",
+     "at": 2.902
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot0",
+     "size": 0.547,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 0.54
+    },
+    {
+     "at": 1.12,
+     "on": "prop:spot1",
+     "size": 0.58,
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": 1.662
+    }
+   ],
+   "no_pit": true,
+   "look": "dusk",
+   "contacts": [
+    [
+     "zeke2",
+     "dad",
+     -1,
+     "end"
+    ]
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     2.112,
+     0.5
+    ],
+    [
+     "ui_glitch",
+     2.192,
+     0.5
+    ],
+    [
+     "ui_glitch",
+     2.382,
+     0.5
+    ],
+    [
+     "ui_glitch",
+     2.482,
+     0.5
+    ],
+    [
+     "ui_glitch",
+     2.642,
+     0.5
+    ],
+    [
+     "ui_glitch",
+     2.782,
+     0.5
+    ],
+    [
+     "ui_glitch",
+     2.902,
+     0.5
+    ],
+    [
+     "ui_question",
+     1.17,
+     0.8
+    ],
+    [
+     "rise",
+     1.662,
+     0.8
+    ],
+    [
+     "fire_alarm",
+     2.902,
+     0.5
+    ],
+    [
+     "thud",
+     2.902,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "spot0",
+     "pos": [
+      -0.6,
+      -1.4,
+      -0.8
+     ],
+     "size": [
+      8.6,
+      6,
+      8.4
+     ]
+    },
+    {
+     "name": "spot1",
+     "pos": [
+      1.3,
+      0.8,
+      -0.2
+     ],
+     "size": [
+      4.6,
+      3,
+      6.0
+     ]
+    }
+   ],
+   "words_at": 0.84
+  }
+ ],
+ "sizes": {
+  "zeke": 0.78,
+  "dad": 1.12,
+  "grandma": 0.95,
+  "teacher": 1.05,
+  "mailman": 1.05,
+  "gary": 0.95,
+  "mia": 0.8,
+  "kai": 0.8,
+  "jax": 0.85,
+  "zoe": 0.8,
+  "ben": 0.8,
+  "mayor": 1.1,
+  "stretch": 3.4,
+  "kidstretch": 0.86,
+  "dad2": 1.12,
+  "mayor2": 1.1,
+  "baker": 1.05,
+  "zeke2": 0.78,
+  "shade": 0.78
+ },
+ "belly": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "thief_zeke",
+  "role": "the thief in Steal, before the steal: a living shadow",
+  "height": 0.78,
+  "painted": true,
+  "made_by": "tools/steal_cast.py",
+  "body_colors": {
+    "head": "#A9764F",
+    "torso": "#A9764F",
+    "left_arm": "#A9764F",
+    "right_arm": "#A9764F",
+    "left_leg": "#A9764F",
+    "right_leg": "#A9764F"
+  },
+  "accessories": [
+    106533599599015,
+    106851539565182
+  ]
+}
