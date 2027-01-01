@@ -586,6 +586,17 @@ Have 10 GB free (`df -h .`) before a `final`. A full disk cuts pictures short: r
 - Every story keeps its facts and sources in `scripts/true-stories/<name>-facts.md`.
 - **Example:** `examples/true1`.
 
+## Plain true stories (no magic; the owner's wish of 31 Dec 2026)
+
+- Tell somebody's story in a normal way: name them early, say "this is a true story" near the start, show only what happened. Still opens on "In this town" and ends on a question.
+- **Sets** (`render/true_kit2.py`): `true_olympic` (a huge indoor pool: near deck at y 0, blocks at y -105.6 and z 2.2, lane middles x 0, 6, 12) and `true_hotel` (a little pool under palm trees).
+- **Props:** `africa_map` + `map_pin`, `swim_trunks`, `swim_goggles`, `run_shoes`, `time_board`, `then_now`, `eric_board` (write a new board for a new name with `_board`).
+- **Characters** (`tools/true_cast2.py`): `eric`, `eric_shorts`, `eric_coach`, `lane_red`, `lane_blue`, `pool_coach`, `team_1` to `team_3`, `bare_runner`.
+- **Staging helpers** (`tools/true_stage2.py`): `B` adds water, roof and sign (`roof=False`, or `roof=5` = gone from word 5, for a view from high up), `swim`, `on_block`, `dive`, `cheer`, `drop_pin`.
+- A pose at the start of a scene: `finish` marks it `"now": true`, so nobody stands up first and then snaps into it. Any plan can use `"now": true` on a `pose`.
+- Dark brown skin: use #8D5A3B or lighter, or the face gets hard to read on a phone.
+- **Example:** `examples/true2`.
+
 ## Leicester parts (true story "The Shrinking Team")
 
 Plan: `examples/leicester/make_plan.py`. Kit: `render/leicester_kit.py`. People: `tools/leicester_cast.py`.

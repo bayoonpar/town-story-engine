@@ -603,7 +603,7 @@ def build_beat(plan, i):
         elif verb == "pose":
             if d.get("early"):                       # {"at": -0.4, "early": true}: already in the pose when the scene opens
                 t = float(d["at"])
-            A.pose(a, t, d["pose"], face=d.get("face"))
+            A.pose(a, -0.5 if d.get("now") else t, d["pose"], face=d.get("face"))     # "now": true = already in it on the first frame
             reactions.append((t, a))
         elif verb == "look":
             A.look(a, t, turn=d.get("turn", 0.0), nod=d.get("nod", 0.0))

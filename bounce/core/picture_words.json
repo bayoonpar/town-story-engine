@@ -591,7 +591,8 @@
     "prop:bucket_sand",
     "prop:sandwich",
     "prop:pizza_slice",
-    "held:mug"
+    "held:mug",
+    "prop:swim_trunks"
    ]
   },
   {
@@ -746,6 +747,7 @@
     "set:foot_gate",
     "set:tennis_court",
     "set:tennis_white",
+    "set:true_olympic",
     "set:dart_hall"
    ]
   },
@@ -1074,7 +1076,8 @@
     "actor:helper1",
     "prop:house_walls",
     "prop:tennis_wall",
-    "set:swim_bottom"
+    "set:swim_bottom",
+    "set:true_olympic"
    ]
   },
   {
@@ -1127,7 +1130,8 @@
     "prop:finish_ribbon",
     "prop:race_start",
     "prop:race_finish",
-    "set:swim_pool"
+    "set:swim_pool",
+    "set:true_olympic"
    ]
   },
   {
