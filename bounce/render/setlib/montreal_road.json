@@ -1,0 +1,14 @@
+{
+ "use": "a marathon road through a big city (x -8..8), barriers and people on both sides",
+ "surface": "concrete",
+ "stage": [
+  -8,
+  -40,
+  8,
+  12
+ ],
+ "ambience": null,
+ "lanes": [],
+ "spots": [],
+ "look": "day"
+}

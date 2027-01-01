@@ -1,0 +1,14 @@
+{
+ "use": "a street in Rome with a shoe shop (front at y -9)",
+ "look": "day",
+ "surface": "concrete",
+ "ambience": null,
+ "stage": [
+  -14,
+  -40,
+  14,
+  12
+ ],
+ "lanes": [],
+ "spots": []
+}

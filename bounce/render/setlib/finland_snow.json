@@ -1,0 +1,14 @@
+{
+ "use": "a snowy police station in the woods of Finland (front wall y -14)",
+ "surface": "grass",
+ "stage": [
+  -5,
+  -12,
+  5,
+  12
+ ],
+ "ambience": null,
+ "lanes": [],
+ "spots": [],
+ "look": "day"
+}

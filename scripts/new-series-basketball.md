@@ -20,8 +20,10 @@ and Somebody Very Big (Stretch, the giant: red basketball shoes, seen only up to
 | 3 | Double Dribble | bounce with two hands, and there are two of you | one guess to find the real Dad: he is the one who drops his ball to catch Zeke | Dad's ball comes back bigger than a house |
 | 4 | Rebound | whatever you throw away comes back bigger | Stretch followed them home; he is a kid who took ten steps, and nobody came for him | 24 seconds, and the moon takes the whole town |
 | 5 | Buzzer Beater | a ball in the air at the buzzer still counts | Zeke can't bounce, but he only has to throw | everybody is saved; then a ball with ZEKE on it falls from the moon |
+| 6 | Steal | if they steal your ball, they become you | two Zekes and one minute; the narrator is the thief and doesn't know it (brand new shoes, no moon dust) | Dad hugs the other one. "So if he's the real Zeke, who am I?" |
 
 Parts: `bounce/render/hoops_kit.py` (places hoop_town and moon, balls, clocks, footprint, giant legs), `bounce/tools/hoops_stage.py`
 (bounce, held, stride, poof), `tools/hoops_cast.py` (characters), `examples/travel1/make_plan.py`, script `scripts/basketball/travelling1.txt`.
 Episodes 2 to 5: `bounce/render/hoops_kit2.py` (ball mountain, giant clocks, donut, sock, squashed car, big moon), `bounce/tools/hoops_stage2.py`
 (giant, ride, fly, roller, floaters), `examples/travel2` to `travel5`, scripts `scripts/basketball/travelling2.txt` to `5.txt`.
+Steal: `bounce/render/steal_kit.py`, `tools/steal_cast.py`, `examples/steal/make_plan.py`, notes in `bounce/parts/steal.md`.

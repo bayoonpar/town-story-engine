@@ -1,0 +1,75 @@
+{
+ "props": {
+  "munich_sign": {
+   "size": [
+    45.0,
+    1.2,
+    8.2
+   ]
+  },
+  "montreal_sign": {
+   "size": [
+    45.0,
+    1.2,
+    8.2
+   ]
+  },
+  "record_27": {
+   "size": [
+    13.4,
+    1.1,
+    12.9
+   ]
+  },
+  "lasse_board": {
+   "size": [
+    13.4,
+    1.1,
+    13.5
+   ]
+  },
+  "jump_bar": {
+   "size": [
+    12.0,
+    10.0,
+    8.4
+   ]
+  }
+ },
+ "words": {
+  "home": [
+   "set:finland_snow"
+  ],
+  "run": [
+   "set:munich_track",
+   "set:montreal_road"
+  ],
+  "ran": [
+   "set:munich_track",
+   "set:montreal_road"
+  ],
+  "running": [
+   "set:munich_track",
+   "set:montreal_road"
+  ],
+  "track": [
+   "set:munich_track"
+  ],
+  "race": [
+   "set:munich_track",
+   "set:montreal_road"
+  ],
+  "jump": [
+   "prop:jump_bar"
+  ],
+  "jumping": [
+   "prop:jump_bar"
+  ],
+  "jumped": [
+   "set:munich_track"
+  ],
+  "chased": [
+   "set:munich_track"
+  ]
+ }
+}

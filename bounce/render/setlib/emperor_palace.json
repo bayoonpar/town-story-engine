@@ -1,0 +1,14 @@
+{
+ "use": "the emperor's palace in Ethiopia: red carpet, steps, columns, flags",
+ "look": "day",
+ "surface": "concrete",
+ "ambience": null,
+ "stage": [
+  -14,
+  -40,
+  14,
+  12
+ ],
+ "lanes": [],
+ "spots": []
+}

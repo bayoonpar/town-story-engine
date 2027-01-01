@@ -49,3 +49,51 @@ POV: it's your Olympic race and everyone else is out 🏊😳 A true story!
 
 **Pinned comment**
 How do you win an Olympic marathon with NO SHOES on? 🏃🦶👇
+
+## Story 3: No Shoes (Abebe Bikila, Rome 1960)
+
+Video: `finished_videos/true_story_3.mp4`
+
+**TikTok**
+He ran the Olympic marathon with NO SHOES 🦶😳 And he WON! 100% true story.
+🔍 Search "in this town sport" for the next one!
+#inthistown #roblox #robloxstory #running #truestory
+
+**YouTube Shorts** (title, then the description)
+He Won The Olympic Marathon BAREFOOT 🦶🏆 #shorts
+
+His new shoes gave him blisters, so Abebe Bikila took them off. Then he ran 26 miles around Rome in 1960 and broke the world record. This is his true story.
+🔍 Search "in this town sport" for the next one!
+#inthistown #roblox #robloxstory #running #truestory
+
+**Instagram Reels**
+POV: it's your Olympic marathon and your shoes don't fit 👟🦶 A true story!
+🔍 Search "in this town sport" for the next one!
+#inthistown #roblox #robloxstory #running #truestory
+
+**Pinned comment**
+How do you FALL OVER in an Olympic race and still win gold? 🏃💥🥇👇
+
+## Story 4: The Fall (Lasse Viren, Munich 1972)
+
+Video: `finished_videos/true_story_4.mp4`
+
+**TikTok**
+He FELL OVER in the Olympic final 😱 And still broke the world record! 100% true story.
+🔍 Search "in this town sport" for the next one!
+#inthistown #roblox #robloxstory #running #truestory
+
+**YouTube Shorts** (title, then the description)
+He FELL In The Olympic Final... And STILL Won! 🏃💥🏆 #shorts
+
+Munich, 1972. Lasse Viren crashed onto the track nearly halfway through the Olympic 10,000 metres. Then he jumped back up, won the gold and broke the world record. This is his true story.
+🔍 Search "in this town sport" for the next one!
+#inthistown #roblox #robloxstory #running #truestory
+
+**Instagram Reels**
+POV: you fall flat on your face in the Olympic final 🏃💥 A true story!
+🔍 Search "in this town sport" for the next one!
+#inthistown #roblox #robloxstory #running #truestory
+
+**Pinned comment**
+How do you win the Olympic high jump by jumping BACKWARDS? 🤔🥇👇
