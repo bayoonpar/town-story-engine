@@ -76,10 +76,15 @@ rows.append(("True story: The Flight Home", "2027-01-15T19:00:00Z", "the_flight_
 rows.append(("True story: The Napkin", "2027-01-16T19:00:00Z", "the_napkin", true_story(at(LATEST, "captions-messi.md"))))
 STEAL, BIKILA = "d855d19d60c5289104be92a3b412d1b84d9e65ea", "a0e1003b7e923863cc211b906feab06eb3f5d92f"
 rows.append(("Steal", "2027-01-11T12:00:00Z", "steal", series(at(STEAL, "captions-steal.md"))))
-bikila = re.search(r"## Story 3:.*?(?=\n## Story|\Z)", at(BIKILA, "captions-true-stories.md"), re.S).group(0)
-rows.append(("True story: %s" % re.match(r"## Story 3: *([^\n(]+)", bikila).group(1).strip(), "2027-01-12T12:00:00Z", "true_story_3", true_story(bikila)))
-NEW = {"Alone in the Pool": ERIC, "One Dart": LITTLER, "The Flight Home": LATEST, "The Napkin": LATEST}
-sha = lambda name: STEAL if name == "Steal" else BIKILA if name == rows[-1][0] else NEW[name[12:]] if name[12:] in NEW else GOLF_SHA if name.startswith("Golf Town") else LEICESTER if "Shrinking" in name else MAIN
+VIREN = "20f22d8877f4ae16bc1bf1801fe8addaf8d4dd1d"
+LATER = {}
+for n, sha_, when in ((3, BIKILA, "2027-01-12T12:00:00Z"), (4, VIREN, "2027-01-13T12:00:00Z")):      # each answers the question the one before ends on
+    text = re.search(r"## Story %d:.*?(?=\n## Story|\Z)" % n, at(sha_, "captions-true-stories.md"), re.S).group(0)
+    title = re.match(r"## Story \d: *([^\n(]+)", text).group(1).strip()
+    LATER[title] = sha_
+    rows.append(("True story: " + title, when, "true_story_%d" % n, true_story(text)))
+NEW = {"Alone in the Pool": ERIC, "One Dart": LITTLER, "The Flight Home": LATEST, "The Napkin": LATEST, **LATER}
+sha = lambda name: STEAL if name == "Steal" else NEW[name[12:]] if name[12:] in NEW else GOLF_SHA if name.startswith("Golf Town") else LEICESTER if "Shrinking" in name else MAIN
 plan = [dict(name=a, when=w, video=URL % (sha(a), v), tiktok=c[0], youtube_title=c[1], youtube_description=c[2],
              instagram=c[3], pinned=c[4]) for a, w, v, c in sorted(rows, key=lambda r: r[1])]
 for p in plan:
