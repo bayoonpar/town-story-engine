@@ -24,8 +24,9 @@ def one_file(name, n):
     return b["TikTok"], title.strip(), desc.strip(), b["Instagram Reels"], {"tiktok": pin, "youtube": pin, "instagram": pin}
 
 
-def series(name, n):
-    t = read("captions-%s-%d.md" % (name, n))
+def series(name, n=None):
+    """One file for each episode, or (n left out) the text of such a file."""
+    t = read("captions-%s-%d.md" % (name, n)) if n else name
     s = {k.strip(): v.strip() for k, v in re.findall(r"^## (.+?)\n(.*?)(?=^## |\Z)", t, re.S | re.M)}
     cut = lambda x: [p.strip() for p in x.split("Pinned comment:")]
     (tt, p1), (yt, p2), (ig, p3) = cut(s["TikTok"]), cut(s["YouTube Shorts"]), cut(s["Instagram Reels"])
@@ -73,8 +74,12 @@ rows.append(("True story: Alone in the Pool", "2027-01-11T19:00:00Z", "true_stor
 rows.append(("True story: One Dart", "2027-01-14T19:00:00Z", "littler_true_story", true_story(at(LITTLER, "captions-littler.md"))))
 rows.append(("True story: The Flight Home", "2027-01-15T19:00:00Z", "the_flight_home", true_story(at(LATEST, "captions-raducanu.md"))))
 rows.append(("True story: The Napkin", "2027-01-16T19:00:00Z", "the_napkin", true_story(at(LATEST, "captions-messi.md"))))
+STEAL, BIKILA = "d855d19d60c5289104be92a3b412d1b84d9e65ea", "a0e1003b7e923863cc211b906feab06eb3f5d92f"
+rows.append(("Steal", "2027-01-11T12:00:00Z", "steal", series(at(STEAL, "captions-steal.md"))))
+bikila = re.search(r"## Story 3:.*?(?=\n## Story|\Z)", at(BIKILA, "captions-true-stories.md"), re.S).group(0)
+rows.append(("True story: %s" % re.match(r"## Story 3: *([^\n(]+)", bikila).group(1).strip(), "2027-01-12T12:00:00Z", "true_story_3", true_story(bikila)))
 NEW = {"Alone in the Pool": ERIC, "One Dart": LITTLER, "The Flight Home": LATEST, "The Napkin": LATEST}
-sha = lambda name: NEW[name[12:]] if name[12:] in NEW else GOLF_SHA if name.startswith("Golf Town") else LEICESTER if "Shrinking" in name else MAIN
+sha = lambda name: STEAL if name == "Steal" else BIKILA if name == rows[-1][0] else NEW[name[12:]] if name[12:] in NEW else GOLF_SHA if name.startswith("Golf Town") else LEICESTER if "Shrinking" in name else MAIN
 plan = [dict(name=a, when=w, video=URL % (sha(a), v), tiktok=c[0], youtube_title=c[1], youtube_description=c[2],
              instagram=c[3], pinned=c[4]) for a, w, v, c in sorted(rows, key=lambda r: r[1])]
 for p in plan:
