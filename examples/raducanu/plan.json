@@ -393,6 +393,16 @@
       18.0
      ]
     }
+   ],
+   "words_at": [
+    [
+     0,
+     0.78
+    ],
+    [
+     0.86,
+     0.68
+    ]
    ]
   },
   {
@@ -564,7 +574,8 @@
       13.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "She's eighteen.",
@@ -649,7 +660,8 @@
       8.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "Four months ago, she was sitting her school exams.",
@@ -2015,7 +2027,8 @@
       8.2
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "She's number one hundred and fifty in the world.",
@@ -2299,7 +2312,8 @@
       11.8
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "She has to win three matches, just to get in.",
@@ -2487,7 +2501,8 @@
       7.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.84
   },
   {
    "text": "Minutes before the first one, she loses her earphones.",
@@ -3090,6 +3105,16 @@
       8.8
      ]
     }
+   ],
+   "words_at": [
+    [
+     0,
+     0.75
+    ],
+    [
+     1.9,
+     0.86
+    ]
    ]
   },
   {
@@ -3356,7 +3381,8 @@
       14.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.8
   },
   {
    "text": "She wins.",
@@ -3633,7 +3659,8 @@
       13.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "And again.",
@@ -3910,7 +3937,8 @@
       13.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "And again.",
@@ -4187,7 +4215,8 @@
       13.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "She's in!",
@@ -4449,7 +4478,8 @@
       18.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.61
   },
   {
    "text": "So much for that flight.",
@@ -4581,7 +4611,8 @@
       15.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "Then she beats the Olympic champion.",
@@ -4936,6 +4967,16 @@
       9.4
      ]
     }
+   ],
+   "words_at": [
+    [
+     0,
+     0.75
+    ],
+    [
+     0.83,
+     0.86
+    ]
    ]
   },
   {
@@ -5111,7 +5152,8 @@
       14.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.66
   },
   {
    "text": "Now it's the final.",
@@ -5229,7 +5271,8 @@
       14.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "She's one game from winning.",
@@ -5336,7 +5379,8 @@
       18.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.72
   },
   {
    "text": "And she slides.",
@@ -5614,7 +5658,8 @@
       6.2
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "Her knee is bleeding.",
@@ -5722,7 +5767,8 @@
       3.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.66
   },
   {
    "text": "The match stops.",
@@ -5827,7 +5873,8 @@
       12.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.72
   },
   {
    "text": "Everybody waits.",
@@ -5985,7 +6032,8 @@
       10.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "They patch it up.",
@@ -6266,7 +6314,8 @@
       6.8
      ]
     }
-   ]
+   ],
+   "words_at": 0.86
   },
   {
    "text": "She walks back.",
@@ -6350,7 +6399,8 @@
       8.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.66
   },
   {
    "text": "She serves. Ace!",
@@ -6721,7 +6771,8 @@
       12.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.72
   },
   {
    "text": "Ten matches. Twenty sets. She won every single one.",
@@ -7018,6 +7069,16 @@
       16.4
      ]
     }
+   ],
+   "words_at": [
+    [
+     0,
+     0.75
+    ],
+    [
+     1.8,
+     0.67
+    ]
    ]
   },
   {
@@ -7472,7 +7533,8 @@
       15.2
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   },
   {
    "text": "Emma Raducanu. Twenty twenty-one.",
@@ -8542,7 +8604,8 @@
       16.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.84
   },
   {
    "text": "So, would you have booked that flight?",
@@ -8759,7 +8822,8 @@
       12.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.76
   }
  ]
 }

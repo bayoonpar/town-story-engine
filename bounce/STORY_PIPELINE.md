@@ -612,4 +612,5 @@ Everybody is normal size here and there is no magic. The camera sees the court f
 - **Sets** (`render/flight_kit.py`): `big_court` (full stadium, umpire's seat `chair`), `outer_court` (small court, trees, city), `city_square` (pavement and city), `exam_hall` (seats `desk`, `desk_l`, `desk_r`, `back_l`, `back_m`, `back_r`; put `exam_desk` at (0, 0.9)), `change_room` (lockers, seat `bench`).
 - **Props:** `suitcase`, `flight_ticket`, `big_plane`, `entry_gate` + `gate_door` + `tick`, `earphones`, `ear_case`, `kit_bag`, `towel`, `court_bench`, `rule_screen`, `score_53`, `score_63`, `sets_screen` (its numbers are signs at x -3.3).
 - **Already in a pose in the first picture:** `do(who, "pose", -0.6, pose=..., keep=True, early=True)`. Poses with bent legs lower the body by themselves: do not add `sink`.
+- **Spoken words off the faces:** `words_at` in a beat moves them (0 top, 1 bottom; `[[0, 0.75], [1.2, 0.86]]` = from that second). Without it they stay at 0.61. Changing it needs only `story_render.py <clip> ... --only-post`, no new drawing.
 - **Example:** `examples/raducanu`. Test pictures: `bounce/scenes/flighttest.py`.

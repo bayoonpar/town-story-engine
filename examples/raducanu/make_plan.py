@@ -369,5 +369,10 @@ b.prop("big_plane", (16, -40, 14), name="plane", scale=0.8, show=round(end, 3), 
 b.sfx("ui_question", 0.1, 0.7).sfx("ding", f, 0.7).sfx("whoosh", end + 0.2, 0.5)
 b.shot(0, (0, 0, -1.2, 9.0, 3, 9.6), 0.66, 0, "chest", punch=k).shot(end, (0, 0, -2.0, 9.4, 3, 12.6), 0.7, 0, "chest")
 
+# the spoken words stay off the faces: a height per scene (0 top, 1 bottom), or [[from this second, height], ...]
+WORDS = {0: [[0, 0.78], [0.86, 0.68]], 5: 0.84, 6: [[0, 0.75], [1.9, 0.86]], 7: 0.80, 11: 0.61, 13: [[0, 0.75], [0.83, 0.86]], 14: 0.66, 16: 0.72, 18: 0.66, 19: 0.72, 21: 0.86, 22: 0.66, 23: 0.72,
+         24: [[0, 0.75], [1.8, 0.67]], 26: 0.84}
+for i, bt in enumerate(plan_writer.beats):
+    bt["words_at"] = WORDS.get(i, 0.76)
 used = {n for bt in plan_writer.beats for n in bt["place"]}
 finish({k: v for k, v in CAST.items() if k in used}, ("buddy", "zoe"))
