@@ -1,0 +1,14 @@
+{
+ "use": "an old stone road in Rome with ruins and umbrella pines; with a night look soldiers with torches stand all along it",
+ "look": "day",
+ "surface": "concrete",
+ "ambience": null,
+ "stage": [
+  -14,
+  -40,
+  14,
+  12
+ ],
+ "lanes": [],
+ "spots": []
+}

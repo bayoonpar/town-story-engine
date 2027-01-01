@@ -1,0 +1,14 @@
+{
+ "use": "a big stadium: red running track along y (x -9..9), grass beside it, full stands",
+ "look": "day",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -14,
+  -40,
+  14,
+  12
+ ],
+ "lanes": [],
+ "spots": []
+}

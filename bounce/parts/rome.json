@@ -1,0 +1,108 @@
+{
+ "props": {
+  "rome_torch": {
+   "size": [
+    1.0,
+    1.0,
+    4.2
+   ],
+   "hand": true,
+   "grip": [
+    0.0,
+    -0.9,
+    -1.75
+   ],
+   "hold_rot": [
+    -90.0,
+    0.0,
+    0.0
+   ]
+  },
+  "rome_bench": {
+   "size": [
+    5.2,
+    1.7,
+    1.6
+   ]
+  },
+  "sore_spots": {
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ]
+  },
+  "hospital_bed": {
+   "size": [
+    6.0,
+    9.2,
+    6.0
+   ]
+  },
+  "record_board": {
+   "size": [
+    13.4,
+    1.1,
+    12.9
+   ]
+  },
+  "abebe_board": {
+   "size": [
+    13.4,
+    1.1,
+    13.5
+   ]
+  },
+  "tokyo_sign": {
+   "size": [
+    45.0,
+    1.2,
+    8.2
+   ]
+  }
+ },
+ "words": {
+  "road": [
+   "set:rome_road"
+  ],
+  "home": [
+   "set:emperor_palace"
+  ],
+  "running": [
+   "set:rome_road",
+   "set:rome_arch",
+   "set:tokyo_track",
+   "prop:run_shoes"
+  ],
+  "ran": [
+   "set:tokyo_track"
+  ],
+  "run": [
+   "prop:record_board"
+  ],
+  "sprinted": [
+   "set:rome_arch"
+  ],
+  "race": [
+   "set:rome_road",
+   "prop:hospital_bed",
+   "set:tokyo_track"
+  ],
+  "grass": [
+   "set:tokyo_track"
+  ],
+  "torches": [
+   "prop:rome_torch",
+   "held:rome_torch"
+  ],
+  "operation": [
+   "prop:hospital_bed"
+  ],
+  "blisters": [
+   "prop:sore_spots"
+  ],
+  "gave": [
+   "prop:sore_spots"
+  ]
+ }
+}
