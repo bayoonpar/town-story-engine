@@ -282,12 +282,12 @@ still(b, "rank_screen", 0, -3.0)
 put(b, "home", 0, 2.0, 0, "worried")
 b.do("home", "look", n, turn=0, nod=-10).do("home", "face", k, face="sad")
 pose(b, "home", k, DOWN, "sad")
-steps = [("1", 0.02), ("50", n + 0.2), ("200", e - 0.3), ("600", e + 0.1), ("1,199", k)]
-for i, (txt, t) in enumerate(steps):
-    b.sign(txt, (0, -2.2, 7.55), t, round(steps[i + 1][1], 3) if i + 1 < len(steps) else None, 1.55, GOLD if i < 1 else (WHT if i < 4 else RED))
-    b.sfx("ui_drop" if i < 4 else "thud", t, 0.8 if i < 4 else 1.0)
-b.sign("2017", (0, -2.6, 13.0), n, None, 1.3, WHT)
-see(b, 0, 0, 12.2, 16.0, z=-1.8, size=0.88, punch=n)
+y = n + 0.42                                      # 2008: number 1 -> 2017: 1,199 (only true numbers on the screen, no counting in between)
+for txt, t0, t1, col in (("1", 0.02, y, GOLD), ("?", y, k, WHT), ("1,199", k, None, RED)):
+    b.sign(txt, (0, -2.2, 7.55), t0, None if t1 is None else round(t1, 3), 1.55, col)
+b.sign("2008", (0, -2.6, 13.0), 0.02, round(y, 3), 1.3, GOLD).sign("2017", (0, -2.6, 13.0), y, None, 1.3, WHT)
+b.sfx("ding", 0.04, 0.8).sfx("whoosh", y, 0.9).sfx("thud", k, 1.0)
+see(b, 0, 0, 12.2, 16.0, z=-1.8, size=0.88, punch=y)
 b.shot(e - 0.32, (0, 0, 0.4, 11.8, 3, 13.4), 0.86, 0, "chest", punch=k, amount=0.1)
 b = B("So, can he ever win another?", QUIET, look="dusk")
 e, a = T(b, "ever"), T(b, "another")
