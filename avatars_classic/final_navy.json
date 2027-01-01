@@ -1,0 +1,18 @@
+{
+  "name": "final_navy",
+  "role": "a finalist in navy blue",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/napkin_cast.py",
+  "body_colors": {
+    "head": "#8A5A3C",
+    "torso": "#8A5A3C",
+    "left_arm": "#8A5A3C",
+    "right_arm": "#8A5A3C",
+    "left_leg": "#8A5A3C",
+    "right_leg": "#8A5A3C"
+  },
+  "accessories": [
+    78195816190825
+  ]
+}
