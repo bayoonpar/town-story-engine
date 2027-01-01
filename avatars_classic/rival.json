@@ -1,0 +1,18 @@
+{
+  "name": "rival",
+  "role": "the other finalist (navy and orange)",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/flight_cast.py",
+  "body_colors": {
+    "head": "#C68E62",
+    "torso": "#C68E62",
+    "left_arm": "#C68E62",
+    "right_arm": "#C68E62",
+    "left_leg": "#C68E62",
+    "right_leg": "#C68E62"
+  },
+  "accessories": [
+    6794704014
+  ]
+}

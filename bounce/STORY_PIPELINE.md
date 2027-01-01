@@ -604,3 +604,24 @@ Plan: `examples/leicester/make_plan.py`. Kit: `render/leicester_kit.py`. People:
 - Things: `giant_leg` (giant's boot and leg), `team_shoe`, `league_low` / `league_top`, `odds_board`, `reveal_board` (both have long legs: put them at z 3 so people fit in front), `big_pizza` (pitch -70 shows its top), `xmas_tree`, `snowfall`, `trophy`, `gold_medal`, `tv_00` / `tv_20` / `tv_21` / `tv_22` / `tv_end`, `team_house` + `team_house_roof` (roof at z 7.4).
 - People: `pia` (5) and `bo` (3) join `benny`, `danny`, `tansy` in the purple team; `skate_last`, `skate_1` to `skate_4`.
 - Use `bump()` in the plan (up and down with `sink`) instead of `hop` when the camera is close: a hop's dust balls look like snow.
+
+## Golf 1913 parts (true story "The Boy Who Carried the Bags")
+
+- **Characters** (`tools/ouimet_cast.py`): `harry` and `ted` (champions: play them at size 3.4, eighteen studs high), `francis`, `eddie` (the small caddie: size 0.52). Made-up faces, no badges.
+- **Props** (`render/bag_kit.py`): `golf_bag`, `bag_back` (worn: it hangs behind somebody), `leg_harry` and `leg_ted` (giant legs with golf shoes), `rule_board`, `low_board`, `score_board`
+  (the numbers are signs at x -2.6), `gold_cup`, `silver_cup`, `calendar_june`, `calendar_sept`, `green_slab` (a piece of golf course).
+- **Staging helpers:** `tools/ouimet_stage.py`: `slam` (something heavy drops out of the sky), `pop`, `bag`, `cycle`, and `CLAP`, `STOP`, `GRAB`.
+- A normal person in front of two giants stands well back (y about -3 to -7), or the camera cuts the feet off.
+- **Facts first:** `scripts/true-stories/<name>-facts.md` lists every fact with two sources, and what was left out. **Example:** `examples/ouimet`.
+- `"puff": 0` on a `hop` or `jump` leaves out the dust balls (close-ups). The spoken words sit at 0.6 of the picture height: keep signs above that.
+
+## Tennis parts seen from the side (true story "The Flight Home")
+
+Everybody is normal size here and there is no magic. The camera sees the court from the side (net at x 0, players at x 4 and x -4), so both faces show.
+
+- **Characters** (`tools/flight_cast.py`): `emma` (red shirt, white visor), `emma_cut` (small scraped knee), `emma_band` (bandaged knee), `emma_exam` (school blazer), `medal_ace` (Olympic gold medal), `rival` (navy and orange).
+- **Sets** (`render/flight_kit.py`): `big_court` (full stadium, umpire's seat `chair`), `outer_court` (small court, trees, city), `city_square` (pavement and city), `exam_hall` (seats `desk`, `desk_l`, `desk_r`, `back_l`, `back_m`, `back_r`; put `exam_desk` at (0, 0.9)), `change_room` (lockers, seat `bench`).
+- **Props:** `suitcase`, `flight_ticket`, `big_plane`, `entry_gate` + `gate_door` + `tick`, `earphones`, `ear_case`, `kit_bag`, `towel`, `court_bench`, `rule_screen`, `score_53`, `score_63`, `sets_screen` (its numbers are signs at x -3.3).
+- **Already in a pose in the first picture:** `do(who, "pose", -0.6, pose=..., keep=True, early=True)`. Poses with bent legs lower the body by themselves: do not add `sink`.
+- **Spoken words off the faces:** `words_at` in a beat moves them (0 top, 1 bottom; `[[0, 0.75], [1.2, 0.86]]` = from that second). Without it they stay at 0.61. Changing it needs only `story_render.py <clip> ... --only-post`, no new drawing.
+- **Example:** `examples/raducanu`. Test pictures: `bounce/scenes/flighttest.py`.

@@ -1,0 +1,14 @@
+{
+  "use": "tennis: the big blue stadium seen from the side, full of people, city behind",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

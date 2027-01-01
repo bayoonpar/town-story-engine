@@ -594,11 +594,15 @@ def build_beat(plan, i):
                 J.hop(a, t, scene=S)
             if d.get("face"):
                 a.face_keys = sorted(old + [(max(0.0, t - F), d["face"])])
+            if d.get("puff") == 0:                        # "puff": 0 = no dust under the feet (close-ups)
+                S.effects[n0:] = [e for e in S.effects[n0:] if e["kind"] != "dust"]
             for e in S.effects[n0:]:                      # small people make small puffs of dust
                 k = min(1.0, a.size_at(e["t"]))
                 if e["kind"] == "dust" and k < 1.0:
                     e["size"], e["spread"] = e.get("size", 0.55) * k, e.get("spread", 2.0) * k
         elif verb == "pose":
+            if d.get("early"):                       # {"at": -0.4, "early": true}: already in the pose when the scene opens
+                t = float(d["at"])
             A.pose(a, -0.5 if d.get("now") else t, d["pose"], face=d.get("face"))     # "now": true = already in it on the first frame
             reactions.append((t, a))
         elif verb == "look":

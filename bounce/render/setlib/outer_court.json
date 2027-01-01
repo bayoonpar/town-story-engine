@@ -1,0 +1,14 @@
+{
+  "use": "tennis: a small blue court far outside, hedge, trees, city in the distance",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

@@ -1,0 +1,14 @@
+{
+  "use": "pavement, a hedge, trees and the city behind: a gate, a queue, a suitcase",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}
