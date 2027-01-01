@@ -1,0 +1,18 @@
+{
+  "name": "dart_pro",
+  "role": "a grown-up darts player (green shirt)",
+  "height": 1.12,
+  "painted": true,
+  "made_by": "tools/littler_cast.py",
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "accessories": [
+    78195816190825
+  ]
+}

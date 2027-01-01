@@ -1,0 +1,18 @@
+{
+  "name": "luke",
+  "role": "Luke, the darts player (true stories): purple shirt with yellow sleeves, light beard",
+  "height": 1.0,
+  "painted": true,
+  "made_by": "tools/littler_cast.py",
+  "body_colors": {
+    "head": "#F2C9AC",
+    "torso": "#F2C9AC",
+    "left_arm": "#F2C9AC",
+    "right_arm": "#F2C9AC",
+    "left_leg": "#F2C9AC",
+    "right_leg": "#F2C9AC"
+  },
+  "accessories": [
+    14603381296
+  ]
+}
