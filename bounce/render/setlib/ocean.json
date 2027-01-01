@@ -1,0 +1,14 @@
+{
+  "use": "the sea from above with a strip of land: for a plane",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -24,
+    -24,
+    24,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}
