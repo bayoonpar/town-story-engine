@@ -614,6 +614,22 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
 
 
+def load_new_kits():
+    """Finds every render/*_kit*.py with a PROPS list by itself. NEVER add a new kit to the list in build(): two stories
+    made at the same time would change the same line and block each other's merge (see bounce/parts/README.md).
+    A new kit can't replace a thing that exists, so old videos stay as they are."""
+    import glob
+    import importlib
+    import os
+    import re
+    for path in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "*_kit*.py"))):
+        with open(path, encoding="utf8") as f:
+            if not re.search(r"^PROPS\b", f.read(), re.M):
+                continue
+        for name, fn in importlib.import_module(os.path.basename(path)[:-3]).PROPS.items():
+            BUILDERS.setdefault(name, fn)
+
+
 def build(name, parent=None):
     if name not in BUILDERS:                     # golf props live with the course (render/golf_kit.py)
         import golf_kit
@@ -633,6 +649,8 @@ def build(name, parent=None):
         import napkin_kit
         BUILDERS.update({**golf_kit.PROPS, **mini_kit.PROPS, **mini_kit2.PROPS, **football_kit.PROPS, **tennis_kit.PROPS, **hoops_kit.PROPS, **hoops_kit2.PROPS, **swim_kit.PROPS, **box_kit.PROPS, **true_kit.PROPS, **leicester_kit.PROPS, **littler_kit.PROPS, **bag_kit.PROPS, **flight_kit.PROPS, **napkin_kit.PROPS})
     k = Kit("prop_" + name)
+    if name not in BUILDERS:                     # a story made since 1 Jan 2027
+        load_new_kits()
     BUILDERS[name](k)
     if parent is not None:
         k.root.parent = parent

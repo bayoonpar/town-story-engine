@@ -161,6 +161,9 @@ def cmd_check(a):
     if os.path.exists(pp):                  # the picture shows what the line says (user rule 2026-11-19)
         sys.path.insert(0, os.path.join(B, "tools"))
         import picture_check
+        for thing, where in picture_check.propinfo.SAME_NAME:
+            bad += 1
+            print("SAME NAME: %r in bounce/parts/%s already exists. Give the new one another name (kit, plan and file)" % (thing, where))
         for i, missing, waived, warn in picture_check.check_plan(json.load(open(pp, encoding="utf8"))):
             for word, need in missing:
                 bad += 1
