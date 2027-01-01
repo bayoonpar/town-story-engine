@@ -5,6 +5,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "bounce", "tools"))
+import plan_writer  # noqa: E402
 from munich_stage import *  # noqa: E402,F401,F403
 
 open_clip(sys.argv[1])
@@ -12,6 +13,7 @@ open_clip(sys.argv[1])
 # 0 the hook: down he goes, in the Olympic final
 b = B("In this town, a man falls over in the Olympic final.")
 c, o = b.w(6, -0.03), b.w(8)
+c0 = c
 run(b, "lasse", (0, -6.6), (0, -3.6), 0, 0.3, face="shock", step=0.13)
 b.do("lasse", "fall", 0.26, face="scream", direction=1)
 run(b, "yel", (4.6, -11), (4.6, 10), face="furious", step=0.16, loud=0.3)
@@ -96,7 +98,7 @@ pose(b, "star", f + 0.44, FLAT, "pain")
 touch(b, ("star", "lasse"))                                       # they really do bump into each other
 b.sign("CHAMPION", (0, -6.5, 9.8), c - 0.3, size=1.0, color=GOLD).sfx("ui_pop", c - 0.3, 0.7).sfx("whoosh", f, 1.0).sfx("boing", f, 0.5).sfx("bodyfall", f + 0.5, 1.0).sfx("crowd_gasp", f + 0.45, 0.9).fx("dust", f + 0.5, 1.8, 1.0, 0.2, 0.5).fx("dust", f + 0.5, -1.8, 1.0, 0.2, 0.5)
 b.shot(0, (0, -7, -1.8, 11.0, 12, 12.0), 0.64, 0, "chest", kick=f + 0.5)
-b.d["words_at"] = 0.8
+over = b.w(6)
 b = B("The champion tried to run on.")
 t = b.w(2)
 put(b, "star", 0, -6, 0, "pain")
@@ -273,4 +275,8 @@ b.do("flop", "glide", j, to=[0.2, 0.2], dur=0.3).do("flop", "sink", j, to=-7.0, 
 b.sfx("ui_question", 0.1, 0.6).sfx("whoosh", j, 1.0).sfx("boing", j, 0.8).sfx("crowd_gasp", j + 0.1, 0.9).sfx("bodyfall", j + 0.62, 0.9).sfx("crowd_cheer", j + 0.7, 1.0)
 b.shot(0, (0, 0, -2.6, 12.4, 8, 13.4), 0.64, 0, "chest", kick=j)
 
+# the spoken words stay off the faces: 0 is the top of the picture, 1 the bottom
+low = {0: [[0, 0.86], [c0, 0.78]], 10: [[0, 0.8], [over, 0.595]], 22: 0.86, 30: 0.87, 31: 0.84}
+for i, bt in enumerate(plan_writer.beats):
+    bt["words_at"] = low.get(i, 0.78)
 finish()

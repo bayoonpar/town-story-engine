@@ -864,6 +864,16 @@
       7.0
      ]
     }
+   ],
+   "words_at": [
+    [
+     0,
+     0.86
+    ],
+    [
+     1.24,
+     0.78
+    ]
    ]
   },
   {
@@ -981,7 +991,8 @@
       4.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "And nobody waits for him.",
@@ -1760,7 +1771,8 @@
       11.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "His name is Lasse.",
@@ -1844,7 +1856,8 @@
       9.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "And this is a true story.",
@@ -1952,7 +1965,8 @@
       9.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "Back home in Finland, he was a policeman.",
@@ -2125,7 +2139,8 @@
       8.8
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "He was twenty-three, and this was his very first Olympics.",
@@ -2372,7 +2387,8 @@
       9.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "Twenty-five laps to run.",
@@ -2539,7 +2555,8 @@
       11.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "But nearly halfway, his feet got tangled up.",
@@ -3936,7 +3953,8 @@
       8.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "Crash!",
@@ -4091,7 +4109,8 @@
       7.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "And an Olympic champion fell right over him.",
@@ -4470,7 +4489,16 @@
      ]
     }
    ],
-   "words_at": 0.8
+   "words_at": [
+    [
+     0,
+     0.8
+    ],
+    [
+     1.63,
+     0.595
+    ]
+   ]
   },
   {
    "text": "The champion tried to run on.",
@@ -4678,7 +4706,8 @@
       9.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "But two laps later, he had to stop.",
@@ -5195,7 +5224,8 @@
       9.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "So what did Lasse do?",
@@ -5327,7 +5357,8 @@
       7.2
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "He jumped back up, and he chased them.",
@@ -5703,7 +5734,8 @@
       9.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "Just over half a lap later, he was in second place!",
@@ -6842,7 +6874,8 @@
       12.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "One by one, the others dropped back.",
@@ -7532,7 +7565,8 @@
       12.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "Then came the last lap.",
@@ -7902,7 +7936,8 @@
       10.8
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "And Lasse went even faster.",
@@ -8462,7 +8497,8 @@
       11.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "He won!",
@@ -8629,7 +8665,8 @@
       9.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "And it wasn't just a gold medal.",
@@ -8751,7 +8788,8 @@
       9.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "It was a new world record.",
@@ -8962,7 +9000,8 @@
       13.8
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "With a fall in the middle!",
@@ -9105,7 +9144,8 @@
       9.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.86
   },
   {
    "text": "At the same Olympics, he won the five thousand metres too.",
@@ -9554,7 +9594,8 @@
       11.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "Four years later, he came back.",
@@ -9749,7 +9790,8 @@
       12.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "And he won them both again!",
@@ -9975,7 +10017,8 @@
       9.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "Nobody had ever done that.",
@@ -10273,7 +10316,8 @@
       12.6
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "But he still wasn't finished.",
@@ -10391,7 +10435,8 @@
       9.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "The very next day, he ran his first ever marathon.",
@@ -11582,7 +11627,8 @@
       10.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "And he came fifth!",
@@ -11784,7 +11830,8 @@
       10.0
      ]
     }
-   ]
+   ],
+   "words_at": 0.78
   },
   {
    "text": "Lasse Viren. Munich, nineteen seventy-two.",
@@ -12017,7 +12064,8 @@
       14.2
      ]
     }
-   ]
+   ],
+   "words_at": 0.87
   },
   {
    "text": "But how do you win the Olympic high jump by jumping backwards?",
@@ -12399,7 +12447,8 @@
       13.4
      ]
     }
-   ]
+   ],
+   "words_at": 0.84
   }
  ],
  "sizes": {
