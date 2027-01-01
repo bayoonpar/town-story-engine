@@ -39,10 +39,27 @@ Instagram: Birdie Town 16.1 s average, 35% skipped in the first 3 s. "Lying abou
 - The other two videos lost people faster. They were not made here and have not been watched, so the reason is a guess.
 - About 500 to 650 views each: a gap of 20 points is a real signal, a gap of 3 points is luck.
 
+## Numbers read on 1 Jan 2027 (TikTok)
+
+| video | length | views | average watch | still there at 1 s / 3 s / 10 s / 30 s | watched it all | likes |
+|---|---|---|---|---|---|---|
+| Football 1 (up 15 h) | 55 s | 469 | 22.2 s | 79% / 60% / 37% / 27% | 19.4% | 12 |
+| Mini Golf 1 (up 17 h) | 50 s | 573 | 17.1 s | 74% / 54% / 32% / 21% | 22.7% | 8 |
+| Birdie Town | 68 s | 714 | 16.9 s | 72% / 47% / 28% / 19% | 10.4% | 35 |
+| Golf Town 2, opening A | 71 s | 544 | 14.0 s | 80% / 47% / 25% / 12% | 5.8% | 17 |
+| Golf Town 2, opening B | 72 s | 544 | 14.6 s | 80% / 49% / 27% / 14% | 4.4% | 61 |
+
+What it says:
+- A or B made no real difference to who stays (47% against 49% at 3 s: with 544 views each, that gap is luck). The likes gap is real. No more tests of this kind.
+- The two newer videos ("In this town" first, big words, higher voice, about 50 s) hold clearly more people, most of all Football 1 (60% at 3 s).
+  Several things changed at once, and the stories differ, so we cannot say which change did it. Keep all of them.
+- Football 1 is the one to copy: the rule, then something surprising the narrator did himself ("I got a red card. On purpose.").
+- The likes are lower on the new ones so far. They are also newer: look again after a few days.
+
 ## Tests
 | episode | opening A | opening B | still there at 3 s: A / B | winner |
 |---|---|---|---|---|
-| 2 The Albatross | "This monster just took my dad. And I'm a bird." | "My best friend just turned into a bird. And it's my fault." | | |
+| 2 The Albatross | "This monster just took my dad. And I'm a bird." | "My best friend just turned into a bird. And it's my fault." | 47% / 49% | a tie on staying. B got far more likes (61 against 17) |
 | 3 Hole Nineteen | "That monster just put my best friend in her handbag." | "This windmill just hit my dad. And I'm next." | | finished, not posted yet |
 | 4 Don't Yell FORE | "This giant baby bird thinks my dad is a worm." | "My whole class just turned into ducks." | | not made yet |
 | 5 The Last Mulligan | "This bird took my school. Now she has my dad." | "I just turned into a condor. To save my dad." | | not made yet |
